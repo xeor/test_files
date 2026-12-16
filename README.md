@@ -30,8 +30,8 @@ Folders marked *(planned)* are not in the repo yet.
 - `code/` *(planned)*
   - `99_bottles/` - "99 bottles of beer" in different languages
 - `crypto/`
-  - `certificate/` *(planned)* - root CAs, self-signed certificates, CSRs
-  - `encrypted/` - GPG-encrypted, ROT13 and similar text files
+  - `certificate/` - self-signed certificate, private key and CSR (RSA 2048, PEM)
+  - `encrypted/` - GPG-encrypted (CAST5, AES-256), ROT13 and similar text files
 - `data/` - the same data as JSON, YAML, TOML, INI, CSV, XML and Python pickle, plus invalid JSON/YAML
 - `image/`
   - `color/` - images in different colors

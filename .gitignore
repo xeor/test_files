@@ -1,2 +1,3 @@
 .base.yaml
 nono.json
+!crypto/certificate/*.pem
