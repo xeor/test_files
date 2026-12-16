@@ -24,6 +24,7 @@ Folders marked *(planned)* are not in the repo yet.
 - `archive_compressed/`
   - `archive/` - uncompressed archives: `.tar`, `.wim`, `.7z`, `.zip`
   - `compressed/` - compressed archives: `.7z`, `.tgz`, `.tar.gz`, `.tar.bz2`, `.tar.xz`, `.tar.zst`, `.gz`, `.zip`, password-protected `.zip` (ZipCrypto, AES-256)
+  - `edge_case/` - path traversal (zip slip, `../`, absolute, symlinks), nested, empty, truncated, Unicode filenames
 - `binary/`
   - `executable/` - hello world as Linux ELF (x86_64, aarch64), Mach-O (x86_64, arm64), Windows PE
   - `noise/` - noise data and control characters, useful for testing input filters
