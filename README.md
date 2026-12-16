@@ -49,6 +49,7 @@ Folders marked *(planned)* are not in the repo yet.
   - `doc/` *(planned)* - ODF, `.doc`, `.docx`
   - `read/` *(planned)* - PDF and e-book formats
   - `txt/` - long lines, lorem ipsum, Unicode (emoji, ZWJ, RTL), line endings, encodings (UTF-8/16, BOM, Latin-1)
+- `wrong_extension/` - files whose extension does not match the content
 
 ## File names
 
