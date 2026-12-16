@@ -1,0 +1,5 @@
+countries: [NO, SE, DK]
+version: 1.10
+port: 22:22
+octal: 0755
+answer: yes
