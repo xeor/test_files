@@ -1,16 +1,21 @@
-#!/usr/bin/env python
-
+#!/usr/bin/env -S uv run --script
+# /// script
+# dependencies = ["pyyaml"]
+# ///
 import json
 import pickle
-import csv
-import yaml # pip install pyyaml
+from pathlib import Path
+
+import yaml
+
+out = Path(__file__).resolve().parent.parent
 
 # The data is based on the top 5 countries by population
 data = {
     'china': {
         'population': 135404000,
         'data_age': '2012-12-31',
-        'languages': ['chinise', 'mongolian', 'tibetan', 'uyghur', 'zhuang'],
+        'languages': ['chinese', 'mongolian', 'tibetan', 'uyghur', 'zhuang'],
     },
     'india': {
         'population': 1210569573,
@@ -30,15 +35,10 @@ data = {
     'brazil': {
         'population': 193946886,
         'data_age': '2012-07-01',
-        'languages': ['portoguese',],
+        'languages': ['portuguese',],
     },
 }
 
-with open('countryinfo.json', 'w') as fp:
-    json.dump(data, fp)
-
-with open('countryinfo.yaml', 'w') as fp:
-    yaml.dump(data, fp)
-
-with open('countryinfo.python_pickle', 'w') as fp:
-    pickle.dump(data, fp)
+(out / 'countryinfo.json').write_text(json.dumps(data))
+(out / 'countryinfo.yaml').write_text(yaml.dump(data))
+(out / 'countryinfo.python_pickle').write_bytes(pickle.dumps(data))
