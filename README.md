@@ -56,6 +56,8 @@ Folders marked *(planned)* are not in the repo yet.
   - `doc/` - DOCX, ODT, RTF, HTML, Markdown
   - `read/` - PDF (plain and AES-256 `p4ssw0rd`), EPUB
   - `txt/` - long lines, lorem ipsum, Unicode (emoji, ZWJ, RTL), line endings, encodings (UTF-8/16, BOM, Latin-1)
+- `video/`
+  - `type/` - 2 s 320x240 test pattern with 440 Hz tone: H.264, HEVC, AV1, VP8, VP9 in MP4, WebM, MKV, MOV
 - `wrong_extension/` - files whose extension does not match the content
 
 ## File names
