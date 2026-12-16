@@ -46,8 +46,8 @@ Folders marked *(planned)* are not in the repo yet.
   - `tone/` - 440/1000 Hz sine, silence, white noise, stereo with different left/right
   - `type/` - WAV, AIFF, FLAC, MP3, Ogg Vorbis, Opus, AAC (M4A)
 - `text/`
-  - `doc/` *(planned)* - ODF, `.doc`, `.docx`
-  - `read/` *(planned)* - PDF and e-book formats
+  - `doc/` - DOCX, ODT, RTF, HTML, Markdown
+  - `read/` - PDF (plain and AES-256 `p4ssw0rd`), EPUB
   - `txt/` - long lines, lorem ipsum, Unicode (emoji, ZWJ, RTL), line endings, encodings (UTF-8/16, BOM, Latin-1)
 - `wrong_extension/` - files whose extension does not match the content
 
