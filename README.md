@@ -41,10 +41,10 @@ Folders marked *(planned)* are not in the repo yet.
   - `resolution/` - images in different resolutions, with markers
   - `type/` - JPG, PNG, SVG, GIF (static and animated), WebP, AVIF, BMP, ICO, TIFF, JPG with EXIF orientation, progressive and CMYK JPG, 16-bit PNG
 - `size/` - files of exact sizes: `0B`, `1KB`, `1KiB`, `1MB`, `1MiB`
-- `sound/` *(planned)*
-  - `length/`
-  - `tone/`
-  - `type/`
+- `sound/`
+  - `length/` - 440 Hz sine: 0 s, 100 ms, 1 s, 10 s
+  - `tone/` - 440/1000 Hz sine, silence, white noise, stereo with different left/right
+  - `type/` - WAV, AIFF, FLAC, MP3, Ogg Vorbis, Opus, AAC (M4A)
 - `text/`
   - `doc/` *(planned)* - ODF, `.doc`, `.docx`
   - `read/` *(planned)* - PDF and e-book formats
