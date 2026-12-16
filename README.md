@@ -33,6 +33,7 @@ Folders marked *(planned)* are not in the repo yet.
 - `crypto/`
   - `certificate/` - self-signed certificate, private key and CSR (RSA 2048, PEM)
   - `encrypted/` - GPG-encrypted (CAST5, AES-256), ROT13 and similar text files
+  - `key/` - private/public keys: RSA 1024-4096, EC (P-256/384/521, secp256k1), Ed25519, Ed448, post-quantum ML-DSA, ML-KEM, SLH-DSA; PEM, DER, PKCS#1, SEC1, encrypted PKCS#8 (`p4ssw0rd`)
 - `data/` - the same data as JSON, YAML, TOML, INI, CSV, XML and Python pickle, plus invalid JSON/YAML
 - `image/`
   - `color/` - images in different colors
