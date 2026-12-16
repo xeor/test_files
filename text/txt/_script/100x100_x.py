@@ -1,9 +1,4 @@
-#!/usr/bin/env python
+#!/usr/bin/env python3
+from pathlib import Path
 
-buf = ''
-with open('100x100_x.txt', 'w') as fp:
-    for a in xrange(100):
-        for b in xrange(100):
-            buf += 'x'
-        buf += '\n'
-    fp.write(buf.strip())
+(Path(__file__).resolve().parent.parent / '100x100_x.txt').write_text('\n'.join(['x' * 100] * 100))
