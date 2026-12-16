@@ -36,9 +36,10 @@ Folders marked *(planned)* are not in the repo yet.
 - `data/` - the same data as JSON, YAML, TOML, INI, CSV, XML and Python pickle, plus invalid JSON/YAML
 - `image/`
   - `color/` - images in different colors
+  - `edge_case/` - truncated PNG, decompression bomb (50000x50000 PNG, ~300 KB)
   - `object/` - images of objects, e.g. for image recognition
   - `resolution/` - images in different resolutions, with markers
-  - `type/` - JPG, PNG, SVG, GIF (static and animated), WebP, AVIF, BMP, ICO, TIFF, JPG with EXIF orientation
+  - `type/` - JPG, PNG, SVG, GIF (static and animated), WebP, AVIF, BMP, ICO, TIFF, JPG with EXIF orientation, progressive and CMYK JPG, 16-bit PNG
 - `size/` - files of exact sizes: `0B`, `1KB`, `1KiB`, `1MB`, `1MiB`
 - `sound/` *(planned)*
   - `length/`

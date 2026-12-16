@@ -26,3 +26,10 @@ ImageDraw.Draw(upright).rectangle((0, 0, 99, 39), fill='red')
 exif = Image.Exif()
 exif[0x0112] = 6
 upright.rotate(90, expand=True).save(out / 'exif_orientation_6_red_bar_on_top_100x200.jpg', exif=exif, quality=90)
+
+blue.save(out / 'blue_200x200_progressive.jpg', progressive=True, quality=90)
+blue.convert('CMYK').save(out / 'blue_200x200_cmyk.jpg', quality=90)
+
+gradient = Image.new('I;16', (256, 256))
+gradient.putdata([x * 257 for _ in range(256) for x in range(256)])
+gradient.save(out / 'gray_gradient_16bit_256x256.png')
