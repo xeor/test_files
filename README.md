@@ -38,7 +38,7 @@ Folders marked *(planned)* are not in the repo yet.
   - `object/` - images of objects, e.g. for image recognition
   - `resolution/` - images in different resolutions, with markers
   - `type/` - JPG, PNG, SVG and other image formats
-- `size/` - files of exact sizes: `1KB`, `1KiB`, `1MB`, `1MiB`
+- `size/` - files of exact sizes: `0B`, `1KB`, `1KiB`, `1MB`, `1MiB`
 - `sound/` *(planned)*
   - `length/`
   - `tone/`
