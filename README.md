@@ -32,7 +32,7 @@ Folders marked *(planned)* are not in the repo yet.
 - `crypto/`
   - `certificate/` *(planned)* - root CAs, self-signed certificates, CSRs
   - `encrypted/` - GPG-encrypted, ROT13 and similar text files
-- `data/` - the same data as JSON, YAML and Python pickle
+- `data/` - the same data as JSON, YAML, TOML, INI, CSV, XML and Python pickle, plus invalid JSON/YAML
 - `image/`
   - `color/` - images in different colors
   - `object/` - images of objects, e.g. for image recognition

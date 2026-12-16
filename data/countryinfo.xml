@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<countries>
+  <country name="china" population="135404000" data_age="2012-12-31">
+    <language>chinese</language>
+    <language>mongolian</language>
+    <language>tibetan</language>
+    <language>uyghur</language>
+    <language>zhuang</language>
+  </country>
+  <country name="india" population="1210569573" data_age="2011-03-01">
+    <language>hindi</language>
+    <language>english</language>
+  </country>
+  <country name="usa" population="316116000" data_age="2013-06-25">
+    <language>english</language>
+  </country>
+  <country name="indonesia" population="237641326" data_age="2010-05-01">
+    <language>indonesian</language>
+  </country>
+  <country name="brazil" population="193946886" data_age="2012-07-01">
+    <language>portuguese</language>
+  </country>
+</countries>
