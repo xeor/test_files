@@ -1,0 +1,9 @@
+emoji: 😀 👍🏽
+zwj: 👨‍👩‍👧‍👦
+flag: 🇳🇴
+keycap: 1️⃣
+combining: é vs é
+zero width space: a​b
+rtl arabic: مرحبا hello
+rtl hebrew: שלום hello
+rtl override: ‮txt.exe‬
