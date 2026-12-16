@@ -37,7 +37,7 @@ Folders marked *(planned)* are not in the repo yet.
   - `color/` - images in different colors
   - `object/` - images of objects, e.g. for image recognition
   - `resolution/` - images in different resolutions, with markers
-  - `type/` - JPG, PNG, SVG and other image formats
+  - `type/` - JPG, PNG, SVG, GIF (static and animated), WebP, AVIF, BMP, ICO, TIFF, JPG with EXIF orientation
 - `size/` - files of exact sizes: `0B`, `1KB`, `1KiB`, `1MB`, `1MiB`
 - `sound/` *(planned)*
   - `length/`
