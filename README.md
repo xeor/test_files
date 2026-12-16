@@ -25,7 +25,7 @@ Folders marked *(planned)* are not in the repo yet.
   - `archive/` - uncompressed archives: `.tar`, `.wim`, `.7z`, `.zip`
   - `compressed/` - compressed archives: `.7z`, `.tgz`, `.tar.gz`, `.tar.bz2`, `.tar.xz`, `.tar.zst`, `.gz`, `.zip`, password-protected `.zip` (ZipCrypto, AES-256)
 - `binary/`
-  - `executable/` - executables, e.g. Linux ELF
+  - `executable/` - hello world as Linux ELF (x86_64, aarch64), Mach-O (x86_64, arm64), Windows PE
   - `noise/` - noise data and control characters, useful for testing input filters
 - `code/` *(planned)*
   - `99_bottles/` - "99 bottles of beer" in different languages
