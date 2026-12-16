@@ -32,6 +32,10 @@ Folders marked *(planned)* are not in the repo yet.
   - `99_bottles/` - "99 bottles of beer" in different languages
 - `crypto/`
   - `certificate/` - self-signed certificate, private key and CSR (RSA 2048, PEM)
+    - `chain/` - root -> intermediate -> leaf (`test-files.example`), as PEM, DER, PKCS#7, PKCS#12 (`p4ssw0rd`)
+    - `variants/` - valid against `chain/root_ca_cert.pem` but unusual: 1000 SANs, 253-char DNS name, 64-char CN, wildcard, IP, IDN, all SAN types, Unicode/special-character subjects, Ed25519/Ed448/RSA 4096 keys, name constraints, valid until 9999
+    - `invalid/` - must fail: expired, not yet valid, bad signature, hostname mismatch, wrong EKU, issuer not CA, path length, name constraints, unknown critical extension, SHA-1/MD5/RSA 1024 (`-auth_level 2`), CN over 64 chars, NUL in CN, truncated/garbage PEM
+    - `pqc/` - ML-DSA and SLH-DSA self-signed, ML-DSA-87 CA with ML-DSA-44 and ML-KEM-768 leaf certificates
   - `encrypted/` - GPG-encrypted (CAST5, AES-256), ROT13 and similar text files
   - `key/` - private/public keys: RSA 1024-4096, EC (P-256/384/521, secp256k1), Ed25519, Ed448, post-quantum ML-DSA, ML-KEM, SLH-DSA; PEM, DER, PKCS#1, SEC1, encrypted PKCS#8 (`p4ssw0rd`)
   - `ssh/` - OpenSSH keys (Ed25519, ECDSA, RSA, PEM format, `p4ssw0rd`-protected), user and host certificates signed by `id_ed25519`, `authorized_keys`
