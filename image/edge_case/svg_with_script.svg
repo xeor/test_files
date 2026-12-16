@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Green square: scripts blocked. Red: <script> ran. Blue: onload ran. -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="200" height="200" onload="document.getElementById('box').setAttribute('fill', 'blue')">
+  <rect id="box" width="200" height="200" fill="green"/>
+  <script type="application/ecmascript"><![CDATA[
+    document.getElementById('box').setAttribute('fill', 'red');
+  ]]></script>
+  <a xlink:href="javascript:document.getElementById('box').setAttribute('fill','orange')">
+    <text x="10" y="190" font-size="14" fill="white">javascript: link</text>
+  </a>
+</svg>

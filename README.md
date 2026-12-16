@@ -43,10 +43,10 @@ Folders marked *(planned)* are not in the repo yet.
   - `edge_case/` - JSON nested 10000 levels, duplicate keys, numbers beyond int64/float64, Unicode escapes (lone surrogate, NUL); YAML 1.1 "Norway problem"
 - `image/`
   - `color/` - images in different colors
-  - `edge_case/` - truncated PNG, decompression bomb (50000x50000 PNG, ~300 KB)
+  - `edge_case/` - truncated PNG, decompression bomb (50000x50000 PNG, ~300 KB), SVG with script (green = blocked)
   - `object/` - images of objects, e.g. for image recognition
   - `resolution/` - images in different resolutions, with markers
-  - `type/` - JPG, PNG, SVG, GIF (static and animated), WebP, AVIF, BMP, ICO, TIFF, JPG with EXIF orientation, progressive and CMYK JPG, 16-bit PNG
+  - `type/` - JPG, PNG, SVG, GIF (static and animated), WebP, AVIF, HEIC, JPEG XL, BMP, ICO, TIFF, JPG with EXIF orientation, progressive and CMYK JPG, 16-bit PNG
 - `size/` - files of exact sizes: `0B`, `1KB`, `1KiB`, `1MB`, `1MiB`
 - `sound/`
   - `length/` - 440 Hz sine: 0 s, 100 ms, 1 s, 10 s

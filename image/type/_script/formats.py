@@ -1,10 +1,14 @@
 #!/usr/bin/env -S uv run --script
 # /// script
-# dependencies = ["pillow"]
+# dependencies = ["pillow", "pillow-heif", "pillow-jxl-plugin"]
 # ///
 from pathlib import Path
 
+import pillow_jxl  # noqa: F401  registers JPEG XL
 from PIL import Image, ImageDraw
+from pillow_heif import register_heif_opener
+
+register_heif_opener()
 
 out = Path(__file__).resolve().parent.parent
 blue = Image.open(out / 'blue_200x200.png').convert('RGB')
@@ -33,3 +37,6 @@ blue.convert('CMYK').save(out / 'blue_200x200_cmyk.jpg', quality=90)
 gradient = Image.new('I;16', (256, 256))
 gradient.putdata([x * 257 for _ in range(256) for x in range(256)])
 gradient.save(out / 'gray_gradient_16bit_256x256.png')
+
+blue.save(out / 'blue_200x200.heic')
+blue.save(out / 'blue_200x200.jxl', lossless=True)
