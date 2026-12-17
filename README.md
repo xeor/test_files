@@ -119,7 +119,10 @@ Folders starting with `_` hold metadata used to generate the files next to them:
   - `tone/` - 440/1000 Hz sine, silence, white and pink noise, stereo with different left/right, 10 Hz, 21 kHz, 20 Hz-20 kHz sweep, clipped, DTMF `123A`
   - `type/` - WAV, AIFF, FLAC, MP3, MP2, Ogg Vorbis, Opus, AAC and ALAC (M4A), AC-3, E-AC-3, WMA, AU, CAF, W64, TTA, WavPack, MKA, raw s16le, MIDI
 - `text/`
-  - `doc/` - DOCX, ODT, RTF, HTML, Markdown
+  - `doc/` - DOCX, ODT, PPTX, ODP, RTF, HTML, Markdown
+  - `edge_case/`
+    - PDF: JavaScript on open, Launch action, link text differs from URI, embedded file, AcroForm fields, hidden white text (prompt injection), incremental update that changes the amount, broken xref, no `%%EOF`, 1000 pages
+    - macros (harmless MsgBox/alert): `.docm` (AutoOpen, Document_Open) and `.xlsm` (Workbook_Open, Auto_Open) with a hand-built `vbaProject.bin` (olevba-verified, untested in Office), ODT with LibreOffice Basic on open, SYLK Excel 4.0 `Auto_Open`, `.iqy` web query
   - `read/` - PDF (plain and AES-256 `p4ssw0rd`), EPUB
   - `txt/` - long lines, lorem ipsum, Unicode (emoji, ZWJ, RTL), line endings, encodings (UTF-8/16, BOM, Latin-1)
 - `video/`

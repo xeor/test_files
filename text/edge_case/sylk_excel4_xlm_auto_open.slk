@@ -1,0 +1,6 @@
+ID;P;E
+C;X1;Y1;K"test_files"
+C;X1;Y2;EALERT("test_files Excel 4.0 macro")
+C;X1;Y3;EHALT()
+NN;NAuto_Open;ER1C1;KOut Flank;F
+E
