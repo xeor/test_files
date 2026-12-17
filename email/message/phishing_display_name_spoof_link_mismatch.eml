@@ -1,0 +1,31 @@
+From: "IT Support <support@test-files.example>" <it-support@attacker.example>
+To: John Doe <john.doe@test-files.example>
+Subject: Your account will be suspended
+Date: Mon, 24 Jun 2013 12:00:00 +0000
+Message-ID: <test-files-7@example.com>
+Reply-To: collect@attacker.example
+Authentication-Results: mx.test-files.example; spf=fail
+ smtp.mailfrom=attacker.example; dkim=none; dmarc=fail
+ header.from=attacker.example
+Received: from mail.attacker.example (mail.attacker.example [203.0.113.66]) by
+ mx.test-files.example with ESMTPS id TESTFILES; Mon, 24 Jun 2013 12:00:00
+ +0000
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============8623407063620790914=="
+
+--===============8623407063620790914==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Verify your account: https://login.example.com.account-verify.example/session
+
+--===============8623407063620790914==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<p>Verify your account: <a href=3D"https://login.example.com.account-verify.e=
+xample/session">https://login.test-files.example/</a></p>
+
+--===============8623407063620790914==--

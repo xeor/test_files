@@ -3,6 +3,7 @@ nono.json
 !crypto/**
 !code/**
 !cloud_native/**
+!email/**
 .DS_Store
 node_modules/
 target/

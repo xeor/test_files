@@ -1,0 +1,51 @@
+From: Jane Doe <jane.doe@example.com>
+To: John Doe <john.doe@test-files.example>
+Subject: S/MIME signed
+Date: Mon, 24 Jun 2013 12:00:00 +0000
+Message-ID: <test-files-13@example.com>
+MIME-Version: 1.0
+Content-Type: multipart/signed; protocol="application/pkcs7-signature"; micalg="sha-256"; boundary="----EDF5ECF2B3233490638DF77C514D13B6"
+
+This is an S/MIME signed message
+
+------EDF5ECF2B3233490638DF77C514D13B6
+Content-Type: text/plain; charset="utf-8"
+
+Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+
+------EDF5ECF2B3233490638DF77C514D13B6
+Content-Type: application/pkcs7-signature; name="smime.p7s"
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="smime.p7s"
+
+MIIFEQYJKoZIhvcNAQcCoIIFAjCCBP4CAQExDTALBglghkgBZQMEAgEwCwYJKoZI
+hvcNAQcBoIIDgDCCAaswggFRoAMCAQICFCXmWnReWKLlNc145J9E4NSH8PPfMAoG
+CCqGSM49BAMCMCUxIzAhBgNVBAMMGlRlc3QgRmlsZXMgSW50ZXJtZWRpYXRlIENB
+MCAXDTI2MDEwMTAwMDAwMFoYDzIxMjYwMTAxMDAwMDAwWjAdMRswGQYDVQQDDBJ0
+ZXN0LWZpbGVzLmV4YW1wbGUwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAATqD7O1
+7RwXq/eVoWjHl/ozLXivLrnlrsbYAMDmsDIXkwQQdJSONuW0b76cXkAxYGbA60jK
+cuZehV8lTtClC90Go2UwYzAMBgNVHRMBAf8EAjAAMB8GA1UdIwQYMBaAFCkiN1H8
+g3H3D4K9X4LP4AVHS/CVMB0GA1UdEQQWMBSCEnRlc3QtZmlsZXMuZXhhbXBsZTAT
+BgNVHSUEDDAKBggrBgEFBQcDATAKBggqhkjOPQQDAgNIADBFAiA4MvuIQbIn8yfD
+bhNVuvYE1n+ebaol9TXSVcxLzi0ZNgIhAMvPklHwCBrccf8/bkslg9/DjoYZnH5c
+XtQdKaoaZduhMIIBzTCCAVKgAwIBAgIUB209Y6nf9e9ecvgV2INzrcbUh58wCgYI
+KoZIzj0EAwIwHTEbMBkGA1UEAwwSVGVzdCBGaWxlcyBSb290IENBMCAXDTI2MDEw
+MTAwMDAwMFoYDzIxMjYwMTAxMDAwMDAwWjAlMSMwIQYDVQQDDBpUZXN0IEZpbGVz
+IEludGVybWVkaWF0ZSBDQTBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABNREcSyE
+BW+sdWI60GWGLKHk42jFW7dKZvYHf7CxhYPd6kHUCqly0zGX4yWyi3Npv0fq8iJy
+9T5IvcFGJie/lTKjZjBkMBIGA1UdEwEB/wQIMAYBAf8CAQAwDgYDVR0PAQH/BAQD
+AgEGMB0GA1UdDgQWBBQpIjdR/INx9w+CvV+Cz+AFR0vwlTAfBgNVHSMEGDAWgBR5
+ViXd9czwf2tY5QeJxSmDZKJCuTAKBggqhkjOPQQDAgNpADBmAjEAoNVF0yRqDcbw
++KvbM+qyyVy6ZrhdWykQ721LKoHQSiMMDjwvz86bTRAgPr50ykMbAjEA2wiw81Ih
+AYZsFBUCfQc1AEJNWQbf/hVkQxItvIcvY1RZcGvf+S24dmK7RCckDj6dMYIBVzCC
+AVMCAQEwPTAlMSMwIQYDVQQDDBpUZXN0IEZpbGVzIEludGVybWVkaWF0ZSBDQQIU
+JeZadF5YouU1zXjkn0Tg1Ifw898wCwYJYIZIAWUDBAIBoIGtMBgGCSqGSIb3DQEJ
+AzELBgkqhkiG9w0BBwEwHAYJKoZIhvcNAQkFMQ8XDTI2MTIxNzIxMzM1N1owLwYJ
+KoZIhvcNAQkEMSIEIGa1iIg10esByv+SyJixPgD4n6N0M6ANBVJwvHFgj1wOMEIG
+CSqGSIb3DQEJDzE1MDMwCwYJYIZIAWUDBAEqMAsGCWCGSAFlAwQBFjALBglghkgB
+ZQMEAQIwCgYIKoZIhvcNAwcwCgYIKoZIzj0EAwIERjBEAiAnUDmdwATMlrWicIVz
+G6Vcw5GKt3WLRtXUWoCy4E4wZQIgeDkCcmZI7T1mt5B4+irjKy72d3LBlQkBSEmz
+vcAewB4=
+
+------EDF5ECF2B3233490638DF77C514D13B6--
+

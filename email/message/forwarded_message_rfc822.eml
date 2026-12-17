@@ -1,0 +1,37 @@
+From: John Doe <john.doe@test-files.example>
+To: Jane Doe <jane.doe@example.com>
+Subject: Fwd: Plain text
+Date: Mon, 24 Jun 2013 12:00:00 +0000
+Message-ID: <test-files-9@example.com>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============6793752719619357908=="
+
+--===============6793752719619357908==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Forwarded as message/rfc822.
+
+--===============6793752719619357908==
+Content-Type: message/rfc822
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+Content-Disposition: attachment
+
+From: Jane Doe <jane.doe@example.com>
+To: John Doe <john.doe@test-files.example>
+Subject: Plain text
+Date: Mon, 24 Jun 2013 12:00:00 +0000
+Message-ID: <test-files-1@example.com>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod temp=
+or incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis=
+ nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat=
+. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolor=
+e eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, s=
+unt in culpa qui officia deserunt mollit anim id est laborum.
+
+--===============6793752719619357908==--

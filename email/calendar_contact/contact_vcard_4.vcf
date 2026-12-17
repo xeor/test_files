@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:4.0
+KIND:individual
+FN:Jane Doe
+N:Doe;Jane;;;
+TEL;VALUE=uri;TYPE="voice,work":tel:+47-555-00000
+EMAIL;PREF=1:jane.doe@example.com
+GEO:geo:59.9139,10.7522
+IMPP:xmpp:jane.doe@example.com
+URL:https://example.com
+END:VCARD

@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//test_files//EN
+METHOD:REQUEST
+BEGIN:VEVENT
+UID:invite-1@test-files.example
+DTSTAMP:20130624T120000Z
+DTSTART:20130701T090000Z
+DTEND:20130701T100000Z
+SUMMARY:test_files review
+ORGANIZER;CN=Jane Doe:mailto:jane.doe@example.com
+ATTENDEE;CN=John Doe;RSVP=TRUE:mailto:john.doe@test-files.example
+END:VEVENT
+END:VCALENDAR

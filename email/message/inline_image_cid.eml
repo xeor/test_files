@@ -1,0 +1,41 @@
+From: Jane Doe <jane.doe@example.com>
+To: John Doe <john.doe@test-files.example>
+Subject: Inline image
+Date: Mon, 24 Jun 2013 12:00:00 +0000
+Message-ID: <test-files-4@example.com>
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============2112166365807435148=="
+
+--===============2112166365807435148==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+HTML with an inline image.
+
+--===============2112166365807435148==
+MIME-Version: 1.0
+Content-Type: multipart/related;
+ boundary="===============4154550022402017293=="
+
+--===============4154550022402017293==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+<html><body><p>Inline:</p><img src=3D"cid:yellow@test-files.example"></body><=
+/html>
+
+--===============4154550022402017293==
+Content-Type: image/png
+Content-Transfer-Encoding: base64
+Content-ID: <yellow@test-files.example>
+MIME-Version: 1.0
+Content-Disposition: inline
+
+iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAABmJLR0QA/wD/AP+gvaeTAAAAB3RJ
+TUUH2QoQAgkxYNTHZAAAABZJREFUGJVj/P+f4T8DHsCET3L4KAAAF2QDDeaES5UAAAAASUVORK5C
+YII=
+
+--===============4154550022402017293==--
+
+--===============2112166365807435148==--

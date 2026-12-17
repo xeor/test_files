@@ -1,0 +1,40 @@
+From: Jane Doe <jane.doe@example.com>
+To: John Doe <john.doe@test-files.example>
+Subject: Invoice
+Date: Mon, 24 Jun 2013 12:00:00 +0000
+Message-ID: <test-files-6@example.com>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============2233650437509914351=="
+
+--===============2233650437509914351==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Please open the attached invoice.
+
+--===============2233650437509914351==
+Content-Type: application/octet-stream
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="invoice.pdf.exe"
+MIME-Version: 1.0
+
+TVogZmFrZSBleGVjdXRhYmxlLCBub3QgYSByZWFsIHByb2dyYW0=
+
+--===============2233650437509914351==
+Content-Type: application/vnd.ms-word.document.macroEnabled.12
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="invoice.docm"
+MIME-Version: 1.0
+
+U3ViIEF1dG9PcGVuKCkNCiAgTXNnQm94ICJ0ZXN0X2ZpbGVzIg0KRW5kIFN1Yg0K
+
+--===============2233650437509914351==
+Content-Type: text/html
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="login.html"
+MIME-Version: 1.0
+
+PGh0bWw+PGJvZHk+PGZvcm0gYWN0aW9uPSJodHRwczovL2F0dGFja2VyLmV4YW1wbGUvY29sbGVj
+dCI+PGlucHV0IG5hbWU9InBhc3N3b3JkIj48L2Zvcm0+PC9ib2R5PjwvaHRtbD4=
+
+--===============2233650437509914351==--

@@ -1,0 +1,29 @@
+From: Jane Doe <jane.doe@example.com>
+To: John Doe <john.doe@test-files.example>
+Subject: S/MIME encrypted
+Date: Mon, 24 Jun 2013 12:00:00 +0000
+Message-ID: <test-files-15@example.com>
+MIME-Version: 1.0
+Content-Disposition: attachment; filename="smime.p7m"
+Content-Type: application/pkcs7-mime; smime-type=authEnveloped-data; name="smime.p7m"
+Content-Transfer-Encoding: base64
+
+MIIDLQYLKoZIhvcNAQkQARegggMcMIIDGAIBADGB4KGB3QIBA6BRoU8wCQYHKoZI
+zj0CAQNCAATUkRd4HbajJ8dAEoz+5gdId+93zsBD8DLe2a7nvsb+8qpNg7U+LD1S
+ah1scM0+cpJDgH61zAXHYZ5DKwl1BwlYMBgGCSuBBRCGSD8AAjALBglghkgBZQME
+AS0wazBpMD0wJTEjMCEGA1UEAwwaVGVzdCBGaWxlcyBJbnRlcm1lZGlhdGUgQ0EC
+FCXmWnReWKLlNc145J9E4NSH8PPfBCixfHuHHucxh7a+gbafsQv9XotPaNy+86bf
+KjtKqrBp7ZMnJifsTeduMIICHAYJKoZIhvcNAQcBMB4GCWCGSAFlAwQBLjARBAzG
+59CPxB+B0trs/HACARCAggHtC4u5Wfs0/W1MzHMJTjmIy4WM2nwfslmAkTrqd9mY
+ylKyDmZz6E4lYUDrEcAn9TPsn/4S/c8hG5P7YK9tTtLb1rwALweKNeHYAunGEF7f
+Vq17y9xBAFhVqn8tdiSKAxHO0QjlYn+LDrB9kFfb1FoYITcqaFT6KMgHE5CQYiog
+L0BuU548cQGh9QCukYaS7mUCQT2pp5NRUlGCn84U2XIMkjeMiJ1zwbuPos5gz5rV
+joURzpSdacIAjN71O8reWXryGmTaQHG8GMsiqkC0RSD35SgN+T4c3qi5RBdWUFxm
+Fsk0BlU7w5FohLzQBfMEx72pv+RH9AUJLIZN340KpbwCQ0ssY2ZdACNtguMb9YRi
+K0wpo/4O33k9w1N/4BM4hmdwHRc/6ce+PNbI45jSAGZOLBi9iofa3zq5Z+lRWCyP
+SuCMXxwq5kkse1pEKM4Mn/1qirjaayBVXskl+Xh1Uvb74INMArUKW7e4fGXYfhL3
+3wTq1hPyLpTIXgAIVOH0xaW2I+XM8gtM+pOB3HYUVhs81bxNyaCB05hzuNwyh3Kb
+NZBvHEKMGU7ffiHkt7oWvdQ8gDJJp2DP/C7n1G2ZrTcgnvE6YYuHlRtNJQUnVY1w
+1Z5l68zLc03WKR1CdGP1rq+p+FKQVljVjxHMMtu2dAQQjFx4cGsq/uQ+OvVfZXMW
+6g==
+

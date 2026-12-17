@@ -1,0 +1,24 @@
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/simple; d=example.com;
+ i=@example.com; q=dns/txt; s=test-files; t=1797543237; h=from : to :
+ subject : date : message-id;
+ bh=oJeILIBLkPpk4rf/UTPggsAo3+yk1ZN/+etHukLdDQ0=;
+ b=OKeyr2sYptQTXO3a7Y7Dm74YCxMrkNKgRAk6hOY5aQFm3oBEUBR8oz0UXmjN8KjCYRX6p
+ 6UjUAGIprmBmXPyYEolOmK9QlkkVr3LDo/Yx/tAmowWAu8tVuKshVdaLmxh2cZYptM6Elt7
+ aTEWfGt/MSOO9kAcnm4EbFIZ2Mzle4n0RDoXDZ5IzaZk+QPICarn5rXysEpO3aiYDqOi8dy
+ 7O6fP4E9clzzSbDuNZKnXkC87VuF2ExubOP6LuwsGPvlwY9GEFpCTCDUtOOVi+tS5ymCU+h
+ nuiDT+qPzFgZovlRBOucoBLRutXFlSwTgIOXV0hyDNJO+MLwXcJIDvZyo5XA==
+From: Jane Doe <jane.doe@example.com>
+To: John Doe <john.doe@test-files.example>
+Subject: DKIM signed
+Date: Mon, 24 Jun 2013 12:00:00 +0000
+Message-ID: <test-files-12@example.com>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod temp=
+or incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis=
+ nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat=
+. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolor=
+e eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, s=
+unt in culpa qui officia deserunt mollit anim id est laborum.
