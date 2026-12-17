@@ -1,0 +1,1 @@
+kubectl -n {{ .Release.Namespace }} port-forward svc/{{ include "countryinfo.fullname" . }} 8080:{{ .Values.service.port }}

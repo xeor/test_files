@@ -1,0 +1,15 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: countryinfo-once
+  namespace: test-files
+spec:
+  backoffLimit: 2
+  ttlSecondsAfterFinished: 600
+  template:
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: python
+          image: python:3.14-alpine
+          command: ["python", "-c", "print(sum([135404000, 1210569573, 316116000, 237641326, 193946886]))"]

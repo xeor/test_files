@@ -1,0 +1,26 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+resources:
+  - ../../base
+namePrefix: prod-
+replicas:
+  - name: countryinfo
+    count: 3
+images:
+  - name: nginxinc/nginx-unprivileged
+    newTag: 1.29.3-alpine
+configMapGenerator:
+  - name: countryinfo
+    behavior: merge
+    literals:
+      - greeting=hello-from-production
+patches:
+  - target:
+      kind: Deployment
+      name: countryinfo
+    patch: |-
+      - op: add
+        path: /spec/template/spec/containers/0/resources
+        value:
+          requests: { cpu: 50m, memory: 32Mi }
+          limits: { memory: 128Mi }

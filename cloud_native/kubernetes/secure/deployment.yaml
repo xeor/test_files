@@ -1,0 +1,66 @@
+# Hardened: non-root, read-only root fs, no privilege escalation, dropped capabilities,
+# seccomp RuntimeDefault, resource limits, probes, pinned image tag
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: countryinfo
+  namespace: test-files
+  labels:
+    app.kubernetes.io/name: countryinfo
+    app.kubernetes.io/version: "1.0.0"
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app.kubernetes.io/name: countryinfo
+  template:
+    metadata:
+      labels:
+        app.kubernetes.io/name: countryinfo
+    spec:
+      serviceAccountName: countryinfo
+      automountServiceAccountToken: false
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 101
+        runAsGroup: 101
+        fsGroup: 101
+        seccompProfile:
+          type: RuntimeDefault
+      containers:
+        - name: nginx
+          image: nginxinc/nginx-unprivileged:1.29-alpine
+          ports:
+            - name: http
+              containerPort: 8080
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities:
+              drop: ["ALL"]
+          resources:
+            requests:
+              cpu: 10m
+              memory: 16Mi
+            limits:
+              memory: 64Mi
+          readinessProbe:
+            httpGet:
+              path: /
+              port: http
+          livenessProbe:
+            httpGet:
+              path: /
+              port: http
+          volumeMounts:
+            - name: tmp
+              mountPath: /tmp
+            - name: data
+              mountPath: /usr/share/nginx/html/data
+              readOnly: true
+      volumes:
+        - name: tmp
+          emptyDir: {}
+        - name: data
+          configMap:
+            name: countryinfo

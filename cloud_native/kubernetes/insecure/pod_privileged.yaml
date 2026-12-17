@@ -1,0 +1,37 @@
+# Deliberately insecure: privileged, host namespaces, host root mounted, runs as root,
+# latest tag, no limits, secret in plain env, token automounted. Test data for policy engines.
+apiVersion: v1
+kind: Pod
+metadata:
+  name: insecure
+  namespace: test-files
+spec:
+  hostNetwork: true
+  hostPID: true
+  hostIPC: true
+  automountServiceAccountToken: true
+  containers:
+    - name: shell
+      image: busybox:latest
+      command: ["sleep", "infinity"]
+      securityContext:
+        privileged: true
+        runAsUser: 0
+        allowPrivilegeEscalation: true
+        capabilities:
+          add: ["SYS_ADMIN", "NET_ADMIN", "NET_RAW"]
+      env:
+        - name: AWS_SECRET_ACCESS_KEY
+          value: wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
+      volumeMounts:
+        - name: host-root
+          mountPath: /host
+        - name: docker-socket
+          mountPath: /var/run/docker.sock
+  volumes:
+    - name: host-root
+      hostPath:
+        path: /
+    - name: docker-socket
+      hostPath:
+        path: /var/run/docker.sock

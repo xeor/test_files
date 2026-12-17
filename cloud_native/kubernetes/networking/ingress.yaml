@@ -1,0 +1,23 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: countryinfo
+  namespace: test-files
+  annotations:
+    nginx.ingress.kubernetes.io/ssl-redirect: "true"
+spec:
+  ingressClassName: nginx
+  tls:
+    - hosts: ["countryinfo.test-files.example"]
+      secretName: countryinfo-tls
+  rules:
+    - host: countryinfo.test-files.example
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: countryinfo
+                port:
+                  name: http

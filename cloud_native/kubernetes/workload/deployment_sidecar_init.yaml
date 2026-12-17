@@ -1,0 +1,39 @@
+# Init container + native sidecar (restartPolicy: Always on an init container, Kubernetes >= 1.29)
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: sidecar
+  namespace: test-files
+spec:
+  selector:
+    matchLabels:
+      app.kubernetes.io/name: sidecar
+  template:
+    metadata:
+      labels:
+        app.kubernetes.io/name: sidecar
+    spec:
+      initContainers:
+        - name: init
+          image: busybox:1.37
+          command: ["sh", "-c", "echo '<h1>written by init</h1>' > /work/index.html"]
+          volumeMounts:
+            - name: work
+              mountPath: /work
+        - name: log-shipper
+          image: busybox:1.37
+          restartPolicy: Always
+          command: ["sh", "-c", "touch /work/access.log; tail -F /work/access.log"]
+          volumeMounts:
+            - name: work
+              mountPath: /work
+      containers:
+        - name: web
+          image: busybox:1.37
+          command: ["httpd", "-f", "-p", "8080", "-h", "/work"]
+          volumeMounts:
+            - name: work
+              mountPath: /work
+      volumes:
+        - name: work
+          emptyDir: {}

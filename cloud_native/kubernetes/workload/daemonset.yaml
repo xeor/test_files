@@ -1,0 +1,28 @@
+apiVersion: apps/v1
+kind: DaemonSet
+metadata:
+  name: node-hello
+  namespace: test-files
+spec:
+  selector:
+    matchLabels:
+      app.kubernetes.io/name: node-hello
+  template:
+    metadata:
+      labels:
+        app.kubernetes.io/name: node-hello
+    spec:
+      tolerations:
+        - operator: Exists
+      containers:
+        - name: hello
+          image: busybox:1.37
+          command: ["sh", "-c", "echo running on $NODE_NAME; sleep infinity"]
+          env:
+            - name: NODE_NAME
+              valueFrom:
+                fieldRef:
+                  fieldPath: spec.nodeName
+          resources:
+            limits:
+              memory: 16Mi

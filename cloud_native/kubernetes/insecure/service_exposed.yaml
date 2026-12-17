@@ -1,0 +1,28 @@
+# Deliberately insecure: NodePort and LoadBalancer open to the world, no source ranges
+apiVersion: v1
+kind: Service
+metadata:
+  name: insecure-nodeport
+  namespace: test-files
+spec:
+  type: NodePort
+  selector:
+    app.kubernetes.io/name: countryinfo
+  ports:
+    - port: 80
+      targetPort: 8080
+      nodePort: 30080
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: insecure-loadbalancer
+  namespace: test-files
+spec:
+  type: LoadBalancer
+  externalTrafficPolicy: Cluster
+  selector:
+    app.kubernetes.io/name: countryinfo
+  ports:
+    - port: 22
+      targetPort: 22

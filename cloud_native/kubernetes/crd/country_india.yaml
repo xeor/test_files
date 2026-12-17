@@ -1,0 +1,9 @@
+apiVersion: test-files.example/v1
+kind: Country
+metadata:
+  name: india
+  namespace: test-files
+spec:
+  population: 1210569573
+  dataAge: "2011-03-01"
+  languages: ["hindi", "english"]

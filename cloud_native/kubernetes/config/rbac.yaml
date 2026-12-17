@@ -1,0 +1,24 @@
+apiVersion: rbac.authorization.k8s.io/v1
+kind: Role
+metadata:
+  name: configmap-reader
+  namespace: test-files
+rules:
+  - apiGroups: [""]
+    resources: ["configmaps"]
+    resourceNames: ["countryinfo"]
+    verbs: ["get", "watch"]
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  name: countryinfo-configmap-reader
+  namespace: test-files
+subjects:
+  - kind: ServiceAccount
+    name: countryinfo
+    namespace: test-files
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: Role
+  name: configmap-reader

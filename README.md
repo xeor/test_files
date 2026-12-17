@@ -28,6 +28,16 @@ Folders starting with `_` hold metadata used to generate the files next to them:
 - `binary/`
   - `executable/` - hello world as Linux ELF (x86_64, aarch64), Mach-O (x86_64, arm64), Windows PE
   - `noise/` - noise data and control characters, useful for testing input filters
+- `cloud_native/` - minimal examples, namespace `test-files`, domain `test-files.example`
+  - `kubernetes/` - `kubectl apply -f namespace.yaml -f config/ -f secure/` gives running pods
+    - `secure/` - hardened Deployment, Service, NetworkPolicy, PDB, HPA, ServiceAccount
+    - `insecure/` - privileged pod with host namespaces and mounts, cluster-admin binding, exposed services
+    - `workload/` - Pod, StatefulSet, DaemonSet, Job, CronJob, init container and native sidecar
+    - `networking/` - Ingress, Gateway API Gateway + HTTPRoute
+    - `config/` - ConfigMap, Secret (fake), ResourceQuota, LimitRange, RBAC
+    - `crd/` - CustomResourceDefinition with CEL validation, and a custom resource
+    - `kustomize/`, `helm/` - base + overlay, minimal chart
+    - `all_in_one.yaml` (multi-document), `kubeconfig.yaml` (fake)
 - `code/`
   - `edge_case/` - Trojan Source (bidi, CVE-2021-42574), homoglyph and invisible identifiers, BOM, CRLF, TabError, no shebang, sh/Python polyglot, minified JS with source map
   - `vulnerable/` - deliberately vulnerable code (SQLi, command injection, path traversal, deserialization, XSS, SSRF, memory bugs) in 8 languages, outdated dependencies with known CVEs, `secrets/` with fake credentials
