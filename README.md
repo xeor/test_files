@@ -67,6 +67,13 @@ Folders starting with `_` hold metadata used to generate the files next to them:
 - `data/` - the same data as JSON, NDJSON, YAML, TOML, INI, CSV, XML, MessagePack, Parquet, SQLite and Python pickle, plus invalid JSON/YAML
   - `edge_case/` - JSON nested 10000 levels, duplicate keys, numbers beyond int64/float64, Unicode escapes (lone surrogate, NUL); YAML 1.1 "Norway problem"
 - `image/`
+  - `barcode/` - `expected.json`: content per file and what zxing-cpp decodes (`[]` = nothing)
+    - `qr/content/` - payload types: Wi-Fi, vCard, MeCard, vEvent, geo, SMS, mailto, TOTP, Google Authenticator export, EPC/SEPA, Swiss QR-bill, EMVCo (PIX), UPNQR, GS1, HIBC, SMART Health Card, EU DCC, crypto URIs, ECI/Latin-1/Kanji/binary, malicious strings (XSS, SQLi, Log4Shell, ANSI, NUL, `javascript:`, lookalike URL); all fake
+    - `qr/variant/` - version 1 and 40, EC L/M/Q/H, masks 0-7, Micro QR M1-M4, rMQR, structured append, colours, inverted, transparent, quiet zone, module size, mirrored, rotated, perspective, dots/rounded, logo, several codes per image, on and blended into a photo
+    - `qr/format/` - SVG, EPS, PDF, PBM/PAM/PPM, XBM/XPM, TeX, EMF, text (0/1, ANSI, Unicode blocks, ASCII)
+    - `qr/damaged/` - noise, flipped modules, occlusion (EC L vs H), blur, JPEG q5, low contrast, lighting, distortion, cropped, erased finder/timing/format, truncated; mild levels decode, severe do not
+    - `matrix_2d/` - Data Matrix, Aztec, Aztec Rune, PDF417 (boarding pass, AAMVA licence), MicroPDF417, MaxiCode, DotCode, Han Xin, Grid Matrix, Code One, Ultracode, Codablock-F, Code 16K, Code 49
+    - `linear_1d/` - EAN/UPC/ISBN (+add-on, composite), Code 128/39/93/11, GS1-128, GS1 DataBar, ITF, Codabar, MSI, Telepen, Pharmacode, PZN, VIN, postal (POSTNET, IMb, RM4SCC, KIX, Japan, Australia, Korea)
   - `color/` - images in different colors
   - `edge_case/` - truncated PNG, decompression bomb (50000x50000 PNG, ~300 KB), SVG with script (green = blocked)
   - `object/` - images of objects, e.g. for image recognition
