@@ -1,0 +1,12 @@
+[package]
+name = "countryinfo"
+version = "1.0.0"
+edition = "2024"
+
+[[bin]]
+name = "countryinfo"
+path = "countryinfo.rs"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"

@@ -1,0 +1,10 @@
+cabal-version: 3.0
+name:          countryinfo
+version:       1.0.0
+license:       Unlicense
+
+executable countryinfo
+  main-is:          countryinfo.hs
+  hs-source-dirs:   .
+  build-depends:    base >=4.18 && <5
+  default-language: GHC2021

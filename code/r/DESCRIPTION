@@ -1,0 +1,6 @@
+Package: countryinfo
+Version: 1.0.0
+Title: Country Info Table
+Description: Prints countryinfo sorted by population.
+License: Unlicense
+Depends: R (>= 4.3)

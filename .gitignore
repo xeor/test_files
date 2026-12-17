@@ -1,4 +1,8 @@
 .base.yaml
 nono.json
 !crypto/**
+!code/**
+!cloud_native/**
 .DS_Store
+node_modules/
+target/

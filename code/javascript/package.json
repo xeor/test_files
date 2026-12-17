@@ -1,0 +1,7 @@
+{
+  "name": "countryinfo",
+  "version": "1.0.0",
+  "type": "module",
+  "bin": { "countryinfo": "countryinfo.mjs" },
+  "engines": { "node": ">=20" }
+}

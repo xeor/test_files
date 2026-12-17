@@ -1,0 +1,10 @@
+{
+  "name": "test-files/countryinfo",
+  "type": "project",
+  "license": "Unlicense",
+  "require": {
+    "php": ">=8.2",
+    "ext-json": "*"
+  },
+  "bin": ["countryinfo.php"]
+}
