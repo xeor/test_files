@@ -22,9 +22,14 @@ Folders starting with `_` hold metadata used to generate the files next to them:
 `code/` and `cloud_native/` are examples to look at and parse: not all of them are validated, and not everything necessarily works.
 
 - `archive_compressed/`
-  - `archive/` - uncompressed archives: `.tar`, `.wim`, `.7z`, `.zip`
-  - `compressed/` - compressed archives: `.7z`, `.tgz`, `.tar.gz`, `.tar.bz2`, `.tar.xz`, `.tar.zst`, `.gz`, `.zip`, password-protected `.zip` (ZipCrypto, AES-256)
-  - `edge_case/` - path traversal (zip slip, `../`, absolute, symlinks), nested, empty, truncated, Unicode filenames
+  - `archive/` - uncompressed archives: `.tar` (pax, ustar, GNU), `.wim`, `.7z`, `.zip`, ZIP64, zip with comments, split zip (`.z01`, `.z02`, `.zip`), cpio, `ar`, xar, ISO 9660 (Joliet, Rock Ridge), shar
+  - `compressed/` - compressed archives: `.7z`, `.tgz`, `.tar.gz`, `.tar.bz2`, `.tar.xz`, `.tar.zst`, `.zip`, password-protected `.zip` (ZipCrypto, AES-256); single files: `.gz`, `.bz2`, `.xz`, `.lzma`, `.zst`, `.br`, `.lz4`, `.Z`, `.zlib`
+  - `edge_case/`
+    - path traversal (zip slip `../` and `..\`, absolute, symlinks, hardlink), nested, empty, truncated, Unicode filenames
+    - bombs: nested zip (12 KB -> 16 GiB), gzip (1 MB -> 1 GiB), double gzip (2 KB -> 1 GiB)
+    - zip confusion: duplicate entries, local/central name mismatch, CRC mismatch, data prepended (SFX style)
+    - tar: devices and FIFO, setuid and world-writable, uid > 2^32, mtime in year 10000
+    - `awkward_filenames.{zip,tar}` - Windows reserved names, trailing dot/space, newline, control and ANSI characters, shell metacharacters, case collisions, NFC vs NFD, RTLO, zero-width, 255-byte names, 100-level deep path
 - `binary/`
   - `executable/` - hello world as Linux ELF (x86_64, aarch64), Mach-O (x86_64, arm64), Windows PE
   - `noise/` - noise data and control characters, useful for testing input filters
