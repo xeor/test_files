@@ -1,0 +1,23 @@
+{
+  "password": "p4ssw0rd",
+  "hashes": {
+    "md5_unsalted": "2a9d119df47ff993b662a8ef36f9ea20",
+    "sha1_unsalted": "e731a7b612ab389fcb7f973c452f33df3eb69c99",
+    "sha256_unsalted": "48d2a5bbcf422ccd1b69e2a82fb90bafb52384953e77e304bef856084be052b6",
+    "sha512_unsalted": "fe1c94d7b0ac51013b944b84cd1fd40111421684f857ebf2eaaf494014007e3068ea25ed03c4c8155b33c1271742db38dcf3059096ad2b859b44ed2b9ae5d10f",
+    "ntlm": "7659b2fe69975dd2af6f06ea73f6df82",
+    "md5crypt": "$1$testfile$MNbcm7goBlh.AMTryiEfX/",
+    "apr1_apache_md5": "$apr1$testfile$aDT6WLw1Jw2dHkWFuVuSz0",
+    "sha256crypt": "$5$testfile$VvJnShEUItI1SRLjL3hMuHGptyuB3NzSmWYhcULj9w/",
+    "sha512crypt": "$6$testfile$.5jY.CrX8dy2d5b88BeSYc5JbtkwlXRBm8/12xw4BDHyMynPNtfUBlKw.Dd87WwQZvDyJrwPjAAdmzRk6cGvG.",
+    "bcrypt_2b_cost12": "$2b$12$3rXs.4B5WEdTjiKXhA5mz.wZjoI28FSFwN0lWd/069Qd8kep2rUpO",
+    "argon2id": "$argon2id$v=19$m=65536,t=3,p=4$dGVzdF9maWxlc19zYWx0IQ$Pic7JWfvb+XQDBpalHmxrN+hgxzl/RRmaBsvgK7/N6s",
+    "scrypt_raw_hex": "n=16384,r=8,p=1,salt=test_files_salt!:453627c08478998c0a8fea17b844d04b1728e3db1543376c71151db8c792caa8",
+    "pbkdf2_sha256_django": "pbkdf2_sha256$600000$test_files_salt!$hh9Aa9DwmyuUob0FNmJkoXXbPm/p49F0cyJ1CPMJcdg=",
+    "ldap_ssha": "{SSHA}+Snw7FpRRm21X89znRv8mjOaoRZ0ZXN0X2ZpbA==",
+    "ldap_sha": "{SHA}5zGnthKrOJ/Lf5c8RS8z3z62nJk=",
+    "mysql_native_password": "*0C23F19DB8283F44BBDD6C3DD88EAA0A7F3A3451",
+    "postgres_md5": "md59ad57f8d41d0b8a7e924684927720eaf",
+    "postgres_scram_sha256": "SCRAM-SHA-256$4096:dGVzdF9maWxlc19zYWx0IQ==$IFFMxEB6ObJ5rRklM1TglSrWFIdjbGEzGYyt0Bu9wEc=:m/NIccrOvz0DEiVGV/bR/WoWZrYnbEJLNy8bsuQVDt4="
+  }
+}

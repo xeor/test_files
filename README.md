@@ -67,6 +67,7 @@ Folders starting with `_` hold metadata used to generate the files next to them:
     - `invalid/` - must fail: expired, not yet valid, bad signature, hostname mismatch, wrong EKU, issuer not CA, path length, name constraints, unknown critical extension, SHA-1/MD5/RSA 1024 (`-auth_level 2`), CN over 64 chars, NUL in CN, truncated/garbage PEM
     - `pqc/` - ML-DSA and SLH-DSA self-signed, ML-DSA-87 CA with ML-DSA-44 and ML-KEM-768 leaf certificates
   - `encrypted/` - GPG symmetric (CAST5, AES-256), age (X25519, armored, passphrase, post-quantum ML-KEM-768 hybrid; identities included), sops (age, full and `--encrypted-regex`), KeePass KDBX 4, `openssl enc` (AES-256-CBC, ChaCha20, PBKDF2), ROT13; password `p4ssw0rd`
+  - `hash/` - `p4ssw0rd` as MD5/SHA, NTLM, md5crypt, apr1, sha256crypt, sha512crypt, bcrypt, Argon2id, scrypt, PBKDF2 (Django), LDAP SSHA, MySQL, PostgreSQL MD5 and SCRAM-SHA-256 (`hashes.json`); `shadow`, `passwd`, `.htpasswd`, `.pgpass`
   - `key/` - private/public keys: RSA 1024-4096, EC (P-256/384/521, secp256k1), Ed25519, Ed448, post-quantum ML-DSA, ML-KEM, SLH-DSA; PEM, DER, PKCS#1, SEC1, encrypted PKCS#8 (`p4ssw0rd`)
   - `ssh/` - OpenSSH keys (Ed25519, ECDSA, RSA, PEM format, `p4ssw0rd`-protected), user and host certificates signed by `id_ed25519`, `authorized_keys`
   - `token/` - signed with `key/` and `certificate/chain/` (`jwks.json`):
