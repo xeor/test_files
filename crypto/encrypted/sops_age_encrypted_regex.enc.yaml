@@ -1,0 +1,21 @@
+# Fake values
+database:
+    user: app
+    password: ENC[AES256_GCM,data:XBSHsUW4aBc=,iv:hx3HGSAsZA0E20muTLkVUA1WTsQ+A4tZxiI1Ko7dQuA=,tag:mg8h+IKUqUe4mZNMXEDvVQ==,type:str]
+api_key: ENC[AES256_GCM,data:3hCfmHF7Madqmq/vZIAh4e5CyiNJdDJl,iv:3eEuEcdrKtN5DO2CVEEtoTrOo0A5iV0xGZGP0D/nwEQ=,tag:Q8af6WwSFXsVji9Al7KtRw==,type:str]
+replicas: 3
+sops:
+    age:
+        - enc: |
+            -----BEGIN AGE ENCRYPTED FILE-----
+            YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBmaVpDMmFlaU1wWk84WlV5
+            NnN0cWd3ZS9EZnRzVTZRNHNJOGNGcy81azJ3CllhcStaUnhNNUhoVG00VUtNRzF0
+            SUY1YThsZXpPVGI2a0tBZG5Nb21nZGcKLS0tIDVObUlFeVg4Y0xEOWhISXcyN0ZK
+            NXFKTzc0dmNqQWJEZ1Y5MytIeVNNeDQKsZm38yNuKXHbZTjyW4K+xjhCtJZAeUUJ
+            79ZWdNuCgSTGaBqWAms1ICjUkPjaS8Sfj14Ya3pQACGLOwP7XMsBlg==
+            -----END AGE ENCRYPTED FILE-----
+          recipient: age1npspp5mwnchz9cpqsyhwhp8jt9f0s7y2gxue2nnqd44e39y6av7spk40sz
+    encrypted_regex: ^(password|api_key)$
+    lastmodified: "2026-12-17T21:30:46Z"
+    mac: ENC[AES256_GCM,data:j6K/oYcsWYxBySFg7jCQ95F+sJ1W7RIxwXMDHN3HbppwLckb2Y7oAhJNcMXM/Jq+5IRQBHmm/UY4LlnJ3veNIpNAhEfGfxnoyG7Ov0H/leKZHtlvgpC5fJZnRYzAfyQUrEU0wzCbgq1cvUV8UTNeqpfp64w9tz2GYyPMxL6kg5E=,iv:o8ZP6p4xapcA6nF0D88TBd4VX7NX0E/xUDKxWVvcTBo=,tag:UPztQw9s13ItCA+eapaeHw==,type:str]
+    version: 3.13.3
