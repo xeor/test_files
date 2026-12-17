@@ -1,0 +1,21 @@
+"""A country from data/countryinfo.json"""
+type Country {
+  name: ID!
+  population: Int!
+  dataAge: String
+  languages: [String!]!
+}
+
+type Query {
+  countries(minPopulation: Int = 0): [Country!]!
+  country(name: ID!): Country
+  totalPopulation: Float!
+}
+
+type Mutation {
+  updatePopulation(name: ID!, population: Int!): Country!
+}
+
+type Subscription {
+  populationUpdated(name: ID): Country!
+}

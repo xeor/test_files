@@ -1,0 +1,10 @@
+{
+  "specversion": "1.0",
+  "type": "example.test-files.countryinfo.population.updated",
+  "source": "/countryinfo/v1",
+  "id": "8f6c1b2e-0000-4000-8000-000000000001",
+  "time": "2026-12-17T08:00:00Z",
+  "datacontenttype": "application/json",
+  "subject": "india",
+  "data": { "country": "india", "population": 1210569573, "dataAge": "2011-03-01" }
+}

@@ -1,0 +1,30 @@
+asyncapi: 3.0.0
+info:
+  title: Countryinfo events
+  version: 1.0.0
+servers:
+  production:
+    host: kafka.test-files.example:9092
+    protocol: kafka
+channels:
+  populationUpdated:
+    address: countryinfo.population.updated
+    messages:
+      populationUpdated:
+        $ref: "#/components/messages/PopulationUpdated"
+operations:
+  publishPopulationUpdated:
+    action: send
+    channel:
+      $ref: "#/channels/populationUpdated"
+components:
+  messages:
+    PopulationUpdated:
+      contentType: application/json
+      payload:
+        type: object
+        required: [country, population]
+        properties:
+          country: { type: string }
+          population: { type: integer }
+          dataAge: { type: string, format: date }

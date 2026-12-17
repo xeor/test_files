@@ -29,6 +29,7 @@ Folders starting with `_` hold metadata used to generate the files next to them:
   - `executable/` - hello world as Linux ELF (x86_64, aarch64), Mach-O (x86_64, arm64), Windows PE
   - `noise/` - noise data and control characters, useful for testing input filters
 - `cloud_native/` - minimal examples, namespace `test-files`, domain `test-files.example`
+  - `api/` - OpenAPI 3.1, AsyncAPI 3, protobuf/gRPC, GraphQL, JSON Schema for `data/countryinfo.json`, CloudEvent
   - `ci_cd/` - GitHub Actions (least privilege, OIDC; and an insecure `pull_request_target`), GitLab CI, Tekton, Argo Workflows, Argo CD, Flux, Renovate, Dependabot
   - `container/` - `Containerfile` (hardened, build from repo root), multi-stage to `scratch`, deliberately insecure one, `compose.yaml`, devcontainer, `oci_layout/` (runnable: `podman run oci:cloud_native/container/oci_layout`)
   - `iac/` - Terraform/OpenTofu (`local/` applies without a cloud account; `aws_secure/`, `aws_insecure/` with fake tfvars/tfstate), CloudFormation, Bicep, Ansible (localhost), Crossplane

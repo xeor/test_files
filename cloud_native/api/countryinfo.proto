@@ -1,0 +1,41 @@
+syntax = "proto3";
+
+package testfiles.countryinfo.v1;
+
+option go_package = "test-files.example/countryinfo/gen/countryinfov1";
+
+import "google/protobuf/timestamp.proto";
+
+service CountryService {
+  rpc ListCountries(ListCountriesRequest) returns (ListCountriesResponse);
+  rpc GetCountry(GetCountryRequest) returns (Country);
+  rpc WatchPopulation(GetCountryRequest) returns (stream PopulationUpdate);
+}
+
+message Country {
+  string name = 1;
+  int64 population = 2;
+  string data_age = 3;
+  repeated string languages = 4;
+}
+
+message ListCountriesRequest {
+  int64 min_population = 1;
+  int32 page_size = 2;
+  string page_token = 3;
+}
+
+message ListCountriesResponse {
+  repeated Country countries = 1;
+  string next_page_token = 2;
+}
+
+message GetCountryRequest {
+  string name = 1;
+}
+
+message PopulationUpdate {
+  string name = 1;
+  int64 population = 2;
+  google.protobuf.Timestamp observed_at = 3;
+}

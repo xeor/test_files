@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://test-files.example/schema/countryinfo.json",
+  "title": "countryinfo",
+  "description": "Schema for data/countryinfo.json",
+  "type": "object",
+  "additionalProperties": {
+    "type": "object",
+    "required": ["population", "data_age", "languages"],
+    "additionalProperties": false,
+    "properties": {
+      "population": { "type": "integer", "minimum": 0 },
+      "data_age": { "type": "string", "format": "date" },
+      "languages": { "type": "array", "items": { "type": "string" }, "minItems": 1, "uniqueItems": true }
+    }
+  }
+}
