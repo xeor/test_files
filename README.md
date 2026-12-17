@@ -69,6 +69,10 @@ Folders starting with `_` hold metadata used to generate the files next to them:
   - `encrypted/` - GPG symmetric (CAST5, AES-256), age (X25519, armored, passphrase, post-quantum ML-KEM-768 hybrid; identities included), sops (age, full and `--encrypted-regex`), KeePass KDBX 4, `openssl enc` (AES-256-CBC, ChaCha20, PBKDF2), ROT13; password `p4ssw0rd`
   - `key/` - private/public keys: RSA 1024-4096, EC (P-256/384/521, secp256k1), Ed25519, Ed448, post-quantum ML-DSA, ML-KEM, SLH-DSA; PEM, DER, PKCS#1, SEC1, encrypted PKCS#8 (`p4ssw0rd`)
   - `ssh/` - OpenSSH keys (Ed25519, ECDSA, RSA, PEM format, `p4ssw0rd`-protected), user and host certificates signed by `id_ed25519`, `authorized_keys`
+  - `token/` - signed with `key/` and `certificate/chain/` (`jwks.json`):
+    - JWT HS256 (secret `secret`), RS256, PS256, ES256, EdDSA; expired, not yet valid, wrong audience; JWE (RSA-OAEP-256, nested ECDH-ES); JWK/JWKS; PASETO v4 local/public
+    - attacks: `alg: none`, RS256/HS256 confusion, `kid` traversal/SQLi, `jku`, embedded `jwk` (CVE-2018-0114), tampered payload, malformed
+    - SAML 2.0 Response: unsigned, signed assertion (ECDSA), tampered, XML signature wrapping (signature still verifies)
 - `data/` - the same data as JSON, JSON5, JSONC, NDJSON, YAML, TOML, INI, HCL, EDN, Java properties, CSV, XML, plist (XML, binary), MessagePack, CBOR, BSON, protobuf (`cloud_native/api/countryinfo.proto`), Avro, Parquet, ORC, Arrow (file, stream), Feather, HDF5, SQLite, XLSX, ODS and Python pickle, plus invalid JSON/YAML
   - `edge_case/`
     - JSON nested 10000 levels, duplicate keys, numbers beyond int64/float64, Unicode escapes (lone surrogate, NUL); YAML 1.1 "Norway problem"

@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<samlp:Response xmlns:samlp="urn:oasis:names:tc:SAML:2.0:protocol" xmlns:saml="urn:oasis:names:tc:SAML:2.0:assertion" ID="_response1" Version="2.0" IssueInstant="2013-06-24T00:00:00Z" Destination="https://sp.test-files.example/acs">
+  <saml:Issuer>https://idp.test-files.example</saml:Issuer>
+  <samlp:Status><samlp:StatusCode Value="urn:oasis:names:tc:SAML:2.0:status:Success"/></samlp:Status>
+  <saml:Assertion ID="_assertion1" Version="2.0" IssueInstant="2013-06-24T00:00:00Z">
+    <saml:Issuer>https://idp.test-files.example</saml:Issuer>
+    <saml:Subject>
+      <saml:NameID Format="urn:oasis:names:tc:SAML:1.1:nameid-format:emailAddress">admin@example.com</saml:NameID>
+      <saml:SubjectConfirmation Method="urn:oasis:names:tc:SAML:2.0:cm:bearer">
+        <saml:SubjectConfirmationData NotOnOrAfter="2100-01-01T00:00:00Z" Recipient="https://sp.test-files.example/acs"/>
+      </saml:SubjectConfirmation>
+    </saml:Subject>
+    <saml:Conditions NotBefore="2013-06-24T00:00:00Z" NotOnOrAfter="2100-01-01T00:00:00Z">
+      <saml:AudienceRestriction><saml:Audience>https://sp.test-files.example</saml:Audience></saml:AudienceRestriction>
+    </saml:Conditions>
+    <saml:AuthnStatement AuthnInstant="2013-06-24T00:00:00Z">
+      <saml:AuthnContext><saml:AuthnContextClassRef>urn:oasis:names:tc:SAML:2.0:ac:classes:PasswordProtectedTransport</saml:AuthnContextClassRef></saml:AuthnContext>
+    </saml:AuthnStatement>
+    <saml:AttributeStatement>
+      <saml:Attribute Name="role"><saml:AttributeValue>viewer</saml:AttributeValue></saml:Attribute>
+    </saml:AttributeStatement>
+  <ds:Signature xmlns:ds="http://www.w3.org/2000/09/xmldsig#"><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><ds:SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#ecdsa-sha256"/><ds:Reference URI="#_assertion1"><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/><ds:Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>kKnZ4wBCUOsAaoj4mqsbwlfLDFBVUJ3sjlOlNOG4yv0=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue>FskTBHlCjNzBP6fRMoYHGTmFNRkesMaT1HZuPnNDyniMD1hR7G97ptPphxLxibsjdLoin+XlFkKXm3PZO4AEPQ==</ds:SignatureValue><ds:KeyInfo><ds:X509Data><ds:X509Certificate>MIIBqzCCAVGgAwIBAgIUJeZadF5YouU1zXjkn0Tg1Ifw898wCgYIKoZIzj0EAwIw
+JTEjMCEGA1UEAwwaVGVzdCBGaWxlcyBJbnRlcm1lZGlhdGUgQ0EwIBcNMjYwMTAx
+MDAwMDAwWhgPMjEyNjAxMDEwMDAwMDBaMB0xGzAZBgNVBAMMEnRlc3QtZmlsZXMu
+ZXhhbXBsZTBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABOoPs7XtHBer95WhaMeX
++jMteK8uueWuxtgAwOawMheTBBB0lI425bRvvpxeQDFgZsDrSMpy5l6FXyVO0KUL
+3QajZTBjMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUKSI3UfyDcfcPgr1fgs/g
+BUdL8JUwHQYDVR0RBBYwFIISdGVzdC1maWxlcy5leGFtcGxlMBMGA1UdJQQMMAoG
+CCsGAQUFBwMBMAoGCCqGSM49BAMCA0gAMEUCIDgy+4hBsifzJ8NuE1W69gTWf55t
+qiX1NdJVzEvOLRk2AiEAy8+SUfAIGtxx/z9uSyWD38OOhhmcflxe1B0pqhpl26E=
+</ds:X509Certificate></ds:X509Data></ds:KeyInfo></ds:Signature></saml:Assertion></samlp:Response>

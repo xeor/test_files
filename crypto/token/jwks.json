@@ -1,0 +1,26 @@
+{
+  "keys": [
+    {
+      "e": "AQAB",
+      "kid": "rsa-2048",
+      "kty": "RSA",
+      "n": "6LiWvvbUIQ84lIhSY3LLCN5Lw8QLC9UxeOJYXs9ZpcD5_tRc15RJkGAoQ8yMWRKZM0Wm_3gEXWR6whTMo-y6uISiCNzfr5kf3HggALfNgbxts0k7P5M1A4MXFs8xVEKuP6MIkJdYxmNmlspagLfp0_LkkOEklqYxFnih4zLrY1zi1VjgtBsSvbGlSb1cUZaqSn8O6cgnX7MlqmAlV1OLEdV-rFlk45j1HwcYudWsaMoAIqTT26pFxzRJdLJQOulw7wYD8HyfamncLsm_JySVg4L0o64-nCtETAf2mauP-xOnUhpuTgcwHd9UvqgA7sF_qfruRd6PPXgQpejsoNasTQ",
+      "use": "sig"
+    },
+    {
+      "crv": "P-256",
+      "kid": "ec-p256",
+      "kty": "EC",
+      "x": "Ft5Jb05U9hM_7NrREzIDNiPfuefLyYPjwtT-BJ0KeRc",
+      "y": "teDwqz1P7YF4YsQUHxiUrJ1ewzEIaJ1tRTNy7LJh81w",
+      "use": "sig"
+    },
+    {
+      "crv": "Ed25519",
+      "kid": "ed25519",
+      "kty": "OKP",
+      "x": "vnN2hzJvrTqLfXjVoOWVFjc8GQhoVvJImEIrKRezexQ",
+      "use": "sig"
+    }
+  ]
+}
