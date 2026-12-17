@@ -1,0 +1,32 @@
+# argo submit -n test-files workflow.yaml
+apiVersion: argoproj.io/v1alpha1
+kind: Workflow
+metadata:
+  generateName: countryinfo-
+  namespace: test-files
+spec:
+  entrypoint: main
+  templates:
+    - name: main
+      dag:
+        tasks:
+          - name: india
+            template: print
+            arguments:
+              parameters: [{ name: country, value: india }]
+          - name: usa
+            template: print
+            arguments:
+              parameters: [{ name: country, value: usa }]
+          - name: done
+            template: print
+            dependencies: [india, usa]
+            arguments:
+              parameters: [{ name: country, value: done }]
+    - name: print
+      inputs:
+        parameters:
+          - name: country
+      container:
+        image: busybox:1.37
+        command: [echo, "{{inputs.parameters.country}}"]

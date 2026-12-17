@@ -1,0 +1,41 @@
+# kubectl apply -f pipeline.yaml (needs Tekton Pipelines). Creates and runs the pipeline.
+apiVersion: tekton.dev/v1
+kind: Task
+metadata:
+  name: countryinfo-total
+  namespace: test-files
+spec:
+  params:
+    - name: populations
+      type: array
+  steps:
+    - name: sum
+      image: python:3.14-alpine
+      args: ["$(params.populations[*])"]
+      script: |
+        #!/usr/bin/env python3
+        import sys
+        print('total', sum(int(p) for p in sys.argv[1:]))
+---
+apiVersion: tekton.dev/v1
+kind: Pipeline
+metadata:
+  name: countryinfo
+  namespace: test-files
+spec:
+  tasks:
+    - name: total
+      taskRef:
+        name: countryinfo-total
+      params:
+        - name: populations
+          value: ["135404000", "1210569573", "316116000", "237641326", "193946886"]
+---
+apiVersion: tekton.dev/v1
+kind: PipelineRun
+metadata:
+  generateName: countryinfo-
+  namespace: test-files
+spec:
+  pipelineRef:
+    name: countryinfo

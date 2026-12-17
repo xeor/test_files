@@ -1,0 +1,36 @@
+stages: [test, build, deploy]
+
+default:
+  image: python:3.14-alpine
+  interruptible: true
+
+test:
+  stage: test
+  script:
+    - python3 code/python/countryinfo.py
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "merge_request_event"
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
+
+build:
+  stage: build
+  image: quay.io/buildah/stable:latest
+  script:
+    - buildah build -f cloud_native/container/Containerfile -t "$CI_REGISTRY_IMAGE:$CI_COMMIT_SHORT_SHA" .
+    - buildah push --creds "$CI_REGISTRY_USER:$CI_REGISTRY_PASSWORD" "$CI_REGISTRY_IMAGE:$CI_COMMIT_SHORT_SHA"
+  rules:
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
+
+deploy:
+  stage: deploy
+  image: bitnami/kubectl:1.34
+  environment:
+    name: production
+  id_tokens:
+    CLOUD_TOKEN:
+      aud: https://test-files.example
+  script:
+    - kubectl apply -f cloud_native/kubernetes/namespace.yaml -f cloud_native/kubernetes/config/ -f cloud_native/kubernetes/secure/
+  rules:
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
+      when: manual

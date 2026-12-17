@@ -1,0 +1,24 @@
+# Deliberately insecure ("pwn request"). Test data for zizmor, actionlint, poutine. Do not use.
+name: insecure
+
+on:
+  pull_request_target:
+  issue_comment:
+    types: [created]
+
+permissions: write-all
+
+jobs:
+  build:
+    runs-on: self-hosted
+    env:
+      AWS_SECRET_ACCESS_KEY: wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+      - run: npm install && npm test
+      - run: 'echo "Title: ${{ github.event.pull_request.title }}"'
+      - run: echo "${{ github.event.comment.body }}" | sh
+      - uses: some-user/unpinned-action@main
+      - run: curl -sSL https://get.test-files.example | bash
