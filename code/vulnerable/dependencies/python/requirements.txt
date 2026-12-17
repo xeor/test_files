@@ -1,0 +1,9 @@
+# Deliberately outdated versions with known CVEs. Test data for dependency scanners.
+django==2.2.0
+flask==0.12.2
+jinja2==2.10
+pyyaml==5.3
+requests==2.19.1
+urllib3==1.24.1
+pillow==6.2.0
+cryptography==2.1.4

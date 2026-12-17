@@ -1,0 +1,21 @@
+GEM
+  remote: https://rubygems.org/
+  specs:
+    nokogiri (1.10.0)
+      mini_portile2 (~> 2.4.0)
+    mini_portile2 (2.4.0)
+    rack (2.0.5)
+    rails-html-sanitizer (1.0.3)
+    loofah (2.2.2)
+
+PLATFORMS
+  ruby
+
+DEPENDENCIES
+  loofah (= 2.2.2)
+  nokogiri (= 1.10.0)
+  rack (= 2.0.5)
+  rails-html-sanitizer (= 1.0.3)
+
+BUNDLED WITH
+   1.17.3
