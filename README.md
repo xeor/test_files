@@ -97,6 +97,8 @@ Folders starting with `_` hold metadata used to generate the files next to them:
     - `linear_1d/` - EAN/UPC/ISBN (+add-on, composite), Code 128/39/93/11, GS1-128, GS1 DataBar, ITF, Codabar, MSI, Telepen, Pharmacode, PZN, VIN, postal (POSTNET, IMb, RM4SCC, KIX, Japan, Australia, Korea)
   - `color/` - images in different colors
   - `edge_case/` - truncated PNG, decompression bomb (50000x50000 PNG, ~300 KB), SVG with script (green = blocked)
+  - `metadata/` - EXIF GPS (Oslo), camera serial, EXIF thumbnail that differs from the image, XMP and JPEG comment, PNG text chunks (tEXt, iTXt, zTXt, AI generation parameters), ICC Display P3 vs sRGB vs none
+    - `exif_orientation/` - orientations 1-8; correct display is an upright F with a red bar on top
   - `object/` - images of objects, e.g. for image recognition
   - `resolution/` - images in different resolutions, with markers
   - `type/` - JPG, PNG, SVG, GIF (static and animated), WebP, AVIF, HEIC, JPEG XL, BMP, ICO, TIFF, JPG with EXIF orientation, progressive and CMYK JPG, 16-bit PNG
