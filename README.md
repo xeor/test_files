@@ -19,7 +19,7 @@ Folders starting with `_` hold metadata used to generate the files next to them:
 - `_script/` - scripts that generate the files in the parent folder.
 - `_source/` - source code for compiled files.
 
-Folders marked *(planned)* are not in the repo yet.
+`code/` and `cloud_native/` are examples to look at and parse: not all of them are validated, and not everything necessarily works.
 
 - `archive_compressed/`
   - `archive/` - uncompressed archives: `.tar`, `.wim`, `.7z`, `.zip`
@@ -28,8 +28,8 @@ Folders marked *(planned)* are not in the repo yet.
 - `binary/`
   - `executable/` - hello world as Linux ELF (x86_64, aarch64), Mach-O (x86_64, arm64), Windows PE
   - `noise/` - noise data and control characters, useful for testing input filters
-- `code/` *(planned)*
-  - `99_bottles/` - "99 bottles of beer" in different languages
+- `code/`
+  - `<language>/` - the same program in 31 languages: read `data/countryinfo.{json,csv,sqlite}`, sort by population, print a table. Run from the repo root
 - `crypto/`
   - `certificate/` - self-signed certificate, private key and CSR (RSA 2048, PEM)
     - `chain/` - root -> intermediate -> leaf (`test-files.example`), as PEM, DER, PKCS#7, PKCS#12 (`p4ssw0rd`)
@@ -71,7 +71,7 @@ Examples:
 ```text
 image/resolution/800x600.png
 crypto/encrypted/xor_p4ssw0rd_lorem.txt
-code/99_bottles/python_26.py
+code/python/countryinfo.py
 text/txt/lorem_800.txt
 image/object/human_face.png
 size/1MiB
