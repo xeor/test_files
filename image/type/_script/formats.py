@@ -2,6 +2,8 @@
 # /// script
 # dependencies = ["pillow", "pillow-heif", "pillow-jxl-plugin"]
 # ///
+import struct
+import subprocess
 from pathlib import Path
 
 import pillow_jxl  # noqa: F401  registers JPEG XL
@@ -40,3 +42,42 @@ gradient.save(out / 'gray_gradient_16bit_256x256.png')
 
 blue.save(out / 'blue_200x200.heic')
 blue.save(out / 'blue_200x200.jxl', lossless=True)
+
+# More types
+
+frames[0].save(out / 'red_green_blue_animated_200x200.png', save_all=True, append_images=frames[1:], duration=500, loop=0)
+frames[0].save(out / 'red_green_blue_animated_200x200.webp', save_all=True, append_images=frames[1:], duration=500, loop=0, lossless=True)
+blue.save(out / 'blue_200x200_lossy.webp', quality=80)
+blue.convert('L').save(out / 'blue_200x200_grayscale.png')
+blue.convert('P', palette=Image.Palette.ADAPTIVE, colors=16).save(out / 'blue_200x200_palette_16.png')
+Image.new('RGB', (1, 1), 'blue').save(out / 'blue_1x1.png')
+Image.new('RGBA', (1, 1), (0, 0, 0, 0)).save(out / 'transparent_1x1.png')
+Image.new('RGBA', (1, 1), (0, 0, 0, 0)).save(out / 'transparent_1x1.gif', transparency=0)
+blue.save(out / 'blue_200x200.jp2')
+blue.save(out / 'blue_200x200.tga')
+blue.save(out / 'blue_200x200.pcx')
+blue.save(out / 'blue_200x200.ppm')
+blue.convert('L').save(out / 'blue_200x200.pgm')
+blue.convert('1').save(out / 'blue_200x200.pbm')
+blue.save(out / 'blue_200x200.sgi')
+blue.save(out / 'blue_200x200.qoi')
+blue.convert('1').save(out / 'blue_200x200.xbm')
+blue.convert('RGBA').save(out / 'blue_200x200.dds')
+blue.resize((256, 256)).save(out / 'blue_256x256.icns')
+blue.save(out / 'blue_200x200_lzw.tiff', compression='tiff_lzw')
+frames[0].save(out / 'red_green_blue_3_pages.tiff', save_all=True, append_images=frames[1:])
+frames[0].save(out / 'red_green_blue_animated_200x200.avif', save_all=True, append_images=frames[1:], duration=500)
+
+# Photoshop PSD, uncompressed RGB (Pillow reads but does not write PSD)
+psd = b'8BPS' + struct.pack('>H6xHIIHH', 1, 3, 200, 200, 8, 3) + struct.pack('>III', 0, 0, 0) + struct.pack('>H', 0)
+psd += b''.join(channel.tobytes() for channel in blue.split())
+(out / 'blue_200x200.psd').write_bytes(psd)
+
+# ImageMagick: formats Pillow cannot write
+source = out / 'blue_200x200.png'
+for target, options in (
+    ('blue_200x200_interlaced_adam7.png', ['-interlace', 'PNG', '-define', 'png:exclude-chunks=date,time', 'PNG24:']),
+    ('blue_200x200.exr', ['-define', 'exr:compression=zip', '']),
+    ('blue_200x200.hdr', ['']),
+):
+    subprocess.run(['magick', source, *options[:-1], f'{options[-1]}{out / target}'], check=True)

@@ -101,7 +101,7 @@ Folders starting with `_` hold metadata used to generate the files next to them:
     - `exif_orientation/` - orientations 1-8; correct display is an upright F with a red bar on top
   - `object/` - images of objects, e.g. for image recognition
   - `resolution/` - images in different resolutions, with markers
-  - `type/` - JPG, PNG, SVG, GIF (static and animated), WebP, AVIF, HEIC, JPEG XL, BMP, ICO, TIFF, JPG with EXIF orientation, progressive and CMYK JPG, 16-bit PNG
+  - `type/` - JPG, PNG, SVG, GIF, WebP (lossless, lossy), AVIF, HEIC, JPEG XL, JPEG 2000, BMP, ICO, ICNS, TIFF (LZW, multipage), PSD, TGA, PCX, PBM/PGM/PPM, SGI, QOI, XBM, DDS, OpenEXR, Radiance HDR; animated GIF/APNG/WebP/AVIF; JPG with EXIF orientation, progressive and CMYK JPG; 16-bit, grayscale, palette and interlaced PNG; 1x1 and transparent 1x1
 - `model_3d/` - unit cube: STL (ASCII, binary, binary with `solid` header), OBJ + MTL, OFF, PLY (ASCII, binary), glTF (`.bin`, embedded), GLB, USDA, 3MF
 - `network/`
   - `pcap/` - pcapng with ARP, DNS (A, AAAA, TXT), ICMP, HTTP (incl. login with password) and a real TLS 1.3 session using `crypto/certificate/chain` (`tshark -r arp_dns_icmp_http_tls.pcapng -o tls.keylog_file:tls_keylog.txt`); pcap: SYN port scan, DNS tunnelling exfiltration
