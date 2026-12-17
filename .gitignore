@@ -1,5 +1,6 @@
 .base.yaml
 nono.json
+!binary/**
 !crypto/**
 !code/**
 !cloud_native/**
