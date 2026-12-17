@@ -54,7 +54,7 @@ Folders starting with `_` hold metadata used to generate the files next to them:
 - `code/`
   - `edge_case/` - Trojan Source (bidi, CVE-2021-42574), homoglyph and invisible identifiers, BOM, CRLF, TabError, no shebang, sh/Python polyglot, minified JS with source map
   - `vulnerable/` - deliberately vulnerable code (SQLi, command injection, path traversal, deserialization, XSS, SSRF, memory bugs) in 8 languages, outdated dependencies with known CVEs, `secrets/` with fake credentials
-  - `<language>/` - the same program in 31 languages: read `data/countryinfo.{json,csv,sqlite}`, sort by population, print a table. Run from the repo root. Each has its project manifest (`pyproject.toml`/`uv.lock`, `Cargo.toml`/`Cargo.lock`, `package.json`/`package-lock.json`, `go.mod`, `pom.xml`, `build.gradle.kts`, `Gemfile.lock`, `composer.json`, ...)
+  - `countryinfo/<language>/` - the same program in 31 languages: read `data/countryinfo.{json,csv,sqlite}`, sort by population, print a table. Run from the repo root. Each has its project manifest (`pyproject.toml`/`uv.lock`, `Cargo.toml`/`Cargo.lock`, `package.json`/`package-lock.json`, `go.mod`, `pom.xml`, `build.gradle.kts`, `Gemfile.lock`, `composer.json`, ...)
 - `crypto/`
   - `certificate/` - self-signed certificate, private key and CSR (RSA 2048, PEM)
     - `chain/` - root -> intermediate -> leaf (`test-files.example`), as PEM, DER, PKCS#7, PKCS#12 (`p4ssw0rd`)
@@ -96,7 +96,7 @@ Examples:
 ```text
 image/resolution/800x600.png
 crypto/encrypted/xor_p4ssw0rd_lorem.txt
-code/python/countryinfo.py
+code/countryinfo/python/countryinfo.py
 text/txt/lorem_800.txt
 image/object/human_face.png
 size/1MiB

@@ -1,4 +1,4 @@
--- SQLite: sqlite3 data/countryinfo.sqlite < code/sql/countryinfo.sql
+-- SQLite: sqlite3 data/countryinfo.sqlite < code/countryinfo/sql/countryinfo.sql
 SELECT line
 FROM (
     SELECT printf('%-10s %12d  %s', c.name, c.population, group_concat(l.name, ', ')) AS line, c.population AS sort_key

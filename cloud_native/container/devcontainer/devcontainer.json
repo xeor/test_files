@@ -7,7 +7,7 @@
     "ghcr.io/devcontainers/features/go:1": {},
   },
   "forwardPorts": [8080],
-  "postCreateCommand": "python3 code/python/countryinfo.py",
+  "postCreateCommand": "python3 code/countryinfo/python/countryinfo.py",
   "customizations": {
     "vscode": { "extensions": ["ms-python.python", "golang.go"] },
   },

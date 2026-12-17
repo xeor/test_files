@@ -56,10 +56,10 @@ write(
     'print("running as Python")\n',
 )
 
-# Minified JS with source map, from code/javascript
+# Minified JS with source map, from code/countryinfo/javascript
 
 subprocess.run(
-    ['npx', '--yes', 'esbuild@0.25', str(out.parent / 'javascript' / 'countryinfo.mjs'), '--minify', '--sourcemap',
+    ['npx', '--yes', 'esbuild@0.25', str(out.parent / 'countryinfo' / 'javascript' / 'countryinfo.mjs'), '--minify', '--sourcemap',
      '--platform=node', '--format=esm', f'--outfile={out / "countryinfo.min.mjs"}', '--log-level=warning'],
     check=True,
 )

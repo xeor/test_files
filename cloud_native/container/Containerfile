@@ -7,7 +7,7 @@ LABEL org.opencontainers.image.title="countryinfo" \
       org.opencontainers.image.licenses="Unlicense"
 
 WORKDIR /app
-COPY --chown=root:root --chmod=0444 code/python/countryinfo.py /app/countryinfo.py
+COPY --chown=root:root --chmod=0444 code/countryinfo/python/countryinfo.py /app/countryinfo.py
 COPY --chown=root:root --chmod=0444 data/countryinfo.json /app/data/countryinfo.json
 
 USER 65534:65534

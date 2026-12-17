@@ -1,4 +1,4 @@
-// Needs serde_json: see code/manifest/Cargo.toml
+// Needs serde_json: see Cargo.toml
 use serde::Deserialize;
 use std::collections::HashMap;
 use std::{env, fs, process};
