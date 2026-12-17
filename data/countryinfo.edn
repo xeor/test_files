@@ -1,0 +1,5 @@
+{:china {:population 135404000 :data-age #inst "2012-12-31" :languages ["chinese" "mongolian" "tibetan" "uyghur" "zhuang"]}
+ :india {:population 1210569573 :data-age #inst "2011-03-01" :languages ["hindi" "english"]}
+ :usa {:population 316116000 :data-age #inst "2013-06-25" :languages ["english"]}
+ :indonesia {:population 237641326 :data-age #inst "2010-05-01" :languages ["indonesian"]}
+ :brazil {:population 193946886 :data-age #inst "2012-07-01" :languages ["portuguese"]}}

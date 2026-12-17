@@ -1,0 +1,33 @@
+// JSON5: comments, unquoted keys, single quotes, trailing commas, hex
+{
+  china: {
+    population: 135404000,
+    population_hex: 0x81219e0,
+    data_age: '2012-12-31',
+    languages: ['chinese', 'mongolian', 'tibetan', 'uyghur', 'zhuang',],
+  },
+  india: {
+    population: 1210569573,
+    population_hex: 0x4827d365,
+    data_age: '2011-03-01',
+    languages: ['hindi', 'english',],
+  },
+  usa: {
+    population: 316116000,
+    population_hex: 0x12d78c20,
+    data_age: '2013-06-25',
+    languages: ['english',],
+  },
+  indonesia: {
+    population: 237641326,
+    population_hex: 0xe2a1e6e,
+    data_age: '2010-05-01',
+    languages: ['indonesian',],
+  },
+  brazil: {
+    population: 193946886,
+    population_hex: 0xb8f6506,
+    data_age: '2012-07-01',
+    languages: ['portuguese',],
+  },
+}

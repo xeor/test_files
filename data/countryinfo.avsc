@@ -1,0 +1,26 @@
+{
+  "type": "record",
+  "name": "Country",
+  "namespace": "testfiles.countryinfo",
+  "fields": [
+    {
+      "name": "country",
+      "type": "string"
+    },
+    {
+      "name": "population",
+      "type": "long"
+    },
+    {
+      "name": "data_age",
+      "type": "string"
+    },
+    {
+      "name": "languages",
+      "type": {
+        "type": "array",
+        "items": "string"
+      }
+    }
+  ]
+}

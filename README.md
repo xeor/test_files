@@ -64,8 +64,12 @@ Folders starting with `_` hold metadata used to generate the files next to them:
   - `encrypted/` - GPG-encrypted (CAST5, AES-256), ROT13 and similar text files
   - `key/` - private/public keys: RSA 1024-4096, EC (P-256/384/521, secp256k1), Ed25519, Ed448, post-quantum ML-DSA, ML-KEM, SLH-DSA; PEM, DER, PKCS#1, SEC1, encrypted PKCS#8 (`p4ssw0rd`)
   - `ssh/` - OpenSSH keys (Ed25519, ECDSA, RSA, PEM format, `p4ssw0rd`-protected), user and host certificates signed by `id_ed25519`, `authorized_keys`
-- `data/` - the same data as JSON, NDJSON, YAML, TOML, INI, CSV, XML, MessagePack, Parquet, SQLite and Python pickle, plus invalid JSON/YAML
-  - `edge_case/` - JSON nested 10000 levels, duplicate keys, numbers beyond int64/float64, Unicode escapes (lone surrogate, NUL); YAML 1.1 "Norway problem"
+- `data/` - the same data as JSON, JSON5, JSONC, NDJSON, YAML, TOML, INI, HCL, EDN, Java properties, CSV, XML, plist (XML, binary), MessagePack, CBOR, BSON, protobuf (`cloud_native/api/countryinfo.proto`), Avro, Parquet, ORC, Arrow (file, stream), Feather, HDF5, SQLite, XLSX, ODS and Python pickle, plus invalid JSON/YAML
+  - `edge_case/`
+    - JSON nested 10000 levels, duplicate keys, numbers beyond int64/float64, Unicode escapes (lone surrogate, NUL); YAML 1.1 "Norway problem"
+    - XXE (local file, cloud metadata SSRF, out-of-band parameter entity), XInclude, billion laughs (XML, YAML), quadratic blowup
+    - code execution on load: YAML `!!python/object/apply`, pickle (both run `echo`)
+    - CSV: formula injection, quoted newlines, `;` and decimal comma, ragged rows, null spellings, BOM, CRLF, no/duplicate header, leading zeros, TSV
 - `image/`
   - `barcode/` - `expected.json`: content per file and what zxing-cpp decodes (`[]` = nothing)
     - `qr/content/` - payload types: Wi-Fi, vCard, MeCard, vEvent, geo, SMS, mailto, TOTP, Google Authenticator export, EPC/SEPA, Swiss QR-bill, EMVCo (PIX), UPNQR, GS1, HIBC, SMART Health Card, EU DCC, crypto URIs, ECI/Latin-1/Kanji/binary, malicious strings (XSS, SQLi, Log4Shell, ANSI, NUL, `javascript:`, lookalike URL); all fake

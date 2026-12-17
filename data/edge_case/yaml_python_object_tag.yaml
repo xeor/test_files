@@ -1,0 +1,2 @@
+# yaml.unsafe_load runs this
+exploit: !!python/object/apply:os.system ['echo test_files yaml code execution']

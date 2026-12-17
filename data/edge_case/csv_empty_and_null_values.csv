@@ -1,0 +1,5 @@
+country,population,note
+china,,
+india,NULL,null
+usa,"",NA
+brazil,NaN,N/A

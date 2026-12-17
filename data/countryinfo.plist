@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>brazil</key>
+	<dict>
+		<key>data_age</key>
+		<string>2012-07-01</string>
+		<key>languages</key>
+		<array>
+			<string>portuguese</string>
+		</array>
+		<key>population</key>
+		<integer>193946886</integer>
+	</dict>
+	<key>china</key>
+	<dict>
+		<key>data_age</key>
+		<string>2012-12-31</string>
+		<key>languages</key>
+		<array>
+			<string>chinese</string>
+			<string>mongolian</string>
+			<string>tibetan</string>
+			<string>uyghur</string>
+			<string>zhuang</string>
+		</array>
+		<key>population</key>
+		<integer>135404000</integer>
+	</dict>
+	<key>india</key>
+	<dict>
+		<key>data_age</key>
+		<string>2011-03-01</string>
+		<key>languages</key>
+		<array>
+			<string>hindi</string>
+			<string>english</string>
+		</array>
+		<key>population</key>
+		<integer>1210569573</integer>
+	</dict>
+	<key>indonesia</key>
+	<dict>
+		<key>data_age</key>
+		<string>2010-05-01</string>
+		<key>languages</key>
+		<array>
+			<string>indonesian</string>
+		</array>
+		<key>population</key>
+		<integer>237641326</integer>
+	</dict>
+	<key>usa</key>
+	<dict>
+		<key>data_age</key>
+		<string>2013-06-25</string>
+		<key>languages</key>
+		<array>
+			<string>english</string>
+		</array>
+		<key>population</key>
+		<integer>316116000</integer>
+	</dict>
+</dict>
+</plist>

