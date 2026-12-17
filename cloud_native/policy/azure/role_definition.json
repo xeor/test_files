@@ -1,0 +1,10 @@
+{
+  "Name": "Test Files Countryinfo Reader",
+  "IsCustom": true,
+  "Description": "Read blobs in the countryinfo container",
+  "Actions": ["Microsoft.Storage/storageAccounts/blobServices/containers/read"],
+  "DataActions": ["Microsoft.Storage/storageAccounts/blobServices/containers/blobs/read"],
+  "NotActions": [],
+  "NotDataActions": [],
+  "AssignableScopes": ["/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/test-files"]
+}

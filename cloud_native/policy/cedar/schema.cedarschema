@@ -1,0 +1,12 @@
+entity Group;
+entity User in [Group];
+entity Country {
+  population: Long,
+  languages: Set<String>,
+};
+
+action read, update, delete appliesTo {
+  principal: [User],
+  resource: [Country],
+  context: { source_ip: ipaddr },
+};

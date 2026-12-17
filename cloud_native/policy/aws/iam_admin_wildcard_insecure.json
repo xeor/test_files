@@ -1,0 +1,7 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    { "Sid": "DeliberatelyInsecure", "Effect": "Allow", "Action": "*", "Resource": "*" },
+    { "Sid": "PassAnyRole", "Effect": "Allow", "Action": "iam:PassRole", "Resource": "*" }
+  ]
+}

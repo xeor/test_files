@@ -1,0 +1,14 @@
+# Profile must exist on the node: /var/lib/kubelet/seccomp/profiles/test_files_nginx.json
+apiVersion: v1
+kind: Pod
+metadata:
+  name: seccomp-localhost
+  namespace: test-files
+spec:
+  securityContext:
+    seccompProfile:
+      type: Localhost
+      localhostProfile: profiles/test_files_nginx.json
+  containers:
+    - name: nginx
+      image: nginxinc/nginx-unprivileged:1.29-alpine

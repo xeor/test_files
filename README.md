@@ -39,6 +39,12 @@ Folders starting with `_` hold metadata used to generate the files next to them:
     - `crd/` - CustomResourceDefinition with CEL validation, and a custom resource
     - `kustomize/`, `helm/` - base + overlay, minimal chart
     - `all_in_one.yaml` (multi-document), `kubeconfig.yaml` (fake)
+  - `policy/`
+    - runtime/host: Falco, Tetragon, seccomp, AppArmor, auditd, Kubernetes audit policy
+    - admission: Kyverno (validate, mutate, generate, verifyImages), Gatekeeper, OPA/Conftest (with `opa test`), ValidatingAdmissionPolicy, MutatingAdmissionPolicy, sigstore ClusterImagePolicy
+    - network/mesh: Cilium L7, Istio mTLS + AuthorizationPolicy
+    - cloud: AWS IAM/S3/SCP/OIDC trust, GCP IAM, Azure role, Cedar (least privilege and `*_insecure`)
+    - detection: Semgrep, Sigma, YARA, Suricata
 - `code/`
   - `edge_case/` - Trojan Source (bidi, CVE-2021-42574), homoglyph and invisible identifiers, BOM, CRLF, TabError, no shebang, sh/Python polyglot, minified JS with source map
   - `vulnerable/` - deliberately vulnerable code (SQLi, command injection, path traversal, deserialization, XSS, SSRF, memory bugs) in 8 languages, outdated dependencies with known CVEs, `secrets/` with fake credentials

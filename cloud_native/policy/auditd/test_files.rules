@@ -1,0 +1,26 @@
+## auditctl -R test_files.rules
+-D
+-b 8192
+-f 1
+
+## Identity and auth files
+-w /etc/passwd -p wa -k identity
+-w /etc/shadow -p wa -k identity
+-w /etc/sudoers -p wa -k privilege
+-w /etc/sudoers.d/ -p wa -k privilege
+-w /root/.ssh/ -p wa -k ssh_keys
+
+## Kubernetes and container runtime
+-w /etc/kubernetes/ -p wa -k kubernetes
+-w /var/lib/kubelet/ -p wa -k kubelet
+-w /usr/bin/containerd -p x -k container_runtime
+-w /run/containerd/containerd.sock -p rwa -k container_socket
+
+## Process execution by root and module loading
+-a always,exit -F arch=b64 -S execve -F euid=0 -k root_exec
+-a always,exit -F arch=b64 -S init_module,finit_module,delete_module -k kernel_modules
+-a always,exit -F arch=b64 -S mount,umount2 -k mounts
+-a always,exit -F arch=b64 -S ptrace -k ptrace
+
+## Make the rules immutable until reboot
+-e 2

@@ -1,0 +1,5 @@
+alert http any any -> $HOME_NET any (msg:"TEST_FILES path traversal in URI"; flow:established,to_server; http.uri; content:"../"; classtype:web-application-attack; sid:9000001; rev:1;)
+alert http any any -> $HOME_NET any (msg:"TEST_FILES Log4Shell JNDI lookup in header"; flow:established,to_server; http.header; content:"${jndi:"; nocase; classtype:attempted-admin; sid:9000002; rev:1;)
+alert dns $HOME_NET any -> any any (msg:"TEST_FILES DNS query for test-files.example"; dns.query; content:"test-files.example"; nocase; endswith; classtype:policy-violation; sid:9000003; rev:1;)
+alert tls $HOME_NET any -> any any (msg:"TEST_FILES TLS SNI to mining pool"; tls.sni; content:"pool."; startswith; classtype:policy-violation; sid:9000004; rev:1;)
+alert tcp $HOME_NET any -> $EXTERNAL_NET [3333,4444,14444] (msg:"TEST_FILES Outbound to mining pool port"; flow:to_server; classtype:policy-violation; sid:9000005; rev:1;)

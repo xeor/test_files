@@ -1,0 +1,32 @@
+# semgrep --config cloud_native/policy/semgrep/rules.yaml code/vulnerable
+rules:
+  - id: test-files-python-shell-true
+    languages: [python]
+    severity: ERROR
+    message: subprocess with shell=True and a formatted string allows command injection
+    patterns:
+      - pattern-either:
+          - pattern: subprocess.$FUNC(f"...", ..., shell=True, ...)
+          - pattern: subprocess.$FUNC($X + $Y, ..., shell=True, ...)
+    metadata:
+      cwe: "CWE-78"
+
+  - id: test-files-sql-fstring
+    languages: [python]
+    severity: ERROR
+    message: SQL built with an f-string
+    pattern: $DB.execute(f"...")
+    metadata:
+      cwe: "CWE-89"
+
+  - id: test-files-hardcoded-aws-secret
+    languages: [generic]
+    severity: WARNING
+    message: hardcoded AWS secret access key
+    pattern-regex: '(?i)aws_secret_access_key\s*[=:]\s*["'']?[A-Za-z0-9/+=]{40}'
+
+  - id: test-files-js-eval
+    languages: [javascript, typescript]
+    severity: ERROR
+    message: eval of request data
+    pattern: eval($REQ.query.$X)

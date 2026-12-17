@@ -1,0 +1,23 @@
+# kube-apiserver --audit-policy-file=audit_policy.yaml
+apiVersion: audit.k8s.io/v1
+kind: Policy
+omitStages: ["RequestReceived"]
+rules:
+  - level: None
+    users: ["system:kube-proxy"]
+    verbs: ["watch"]
+  - level: None
+    nonResourceURLs: ["/healthz*", "/readyz*", "/livez*", "/version"]
+  - level: Metadata
+    resources:
+      - group: ""
+        resources: ["secrets", "configmaps", "serviceaccounts/token"]
+  - level: RequestResponse
+    resources:
+      - group: ""
+        resources: ["pods/exec", "pods/attach", "pods/portforward"]
+      - group: "rbac.authorization.k8s.io"
+  - level: Request
+    namespaces: ["test-files"]
+    verbs: ["create", "update", "patch", "delete"]
+  - level: Metadata

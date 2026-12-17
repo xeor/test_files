@@ -1,0 +1,21 @@
+{
+  "defaultAction": "SCMP_ACT_ERRNO",
+  "defaultErrnoRet": 1,
+  "architectures": ["SCMP_ARCH_X86_64", "SCMP_ARCH_AARCH64"],
+  "syscalls": [
+    {
+      "names": [
+        "accept4", "access", "arch_prctl", "bind", "brk", "capget", "capset", "chdir", "chown", "clone", "clone3",
+        "close", "connect", "dup2", "epoll_create1", "epoll_ctl", "epoll_pwait", "epoll_wait", "eventfd2", "execve",
+        "exit", "exit_group", "faccessat2", "fchown", "fcntl", "fstat", "futex", "getdents64", "getegid", "geteuid",
+        "getgid", "getpid", "getppid", "getrandom", "getuid", "ioctl", "listen", "lseek", "madvise", "mkdir", "mmap",
+        "mprotect", "munmap", "nanosleep", "newfstatat", "openat", "pipe2", "prctl", "pread64", "prlimit64", "pwrite64",
+        "read", "recvfrom", "recvmsg", "rename", "rt_sigaction", "rt_sigprocmask", "rt_sigreturn", "rt_sigsuspend",
+        "sched_getaffinity", "sendfile", "sendmsg", "sendto", "set_robust_list", "set_tid_address", "setgid",
+        "setgroups", "setitimer", "setsockopt", "setuid", "shutdown", "socket", "socketpair", "stat", "statfs",
+        "statx", "sysinfo", "umask", "uname", "unlink", "wait4", "write", "writev"
+      ],
+      "action": "SCMP_ACT_ALLOW"
+    }
+  ]
+}

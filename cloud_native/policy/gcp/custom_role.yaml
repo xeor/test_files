@@ -1,0 +1,7 @@
+# gcloud iam roles create countryinfoReader --project=test-files-123456 --file=custom_role.yaml
+title: Countryinfo Reader
+description: Read countryinfo objects
+stage: GA
+includedPermissions:
+  - storage.objects.get
+  - storage.objects.list

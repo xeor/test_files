@@ -1,0 +1,23 @@
+#include <tunables/global>
+
+profile test-files-nginx flags=(attach_disconnected,mediate_deleted) {
+  #include <abstractions/base>
+  #include <abstractions/nameservice>
+
+  network inet tcp,
+  network inet6 tcp,
+
+  /usr/sbin/nginx ix,
+  /etc/nginx/** r,
+  /usr/share/nginx/html/** r,
+  /tmp/** rw,
+  /var/cache/nginx/** rw,
+  /var/log/nginx/** w,
+
+  deny /etc/shadow r,
+  deny /root/** rwx,
+  deny /proc/sys/** w,
+  deny mount,
+  deny ptrace,
+  deny @{PROC}/*/mem rw,
+}

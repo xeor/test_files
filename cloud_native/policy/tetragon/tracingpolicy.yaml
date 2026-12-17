@@ -1,0 +1,38 @@
+apiVersion: cilium.io/v1alpha1
+kind: TracingPolicy
+metadata:
+  name: test-files-sensitive-files
+spec:
+  podSelector:
+    matchLabels:
+      app.kubernetes.io/part-of: test-files
+  kprobes:
+    - call: security_file_permission
+      syscall: false
+      return: true
+      args:
+        - index: 0
+          type: file
+        - index: 1
+          type: int
+      returnArg:
+        index: 0
+        type: int
+      returnArgAction: Post
+      selectors:
+        - matchArgs:
+            - index: 0
+              operator: Prefix
+              values: ["/etc/shadow", "/root/.ssh", "/var/run/secrets/kubernetes.io"]
+          matchActions:
+            - action: Sigkill
+    - call: tcp_connect
+      syscall: false
+      args:
+        - index: 0
+          type: sock
+      selectors:
+        - matchArgs:
+            - index: 0
+              operator: NotDAddr
+              values: ["10.0.0.0/8", "127.0.0.1"]

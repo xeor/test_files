@@ -1,0 +1,30 @@
+title: Shell Spawned by Web Server in Container
+id: 7b1f6f4e-0d7a-4c2e-9a51-0e7c2f0f3a11
+status: experimental
+description: A web server process started a shell, a common sign of command injection
+references:
+  - https://github.com/xeor/test_files
+author: test_files
+date: 2026-12-17
+tags:
+  - attack.execution
+  - attack.t1059.004
+logsource:
+  category: process_creation
+  product: linux
+detection:
+  selection_parent:
+    ParentImage|endswith:
+      - /nginx
+      - /httpd
+      - /node
+      - /python3
+  selection_child:
+    Image|endswith:
+      - /sh
+      - /bash
+      - /dash
+  condition: selection_parent and selection_child
+falsepositives:
+  - Health check scripts
+level: high

@@ -1,0 +1,35 @@
+# Built-in CEL admission (Kubernetes >= 1.30), no webhook needed
+apiVersion: admissionregistration.k8s.io/v1
+kind: ValidatingAdmissionPolicy
+metadata:
+  name: test-files-replicas-and-tags
+spec:
+  failurePolicy: Fail
+  matchConstraints:
+    resourceRules:
+      - apiGroups: ["apps"]
+        apiVersions: ["v1"]
+        operations: ["CREATE", "UPDATE"]
+        resources: ["deployments"]
+  variables:
+    - name: containers
+      expression: "object.spec.template.spec.containers"
+  validations:
+    - expression: "object.spec.replicas <= 5"
+      messageExpression: "'replicas must be <= 5, got ' + string(object.spec.replicas)"
+    - expression: "variables.containers.all(c, !c.image.endsWith(':latest'))"
+      message: image tag latest is not allowed
+    - expression: "variables.containers.all(c, has(c.securityContext) && c.securityContext.allowPrivilegeEscalation == false)"
+      message: allowPrivilegeEscalation must be false
+---
+apiVersion: admissionregistration.k8s.io/v1
+kind: ValidatingAdmissionPolicyBinding
+metadata:
+  name: test-files-replicas-and-tags
+spec:
+  policyName: test-files-replicas-and-tags
+  validationActions: ["Deny", "Audit"]
+  matchResources:
+    namespaceSelector:
+      matchLabels:
+        kubernetes.io/metadata.name: test-files

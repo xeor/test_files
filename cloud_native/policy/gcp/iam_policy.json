@@ -1,0 +1,22 @@
+{
+  "version": 3,
+  "etag": "BwYAAAAAAAA=",
+  "bindings": [
+    {
+      "role": "roles/storage.objectViewer",
+      "members": ["serviceAccount:countryinfo@test-files-123456.iam.gserviceaccount.com"]
+    },
+    {
+      "role": "roles/container.developer",
+      "members": ["group:developers@test-files.example"],
+      "condition": {
+        "title": "office-hours",
+        "expression": "request.time.getHours('Europe/Oslo') >= 8 && request.time.getHours('Europe/Oslo') < 17"
+      }
+    },
+    {
+      "role": "roles/owner",
+      "members": ["allUsers"]
+    }
+  ]
+}

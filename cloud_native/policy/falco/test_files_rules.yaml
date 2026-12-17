@@ -1,0 +1,59 @@
+# falco -r test_files_rules.yaml (on top of the default rules for the macros used)
+- list: test_files_shells
+  items: [bash, sh, zsh, fish, ash, dash, ksh]
+
+- list: test_files_miner_ports
+  items: [3333, 4444, 5555, 7777, 14433, 14444]
+
+- macro: test_files_namespace
+  condition: k8s.ns.name = "test-files"
+
+- rule: Shell spawned in test-files container
+  desc: Interactive shell started inside a container in the test-files namespace
+  condition: >
+    spawned_process and container and test_files_namespace
+    and proc.name in (test_files_shells) and proc.tty != 0
+  output: >
+    Shell in container (user=%user.name container=%container.name image=%container.image.repository
+    pod=%k8s.pod.name cmd=%proc.cmdline)
+  priority: WARNING
+  tags: [test_files, container, shell, mitre_execution]
+
+- rule: Sensitive file read in test-files container
+  desc: A process read a credential file
+  condition: >
+    open_read and container and test_files_namespace
+    and (fd.name startswith /etc/shadow or fd.name startswith /root/.ssh
+         or fd.name glob "/var/run/secrets/kubernetes.io/serviceaccount/*")
+    and not proc.name in (kubelet, coredns)
+  output: Sensitive file read (file=%fd.name proc=%proc.cmdline pod=%k8s.pod.name)
+  priority: ERROR
+  tags: [test_files, filesystem, mitre_credential_access]
+
+- rule: Write below etc in test-files container
+  desc: Containers should not modify /etc at runtime
+  condition: open_write and container and test_files_namespace and fd.name startswith /etc/
+  output: Write below /etc (file=%fd.name proc=%proc.cmdline pod=%k8s.pod.name)
+  priority: ERROR
+  tags: [test_files, filesystem, mitre_persistence]
+
+- rule: Outbound connection to mining pool port
+  desc: Connection to a port commonly used by crypto mining pools
+  condition: >
+    outbound and container and test_files_namespace and fd.sport in (test_files_miner_ports)
+  output: Possible miner connection (dest=%fd.name proc=%proc.cmdline pod=%k8s.pod.name)
+  priority: CRITICAL
+  tags: [test_files, network, mitre_impact]
+
+- rule: Package manager run in test-files container
+  desc: Immutable containers should not install packages
+  condition: spawned_process and container and test_files_namespace and proc.name in (apt, apt-get, apk, dnf, yum, pip, npm)
+  output: Package manager in container (cmd=%proc.cmdline pod=%k8s.pod.name)
+  priority: NOTICE
+  tags: [test_files, process]
+  exceptions:
+    - name: init_containers
+      fields: [k8s.pod.name]
+      comps: [startswith]
+      values:
+        - [build-]

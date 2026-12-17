@@ -1,0 +1,23 @@
+# sigstore policy-controller
+apiVersion: policy.sigstore.dev/v1beta1
+kind: ClusterImagePolicy
+metadata:
+  name: test-files-signed
+spec:
+  images:
+    - glob: "ghcr.io/test-files/**"
+  authorities:
+    - keyless:
+        url: https://fulcio.sigstore.dev
+        identities:
+          - issuer: https://token.actions.githubusercontent.com
+            subjectRegExp: "^https://github.com/test-files/.+/.github/workflows/.+@refs/heads/main$"
+      ctlog:
+        url: https://rekor.sigstore.dev
+      attestations:
+        - name: must-have-slsa-provenance
+          predicateType: https://slsa.dev/provenance/v1
+          policy:
+            type: cue
+            data: |
+              predicateType: "https://slsa.dev/provenance/v1"

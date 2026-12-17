@@ -1,0 +1,20 @@
+title: Kubernetes Pod Exec in test-files Namespace
+id: 2c9e3f0a-5b8d-4e61-8f2a-6a4d1c0b9e22
+status: experimental
+description: kubectl exec into a pod, from the Kubernetes audit log
+author: test_files
+date: 2026-12-17
+tags:
+  - attack.execution
+  - attack.t1609
+logsource:
+  product: kubernetes
+  service: audit
+detection:
+  selection:
+    verb: create
+    objectRef.resource: pods
+    objectRef.subresource: exec
+    objectRef.namespace: test-files
+  condition: selection
+level: medium

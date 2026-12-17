@@ -1,0 +1,21 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "ReadCountryinfoBucket",
+      "Effect": "Allow",
+      "Action": ["s3:GetObject", "s3:ListBucket"],
+      "Resource": ["arn:aws:s3:::test-files-countryinfo", "arn:aws:s3:::test-files-countryinfo/*"],
+      "Condition": {
+        "StringEquals": { "aws:PrincipalTag/team": "test-files" },
+        "Bool": { "aws:SecureTransport": "true" }
+      }
+    },
+    {
+      "Sid": "DecryptWithOneKey",
+      "Effect": "Allow",
+      "Action": "kms:Decrypt",
+      "Resource": "arn:aws:kms:eu-north-1:123456789012:key/00000000-0000-0000-0000-000000000000"
+    }
+  ]
+}

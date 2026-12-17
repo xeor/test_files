@@ -1,0 +1,12 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "DenyOutsideEU",
+      "Effect": "Deny",
+      "NotAction": ["iam:*", "sts:*", "organizations:*", "support:*"],
+      "Resource": "*",
+      "Condition": { "StringNotEquals": { "aws:RequestedRegion": ["eu-north-1", "eu-west-1"] } }
+    }
+  ]
+}

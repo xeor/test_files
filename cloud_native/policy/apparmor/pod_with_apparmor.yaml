@@ -1,0 +1,14 @@
+# Profile must be loaded on the node: apparmor_parser -r test-files-nginx
+apiVersion: v1
+kind: Pod
+metadata:
+  name: apparmor
+  namespace: test-files
+spec:
+  containers:
+    - name: nginx
+      image: nginxinc/nginx-unprivileged:1.29-alpine
+      securityContext:
+        appArmorProfile:
+          type: Localhost
+          localhostProfile: test-files-nginx
