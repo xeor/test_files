@@ -84,6 +84,7 @@ Folders starting with `_` hold metadata used to generate the files next to them:
   - `message/` - `.eml`: plain, HTML alternative, attachments, inline CID image, RFC 2047 Unicode headers, forwarded `message/rfc822`, bounce (DSN), calendar invitation, 100-level nested multipart, dangerous attachment names, phishing (display-name spoof, link mismatch, failed SPF/DMARC), DKIM signed and body modified (key and DNS record included), S/MIME signed (detached, opaque) and encrypted with `crypto/certificate/chain`
   - `mailbox/` - mbox, Apple Mail `.emlx`
   - `calendar_contact/` - iCalendar (time zone, RRULE, EXDATE, alarm, all-day, VTODO, invitation), vCard 3.0 (with photo) and 4.0
+- `font/` - tiny font "Test Files" (blocky `TESFIL`, digits as boxes): TTF, OTF (CFF), WOFF, WOFF2, TTC collection
 - `image/`
   - `barcode/` - `expected.json`: content per file and what zxing-cpp decodes (`[]` = nothing)
     - `qr/content/` - payload types: Wi-Fi, vCard, MeCard, vEvent, geo, SMS, mailto, TOTP, Google Authenticator export, EPC/SEPA, Swiss QR-bill, EMVCo (PIX), UPNQR, GS1, HIBC, SMART Health Card, EU DCC, crypto URIs, ECI/Latin-1/Kanji/binary, malicious strings (XSS, SQLi, Log4Shell, ANSI, NUL, `javascript:`, lookalike URL); all fake
