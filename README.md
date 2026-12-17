@@ -29,6 +29,7 @@ Folders starting with `_` hold metadata used to generate the files next to them:
   - `executable/` - hello world as Linux ELF (x86_64, aarch64), Mach-O (x86_64, arm64), Windows PE
   - `noise/` - noise data and control characters, useful for testing input filters
 - `cloud_native/` - minimal examples, namespace `test-files`, domain `test-files.example`
+  - `container/` - `Containerfile` (hardened, build from repo root), multi-stage to `scratch`, deliberately insecure one, `compose.yaml`, devcontainer, `oci_layout/` (runnable: `podman run oci:cloud_native/container/oci_layout`)
   - `kubernetes/` - `kubectl apply -f namespace.yaml -f config/ -f secure/` gives running pods
     - `secure/` - hardened Deployment, Service, NetworkPolicy, PDB, HPA, ServiceAccount
     - `insecure/` - privileged pod with host namespaces and mounts, cluster-admin binding, exposed services

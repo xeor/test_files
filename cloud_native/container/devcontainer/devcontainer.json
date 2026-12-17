@@ -1,0 +1,14 @@
+// JSON with comments, as devcontainers allow
+{
+  "name": "test-files",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "features": {
+    "ghcr.io/devcontainers/features/python:1": { "version": "3.14" },
+    "ghcr.io/devcontainers/features/go:1": {},
+  },
+  "forwardPorts": [8080],
+  "postCreateCommand": "python3 code/python/countryinfo.py",
+  "customizations": {
+    "vscode": { "extensions": ["ms-python.python", "golang.go"] },
+  },
+}

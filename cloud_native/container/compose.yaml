@@ -1,0 +1,41 @@
+# podman compose up / docker compose up (from this folder)
+name: test-files
+
+services:
+  web:
+    image: nginxinc/nginx-unprivileged:1.29-alpine
+    ports:
+      - "127.0.0.1:8080:8080"
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
+    volumes:
+      - ../../data:/usr/share/nginx/html/data:ro
+    depends_on:
+      kv:
+        condition: service_healthy
+
+  kv:
+    image: valkey/valkey:8-alpine
+    healthcheck:
+      test: ["CMD", "valkey-cli", "ping"]
+      interval: 5s
+    volumes:
+      - kv-data:/data
+
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_PASSWORD_FILE: /run/secrets/db_password
+    secrets:
+      - db_password
+
+volumes:
+  kv-data:
+
+secrets:
+  db_password:
+    file: ./db_password.txt

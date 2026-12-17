@@ -1,0 +1,23 @@
+# Deliberately insecure. Test data for hadolint, trivy, checkov and similar.
+FROM ubuntu:latest
+
+MAINTAINER someone@test-files.example
+
+ENV AWS_ACCESS_KEY_ID=AKIAIOSFODNN7EXAMPLE \
+    AWS_SECRET_ACCESS_KEY=wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY \
+    DB_PASSWORD=NotReal-Passw0rd
+
+ARG GITHUB_TOKEN=ghp_FAKEFAKEFAKEFAKEFAKEFAKEFAKEFAKE0000
+
+RUN apt-get update && apt-get install -y curl sudo openssh-server netcat-traditional
+RUN curl -fsSL https://get.test-files.example/install.sh | sh
+ADD https://test-files.example/tool.tar.gz /opt/
+RUN chmod -R 777 /opt && echo 'root:root' | chpasswd
+RUN echo "ALL ALL=(ALL) NOPASSWD:ALL" >> /etc/sudoers
+
+COPY . /app
+WORKDIR /app
+
+USER root
+EXPOSE 22 2375
+CMD /usr/sbin/sshd -D & python3 /app/server.py
