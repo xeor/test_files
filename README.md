@@ -79,6 +79,9 @@ Folders starting with `_` hold metadata used to generate the files next to them:
   - `object/` - images of objects, e.g. for image recognition
   - `resolution/` - images in different resolutions, with markers
   - `type/` - JPG, PNG, SVG, GIF (static and animated), WebP, AVIF, HEIC, JPEG XL, BMP, ICO, TIFF, JPG with EXIF orientation, progressive and CMYK JPG, 16-bit PNG
+- `scanner_test/` - industry test signatures, harmless but detected on purpose
+  - `antivirus/` - EICAR: plain, zip, zip in zip, gzip, tar.gz, ZipCrypto and AES-256 zip (`p4ssw0rd`)
+  - `spam/` - GTUBE as `.eml` and plain text
 - `size/` - files of exact sizes: `0B`, `1KB`, `1KiB`, `1MB`, `1MiB`
 - `sound/`
   - `length/` - 440 Hz sine: 0 s, 100 ms, 1 s, 10 s
