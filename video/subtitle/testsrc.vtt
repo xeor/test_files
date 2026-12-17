@@ -1,0 +1,9 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:01.000 position:10% align:start
+Lorem ipsum, <i>dolor</i> sit amet
+
+NOTE comment block
+
+00:00:01.000 --> 00:00:02.000
+<v Jane>Blåbærsyltetøy, 日本語, 🦀

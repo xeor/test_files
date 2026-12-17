@@ -123,7 +123,10 @@ Folders starting with `_` hold metadata used to generate the files next to them:
   - `read/` - PDF (plain and AES-256 `p4ssw0rd`), EPUB
   - `txt/` - long lines, lorem ipsum, Unicode (emoji, ZWJ, RTL), line endings, encodings (UTF-8/16, BOM, Latin-1)
 - `video/`
-  - `type/` - 2 s 320x240 test pattern with 440 Hz tone: H.264, HEVC, AV1, VP8, VP9 in MP4, WebM, MKV, MOV
+  - `edge_case/` - moov at end, fragmented MP4, 90 degree display matrix, HEVC 10-bit HDR10 (BT.2020, PQ), VP9 with alpha, interlaced, 321x241, 60 fps, variable frame rate, two audio tracks (eng, nor), video only, audio only, single frame, truncated
+  - `streaming/` - HLS (`index.m3u8` + TS) and DASH (`manifest.mpd` + fMP4), 1 s segments
+  - `subtitle/` - SRT, WebVTT, ASS, TTML, SBV; embedded SRT + ASS in MKV, `mov_text` in MP4, burned in
+  - `type/` - 2 s 320x240 test pattern with 440 Hz tone: H.264, HEVC, AV1, VP8, VP9, ProRes 422 HQ, MPEG-1/2, FLV1, MJPEG, WMV2, Theora, FFV1, H.263, DV in MP4, WebM, MKV, MOV, TS, MPG, FLV, AVI, WMV, OGV, 3GP, DV
 - `wrong_extension/` - files whose extension does not match the content
 
 ## File names
