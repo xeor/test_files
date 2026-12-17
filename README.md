@@ -42,6 +42,7 @@ Folders starting with `_` hold metadata used to generate the files next to them:
     - `crd/` - CustomResourceDefinition with CEL validation, and a custom resource
     - `kustomize/`, `helm/` - base + overlay, minimal chart
     - `all_in_one.yaml` (multi-document), `kubeconfig.yaml` (fake)
+  - `observability/` - OpenTelemetry Collector, Prometheus config and rules, Alertmanager, ServiceMonitor/PrometheusRule, Grafana dashboard
   - `policy/`
     - runtime/host: Falco, Tetragon, seccomp, AppArmor, auditd, Kubernetes audit policy
     - admission: Kyverno (validate, mutate, generate, verifyImages), Gatekeeper, OPA/Conftest (with `opa test`), ValidatingAdmissionPolicy, MutatingAdmissionPolicy, sigstore ClusterImagePolicy

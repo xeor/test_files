@@ -1,0 +1,31 @@
+# promtool check rules prometheus_rules.yml
+groups:
+  - name: test-files
+    rules:
+      - record: namespace:container_memory_working_set_bytes:sum
+        expr: sum by (namespace) (container_memory_working_set_bytes{namespace="test-files"})
+
+      - alert: CountryinfoDown
+        expr: up{job="countryinfo"} == 0
+        for: 5m
+        labels:
+          severity: critical
+        annotations:
+          summary: "countryinfo target {{ $labels.instance }} is down"
+
+      - alert: HighErrorRate
+        expr: |
+          sum(rate(http_requests_total{namespace="test-files", code=~"5.."}[5m]))
+            / sum(rate(http_requests_total{namespace="test-files"}[5m])) > 0.05
+        for: 10m
+        labels:
+          severity: warning
+        annotations:
+          summary: More than 5% of requests fail
+
+      - alert: PodCrashLooping
+        expr: increase(kube_pod_container_status_restarts_total{namespace="test-files"}[15m]) > 3
+        labels:
+          severity: warning
+        annotations:
+          summary: "{{ $labels.pod }} restarted more than 3 times in 15 minutes"

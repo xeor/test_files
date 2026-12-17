@@ -1,0 +1,29 @@
+# prometheus-operator CRs
+apiVersion: monitoring.coreos.com/v1
+kind: ServiceMonitor
+metadata:
+  name: countryinfo
+  namespace: test-files
+spec:
+  selector:
+    matchLabels:
+      app.kubernetes.io/name: countryinfo
+  endpoints:
+    - port: http
+      path: /metrics
+      interval: 30s
+---
+apiVersion: monitoring.coreos.com/v1
+kind: PrometheusRule
+metadata:
+  name: countryinfo
+  namespace: test-files
+spec:
+  groups:
+    - name: countryinfo
+      rules:
+        - alert: CountryinfoDown
+          expr: up{namespace="test-files", service="countryinfo"} == 0
+          for: 5m
+          labels:
+            severity: critical

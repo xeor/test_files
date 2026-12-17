@@ -1,0 +1,24 @@
+route:
+  receiver: default
+  group_by: [alertname, namespace]
+  group_wait: 30s
+  repeat_interval: 4h
+  routes:
+    - matchers: ['severity="critical"']
+      receiver: pager
+      continue: true
+
+receivers:
+  - name: default
+    slack_configs:
+      - api_url: https://hooks.slack.com/services/T00000000/B00000000/FAKEFAKEFAKEFAKEFAKEFAKE
+        channel: "#test-files"
+        send_resolved: true
+  - name: pager
+    webhook_configs:
+      - url: https://pager.test-files.example/alert
+
+inhibit_rules:
+  - source_matchers: ['severity="critical"']
+    target_matchers: ['severity="warning"']
+    equal: [alertname, namespace]

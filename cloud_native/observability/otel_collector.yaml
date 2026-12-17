@@ -1,0 +1,52 @@
+# otelcol-contrib --config otel_collector.yaml
+receivers:
+  otlp:
+    protocols:
+      grpc:
+        endpoint: 0.0.0.0:4317
+      http:
+        endpoint: 0.0.0.0:4318
+  prometheus:
+    config:
+      scrape_configs:
+        - job_name: countryinfo
+          static_configs:
+            - targets: ["countryinfo.test-files.svc:8080"]
+
+processors:
+  memory_limiter:
+    check_interval: 1s
+    limit_percentage: 80
+  batch: {}
+  attributes/redact:
+    actions:
+      - key: http.request.header.authorization
+        action: delete
+  resource:
+    attributes:
+      - key: deployment.environment.name
+        value: test
+        action: upsert
+
+exporters:
+  debug:
+    verbosity: basic
+  otlphttp:
+    endpoint: https://otel.test-files.example
+    headers:
+      Authorization: Bearer ${env:OTEL_TOKEN}
+
+service:
+  pipelines:
+    traces:
+      receivers: [otlp]
+      processors: [memory_limiter, attributes/redact, resource, batch]
+      exporters: [debug, otlphttp]
+    metrics:
+      receivers: [otlp, prometheus]
+      processors: [memory_limiter, resource, batch]
+      exporters: [debug, otlphttp]
+    logs:
+      receivers: [otlp]
+      processors: [memory_limiter, attributes/redact, resource, batch]
+      exporters: [debug]
