@@ -1,0 +1,39 @@
+{
+  "_type": "https://in-toto.io/Statement/v1",
+  "subject": [
+    {
+      "name": "ghcr.io/test-files/countryinfo",
+      "digest": { "sha256": "0000000000000000000000000000000000000000000000000000000000000000" }
+    }
+  ],
+  "predicateType": "https://slsa.dev/provenance/v1",
+  "predicate": {
+    "buildDefinition": {
+      "buildType": "https://actions.github.io/buildtypes/workflow/v1",
+      "externalParameters": {
+        "workflow": {
+          "ref": "refs/heads/master",
+          "repository": "https://github.com/xeor/test_files",
+          "path": ".github/workflows/ci.yaml"
+        }
+      },
+      "internalParameters": {
+        "github": { "event_name": "push", "repository_id": "0", "repository_owner_id": "0" }
+      },
+      "resolvedDependencies": [
+        {
+          "uri": "git+https://github.com/xeor/test_files@refs/heads/master",
+          "digest": { "gitCommit": "0000000000000000000000000000000000000000" }
+        }
+      ]
+    },
+    "runDetails": {
+      "builder": { "id": "https://github.com/actions/runner/github-hosted" },
+      "metadata": {
+        "invocationId": "https://github.com/xeor/test_files/actions/runs/1/attempts/1",
+        "startedOn": "2026-12-17T08:00:00Z",
+        "finishedOn": "2026-12-17T08:02:00Z"
+      }
+    }
+  }
+}

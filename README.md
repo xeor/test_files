@@ -47,6 +47,7 @@ Folders starting with `_` hold metadata used to generate the files next to them:
     - network/mesh: Cilium L7, Istio mTLS + AuthorizationPolicy
     - cloud: AWS IAM/S3/SCP/OIDC trust, GCP IAM, Azure role, Cedar (least privilege and `*_insecure`)
     - detection: Semgrep, Sigma, YARA, Suricata
+  - `supply_chain/` - CycloneDX and SPDX SBOMs and SARIF (trivy), OpenVEX, SLSA provenance as in-toto statement, DSSE envelope and Sigstore bundle (fake signature)
 - `code/`
   - `edge_case/` - Trojan Source (bidi, CVE-2021-42574), homoglyph and invisible identifiers, BOM, CRLF, TabError, no shebang, sh/Python polyglot, minified JS with source map
   - `vulnerable/` - deliberately vulnerable code (SQLi, command injection, path traversal, deserialization, XSS, SSRF, memory bugs) in 8 languages, outdated dependencies with known CVEs, `secrets/` with fake credentials

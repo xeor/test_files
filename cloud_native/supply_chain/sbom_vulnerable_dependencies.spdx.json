@@ -1,0 +1,4050 @@
+{
+  "spdxVersion": "SPDX-2.3",
+  "dataLicense": "CC0-1.0",
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "name": "code/vulnerable/dependencies",
+  "documentNamespace": "http://trivy.dev/filesystem/code/vulnerable/dependencies-e408fa59-b1ea-45e3-937f-522523b997e8",
+  "creationInfo": {
+    "creators": [
+      "Organization: aquasecurity",
+      "Tool: trivy-0.77.0"
+    ],
+    "created": "2026-12-17T07:12:31Z"
+  },
+  "packages": [
+    {
+      "name": "go/go.mod",
+      "SPDXID": "SPDXRef-Application-64b795298504bc18",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "primaryPackagePurpose": "APPLICATION",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "Class: lang-pkgs"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "Type: gomod"
+        }
+      ]
+    },
+    {
+      "name": "java/pom.xml",
+      "SPDXID": "SPDXRef-Application-63174cf7a2fbf6a2",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "primaryPackagePurpose": "APPLICATION",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "Class: lang-pkgs"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "Type: pom"
+        }
+      ]
+    },
+    {
+      "name": "javascript/package-lock.json",
+      "SPDXID": "SPDXRef-Application-f0ad23f6fad98ecd",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "primaryPackagePurpose": "APPLICATION",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "Class: lang-pkgs"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "Type: npm"
+        }
+      ]
+    },
+    {
+      "name": "python/requirements.txt",
+      "SPDXID": "SPDXRef-Application-6c1f1071116c5353",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "primaryPackagePurpose": "APPLICATION",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "Class: lang-pkgs"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "Type: pip"
+        }
+      ]
+    },
+    {
+      "name": "ruby/Gemfile.lock",
+      "SPDXID": "SPDXRef-Application-f2e71993ec215928",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "primaryPackagePurpose": "APPLICATION",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "Class: lang-pkgs"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "Type: bundler"
+        }
+      ]
+    },
+    {
+      "name": "accepts",
+      "SPDXID": "SPDXRef-Package-48c60bd6db1b90a1",
+      "versionInfo": "1.3.9",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/accepts@1.3.9"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: accepts@1.3.9"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "array-flatten",
+      "SPDXID": "SPDXRef-Package-55219d7d3137e047",
+      "versionInfo": "1.1.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/array-flatten@1.1.1"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: array-flatten@1.1.1"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "axios",
+      "SPDXID": "SPDXRef-Package-1bff32d584c4f7f4",
+      "versionInfo": "0.21.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/axios@0.21.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: axios@0.21.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "body-parser",
+      "SPDXID": "SPDXRef-Package-8bf30a02785857bf",
+      "versionInfo": "1.18.2",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/body-parser@1.18.2"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: body-parser@1.18.2"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "buffer-equal-constant-time",
+      "SPDXID": "SPDXRef-Package-e2f78741800d5832",
+      "versionInfo": "1.0.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/buffer-equal-constant-time@1.0.1"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: buffer-equal-constant-time@1.0.1"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "bytes",
+      "SPDXID": "SPDXRef-Package-889b8160bf3afaec",
+      "versionInfo": "3.0.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/bytes@3.0.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: bytes@3.0.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "com.fasterxml.jackson.core:jackson-databind",
+      "SPDXID": "SPDXRef-Package-3cce96f593129f3a",
+      "versionInfo": "2.9.8",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: java/pom.xml",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.9.8"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: com.fasterxml.jackson.core:jackson-databind:2.9.8::d3d25275"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: pom"
+        }
+      ]
+    },
+    {
+      "name": "commons-collections:commons-collections",
+      "SPDXID": "SPDXRef-Package-bf12ec52786c39fa",
+      "versionInfo": "3.2.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: java/pom.xml",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:maven/commons-collections/commons-collections@3.2.1"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: commons-collections:commons-collections:3.2.1::e48d85ba"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: pom"
+        }
+      ]
+    },
+    {
+      "name": "content-disposition",
+      "SPDXID": "SPDXRef-Package-65be258f013c3276",
+      "versionInfo": "0.5.2",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/content-disposition@0.5.2"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: content-disposition@0.5.2"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "content-type",
+      "SPDXID": "SPDXRef-Package-89c134ed78efd889",
+      "versionInfo": "1.0.5",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/content-type@1.0.5"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: content-type@1.0.5"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "cookie",
+      "SPDXID": "SPDXRef-Package-b6b0641d232826e",
+      "versionInfo": "0.3.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/cookie@0.3.1"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: cookie@0.3.1"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "cookie-signature",
+      "SPDXID": "SPDXRef-Package-345bfb58b5bc4a",
+      "versionInfo": "1.0.6",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/cookie-signature@1.0.6"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: cookie-signature@1.0.6"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "cryptography",
+      "SPDXID": "SPDXRef-Package-a9387a1b09f485d7",
+      "versionInfo": "2.1.4",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: python/requirements.txt",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/cryptography@2.1.4"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: pip"
+        }
+      ]
+    },
+    {
+      "name": "debug",
+      "SPDXID": "SPDXRef-Package-616e740a682724ab",
+      "versionInfo": "2.6.9",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/debug@2.6.9"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: debug@2.6.9"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "depd",
+      "SPDXID": "SPDXRef-Package-1af33041ced0dce6",
+      "versionInfo": "1.1.2",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/depd@1.1.2"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: depd@1.1.2"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "depd",
+      "SPDXID": "SPDXRef-Package-da0b70cff3bec5a",
+      "versionInfo": "1.1.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/depd@1.1.1"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: depd@1.1.1"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "destroy",
+      "SPDXID": "SPDXRef-Package-68c0417390bc75d7",
+      "versionInfo": "1.0.4",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/destroy@1.0.4"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: destroy@1.0.4"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "django",
+      "SPDXID": "SPDXRef-Package-81620405f3e125b3",
+      "versionInfo": "2.2.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: python/requirements.txt",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/django@2.2.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: pip"
+        }
+      ]
+    },
+    {
+      "name": "ecdsa-sig-formatter",
+      "SPDXID": "SPDXRef-Package-12ebfba73b87e4ea",
+      "versionInfo": "1.0.11",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "Apache-2.0",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/ecdsa-sig-formatter@1.0.11"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: ecdsa-sig-formatter@1.0.11"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "ee-first",
+      "SPDXID": "SPDXRef-Package-930a1907447ffb66",
+      "versionInfo": "1.1.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/ee-first@1.1.1"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: ee-first@1.1.1"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "encodeurl",
+      "SPDXID": "SPDXRef-Package-16e16cd0dc6cf3d8",
+      "versionInfo": "1.0.4",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/encodeurl@1.0.4"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: encodeurl@1.0.4"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "escape-html",
+      "SPDXID": "SPDXRef-Package-2f6378014e96d885",
+      "versionInfo": "1.0.3",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/escape-html@1.0.3"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: escape-html@1.0.3"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "etag",
+      "SPDXID": "SPDXRef-Package-da9e21084ff81ebc",
+      "versionInfo": "1.8.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/etag@1.8.1"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: etag@1.8.1"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "example.test-files:vulnerable-dependencies",
+      "SPDXID": "SPDXRef-Package-3df7b7ac69471dc6",
+      "versionInfo": "1.0.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: java/pom.xml",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:maven/example.test-files/vulnerable-dependencies@1.0.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: example.test-files:vulnerable-dependencies:1.0.0::669b91a1"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: pom"
+        }
+      ]
+    },
+    {
+      "name": "express",
+      "SPDXID": "SPDXRef-Package-e5046f45790342c0",
+      "versionInfo": "4.16.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/express@4.16.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: express@4.16.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "finalhandler",
+      "SPDXID": "SPDXRef-Package-6465a8bf37e5c3f7",
+      "versionInfo": "1.1.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/finalhandler@1.1.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: finalhandler@1.1.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "flask",
+      "SPDXID": "SPDXRef-Package-e2fef61a2a2137ea",
+      "versionInfo": "0.12.2",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: python/requirements.txt",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/flask@0.12.2"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: pip"
+        }
+      ]
+    },
+    {
+      "name": "follow-redirects",
+      "SPDXID": "SPDXRef-Package-419098d04e08849",
+      "versionInfo": "1.16.3",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/follow-redirects@1.16.3"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: follow-redirects@1.16.3"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "forwarded",
+      "SPDXID": "SPDXRef-Package-b6b23c60fc7ff3fb",
+      "versionInfo": "0.2.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/forwarded@0.2.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: forwarded@0.2.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "fresh",
+      "SPDXID": "SPDXRef-Package-259dfa88277ba190",
+      "versionInfo": "0.5.2",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/fresh@0.5.2"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: fresh@0.5.2"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "github.com/dgrijalva/jwt-go",
+      "SPDXID": "SPDXRef-Package-bf5f7764c2f1bc9c",
+      "versionInfo": "v3.2.0+incompatible",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: go/go.mod",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/dgrijalva/jwt-go@v3.2.0%2Bincompatible"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: github.com/dgrijalva/jwt-go@v3.2.0+incompatible"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: gomod"
+        }
+      ]
+    },
+    {
+      "name": "github.com/gin-gonic/gin",
+      "SPDXID": "SPDXRef-Package-49eaede1bddf57b1",
+      "versionInfo": "v1.6.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: go/go.mod",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/github.com/gin-gonic/gin@v1.6.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: github.com/gin-gonic/gin@v1.6.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: gomod"
+        }
+      ]
+    },
+    {
+      "name": "golang.org/x/crypto",
+      "SPDXID": "SPDXRef-Package-58d20fac869a06a9",
+      "versionInfo": "v0.0.0-20200220183623-bac4c82f6975",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: go/go.mod",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/golang.org/x/crypto@v0.0.0-20200220183623-bac4c82f6975"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: golang.org/x/crypto@v0.0.0-20200220183623-bac4c82f6975"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: gomod"
+        }
+      ]
+    },
+    {
+      "name": "golang.org/x/net",
+      "SPDXID": "SPDXRef-Package-c8814f571a71a191",
+      "versionInfo": "v0.0.0-20200202094626-16171245cfb2",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: go/go.mod",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/golang.org/x/net@v0.0.0-20200202094626-16171245cfb2"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: golang.org/x/net@v0.0.0-20200202094626-16171245cfb2"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: gomod"
+        }
+      ]
+    },
+    {
+      "name": "golang.org/x/text",
+      "SPDXID": "SPDXRef-Package-d4cfe24fa432e615",
+      "versionInfo": "v0.3.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: go/go.mod",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/golang.org/x/text@v0.3.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: golang.org/x/text@v0.3.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: gomod"
+        }
+      ]
+    },
+    {
+      "name": "gopkg.in/yaml.v2",
+      "SPDXID": "SPDXRef-Package-7715d2a5ef3a1fe6",
+      "versionInfo": "v2.2.2",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: go/go.mod",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/gopkg.in/yaml.v2@v2.2.2"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: gopkg.in/yaml.v2@v2.2.2"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: gomod"
+        }
+      ]
+    },
+    {
+      "name": "http-errors",
+      "SPDXID": "SPDXRef-Package-9041539483f5508c",
+      "versionInfo": "1.6.3",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/http-errors@1.6.3"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: http-errors@1.6.3"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "http-errors",
+      "SPDXID": "SPDXRef-Package-98d210a89977aa4c",
+      "versionInfo": "1.6.2",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/http-errors@1.6.2"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: http-errors@1.6.2"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "iconv-lite",
+      "SPDXID": "SPDXRef-Package-5b460909d2058b47",
+      "versionInfo": "0.4.19",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/iconv-lite@0.4.19"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: iconv-lite@0.4.19"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "inherits",
+      "SPDXID": "SPDXRef-Package-1a6862de78b58e58",
+      "versionInfo": "2.0.3",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "ISC",
+      "licenseDeclared": "ISC",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/inherits@2.0.3"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: inherits@2.0.3"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "ipaddr.js",
+      "SPDXID": "SPDXRef-Package-16b0ebbcf6bf0aaf",
+      "versionInfo": "1.9.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/ipaddr.js@1.9.1"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: ipaddr.js@1.9.1"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "jinja2",
+      "SPDXID": "SPDXRef-Package-1b8c62ba3054fbe3",
+      "versionInfo": "2.10",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: python/requirements.txt",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/jinja2@2.10"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: pip"
+        }
+      ]
+    },
+    {
+      "name": "jsonwebtoken",
+      "SPDXID": "SPDXRef-Package-1371766279f3b6eb",
+      "versionInfo": "8.5.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/jsonwebtoken@8.5.1"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: jsonwebtoken@8.5.1"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "jwa",
+      "SPDXID": "SPDXRef-Package-7bbd2516d9c3f718",
+      "versionInfo": "1.4.2",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/jwa@1.4.2"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: jwa@1.4.2"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "jws",
+      "SPDXID": "SPDXRef-Package-f2fd1cf9b63a5d0b",
+      "versionInfo": "3.2.3",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/jws@3.2.3"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: jws@3.2.3"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "lodash",
+      "SPDXID": "SPDXRef-Package-930ce2942cf74b48",
+      "versionInfo": "4.17.15",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/lodash@4.17.15"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: lodash@4.17.15"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "lodash.includes",
+      "SPDXID": "SPDXRef-Package-60ffde377633d81b",
+      "versionInfo": "4.3.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/lodash.includes@4.3.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: lodash.includes@4.3.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "lodash.isboolean",
+      "SPDXID": "SPDXRef-Package-c8395e657404f9b1",
+      "versionInfo": "3.0.3",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/lodash.isboolean@3.0.3"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: lodash.isboolean@3.0.3"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "lodash.isinteger",
+      "SPDXID": "SPDXRef-Package-7509f579477a93d9",
+      "versionInfo": "4.0.4",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/lodash.isinteger@4.0.4"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: lodash.isinteger@4.0.4"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "lodash.isnumber",
+      "SPDXID": "SPDXRef-Package-8cdfbb395ea0ff5",
+      "versionInfo": "3.0.3",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/lodash.isnumber@3.0.3"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: lodash.isnumber@3.0.3"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "lodash.isplainobject",
+      "SPDXID": "SPDXRef-Package-ce8470305c112373",
+      "versionInfo": "4.0.6",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/lodash.isplainobject@4.0.6"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: lodash.isplainobject@4.0.6"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "lodash.isstring",
+      "SPDXID": "SPDXRef-Package-10939363321248cd",
+      "versionInfo": "4.0.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/lodash.isstring@4.0.1"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: lodash.isstring@4.0.1"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "lodash.once",
+      "SPDXID": "SPDXRef-Package-ae72c738f659527",
+      "versionInfo": "4.1.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/lodash.once@4.1.1"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: lodash.once@4.1.1"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "loofah",
+      "SPDXID": "SPDXRef-Package-e37f754916c4eac0",
+      "versionInfo": "2.2.2",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: ruby/Gemfile.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:gem/loofah@2.2.2"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: loofah@2.2.2"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: bundler"
+        }
+      ]
+    },
+    {
+      "name": "media-typer",
+      "SPDXID": "SPDXRef-Package-b80a91579668a47f",
+      "versionInfo": "0.3.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/media-typer@0.3.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: media-typer@0.3.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "merge-descriptors",
+      "SPDXID": "SPDXRef-Package-8fe99a06daca0680",
+      "versionInfo": "1.0.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/merge-descriptors@1.0.1"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: merge-descriptors@1.0.1"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "methods",
+      "SPDXID": "SPDXRef-Package-74c00f23d6dca91f",
+      "versionInfo": "1.1.2",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/methods@1.1.2"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: methods@1.1.2"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "mime",
+      "SPDXID": "SPDXRef-Package-71cf086623456739",
+      "versionInfo": "1.4.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/mime@1.4.1"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: mime@1.4.1"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "mime-db",
+      "SPDXID": "SPDXRef-Package-a3fc307ab5b137d",
+      "versionInfo": "1.52.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/mime-db@1.52.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: mime-db@1.52.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "mime-types",
+      "SPDXID": "SPDXRef-Package-7a1b2cf23cbf1d1c",
+      "versionInfo": "2.1.35",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/mime-types@2.1.35"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: mime-types@2.1.35"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "mini_portile2",
+      "SPDXID": "SPDXRef-Package-fc850b5c6c0a3047",
+      "versionInfo": "2.4.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: ruby/Gemfile.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:gem/mini_portile2@2.4.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: mini_portile2@2.4.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: bundler"
+        }
+      ]
+    },
+    {
+      "name": "minimist",
+      "SPDXID": "SPDXRef-Package-d362c90f241f377b",
+      "versionInfo": "1.2.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/minimist@1.2.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: minimist@1.2.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "moment",
+      "SPDXID": "SPDXRef-Package-893e6c402718ad57",
+      "versionInfo": "2.29.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/moment@2.29.1"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: moment@2.29.1"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "ms",
+      "SPDXID": "SPDXRef-Package-c9334a0a74a35ed4",
+      "versionInfo": "2.1.3",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/ms@2.1.3"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: ms@2.1.3"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "ms",
+      "SPDXID": "SPDXRef-Package-ff201d30e9c48147",
+      "versionInfo": "2.0.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/ms@2.0.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: ms@2.0.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "negotiator",
+      "SPDXID": "SPDXRef-Package-302e45282bff155b",
+      "versionInfo": "0.6.5",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/negotiator@0.6.5"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: negotiator@0.6.5"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "node-fetch",
+      "SPDXID": "SPDXRef-Package-2a560cb5c9eeb6c6",
+      "versionInfo": "2.6.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/node-fetch@2.6.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: node-fetch@2.6.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "nokogiri",
+      "SPDXID": "SPDXRef-Package-f45f0729ea3721db",
+      "versionInfo": "1.10.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: ruby/Gemfile.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:gem/nokogiri@1.10.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: nokogiri@1.10.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: bundler"
+        }
+      ]
+    },
+    {
+      "name": "on-finished",
+      "SPDXID": "SPDXRef-Package-567d7ba05249723d",
+      "versionInfo": "2.3.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/on-finished@2.3.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: on-finished@2.3.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "org.apache.logging.log4j:log4j-core",
+      "SPDXID": "SPDXRef-Package-81c39444d9173ee6",
+      "versionInfo": "2.14.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: java/pom.xml",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:maven/org.apache.logging.log4j/log4j-core@2.14.1"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: org.apache.logging.log4j:log4j-core:2.14.1::442a2241"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: pom"
+        }
+      ]
+    },
+    {
+      "name": "org.apache.struts:struts2-core",
+      "SPDXID": "SPDXRef-Package-eb724f5194011186",
+      "versionInfo": "2.3.31",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: java/pom.xml",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:maven/org.apache.struts/struts2-core@2.3.31"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: org.apache.struts:struts2-core:2.3.31::f043ba6f"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: pom"
+        }
+      ]
+    },
+    {
+      "name": "org.springframework:spring-webmvc",
+      "SPDXID": "SPDXRef-Package-16dd2c6f3b484895",
+      "versionInfo": "5.3.17",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: java/pom.xml",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:maven/org.springframework/spring-webmvc@5.3.17"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: org.springframework:spring-webmvc:5.3.17::4585646e"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: pom"
+        }
+      ]
+    },
+    {
+      "name": "org.yaml:snakeyaml",
+      "SPDXID": "SPDXRef-Package-ff7511ec80930c1",
+      "versionInfo": "1.33",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: java/pom.xml",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:maven/org.yaml/snakeyaml@1.33"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: org.yaml:snakeyaml:1.33::d4697e8c"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: pom"
+        }
+      ]
+    },
+    {
+      "name": "parseurl",
+      "SPDXID": "SPDXRef-Package-9ab06472f9b01f4a",
+      "versionInfo": "1.3.3",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/parseurl@1.3.3"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: parseurl@1.3.3"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "path-to-regexp",
+      "SPDXID": "SPDXRef-Package-4591f99ad7526b6b",
+      "versionInfo": "0.1.7",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/path-to-regexp@0.1.7"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: path-to-regexp@0.1.7"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "pillow",
+      "SPDXID": "SPDXRef-Package-d6e9ac675cfc7bed",
+      "versionInfo": "6.2.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: python/requirements.txt",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/pillow@6.2.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: pip"
+        }
+      ]
+    },
+    {
+      "name": "proxy-addr",
+      "SPDXID": "SPDXRef-Package-2a052276adaa7332",
+      "versionInfo": "2.0.8",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/proxy-addr@2.0.8"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: proxy-addr@2.0.8"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "pyyaml",
+      "SPDXID": "SPDXRef-Package-d7fa4a72ee5e357",
+      "versionInfo": "5.3",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: python/requirements.txt",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/pyyaml@5.3"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: pip"
+        }
+      ]
+    },
+    {
+      "name": "qs",
+      "SPDXID": "SPDXRef-Package-156fcc187e0b2c50",
+      "versionInfo": "6.5.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "BSD-3-Clause",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/qs@6.5.1"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: qs@6.5.1"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "rack",
+      "SPDXID": "SPDXRef-Package-500d0f917f7d37a9",
+      "versionInfo": "2.0.5",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: ruby/Gemfile.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:gem/rack@2.0.5"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: rack@2.0.5"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: bundler"
+        }
+      ]
+    },
+    {
+      "name": "rails-html-sanitizer",
+      "SPDXID": "SPDXRef-Package-f63daa2fbd29ddad",
+      "versionInfo": "1.0.3",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: ruby/Gemfile.lock",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:gem/rails-html-sanitizer@1.0.3"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: rails-html-sanitizer@1.0.3"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: bundler"
+        }
+      ]
+    },
+    {
+      "name": "range-parser",
+      "SPDXID": "SPDXRef-Package-669f974206ef318c",
+      "versionInfo": "1.2.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/range-parser@1.2.1"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: range-parser@1.2.1"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "raw-body",
+      "SPDXID": "SPDXRef-Package-bd545c826e4e5e9a",
+      "versionInfo": "2.3.2",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/raw-body@2.3.2"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: raw-body@2.3.2"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "requests",
+      "SPDXID": "SPDXRef-Package-48fc26ec854587be",
+      "versionInfo": "2.19.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: python/requirements.txt",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/requests@2.19.1"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: pip"
+        }
+      ]
+    },
+    {
+      "name": "safe-buffer",
+      "SPDXID": "SPDXRef-Package-a66e95187d09db36",
+      "versionInfo": "5.1.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/safe-buffer@5.1.1"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: safe-buffer@5.1.1"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "semver",
+      "SPDXID": "SPDXRef-Package-a2b222dd419aa672",
+      "versionInfo": "5.7.3",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "ISC",
+      "licenseDeclared": "ISC",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/semver@5.7.3"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: semver@5.7.3"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "send",
+      "SPDXID": "SPDXRef-Package-b15b3fc7aba66835",
+      "versionInfo": "0.16.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/send@0.16.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: send@0.16.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "serve-static",
+      "SPDXID": "SPDXRef-Package-7bdd63d7c0693f63",
+      "versionInfo": "1.13.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/serve-static@1.13.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: serve-static@1.13.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "setprototypeof",
+      "SPDXID": "SPDXRef-Package-1ee825af65c5cc90",
+      "versionInfo": "1.0.3",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "ISC",
+      "licenseDeclared": "ISC",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/setprototypeof@1.0.3"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: setprototypeof@1.0.3"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "setprototypeof",
+      "SPDXID": "SPDXRef-Package-a25f4744d93d6a3d",
+      "versionInfo": "1.1.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "ISC",
+      "licenseDeclared": "ISC",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/setprototypeof@1.1.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: setprototypeof@1.1.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "statuses",
+      "SPDXID": "SPDXRef-Package-c8b702fb0043dc71",
+      "versionInfo": "1.3.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/statuses@1.3.1"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: statuses@1.3.1"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "statuses",
+      "SPDXID": "SPDXRef-Package-f7f621cc974f2f4f",
+      "versionInfo": "1.5.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/statuses@1.5.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: statuses@1.5.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "test-files.example/vulnerable",
+      "SPDXID": "SPDXRef-Package-a4d496d280402e6f",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: go/go.mod",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:golang/test-files.example/vulnerable"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: test-files.example/vulnerable"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: gomod"
+        }
+      ]
+    },
+    {
+      "name": "type-is",
+      "SPDXID": "SPDXRef-Package-2490cd1e722e0fe4",
+      "versionInfo": "1.6.18",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/type-is@1.6.18"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: type-is@1.6.18"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "unpipe",
+      "SPDXID": "SPDXRef-Package-79d39f4640ad3460",
+      "versionInfo": "1.0.0",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/unpipe@1.0.0"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: unpipe@1.0.0"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "urllib3",
+      "SPDXID": "SPDXRef-Package-44ff145096a31ef",
+      "versionInfo": "1.24.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: python/requirements.txt",
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/urllib3@1.24.1"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: pip"
+        }
+      ]
+    },
+    {
+      "name": "utils-merge",
+      "SPDXID": "SPDXRef-Package-bb99850d71d81555",
+      "versionInfo": "1.0.1",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/utils-merge@1.0.1"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: utils-merge@1.0.1"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "vary",
+      "SPDXID": "SPDXRef-Package-4927801eae010a18",
+      "versionInfo": "1.1.2",
+      "supplier": "NOASSERTION",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "sourceInfo": "package found in: javascript/package-lock.json",
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/vary@1.1.2"
+        }
+      ],
+      "primaryPackagePurpose": "LIBRARY",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgID: vary@1.1.2"
+        },
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "PkgType: npm"
+        }
+      ]
+    },
+    {
+      "name": "code/vulnerable/dependencies",
+      "SPDXID": "SPDXRef-Filesystem-3dcf9f286a07fef1",
+      "downloadLocation": "NONE",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "primaryPackagePurpose": "SOURCE",
+      "annotations": [
+        {
+          "annotator": "Tool: trivy-0.77.0",
+          "annotationDate": "2026-12-17T07:12:31Z",
+          "annotationType": "OTHER",
+          "comment": "SchemaVersion: 2"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "spdxElementId": "SPDXRef-Application-63174cf7a2fbf6a2",
+      "relatedSpdxElement": "SPDXRef-Package-3df7b7ac69471dc6",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-64b795298504bc18",
+      "relatedSpdxElement": "SPDXRef-Package-a4d496d280402e6f",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-6c1f1071116c5353",
+      "relatedSpdxElement": "SPDXRef-Package-1b8c62ba3054fbe3",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-6c1f1071116c5353",
+      "relatedSpdxElement": "SPDXRef-Package-44ff145096a31ef",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-6c1f1071116c5353",
+      "relatedSpdxElement": "SPDXRef-Package-48fc26ec854587be",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-6c1f1071116c5353",
+      "relatedSpdxElement": "SPDXRef-Package-81620405f3e125b3",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-6c1f1071116c5353",
+      "relatedSpdxElement": "SPDXRef-Package-a9387a1b09f485d7",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-6c1f1071116c5353",
+      "relatedSpdxElement": "SPDXRef-Package-d6e9ac675cfc7bed",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-6c1f1071116c5353",
+      "relatedSpdxElement": "SPDXRef-Package-d7fa4a72ee5e357",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-6c1f1071116c5353",
+      "relatedSpdxElement": "SPDXRef-Package-e2fef61a2a2137ea",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-f0ad23f6fad98ecd",
+      "relatedSpdxElement": "SPDXRef-Package-1371766279f3b6eb",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-f0ad23f6fad98ecd",
+      "relatedSpdxElement": "SPDXRef-Package-156fcc187e0b2c50",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-f0ad23f6fad98ecd",
+      "relatedSpdxElement": "SPDXRef-Package-1bff32d584c4f7f4",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-f0ad23f6fad98ecd",
+      "relatedSpdxElement": "SPDXRef-Package-2a560cb5c9eeb6c6",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-f0ad23f6fad98ecd",
+      "relatedSpdxElement": "SPDXRef-Package-893e6c402718ad57",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-f0ad23f6fad98ecd",
+      "relatedSpdxElement": "SPDXRef-Package-930ce2942cf74b48",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-f0ad23f6fad98ecd",
+      "relatedSpdxElement": "SPDXRef-Package-d362c90f241f377b",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-f0ad23f6fad98ecd",
+      "relatedSpdxElement": "SPDXRef-Package-e5046f45790342c0",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-f2e71993ec215928",
+      "relatedSpdxElement": "SPDXRef-Package-500d0f917f7d37a9",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-f2e71993ec215928",
+      "relatedSpdxElement": "SPDXRef-Package-e37f754916c4eac0",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-f2e71993ec215928",
+      "relatedSpdxElement": "SPDXRef-Package-f45f0729ea3721db",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Application-f2e71993ec215928",
+      "relatedSpdxElement": "SPDXRef-Package-f63daa2fbd29ddad",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-DOCUMENT",
+      "relatedSpdxElement": "SPDXRef-Filesystem-3dcf9f286a07fef1",
+      "relationshipType": "DESCRIBES"
+    },
+    {
+      "spdxElementId": "SPDXRef-Filesystem-3dcf9f286a07fef1",
+      "relatedSpdxElement": "SPDXRef-Application-63174cf7a2fbf6a2",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Filesystem-3dcf9f286a07fef1",
+      "relatedSpdxElement": "SPDXRef-Application-64b795298504bc18",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Filesystem-3dcf9f286a07fef1",
+      "relatedSpdxElement": "SPDXRef-Application-6c1f1071116c5353",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Filesystem-3dcf9f286a07fef1",
+      "relatedSpdxElement": "SPDXRef-Application-f0ad23f6fad98ecd",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Filesystem-3dcf9f286a07fef1",
+      "relatedSpdxElement": "SPDXRef-Application-f2e71993ec215928",
+      "relationshipType": "CONTAINS"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-12ebfba73b87e4ea",
+      "relatedSpdxElement": "SPDXRef-Package-a66e95187d09db36",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-1371766279f3b6eb",
+      "relatedSpdxElement": "SPDXRef-Package-10939363321248cd",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-1371766279f3b6eb",
+      "relatedSpdxElement": "SPDXRef-Package-60ffde377633d81b",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-1371766279f3b6eb",
+      "relatedSpdxElement": "SPDXRef-Package-7509f579477a93d9",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-1371766279f3b6eb",
+      "relatedSpdxElement": "SPDXRef-Package-8cdfbb395ea0ff5",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-1371766279f3b6eb",
+      "relatedSpdxElement": "SPDXRef-Package-a2b222dd419aa672",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-1371766279f3b6eb",
+      "relatedSpdxElement": "SPDXRef-Package-ae72c738f659527",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-1371766279f3b6eb",
+      "relatedSpdxElement": "SPDXRef-Package-c8395e657404f9b1",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-1371766279f3b6eb",
+      "relatedSpdxElement": "SPDXRef-Package-c9334a0a74a35ed4",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-1371766279f3b6eb",
+      "relatedSpdxElement": "SPDXRef-Package-ce8470305c112373",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-1371766279f3b6eb",
+      "relatedSpdxElement": "SPDXRef-Package-f2fd1cf9b63a5d0b",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-1bff32d584c4f7f4",
+      "relatedSpdxElement": "SPDXRef-Package-419098d04e08849",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-2490cd1e722e0fe4",
+      "relatedSpdxElement": "SPDXRef-Package-7a1b2cf23cbf1d1c",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-2490cd1e722e0fe4",
+      "relatedSpdxElement": "SPDXRef-Package-b80a91579668a47f",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-2a052276adaa7332",
+      "relatedSpdxElement": "SPDXRef-Package-16b0ebbcf6bf0aaf",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-2a052276adaa7332",
+      "relatedSpdxElement": "SPDXRef-Package-b6b23c60fc7ff3fb",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-3df7b7ac69471dc6",
+      "relatedSpdxElement": "SPDXRef-Package-16dd2c6f3b484895",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-3df7b7ac69471dc6",
+      "relatedSpdxElement": "SPDXRef-Package-3cce96f593129f3a",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-3df7b7ac69471dc6",
+      "relatedSpdxElement": "SPDXRef-Package-81c39444d9173ee6",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-3df7b7ac69471dc6",
+      "relatedSpdxElement": "SPDXRef-Package-bf12ec52786c39fa",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-3df7b7ac69471dc6",
+      "relatedSpdxElement": "SPDXRef-Package-eb724f5194011186",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-3df7b7ac69471dc6",
+      "relatedSpdxElement": "SPDXRef-Package-ff7511ec80930c1",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-48c60bd6db1b90a1",
+      "relatedSpdxElement": "SPDXRef-Package-302e45282bff155b",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-48c60bd6db1b90a1",
+      "relatedSpdxElement": "SPDXRef-Package-7a1b2cf23cbf1d1c",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-567d7ba05249723d",
+      "relatedSpdxElement": "SPDXRef-Package-930a1907447ffb66",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-616e740a682724ab",
+      "relatedSpdxElement": "SPDXRef-Package-ff201d30e9c48147",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-6465a8bf37e5c3f7",
+      "relatedSpdxElement": "SPDXRef-Package-16e16cd0dc6cf3d8",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-6465a8bf37e5c3f7",
+      "relatedSpdxElement": "SPDXRef-Package-2f6378014e96d885",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-6465a8bf37e5c3f7",
+      "relatedSpdxElement": "SPDXRef-Package-567d7ba05249723d",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-6465a8bf37e5c3f7",
+      "relatedSpdxElement": "SPDXRef-Package-616e740a682724ab",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-6465a8bf37e5c3f7",
+      "relatedSpdxElement": "SPDXRef-Package-79d39f4640ad3460",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-6465a8bf37e5c3f7",
+      "relatedSpdxElement": "SPDXRef-Package-9ab06472f9b01f4a",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-6465a8bf37e5c3f7",
+      "relatedSpdxElement": "SPDXRef-Package-c8b702fb0043dc71",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-7a1b2cf23cbf1d1c",
+      "relatedSpdxElement": "SPDXRef-Package-a3fc307ab5b137d",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-7bbd2516d9c3f718",
+      "relatedSpdxElement": "SPDXRef-Package-12ebfba73b87e4ea",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-7bbd2516d9c3f718",
+      "relatedSpdxElement": "SPDXRef-Package-a66e95187d09db36",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-7bbd2516d9c3f718",
+      "relatedSpdxElement": "SPDXRef-Package-e2f78741800d5832",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-7bdd63d7c0693f63",
+      "relatedSpdxElement": "SPDXRef-Package-16e16cd0dc6cf3d8",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-7bdd63d7c0693f63",
+      "relatedSpdxElement": "SPDXRef-Package-2f6378014e96d885",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-7bdd63d7c0693f63",
+      "relatedSpdxElement": "SPDXRef-Package-9ab06472f9b01f4a",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-7bdd63d7c0693f63",
+      "relatedSpdxElement": "SPDXRef-Package-b15b3fc7aba66835",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-8bf30a02785857bf",
+      "relatedSpdxElement": "SPDXRef-Package-156fcc187e0b2c50",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-8bf30a02785857bf",
+      "relatedSpdxElement": "SPDXRef-Package-1af33041ced0dce6",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-8bf30a02785857bf",
+      "relatedSpdxElement": "SPDXRef-Package-2490cd1e722e0fe4",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-8bf30a02785857bf",
+      "relatedSpdxElement": "SPDXRef-Package-567d7ba05249723d",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-8bf30a02785857bf",
+      "relatedSpdxElement": "SPDXRef-Package-5b460909d2058b47",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-8bf30a02785857bf",
+      "relatedSpdxElement": "SPDXRef-Package-616e740a682724ab",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-8bf30a02785857bf",
+      "relatedSpdxElement": "SPDXRef-Package-889b8160bf3afaec",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-8bf30a02785857bf",
+      "relatedSpdxElement": "SPDXRef-Package-89c134ed78efd889",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-8bf30a02785857bf",
+      "relatedSpdxElement": "SPDXRef-Package-9041539483f5508c",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-8bf30a02785857bf",
+      "relatedSpdxElement": "SPDXRef-Package-bd545c826e4e5e9a",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-9041539483f5508c",
+      "relatedSpdxElement": "SPDXRef-Package-1a6862de78b58e58",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-9041539483f5508c",
+      "relatedSpdxElement": "SPDXRef-Package-1af33041ced0dce6",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-9041539483f5508c",
+      "relatedSpdxElement": "SPDXRef-Package-a25f4744d93d6a3d",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-9041539483f5508c",
+      "relatedSpdxElement": "SPDXRef-Package-f7f621cc974f2f4f",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-98d210a89977aa4c",
+      "relatedSpdxElement": "SPDXRef-Package-1a6862de78b58e58",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-98d210a89977aa4c",
+      "relatedSpdxElement": "SPDXRef-Package-1ee825af65c5cc90",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-98d210a89977aa4c",
+      "relatedSpdxElement": "SPDXRef-Package-c8b702fb0043dc71",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-98d210a89977aa4c",
+      "relatedSpdxElement": "SPDXRef-Package-da0b70cff3bec5a",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-a4d496d280402e6f",
+      "relatedSpdxElement": "SPDXRef-Package-49eaede1bddf57b1",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-a4d496d280402e6f",
+      "relatedSpdxElement": "SPDXRef-Package-58d20fac869a06a9",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-a4d496d280402e6f",
+      "relatedSpdxElement": "SPDXRef-Package-7715d2a5ef3a1fe6",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-a4d496d280402e6f",
+      "relatedSpdxElement": "SPDXRef-Package-bf5f7764c2f1bc9c",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-a4d496d280402e6f",
+      "relatedSpdxElement": "SPDXRef-Package-c8814f571a71a191",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-a4d496d280402e6f",
+      "relatedSpdxElement": "SPDXRef-Package-d4cfe24fa432e615",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-b15b3fc7aba66835",
+      "relatedSpdxElement": "SPDXRef-Package-16e16cd0dc6cf3d8",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-b15b3fc7aba66835",
+      "relatedSpdxElement": "SPDXRef-Package-1af33041ced0dce6",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-b15b3fc7aba66835",
+      "relatedSpdxElement": "SPDXRef-Package-259dfa88277ba190",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-b15b3fc7aba66835",
+      "relatedSpdxElement": "SPDXRef-Package-2f6378014e96d885",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-b15b3fc7aba66835",
+      "relatedSpdxElement": "SPDXRef-Package-567d7ba05249723d",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-b15b3fc7aba66835",
+      "relatedSpdxElement": "SPDXRef-Package-616e740a682724ab",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-b15b3fc7aba66835",
+      "relatedSpdxElement": "SPDXRef-Package-669f974206ef318c",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-b15b3fc7aba66835",
+      "relatedSpdxElement": "SPDXRef-Package-68c0417390bc75d7",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-b15b3fc7aba66835",
+      "relatedSpdxElement": "SPDXRef-Package-71cf086623456739",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-b15b3fc7aba66835",
+      "relatedSpdxElement": "SPDXRef-Package-9041539483f5508c",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-b15b3fc7aba66835",
+      "relatedSpdxElement": "SPDXRef-Package-c8b702fb0043dc71",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-b15b3fc7aba66835",
+      "relatedSpdxElement": "SPDXRef-Package-da9e21084ff81ebc",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-b15b3fc7aba66835",
+      "relatedSpdxElement": "SPDXRef-Package-ff201d30e9c48147",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-bd545c826e4e5e9a",
+      "relatedSpdxElement": "SPDXRef-Package-5b460909d2058b47",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-bd545c826e4e5e9a",
+      "relatedSpdxElement": "SPDXRef-Package-79d39f4640ad3460",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-bd545c826e4e5e9a",
+      "relatedSpdxElement": "SPDXRef-Package-889b8160bf3afaec",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-bd545c826e4e5e9a",
+      "relatedSpdxElement": "SPDXRef-Package-98d210a89977aa4c",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-e5046f45790342c0",
+      "relatedSpdxElement": "SPDXRef-Package-156fcc187e0b2c50",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-e5046f45790342c0",
+      "relatedSpdxElement": "SPDXRef-Package-16e16cd0dc6cf3d8",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-e5046f45790342c0",
+      "relatedSpdxElement": "SPDXRef-Package-1af33041ced0dce6",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-e5046f45790342c0",
+      "relatedSpdxElement": "SPDXRef-Package-2490cd1e722e0fe4",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-e5046f45790342c0",
+      "relatedSpdxElement": "SPDXRef-Package-259dfa88277ba190",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-e5046f45790342c0",
+      "relatedSpdxElement": "SPDXRef-Package-2a052276adaa7332",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-e5046f45790342c0",
+      "relatedSpdxElement": "SPDXRef-Package-2f6378014e96d885",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-e5046f45790342c0",
+      "relatedSpdxElement": "SPDXRef-Package-345bfb58b5bc4a",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-e5046f45790342c0",
+      "relatedSpdxElement": "SPDXRef-Package-4591f99ad7526b6b",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-e5046f45790342c0",
+      "relatedSpdxElement": "SPDXRef-Package-48c60bd6db1b90a1",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-e5046f45790342c0",
+      "relatedSpdxElement": "SPDXRef-Package-4927801eae010a18",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-e5046f45790342c0",
+      "relatedSpdxElement": "SPDXRef-Package-55219d7d3137e047",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-e5046f45790342c0",
+      "relatedSpdxElement": "SPDXRef-Package-567d7ba05249723d",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-e5046f45790342c0",
+      "relatedSpdxElement": "SPDXRef-Package-616e740a682724ab",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-e5046f45790342c0",
+      "relatedSpdxElement": "SPDXRef-Package-6465a8bf37e5c3f7",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-e5046f45790342c0",
+      "relatedSpdxElement": "SPDXRef-Package-65be258f013c3276",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-e5046f45790342c0",
+      "relatedSpdxElement": "SPDXRef-Package-669f974206ef318c",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-e5046f45790342c0",
+      "relatedSpdxElement": "SPDXRef-Package-74c00f23d6dca91f",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-e5046f45790342c0",
+      "relatedSpdxElement": "SPDXRef-Package-7bdd63d7c0693f63",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-e5046f45790342c0",
+      "relatedSpdxElement": "SPDXRef-Package-89c134ed78efd889",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-e5046f45790342c0",
+      "relatedSpdxElement": "SPDXRef-Package-8bf30a02785857bf",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-e5046f45790342c0",
+      "relatedSpdxElement": "SPDXRef-Package-8fe99a06daca0680",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-e5046f45790342c0",
+      "relatedSpdxElement": "SPDXRef-Package-9ab06472f9b01f4a",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-e5046f45790342c0",
+      "relatedSpdxElement": "SPDXRef-Package-a25f4744d93d6a3d",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-e5046f45790342c0",
+      "relatedSpdxElement": "SPDXRef-Package-a66e95187d09db36",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-e5046f45790342c0",
+      "relatedSpdxElement": "SPDXRef-Package-b15b3fc7aba66835",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-e5046f45790342c0",
+      "relatedSpdxElement": "SPDXRef-Package-b6b0641d232826e",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-e5046f45790342c0",
+      "relatedSpdxElement": "SPDXRef-Package-bb99850d71d81555",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-e5046f45790342c0",
+      "relatedSpdxElement": "SPDXRef-Package-c8b702fb0043dc71",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-e5046f45790342c0",
+      "relatedSpdxElement": "SPDXRef-Package-da9e21084ff81ebc",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-f2fd1cf9b63a5d0b",
+      "relatedSpdxElement": "SPDXRef-Package-7bbd2516d9c3f718",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-f2fd1cf9b63a5d0b",
+      "relatedSpdxElement": "SPDXRef-Package-a66e95187d09db36",
+      "relationshipType": "DEPENDS_ON"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-f45f0729ea3721db",
+      "relatedSpdxElement": "SPDXRef-Package-fc850b5c6c0a3047",
+      "relationshipType": "DEPENDS_ON"
+    }
+  ]
+}

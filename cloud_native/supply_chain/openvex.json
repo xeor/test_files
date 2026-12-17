@@ -1,0 +1,32 @@
+{
+  "@context": "https://openvex.dev/ns/v0.2.0",
+  "@id": "https://test-files.example/vex/2026-12-17-1",
+  "author": "test_files",
+  "timestamp": "2026-12-17T08:00:00Z",
+  "version": 1,
+  "statements": [
+    {
+      "vulnerability": { "name": "CVE-2021-44228" },
+      "products": [{ "@id": "pkg:maven/example.test-files/vulnerable-dependencies@1.0.0" }],
+      "status": "affected",
+      "action_statement": "Upgrade log4j-core to 2.17.1 or later"
+    },
+    {
+      "vulnerability": { "name": "CVE-2020-8203" },
+      "products": [{ "@id": "pkg:npm/vulnerable-dependencies@1.0.0" }],
+      "status": "not_affected",
+      "justification": "vulnerable_code_not_in_execute_path",
+      "impact_statement": "lodash zipObjectDeep is never called"
+    },
+    {
+      "vulnerability": { "name": "CVE-2022-24785" },
+      "products": [{ "@id": "pkg:npm/vulnerable-dependencies@1.0.0" }],
+      "status": "under_investigation"
+    },
+    {
+      "vulnerability": { "name": "CVE-2020-14343" },
+      "products": [{ "@id": "pkg:pypi/pyyaml@5.3" }],
+      "status": "fixed"
+    }
+  ]
+}
