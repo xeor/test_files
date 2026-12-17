@@ -97,6 +97,9 @@ Folders starting with `_` hold metadata used to generate the files next to them:
   - `object/` - images of objects, e.g. for image recognition
   - `resolution/` - images in different resolutions, with markers
   - `type/` - JPG, PNG, SVG, GIF (static and animated), WebP, AVIF, HEIC, JPEG XL, BMP, ICO, TIFF, JPG with EXIF orientation, progressive and CMYK JPG, 16-bit PNG
+- `network/`
+  - `pcap/` - pcapng with ARP, DNS (A, AAAA, TXT), ICMP, HTTP (incl. login with password) and a real TLS 1.3 session using `crypto/certificate/chain` (`tshark -r arp_dns_icmp_http_tls.pcapng -o tls.keylog_file:tls_keylog.txt`); pcap: SYN port scan, DNS tunnelling exfiltration
+  - `har/` - HAR 1.2 with cookies, bearer token and form password (fake)
 - `scanner_test/` - industry test signatures, harmless but detected on purpose
   - `antivirus/` - EICAR: plain, zip, zip in zip, gzip, tar.gz, ZipCrypto and AES-256 zip (`p4ssw0rd`)
   - `spam/` - GTUBE as `.eml` and plain text
