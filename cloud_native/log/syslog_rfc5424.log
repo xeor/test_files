@@ -1,0 +1,4 @@
+<86>1 2026-12-17T08:00:00.000Z worker-1 sshd 1201 - [origin ip="192.0.2.10"] Accepted publickey for admin from 192.0.2.10 port 50122 ssh2
+<38>1 2026-12-17T08:13:30.000Z worker-1 sshd 1302 - [origin ip="203.0.113.66"] Invalid user root from 203.0.113.66 port 50001
+<29>1 2026-12-17T08:16:00.000Z worker-1 audit - AUDIT1300 [auditd@32473 key="root_exec"] type=SYSCALL arch=c000003e syscall=59 success=yes exe="/bin/sh"
+<30>1 2026-12-17T08:20:00.000Z worker-1 kubelet 812 - - "SyncLoop DELETE" source="api" pods=["test-files/countryinfo-7d9f8b6c5d-x2k4p"]

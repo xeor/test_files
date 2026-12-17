@@ -1,0 +1,3 @@
+{"__REALTIME_TIMESTAMP":"1797494400000000","_HOSTNAME":"worker-1","SYSLOG_IDENTIFIER":"sshd","_PID":"1201","PRIORITY":"6","_SYSTEMD_UNIT":"ssh.service","MESSAGE":"Accepted publickey for admin from 192.0.2.10 port 50122 ssh2"}
+{"__REALTIME_TIMESTAMP":"1797495210000000","_HOSTNAME":"worker-1","SYSLOG_IDENTIFIER":"sshd","_PID":"1302","PRIORITY":"6","_SYSTEMD_UNIT":"ssh.service","MESSAGE":"Invalid user root from 203.0.113.66 port 50001"}
+{"__REALTIME_TIMESTAMP":"1797495600000000","_HOSTNAME":"worker-1","SYSLOG_IDENTIFIER":"kubelet","_PID":"812","PRIORITY":"6","_SYSTEMD_UNIT":"kubelet.service","MESSAGE":"\"SyncLoop DELETE\" source=\"api\" pods=[\"test-files/countryinfo-7d9f8b6c5d-x2k4p\"]"}

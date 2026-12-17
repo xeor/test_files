@@ -42,6 +42,7 @@ Folders starting with `_` hold metadata used to generate the files next to them:
     - `crd/` - CustomResourceDefinition with CEL validation, and a custom resource
     - `kustomize/`, `helm/` - base + overlay, minimal chart
     - `all_in_one.yaml` (multi-document), `kubeconfig.yaml` (fake)
+  - `log/` - one consistent incident (scan, command injection, reverse shell, token theft) across nginx, app JSON, CRI container log, Kubernetes audit, Falco, CloudTrail, VPC Flow Logs, syslog (RFC 3164/5424), journald, auditd
   - `observability/` - OpenTelemetry Collector, Prometheus config and rules, Alertmanager, ServiceMonitor/PrometheusRule, Grafana dashboard
   - `policy/`
     - runtime/host: Falco, Tetragon, seccomp, AppArmor, auditd, Kubernetes audit policy

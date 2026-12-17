@@ -1,0 +1,4 @@
+<86>Dec 17 08:00:00 worker-1 sshd[1201]: Accepted publickey for admin from 192.0.2.10 port 50122 ssh2: ED25519 SHA256:FAKEFAKEFAKEFAKEFAKEFAKEFAKEFAKEFAKEFAKEFAK
+<38>Dec 17 08:13:30 worker-1 sshd[1302]: Invalid user root from 203.0.113.66 port 50001
+<38>Dec 17 08:13:31 worker-1 sshd[1302]: Connection closed by invalid user root 203.0.113.66 port 50001 [preauth]
+<30>Dec 17 08:20:00 worker-1 kubelet[812]: I1217 08:20:00.000000     812 kubelet.go:2412] "SyncLoop DELETE" source="api" pods=["test-files/countryinfo-7d9f8b6c5d-x2k4p"]

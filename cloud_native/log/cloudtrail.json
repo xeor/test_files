@@ -1,0 +1,134 @@
+{
+  "Records": [
+    {
+      "eventVersion": "1.10",
+      "eventTime": "2026-12-17T08:02:00Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "ListBuckets",
+      "awsRegion": "eu-north-1",
+      "sourceIPAddress": "192.0.2.10",
+      "userAgent": "aws-cli/2.30.0",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDAEXAMPLEEXAMPLE001",
+        "arn": "arn:aws:iam::123456789012:user/test-files",
+        "accountId": "123456789012",
+        "accessKeyId": "AKIAIOSFODNN7EXAMPLE",
+        "userName": "test-files"
+      },
+      "requestParameters": null,
+      "responseElements": null,
+      "eventID": "9373452a43e5eca6f539e15e8843a942",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.10",
+      "eventTime": "2026-12-17T08:21:00Z",
+      "eventSource": "sts.amazonaws.com",
+      "eventName": "GetCallerIdentity",
+      "awsRegion": "eu-north-1",
+      "sourceIPAddress": "203.0.113.66",
+      "userAgent": "Boto3/1.40.0",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDAEXAMPLEEXAMPLE001",
+        "arn": "arn:aws:iam::123456789012:user/test-files",
+        "accountId": "123456789012",
+        "accessKeyId": "AKIAIOSFODNN7EXAMPLE",
+        "userName": "test-files"
+      },
+      "requestParameters": null,
+      "responseElements": null,
+      "eventID": "0c996e734b94bd74cd26be6629d52d7a",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.10",
+      "eventTime": "2026-12-17T08:21:30Z",
+      "eventSource": "s3.amazonaws.com",
+      "eventName": "ListBuckets",
+      "awsRegion": "eu-north-1",
+      "sourceIPAddress": "203.0.113.66",
+      "userAgent": "Boto3/1.40.0",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDAEXAMPLEEXAMPLE001",
+        "arn": "arn:aws:iam::123456789012:user/test-files",
+        "accountId": "123456789012",
+        "accessKeyId": "AKIAIOSFODNN7EXAMPLE",
+        "userName": "test-files"
+      },
+      "requestParameters": null,
+      "responseElements": null,
+      "eventID": "961ec5f97c9fd32ce3405e87b990dea6",
+      "readOnly": true,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012"
+    },
+    {
+      "eventVersion": "1.10",
+      "eventTime": "2026-12-17T08:22:00Z",
+      "eventSource": "iam.amazonaws.com",
+      "eventName": "CreateUser",
+      "awsRegion": "eu-north-1",
+      "sourceIPAddress": "203.0.113.66",
+      "userAgent": "Boto3/1.40.0",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDAEXAMPLEEXAMPLE001",
+        "arn": "arn:aws:iam::123456789012:user/test-files",
+        "accountId": "123456789012",
+        "accessKeyId": "AKIAIOSFODNN7EXAMPLE",
+        "userName": "test-files"
+      },
+      "requestParameters": {
+        "userName": "backup-admin"
+      },
+      "responseElements": null,
+      "eventID": "38f40afe7c8a1d56d30f0290648c8fa9",
+      "readOnly": false,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012",
+      "errorCode": "AccessDenied",
+      "errorMessage": "User is not authorized to perform iam:CreateUser"
+    },
+    {
+      "eventVersion": "1.10",
+      "eventTime": "2026-12-17T08:22:30Z",
+      "eventSource": "ec2.amazonaws.com",
+      "eventName": "RunInstances",
+      "awsRegion": "eu-north-1",
+      "sourceIPAddress": "203.0.113.66",
+      "userAgent": "Boto3/1.40.0",
+      "userIdentity": {
+        "type": "IAMUser",
+        "principalId": "AIDAEXAMPLEEXAMPLE001",
+        "arn": "arn:aws:iam::123456789012:user/test-files",
+        "accountId": "123456789012",
+        "accessKeyId": "AKIAIOSFODNN7EXAMPLE",
+        "userName": "test-files"
+      },
+      "requestParameters": {
+        "instanceType": "p5.48xlarge",
+        "minCount": 10,
+        "maxCount": 10
+      },
+      "responseElements": null,
+      "eventID": "a0768bb88402cc0d686b4c8f8dd1e2d3",
+      "readOnly": false,
+      "eventType": "AwsApiCall",
+      "managementEvent": true,
+      "recipientAccountId": "123456789012",
+      "errorCode": "UnauthorizedOperation",
+      "errorMessage": "User is not authorized to perform ec2:RunInstances"
+    }
+  ]
+}

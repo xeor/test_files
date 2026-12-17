@@ -1,0 +1,4 @@
+type=SYSCALL msg=audit(1797495126.000:1001): arch=c000003e syscall=59 success=yes exit=0 ppid=1 pid=3001 auid=4294967295 uid=0 gid=0 euid=0 comm="sh" exe="/bin/sh" key="root_exec"
+type=EXECVE msg=audit(1797495126.000:1001): argc=1 a0="sh"
+type=SYSCALL msg=audit(1797495181.000:1002): arch=c000003e syscall=59 success=yes exit=0 ppid=1 pid=3002 auid=4294967295 uid=0 gid=0 euid=0 comm="cat" exe="/bin/cat" key="root_exec"
+type=EXECVE msg=audit(1797495181.000:1002): argc=1 a0="cat"
