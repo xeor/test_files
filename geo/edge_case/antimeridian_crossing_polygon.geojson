@@ -1,0 +1,38 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              179,
+              -16
+            ],
+            [
+              -179,
+              -16
+            ],
+            [
+              -179,
+              -18
+            ],
+            [
+              179,
+              -18
+            ],
+            [
+              179,
+              -16
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Fiji, crosses 180"
+      }
+    }
+  ]
+}

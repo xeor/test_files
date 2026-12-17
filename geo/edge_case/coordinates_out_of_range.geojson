@@ -1,0 +1,18 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          200,
+          95
+        ]
+      },
+      "properties": {
+        "name": "lon 200, lat 95"
+      }
+    }
+  ]
+}

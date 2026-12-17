@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="test_files" xmlns="http://www.topografix.com/GPX/1/1">
+  <wpt lat="39.9042" lon="116.4074"><name>Beijing</name></wpt>
+  <wpt lat="28.6139" lon="77.209"><name>New Delhi</name></wpt>
+  <wpt lat="38.9072" lon="-77.0369"><name>Washington, D.C.</name></wpt>
+  <wpt lat="-6.2088" lon="106.8456"><name>Jakarta</name></wpt>
+  <wpt lat="-15.7939" lon="-47.8828"><name>Brasília</name></wpt>
+  <trk>
+    <name>Oslo walk</name>
+    <trkseg>
+      <trkpt lat="59.9139" lon="10.7522"><ele>10</ele><time>2013-06-24T12:00:00Z</time></trkpt>
+      <trkpt lat="59.9116" lon="10.7461"><ele>10</ele><time>2013-06-24T12:05:00Z</time></trkpt>
+      <trkpt lat="59.9075" lon="10.7531"><ele>10</ele><time>2013-06-24T12:10:00Z</time></trkpt>
+      <trkpt lat="59.9093" lon="10.7627"><ele>10</ele><time>2013-06-24T12:15:00Z</time></trkpt>
+      <trkpt lat="59.9139" lon="10.7522"><ele>10</ele><time>2013-06-24T12:20:00Z</time></trkpt>
+    </trkseg>
+  </trk>
+</gpx>

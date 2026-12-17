@@ -1,0 +1,5 @@
+{"type": "Feature", "geometry": {"type": "Point", "coordinates": [116.4074, 39.9042]}, "properties": {"country": "china", "capital": "Beijing"}}
+{"type": "Feature", "geometry": {"type": "Point", "coordinates": [77.209, 28.6139]}, "properties": {"country": "india", "capital": "New Delhi"}}
+{"type": "Feature", "geometry": {"type": "Point", "coordinates": [-77.0369, 38.9072]}, "properties": {"country": "usa", "capital": "Washington, D.C."}}
+{"type": "Feature", "geometry": {"type": "Point", "coordinates": [106.8456, -6.2088]}, "properties": {"country": "indonesia", "capital": "Jakarta"}}
+{"type": "Feature", "geometry": {"type": "Point", "coordinates": [-47.8828, -15.7939]}, "properties": {"country": "brazil", "capital": "Brasília"}}

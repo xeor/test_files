@@ -1,0 +1,70 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          39.9042,
+          116.4074
+        ]
+      },
+      "properties": {
+        "capital": "Beijing"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          28.6139,
+          77.209
+        ]
+      },
+      "properties": {
+        "capital": "New Delhi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.9072,
+          -77.0369
+        ]
+      },
+      "properties": {
+        "capital": "Washington, D.C."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -6.2088,
+          106.8456
+        ]
+      },
+      "properties": {
+        "capital": "Jakarta"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -15.7939,
+          -47.8828
+        ]
+      },
+      "properties": {
+        "capital": "Brasília"
+      }
+    }
+  ]
+}

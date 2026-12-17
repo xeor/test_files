@@ -1,0 +1,139 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4074,
+          39.9042
+        ]
+      },
+      "properties": {
+        "country": "china",
+        "capital": "Beijing"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.209,
+          28.6139
+        ]
+      },
+      "properties": {
+        "country": "india",
+        "capital": "New Delhi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -77.0369,
+          38.9072
+        ]
+      },
+      "properties": {
+        "country": "usa",
+        "capital": "Washington, D.C."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          106.8456,
+          -6.2088
+        ]
+      },
+      "properties": {
+        "country": "indonesia",
+        "capital": "Jakarta"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.8828,
+          -15.7939
+        ]
+      },
+      "properties": {
+        "country": "brazil",
+        "capital": "Brasília"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.7522,
+            59.9139
+          ],
+          [
+            10.7461,
+            59.9116
+          ],
+          [
+            10.7531,
+            59.9075
+          ],
+          [
+            10.7627,
+            59.9093
+          ],
+          [
+            10.7522,
+            59.9139
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Oslo walk"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              10.7,
+              59.9
+            ],
+            [
+              10.8,
+              59.9
+            ],
+            [
+              10.8,
+              59.95
+            ],
+            [
+              10.7,
+              59.95
+            ],
+            [
+              10.7,
+              59.9
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Oslo area"
+      }
+    }
+  ]
+}

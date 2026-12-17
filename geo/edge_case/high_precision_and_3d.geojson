@@ -1,0 +1,19 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.752245678901234,
+          59.913868901234565,
+          23.5
+        ]
+      },
+      "properties": {
+        "name": "17 decimals and elevation"
+      }
+    }
+  ]
+}

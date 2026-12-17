@@ -1,0 +1,38 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              10.7,
+              59.9
+            ],
+            [
+              10.7,
+              59.95
+            ],
+            [
+              10.8,
+              59.95
+            ],
+            [
+              10.8,
+              59.9
+            ],
+            [
+              10.7,
+              59.9
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "name": "wrong winding (RFC 7946)"
+      }
+    }
+  ]
+}

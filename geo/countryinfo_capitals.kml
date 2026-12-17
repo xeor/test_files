@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>countryinfo capitals</name>
+    <Placemark><name>Beijing</name><description>china</description><Point><coordinates>116.4074,39.9042,0</coordinates></Point></Placemark>
+    <Placemark><name>New Delhi</name><description>india</description><Point><coordinates>77.209,28.6139,0</coordinates></Point></Placemark>
+    <Placemark><name>Washington, D.C.</name><description>usa</description><Point><coordinates>-77.0369,38.9072,0</coordinates></Point></Placemark>
+    <Placemark><name>Jakarta</name><description>indonesia</description><Point><coordinates>106.8456,-6.2088,0</coordinates></Point></Placemark>
+    <Placemark><name>Brasília</name><description>brazil</description><Point><coordinates>-47.8828,-15.7939,0</coordinates></Point></Placemark>
+    <Placemark><name>Oslo walk</name><LineString><coordinates>10.7522,59.9139,0 10.7461,59.9116,0 10.7531,59.9075,0 10.7627,59.9093,0 10.7522,59.9139,0</coordinates></LineString></Placemark>
+  </Document>
+</kml>

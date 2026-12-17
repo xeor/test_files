@@ -1,0 +1,6 @@
+country,capital,latitude,longitude,wkt
+china,Beijing,39.9042,116.4074,POINT (116.4074 39.9042)
+india,New Delhi,28.6139,77.209,POINT (77.209 28.6139)
+usa,"Washington, D.C.",38.9072,-77.0369,POINT (-77.0369 38.9072)
+indonesia,Jakarta,-6.2088,106.8456,POINT (106.8456 -6.2088)
+brazil,Brasília,-15.7939,-47.8828,POINT (-47.8828 -15.7939)
