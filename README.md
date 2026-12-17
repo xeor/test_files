@@ -30,6 +30,7 @@ Folders starting with `_` hold metadata used to generate the files next to them:
   - `noise/` - noise data and control characters, useful for testing input filters
 - `cloud_native/` - minimal examples, namespace `test-files`, domain `test-files.example`
   - `container/` - `Containerfile` (hardened, build from repo root), multi-stage to `scratch`, deliberately insecure one, `compose.yaml`, devcontainer, `oci_layout/` (runnable: `podman run oci:cloud_native/container/oci_layout`)
+  - `iac/` - Terraform/OpenTofu (`local/` applies without a cloud account; `aws_secure/`, `aws_insecure/` with fake tfvars/tfstate), CloudFormation, Bicep, Ansible (localhost), Crossplane
   - `kubernetes/` - `kubectl apply -f namespace.yaml -f config/ -f secure/` gives running pods
     - `secure/` - hardened Deployment, Service, NetworkPolicy, PDB, HPA, ServiceAccount
     - `insecure/` - privileged pod with host namespaces and mounts, cluster-admin binding, exposed services

@@ -1,0 +1,22 @@
+# ansible-playbook -i inventory.ini playbook.yaml (runs locally, writes to /tmp)
+- name: Countryinfo
+  hosts: local
+  gather_facts: false
+  vars:
+    countries:
+      india: 1210569573
+      usa: 316116000
+      china: 135404000
+  tasks:
+    - name: Write countryinfo
+      ansible.builtin.copy:
+        dest: /tmp/test-files-countryinfo.txt
+        content: |
+          {% for name, population in countries | dictsort(by='value', reverse=true) %}
+          {{ '%-10s %12d' | format(name, population) }}
+          {% endfor %}
+        mode: "0644"
+
+    - name: Show total
+      ansible.builtin.debug:
+        msg: "total {{ countries.values() | sum }}"
