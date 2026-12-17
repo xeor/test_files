@@ -133,7 +133,10 @@ Folders starting with `_` hold metadata used to generate the files next to them:
   - `streaming/` - HLS (`index.m3u8` + TS) and DASH (`manifest.mpd` + fMP4), 1 s segments
   - `subtitle/` - SRT, WebVTT, ASS, TTML, SBV; embedded SRT + ASS in MKV, `mov_text` in MP4, burned in
   - `type/` - 2 s 320x240 test pattern with 440 Hz tone: H.264, HEVC, AV1, VP8, VP9, ProRes 422 HQ, MPEG-1/2, FLV1, MJPEG, WMV2, Theora, FFV1, H.263, DV in MP4, WebM, MKV, MOV, TS, MPG, FLV, AVI, WMV, OGV, 3GP, DV
-- `wrong_extension/` - files whose extension does not match the content
+- `wrong_extension/`
+  - `mismatch/` - extension does not match the content: PNG/JPG swapped, ZIP as DOCX and back, EXE as JPG, ELF as TXT, PDF as TXT, HTML and SVG with script as PNG, text as EXE, empty PDF
+  - `deceptive_name/` - `invoice.pdf.exe`, padded double extension, RTLO (`invoice_<U+202E>fdp.exe` shows as `invoice_exe.pdf`), no extension, uppercase/mixed-case extension, hidden file
+  - `polyglot/` - valid as two formats: GIF + JavaScript, PDF + ZIP, JPG + ZIP, PNG + ZIP, HTML + PDF
 
 ## File names
 
