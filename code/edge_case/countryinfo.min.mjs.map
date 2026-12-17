@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../javascript/countryinfo.mjs"],
+  "sourcesContent": ["#!/usr/bin/env node\nimport { readFileSync } from 'node:fs';\n\nconst path = process.argv[2] ?? 'data/countryinfo.json';\nconst data = JSON.parse(readFileSync(path, 'utf8'));\n\nconst rows = Object.entries(data).sort(([, a], [, b]) => b.population - a.population);\nfor (const [name, info] of rows) {\n  console.log(`${name.padEnd(10)} ${String(info.population).padStart(12)}  ${info.languages.join(', ')}`);\n}\nconst total = rows.reduce((sum, [, info]) => sum + info.population, 0);\nconsole.log(`${'total'.padEnd(10)} ${String(total).padStart(12)}`);\n"],
+  "mappings": ";AACA,OAAS,gBAAAA,MAAoB,UAE7B,MAAMC,EAAO,QAAQ,KAAK,CAAC,GAAK,wBAC1BC,EAAO,KAAK,MAAMF,EAAaC,EAAM,MAAM,CAAC,EAE5CE,EAAO,OAAO,QAAQD,CAAI,EAAE,KAAK,CAAC,CAAC,CAAEE,CAAC,EAAG,CAAC,CAAEC,CAAC,IAAMA,EAAE,WAAaD,EAAE,UAAU,EACpF,SAAW,CAACE,EAAMC,CAAI,IAAKJ,EACzB,QAAQ,IAAI,GAAGG,EAAK,OAAO,EAAE,CAAC,IAAI,OAAOC,EAAK,UAAU,EAAE,SAAS,EAAE,CAAC,KAAKA,EAAK,UAAU,KAAK,IAAI,CAAC,EAAE,EAExG,MAAMC,EAAQL,EAAK,OAAO,CAACM,EAAK,CAAC,CAAEF,CAAI,IAAME,EAAMF,EAAK,WAAY,CAAC,EACrE,QAAQ,IAAI,GAAG,QAAQ,OAAO,EAAE,CAAC,IAAI,OAAOC,CAAK,EAAE,SAAS,EAAE,CAAC,EAAE",
+  "names": ["readFileSync", "path", "data", "rows", "a", "b", "name", "info", "total", "sum"]
+}

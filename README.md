@@ -29,6 +29,7 @@ Folders starting with `_` hold metadata used to generate the files next to them:
   - `executable/` - hello world as Linux ELF (x86_64, aarch64), Mach-O (x86_64, arm64), Windows PE
   - `noise/` - noise data and control characters, useful for testing input filters
 - `code/`
+  - `edge_case/` - Trojan Source (bidi, CVE-2021-42574), homoglyph and invisible identifiers, BOM, CRLF, TabError, no shebang, sh/Python polyglot, minified JS with source map
   - `<language>/` - the same program in 31 languages: read `data/countryinfo.{json,csv,sqlite}`, sort by population, print a table. Run from the repo root. Each has its project manifest (`pyproject.toml`/`uv.lock`, `Cargo.toml`/`Cargo.lock`, `package.json`/`package-lock.json`, `go.mod`, `pom.xml`, `build.gradle.kts`, `Gemfile.lock`, `composer.json`, ...)
 - `crypto/`
   - `certificate/` - self-signed certificate, private key and CSR (RSA 2048, PEM)
