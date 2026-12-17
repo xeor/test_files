@@ -111,9 +111,13 @@ Folders starting with `_` hold metadata used to generate the files next to them:
   - `spam/` - GTUBE as `.eml` and plain text
 - `size/` - files of exact sizes: `0B`, `1KB`, `1KiB`, `1MB`, `1MiB`
 - `sound/`
+  - `channel/` - 5.1 and 7.1 (each channel its own frequency), 5.1 AC-3, stereo with inverted phase (silent in mono)
+  - `edge_case/` - truncated MP3/WAV, RIFF/data size `0xFFFFFFFF` (streaming), zero samples, FLAC named `.wav`
   - `length/` - 440 Hz sine: 0 s, 100 ms, 1 s, 10 s
-  - `tone/` - 440/1000 Hz sine, silence, white noise, stereo with different left/right
-  - `type/` - WAV, AIFF, FLAC, MP3, Ogg Vorbis, Opus, AAC (M4A)
+  - `metadata/` - ID3v2.4 + ID3v1 and ID3v2.3 with cover, FLAC and Ogg Vorbis comments, iTunes tags with cover, RIFF INFO
+  - `sample_format/` - WAV as u8, s16, s24, s32, f32, f64, mu-law, A-law, IMA/MS ADPCM; 8, 22.05, 48, 96, 192 kHz
+  - `tone/` - 440/1000 Hz sine, silence, white and pink noise, stereo with different left/right, 10 Hz, 21 kHz, 20 Hz-20 kHz sweep, clipped, DTMF `123A`
+  - `type/` - WAV, AIFF, FLAC, MP3, MP2, Ogg Vorbis, Opus, AAC and ALAC (M4A), AC-3, E-AC-3, WMA, AU, CAF, W64, TTA, WavPack, MKA, raw s16le, MIDI
 - `text/`
   - `doc/` - DOCX, ODT, RTF, HTML, Markdown
   - `read/` - PDF (plain and AES-256 `p4ssw0rd`), EPUB
