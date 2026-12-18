@@ -1,0 +1,1685 @@
+{
+ "note": "One value per line, JSON string escapes (\\t, \\n, \\u0000). Results per parser.",
+ "parsers": {
+  "python": "urllib.parse.urlsplit, ipaddress.ip_address, socket.inet_aton, email.utils",
+  "whatwg": "ada-url (WHATWG URL, as in browsers and Node)",
+  "go": "go1.27.5 net/url, net, net/netip, net/mail"
+ },
+ "urls": {
+  "http://user:pass@test-files.example:8080/p?q=1#f": {
+   "python": {
+    "scheme": "http",
+    "user": "user",
+    "host": "test-files.example",
+    "port": 8080,
+    "path": "/p"
+   },
+   "whatwg": {
+    "href": "http://user:pass@test-files.example:8080/p?q=1#f",
+    "protocol": "http:",
+    "username": "user",
+    "hostname": "test-files.example",
+    "port": "8080",
+    "pathname": "/p"
+   },
+   "go": {
+    "host": "test-files.example",
+    "path": "/p",
+    "port": "8080",
+    "scheme": "http",
+    "user": "user:pass"
+   }
+  },
+  "http://test-files.example@evil.example/": {
+   "python": {
+    "scheme": "http",
+    "user": "test-files.example",
+    "host": "evil.example",
+    "port": null,
+    "path": "/"
+   },
+   "whatwg": {
+    "href": "http://test-files.example@evil.example/",
+    "protocol": "http:",
+    "username": "test-files.example",
+    "hostname": "evil.example",
+    "port": "",
+    "pathname": "/"
+   },
+   "go": {
+    "host": "evil.example",
+    "path": "/",
+    "port": "",
+    "scheme": "http",
+    "user": "test-files.example"
+   }
+  },
+  "http://evil.example#@test-files.example/": {
+   "python": {
+    "scheme": "http",
+    "user": null,
+    "host": "evil.example",
+    "port": null,
+    "path": ""
+   },
+   "whatwg": {
+    "href": "http://evil.example/#@test-files.example/",
+    "protocol": "http:",
+    "username": "",
+    "hostname": "evil.example",
+    "port": "",
+    "pathname": "/"
+   },
+   "go": {
+    "host": "evil.example",
+    "path": "",
+    "port": "",
+    "scheme": "http",
+    "user": ""
+   }
+  },
+  "http://evil.example\\@test-files.example/": {
+   "python": {
+    "scheme": "http",
+    "user": "evil.example\\",
+    "host": "test-files.example",
+    "port": null,
+    "path": "/"
+   },
+   "whatwg": {
+    "href": "http://evil.example/@test-files.example/",
+    "protocol": "http:",
+    "username": "",
+    "hostname": "evil.example",
+    "port": "",
+    "pathname": "/@test-files.example/"
+   },
+   "go": {
+    "error": "parse \"http://evil.example\\\\@test-files.example/\": net/url: invalid userinfo"
+   }
+  },
+  "http://test-files.example\\.evil.example/": {
+   "python": {
+    "scheme": "http",
+    "user": null,
+    "host": "test-files.example\\.evil.example",
+    "port": null,
+    "path": "/"
+   },
+   "whatwg": {
+    "href": "http://test-files.example/.evil.example/",
+    "protocol": "http:",
+    "username": "",
+    "hostname": "test-files.example",
+    "port": "",
+    "pathname": "/.evil.example/"
+   },
+   "go": {
+    "error": "parse \"http://test-files.example\\\\.evil.example/\": invalid character \"\\\\\" in host name"
+   }
+  },
+  "http://a@b@test-files.example/": {
+   "python": {
+    "scheme": "http",
+    "user": "a@b",
+    "host": "test-files.example",
+    "port": null,
+    "path": "/"
+   },
+   "whatwg": {
+    "href": "http://a%40b@test-files.example/",
+    "protocol": "http:",
+    "username": "a%40b",
+    "hostname": "test-files.example",
+    "port": "",
+    "pathname": "/"
+   },
+   "go": {
+    "host": "test-files.example",
+    "path": "/",
+    "port": "",
+    "scheme": "http",
+    "user": "a%40b"
+   }
+  },
+  "http:/\\test-files.example/": {
+   "python": {
+    "scheme": "http",
+    "user": null,
+    "host": null,
+    "port": null,
+    "path": "/\\test-files.example/"
+   },
+   "whatwg": {
+    "href": "http://test-files.example/",
+    "protocol": "http:",
+    "username": "",
+    "hostname": "test-files.example",
+    "port": "",
+    "pathname": "/"
+   },
+   "go": {
+    "host": "",
+    "path": "/\\test-files.example/",
+    "port": "",
+    "scheme": "http",
+    "user": ""
+   }
+  },
+  "HTTP://TEST-FILES.EXAMPLE/": {
+   "python": {
+    "scheme": "http",
+    "user": null,
+    "host": "test-files.example",
+    "port": null,
+    "path": "/"
+   },
+   "whatwg": {
+    "href": "http://test-files.example/",
+    "protocol": "http:",
+    "username": "",
+    "hostname": "test-files.example",
+    "port": "",
+    "pathname": "/"
+   },
+   "go": {
+    "host": "TEST-FILES.EXAMPLE",
+    "path": "/",
+    "port": "",
+    "scheme": "http",
+    "user": ""
+   }
+  },
+  "http://test-files.example:/": {
+   "python": {
+    "scheme": "http",
+    "user": null,
+    "host": "test-files.example",
+    "port": null,
+    "path": "/"
+   },
+   "whatwg": {
+    "href": "http://test-files.example/",
+    "protocol": "http:",
+    "username": "",
+    "hostname": "test-files.example",
+    "port": "",
+    "pathname": "/"
+   },
+   "go": {
+    "host": "test-files.example",
+    "path": "/",
+    "port": "",
+    "scheme": "http",
+    "user": ""
+   }
+  },
+  "http://test-files.example:0x50/": {
+   "python": {
+    "scheme": "http",
+    "user": null,
+    "host": "test-files.example",
+    "port": {
+     "error": "ValueError: Port could not be cast to integer value as '0x50'"
+    },
+    "path": "/"
+   },
+   "whatwg": {
+    "error": "ValueError: Invalid input"
+   },
+   "go": {
+    "error": "parse \"http://test-files.example:0x50/\": invalid port \":0x50\" after host"
+   }
+  },
+  "http://test-files.example:99999/": {
+   "python": {
+    "scheme": "http",
+    "user": null,
+    "host": "test-files.example",
+    "port": {
+     "error": "ValueError: Port out of range 0-65535"
+    },
+    "path": "/"
+   },
+   "whatwg": {
+    "error": "ValueError: Invalid input"
+   },
+   "go": {
+    "host": "test-files.example",
+    "path": "/",
+    "port": "99999",
+    "scheme": "http",
+    "user": ""
+   }
+  },
+  "http://test-fi\tles.example/": {
+   "python": {
+    "scheme": "http",
+    "user": null,
+    "host": "test-files.example",
+    "port": null,
+    "path": "/"
+   },
+   "whatwg": {
+    "href": "http://test-files.example/",
+    "protocol": "http:",
+    "username": "",
+    "hostname": "test-files.example",
+    "port": "",
+    "pathname": "/"
+   },
+   "go": {
+    "error": "parse \"http://test-fi\\tles.example/\": net/url: invalid control character in URL"
+   }
+  },
+  "http://test-files.example/\u0000/": {
+   "python": {
+    "scheme": "http",
+    "user": null,
+    "host": "test-files.example",
+    "port": null,
+    "path": "/\u0000/"
+   },
+   "whatwg": {
+    "href": "http://test-files.example/%00/",
+    "protocol": "http:",
+    "username": "",
+    "hostname": "test-files.example",
+    "port": "",
+    "pathname": "/%00/"
+   },
+   "go": {
+    "error": "parse \"http://test-files.example/\\x00/\": net/url: invalid control character in URL"
+   }
+  },
+  " http://test-files.example/ ": {
+   "python": {
+    "scheme": "http",
+    "user": null,
+    "host": "test-files.example",
+    "port": null,
+    "path": "/ "
+   },
+   "whatwg": {
+    "href": "http://test-files.example/",
+    "protocol": "http:",
+    "username": "",
+    "hostname": "test-files.example",
+    "port": "",
+    "pathname": "/"
+   },
+   "go": {
+    "error": "parse \" http://test-files.example/ \": first path segment in URL cannot contain colon"
+   }
+  },
+  "http://0x7f.1/": {
+   "python": {
+    "scheme": "http",
+    "user": null,
+    "host": "0x7f.1",
+    "port": null,
+    "path": "/"
+   },
+   "whatwg": {
+    "href": "http://127.0.0.1/",
+    "protocol": "http:",
+    "username": "",
+    "hostname": "127.0.0.1",
+    "port": "",
+    "pathname": "/"
+   },
+   "go": {
+    "host": "0x7f.1",
+    "path": "/",
+    "port": "",
+    "scheme": "http",
+    "user": ""
+   }
+  },
+  "http://2130706433/": {
+   "python": {
+    "scheme": "http",
+    "user": null,
+    "host": "2130706433",
+    "port": null,
+    "path": "/"
+   },
+   "whatwg": {
+    "href": "http://127.0.0.1/",
+    "protocol": "http:",
+    "username": "",
+    "hostname": "127.0.0.1",
+    "port": "",
+    "pathname": "/"
+   },
+   "go": {
+    "host": "2130706433",
+    "path": "/",
+    "port": "",
+    "scheme": "http",
+    "user": ""
+   }
+  },
+  "http://0177.0.0.1/": {
+   "python": {
+    "scheme": "http",
+    "user": null,
+    "host": "0177.0.0.1",
+    "port": null,
+    "path": "/"
+   },
+   "whatwg": {
+    "href": "http://127.0.0.1/",
+    "protocol": "http:",
+    "username": "",
+    "hostname": "127.0.0.1",
+    "port": "",
+    "pathname": "/"
+   },
+   "go": {
+    "host": "0177.0.0.1",
+    "path": "/",
+    "port": "",
+    "scheme": "http",
+    "user": ""
+   }
+  },
+  "http://127.1/": {
+   "python": {
+    "scheme": "http",
+    "user": null,
+    "host": "127.1",
+    "port": null,
+    "path": "/"
+   },
+   "whatwg": {
+    "href": "http://127.0.0.1/",
+    "protocol": "http:",
+    "username": "",
+    "hostname": "127.0.0.1",
+    "port": "",
+    "pathname": "/"
+   },
+   "go": {
+    "host": "127.1",
+    "path": "/",
+    "port": "",
+    "scheme": "http",
+    "user": ""
+   }
+  },
+  "http://[::ffff:127.0.0.1]/": {
+   "python": {
+    "scheme": "http",
+    "user": null,
+    "host": "::ffff:127.0.0.1",
+    "port": null,
+    "path": "/"
+   },
+   "whatwg": {
+    "href": "http://[::ffff:7f00:1]/",
+    "protocol": "http:",
+    "username": "",
+    "hostname": "[::ffff:7f00:1]",
+    "port": "",
+    "pathname": "/"
+   },
+   "go": {
+    "host": "::ffff:127.0.0.1",
+    "path": "/",
+    "port": "",
+    "scheme": "http",
+    "user": ""
+   }
+  },
+  "http://[::1%25eth0]/": {
+   "python": {
+    "scheme": "http",
+    "user": null,
+    "host": "::1%25eth0",
+    "port": null,
+    "path": "/"
+   },
+   "whatwg": {
+    "error": "ValueError: Invalid input"
+   },
+   "go": {
+    "host": "::1%eth0",
+    "path": "/",
+    "port": "",
+    "scheme": "http",
+    "user": ""
+   }
+  },
+  "http://ⓔⓧⓐⓜⓟⓛⓔ.com/": {
+   "python": {
+    "scheme": "http",
+    "user": null,
+    "host": "ⓔⓧⓐⓜⓟⓛⓔ.com",
+    "port": null,
+    "path": "/"
+   },
+   "whatwg": {
+    "href": "http://example.com/",
+    "protocol": "http:",
+    "username": "",
+    "hostname": "example.com",
+    "port": "",
+    "pathname": "/"
+   },
+   "go": {
+    "host": "ⓔⓧⓐⓜⓟⓛⓔ.com",
+    "path": "/",
+    "port": "",
+    "scheme": "http",
+    "user": ""
+   }
+  },
+  "http://xn--80ak6aa92e.com/": {
+   "python": {
+    "scheme": "http",
+    "user": null,
+    "host": "xn--80ak6aa92e.com",
+    "port": null,
+    "path": "/"
+   },
+   "whatwg": {
+    "href": "http://xn--80ak6aa92e.com/",
+    "protocol": "http:",
+    "username": "",
+    "hostname": "xn--80ak6aa92e.com",
+    "port": "",
+    "pathname": "/"
+   },
+   "go": {
+    "host": "xn--80ak6aa92e.com",
+    "path": "/",
+    "port": "",
+    "scheme": "http",
+    "user": ""
+   }
+  },
+  "http://аррӏе.com/": {
+   "python": {
+    "scheme": "http",
+    "user": null,
+    "host": "аррӏе.com",
+    "port": null,
+    "path": "/"
+   },
+   "whatwg": {
+    "href": "http://xn--80ak6aa92e.com/",
+    "protocol": "http:",
+    "username": "",
+    "hostname": "xn--80ak6aa92e.com",
+    "port": "",
+    "pathname": "/"
+   },
+   "go": {
+    "host": "аррӏе.com",
+    "path": "/",
+    "port": "",
+    "scheme": "http",
+    "user": ""
+   }
+  },
+  "http://test-files.example%2eevil.example/": {
+   "python": {
+    "scheme": "http",
+    "user": null,
+    "host": "test-files.example%2eevil.example",
+    "port": null,
+    "path": "/"
+   },
+   "whatwg": {
+    "href": "http://test-files.example.evil.example/",
+    "protocol": "http:",
+    "username": "",
+    "hostname": "test-files.example.evil.example",
+    "port": "",
+    "pathname": "/"
+   },
+   "go": {
+    "error": "parse \"http://test-files.example%2eevil.example/\": invalid URL escape \"%2e\""
+   }
+  },
+  "http://test-files.example/%2e%2e/%2E%2E/etc/passwd": {
+   "python": {
+    "scheme": "http",
+    "user": null,
+    "host": "test-files.example",
+    "port": null,
+    "path": "/%2e%2e/%2E%2E/etc/passwd"
+   },
+   "whatwg": {
+    "href": "http://test-files.example/etc/passwd",
+    "protocol": "http:",
+    "username": "",
+    "hostname": "test-files.example",
+    "port": "",
+    "pathname": "/etc/passwd"
+   },
+   "go": {
+    "host": "test-files.example",
+    "path": "/../../etc/passwd",
+    "port": "",
+    "scheme": "http",
+    "user": ""
+   }
+  },
+  "http://test-files.example/a/./b/../../../c": {
+   "python": {
+    "scheme": "http",
+    "user": null,
+    "host": "test-files.example",
+    "port": null,
+    "path": "/a/./b/../../../c"
+   },
+   "whatwg": {
+    "href": "http://test-files.example/c",
+    "protocol": "http:",
+    "username": "",
+    "hostname": "test-files.example",
+    "port": "",
+    "pathname": "/c"
+   },
+   "go": {
+    "host": "test-files.example",
+    "path": "/a/./b/../../../c",
+    "port": "",
+    "scheme": "http",
+    "user": ""
+   }
+  },
+  "file:///etc/passwd": {
+   "python": {
+    "scheme": "file",
+    "user": null,
+    "host": null,
+    "port": null,
+    "path": "/etc/passwd"
+   },
+   "whatwg": {
+    "href": "file:///etc/passwd",
+    "protocol": "file:",
+    "username": "",
+    "hostname": "",
+    "port": "",
+    "pathname": "/etc/passwd"
+   },
+   "go": {
+    "host": "",
+    "path": "/etc/passwd",
+    "port": "",
+    "scheme": "file",
+    "user": ""
+   }
+  },
+  "file://localhost/C:/Windows/win.ini": {
+   "python": {
+    "scheme": "file",
+    "user": null,
+    "host": "localhost",
+    "port": null,
+    "path": "/C:/Windows/win.ini"
+   },
+   "whatwg": {
+    "href": "file:///C:/Windows/win.ini",
+    "protocol": "file:",
+    "username": "",
+    "hostname": "",
+    "port": "",
+    "pathname": "/C:/Windows/win.ini"
+   },
+   "go": {
+    "host": "localhost",
+    "path": "/C:/Windows/win.ini",
+    "port": "",
+    "scheme": "file",
+    "user": ""
+   }
+  },
+  "//test-files.example/protocol-relative": {
+   "python": {
+    "scheme": "",
+    "user": null,
+    "host": "test-files.example",
+    "port": null,
+    "path": "/protocol-relative"
+   },
+   "whatwg": {
+    "error": "ValueError: Invalid input"
+   },
+   "go": {
+    "host": "test-files.example",
+    "path": "/protocol-relative",
+    "port": "",
+    "scheme": "",
+    "user": ""
+   }
+  },
+  "javascript:alert(1)": {
+   "python": {
+    "scheme": "javascript",
+    "user": null,
+    "host": null,
+    "port": null,
+    "path": "alert(1)"
+   },
+   "whatwg": {
+    "href": "javascript:alert(1)",
+    "protocol": "javascript:",
+    "username": "",
+    "hostname": "",
+    "port": "",
+    "pathname": "alert(1)"
+   },
+   "go": {
+    "host": "",
+    "path": "",
+    "port": "",
+    "scheme": "javascript",
+    "user": ""
+   }
+  },
+  "JaVaScRiPt:alert(1)": {
+   "python": {
+    "scheme": "javascript",
+    "user": null,
+    "host": null,
+    "port": null,
+    "path": "alert(1)"
+   },
+   "whatwg": {
+    "href": "javascript:alert(1)",
+    "protocol": "javascript:",
+    "username": "",
+    "hostname": "",
+    "port": "",
+    "pathname": "alert(1)"
+   },
+   "go": {
+    "host": "",
+    "path": "",
+    "port": "",
+    "scheme": "javascript",
+    "user": ""
+   }
+  },
+  "java\nscript:alert(1)": {
+   "python": {
+    "scheme": "javascript",
+    "user": null,
+    "host": null,
+    "port": null,
+    "path": "alert(1)"
+   },
+   "whatwg": {
+    "href": "javascript:alert(1)",
+    "protocol": "javascript:",
+    "username": "",
+    "hostname": "",
+    "port": "",
+    "pathname": "alert(1)"
+   },
+   "go": {
+    "error": "parse \"java\\nscript:alert(1)\": net/url: invalid control character in URL"
+   }
+  },
+  "data:text/html,<script>alert(1)</script>": {
+   "python": {
+    "scheme": "data",
+    "user": null,
+    "host": null,
+    "port": null,
+    "path": "text/html,<script>alert(1)</script>"
+   },
+   "whatwg": {
+    "href": "data:text/html,<script>alert(1)</script>",
+    "protocol": "data:",
+    "username": "",
+    "hostname": "",
+    "port": "",
+    "pathname": "text/html,<script>alert(1)</script>"
+   },
+   "go": {
+    "host": "",
+    "path": "",
+    "port": "",
+    "scheme": "data",
+    "user": ""
+   }
+  },
+  "gopher://127.0.0.1:6379/_FLUSHALL": {
+   "python": {
+    "scheme": "gopher",
+    "user": null,
+    "host": "127.0.0.1",
+    "port": 6379,
+    "path": "/_FLUSHALL"
+   },
+   "whatwg": {
+    "href": "gopher://127.0.0.1:6379/_FLUSHALL",
+    "protocol": "gopher:",
+    "username": "",
+    "hostname": "127.0.0.1",
+    "port": "6379",
+    "pathname": "/_FLUSHALL"
+   },
+   "go": {
+    "host": "127.0.0.1",
+    "path": "/_FLUSHALL",
+    "port": "6379",
+    "scheme": "gopher",
+    "user": ""
+   }
+  },
+  "http://169.254.169.254/latest/meta-data/": {
+   "python": {
+    "scheme": "http",
+    "user": null,
+    "host": "169.254.169.254",
+    "port": null,
+    "path": "/latest/meta-data/"
+   },
+   "whatwg": {
+    "href": "http://169.254.169.254/latest/meta-data/",
+    "protocol": "http:",
+    "username": "",
+    "hostname": "169.254.169.254",
+    "port": "",
+    "pathname": "/latest/meta-data/"
+   },
+   "go": {
+    "host": "169.254.169.254",
+    "path": "/latest/meta-data/",
+    "port": "",
+    "scheme": "http",
+    "user": ""
+   }
+  },
+  "http://metadata.google.internal./computeMetadata/v1/": {
+   "python": {
+    "scheme": "http",
+    "user": null,
+    "host": "metadata.google.internal.",
+    "port": null,
+    "path": "/computeMetadata/v1/"
+   },
+   "whatwg": {
+    "href": "http://metadata.google.internal./computeMetadata/v1/",
+    "protocol": "http:",
+    "username": "",
+    "hostname": "metadata.google.internal.",
+    "port": "",
+    "pathname": "/computeMetadata/v1/"
+   },
+   "go": {
+    "host": "metadata.google.internal.",
+    "path": "/computeMetadata/v1/",
+    "port": "",
+    "scheme": "http",
+    "user": ""
+   }
+  }
+ },
+ "ip_addresses": {
+  "127.0.0.1": {
+   "python_ipaddress": "127.0.0.1",
+   "python_inet_aton": "127.0.0.1",
+   "whatwg_host": "127.0.0.1",
+   "go": {
+    "net.ParseIP": "127.0.0.1",
+    "netip.ParseAddr": "127.0.0.1"
+   }
+  },
+  "127.1": {
+   "python_ipaddress": {
+    "error": "ValueError: '127.1' does not appear to be an IPv4 or IPv6 address"
+   },
+   "python_inet_aton": "127.0.0.1",
+   "whatwg_host": "127.0.0.1",
+   "go": {
+    "net.ParseIP": null,
+    "netip.ParseAddr": null
+   }
+  },
+  "0x7f000001": {
+   "python_ipaddress": {
+    "error": "ValueError: '0x7f000001' does not appear to be an IPv4 or IPv6 address"
+   },
+   "python_inet_aton": "127.0.0.1",
+   "whatwg_host": "127.0.0.1",
+   "go": {
+    "net.ParseIP": null,
+    "netip.ParseAddr": null
+   }
+  },
+  "2130706433": {
+   "python_ipaddress": {
+    "error": "ValueError: '2130706433' does not appear to be an IPv4 or IPv6 address"
+   },
+   "python_inet_aton": "127.0.0.1",
+   "whatwg_host": "127.0.0.1",
+   "go": {
+    "net.ParseIP": null,
+    "netip.ParseAddr": null
+   }
+  },
+  "0177.0.0.1": {
+   "python_ipaddress": {
+    "error": "ValueError: '0177.0.0.1' does not appear to be an IPv4 or IPv6 address"
+   },
+   "python_inet_aton": "127.0.0.1",
+   "whatwg_host": "127.0.0.1",
+   "go": {
+    "net.ParseIP": null,
+    "netip.ParseAddr": null
+   }
+  },
+  "017700000001": {
+   "python_ipaddress": {
+    "error": "ValueError: '017700000001' does not appear to be an IPv4 or IPv6 address"
+   },
+   "python_inet_aton": "127.0.0.1",
+   "whatwg_host": "127.0.0.1",
+   "go": {
+    "net.ParseIP": null,
+    "netip.ParseAddr": null
+   }
+  },
+  "127.000.000.001": {
+   "python_ipaddress": {
+    "error": "ValueError: '127.000.000.001' does not appear to be an IPv4 or IPv6 address"
+   },
+   "python_inet_aton": "127.0.0.1",
+   "whatwg_host": "127.0.0.1",
+   "go": {
+    "net.ParseIP": null,
+    "netip.ParseAddr": null
+   }
+  },
+  "0": {
+   "python_ipaddress": {
+    "error": "ValueError: '0' does not appear to be an IPv4 or IPv6 address"
+   },
+   "python_inet_aton": "0.0.0.0",
+   "whatwg_host": "0.0.0.0",
+   "go": {
+    "net.ParseIP": null,
+    "netip.ParseAddr": null
+   }
+  },
+  "0.0.0.0": {
+   "python_ipaddress": "0.0.0.0",
+   "python_inet_aton": "0.0.0.0",
+   "whatwg_host": "0.0.0.0",
+   "go": {
+    "net.ParseIP": "0.0.0.0",
+    "netip.ParseAddr": "0.0.0.0"
+   }
+  },
+  "::": {
+   "python_ipaddress": "::",
+   "python_inet_aton": {
+    "error": "OSError: illegal IP address string passed to inet_aton"
+   },
+   "whatwg_host": {
+    "error": "ValueError: Invalid input"
+   },
+   "go": {
+    "net.ParseIP": "::",
+    "netip.ParseAddr": "::"
+   }
+  },
+  "::1": {
+   "python_ipaddress": "::1",
+   "python_inet_aton": {
+    "error": "OSError: illegal IP address string passed to inet_aton"
+   },
+   "whatwg_host": {
+    "error": "ValueError: Invalid input"
+   },
+   "go": {
+    "net.ParseIP": "::1",
+    "netip.ParseAddr": "::1"
+   }
+  },
+  "::ffff:127.0.0.1": {
+   "python_ipaddress": "::ffff:127.0.0.1",
+   "python_inet_aton": {
+    "error": "OSError: illegal IP address string passed to inet_aton"
+   },
+   "whatwg_host": {
+    "error": "ValueError: Invalid input"
+   },
+   "go": {
+    "net.ParseIP": "127.0.0.1",
+    "netip.ParseAddr": "::ffff:127.0.0.1"
+   }
+  },
+  "::ffff:7f00:1": {
+   "python_ipaddress": "::ffff:127.0.0.1",
+   "python_inet_aton": {
+    "error": "OSError: illegal IP address string passed to inet_aton"
+   },
+   "whatwg_host": {
+    "error": "ValueError: Invalid input"
+   },
+   "go": {
+    "net.ParseIP": "127.0.0.1",
+    "netip.ParseAddr": "::ffff:127.0.0.1"
+   }
+  },
+  "0:0:0:0:0:ffff:127.0.0.1": {
+   "python_ipaddress": "::ffff:127.0.0.1",
+   "python_inet_aton": {
+    "error": "OSError: illegal IP address string passed to inet_aton"
+   },
+   "whatwg_host": {
+    "error": "ValueError: Invalid input"
+   },
+   "go": {
+    "net.ParseIP": "127.0.0.1",
+    "netip.ParseAddr": "::ffff:127.0.0.1"
+   }
+  },
+  "::127.0.0.1": {
+   "python_ipaddress": "::7f00:1",
+   "python_inet_aton": {
+    "error": "OSError: illegal IP address string passed to inet_aton"
+   },
+   "whatwg_host": {
+    "error": "ValueError: Invalid input"
+   },
+   "go": {
+    "net.ParseIP": "::7f00:1",
+    "netip.ParseAddr": "::7f00:1"
+   }
+  },
+  "64:ff9b::7f00:1": {
+   "python_ipaddress": "64:ff9b::7f00:1",
+   "python_inet_aton": {
+    "error": "OSError: illegal IP address string passed to inet_aton"
+   },
+   "whatwg_host": {
+    "error": "ValueError: Invalid input"
+   },
+   "go": {
+    "net.ParseIP": "64:ff9b::7f00:1",
+    "netip.ParseAddr": "64:ff9b::7f00:1"
+   }
+  },
+  "2002:7f00:1::": {
+   "python_ipaddress": "2002:7f00:1::",
+   "python_inet_aton": {
+    "error": "OSError: illegal IP address string passed to inet_aton"
+   },
+   "whatwg_host": {
+    "error": "ValueError: Invalid input"
+   },
+   "go": {
+    "net.ParseIP": "2002:7f00:1::",
+    "netip.ParseAddr": "2002:7f00:1::"
+   }
+  },
+  "fe80::1%eth0": {
+   "python_ipaddress": "fe80::1%eth0",
+   "python_inet_aton": {
+    "error": "OSError: illegal IP address string passed to inet_aton"
+   },
+   "whatwg_host": {
+    "error": "ValueError: Invalid input"
+   },
+   "go": {
+    "net.ParseIP": null,
+    "netip.ParseAddr": "fe80::1%eth0"
+   }
+  },
+  "[::1]": {
+   "python_ipaddress": {
+    "error": "ValueError: '[::1]' does not appear to be an IPv4 or IPv6 address"
+   },
+   "python_inet_aton": {
+    "error": "OSError: illegal IP address string passed to inet_aton"
+   },
+   "whatwg_host": "[::1]",
+   "go": {
+    "net.ParseIP": null,
+    "netip.ParseAddr": null
+   }
+  },
+  "169.254.169.254": {
+   "python_ipaddress": "169.254.169.254",
+   "python_inet_aton": "169.254.169.254",
+   "whatwg_host": "169.254.169.254",
+   "go": {
+    "net.ParseIP": "169.254.169.254",
+    "netip.ParseAddr": "169.254.169.254"
+   }
+  },
+  "169.254.0xa9fe": {
+   "python_ipaddress": {
+    "error": "ValueError: '169.254.0xa9fe' does not appear to be an IPv4 or IPv6 address"
+   },
+   "python_inet_aton": "169.254.169.254",
+   "whatwg_host": "169.254.169.254",
+   "go": {
+    "net.ParseIP": null,
+    "netip.ParseAddr": null
+   }
+  },
+  "0xa9.0xfe.0xa9.0xfe": {
+   "python_ipaddress": {
+    "error": "ValueError: '0xa9.0xfe.0xa9.0xfe' does not appear to be an IPv4 or IPv6 address"
+   },
+   "python_inet_aton": "169.254.169.254",
+   "whatwg_host": "169.254.169.254",
+   "go": {
+    "net.ParseIP": null,
+    "netip.ParseAddr": null
+   }
+  },
+  "0251.0376.0251.0376": {
+   "python_ipaddress": {
+    "error": "ValueError: '0251.0376.0251.0376' does not appear to be an IPv4 or IPv6 address"
+   },
+   "python_inet_aton": "169.254.169.254",
+   "whatwg_host": "169.254.169.254",
+   "go": {
+    "net.ParseIP": null,
+    "netip.ParseAddr": null
+   }
+  },
+  "fd00:ec2::254": {
+   "python_ipaddress": "fd00:ec2::254",
+   "python_inet_aton": {
+    "error": "OSError: illegal IP address string passed to inet_aton"
+   },
+   "whatwg_host": {
+    "error": "ValueError: Invalid input"
+   },
+   "go": {
+    "net.ParseIP": "fd00:ec2::254",
+    "netip.ParseAddr": "fd00:ec2::254"
+   }
+  },
+  "100.100.100.200": {
+   "python_ipaddress": "100.100.100.200",
+   "python_inet_aton": "100.100.100.200",
+   "whatwg_host": "100.100.100.200",
+   "go": {
+    "net.ParseIP": "100.100.100.200",
+    "netip.ParseAddr": "100.100.100.200"
+   }
+  },
+  "127.0.0.1.": {
+   "python_ipaddress": {
+    "error": "ValueError: '127.0.0.1.' does not appear to be an IPv4 or IPv6 address"
+   },
+   "python_inet_aton": {
+    "error": "OSError: illegal IP address string passed to inet_aton"
+   },
+   "whatwg_host": "127.0.0.1",
+   "go": {
+    "net.ParseIP": null,
+    "netip.ParseAddr": null
+   }
+  },
+  " 127.0.0.1": {
+   "python_ipaddress": {
+    "error": "ValueError: ' 127.0.0.1' does not appear to be an IPv4 or IPv6 address"
+   },
+   "python_inet_aton": {
+    "error": "OSError: illegal IP address string passed to inet_aton"
+   },
+   "whatwg_host": {
+    "error": "ValueError: Invalid input"
+   },
+   "go": {
+    "net.ParseIP": null,
+    "netip.ParseAddr": null
+   }
+  },
+  "127.0.0.1\n": {
+   "python_ipaddress": {
+    "error": "ValueError: '127.0.0.1\\n' does not appear to be an IPv4 or IPv6 address"
+   },
+   "python_inet_aton": "127.0.0.1",
+   "whatwg_host": "127.0.0.1",
+   "go": {
+    "net.ParseIP": null,
+    "netip.ParseAddr": null
+   }
+  },
+  "1.2.3.4.5": {
+   "python_ipaddress": {
+    "error": "ValueError: '1.2.3.4.5' does not appear to be an IPv4 or IPv6 address"
+   },
+   "python_inet_aton": {
+    "error": "OSError: illegal IP address string passed to inet_aton"
+   },
+   "whatwg_host": {
+    "error": "ValueError: Invalid input"
+   },
+   "go": {
+    "net.ParseIP": null,
+    "netip.ParseAddr": null
+   }
+  },
+  "256.0.0.1": {
+   "python_ipaddress": {
+    "error": "ValueError: '256.0.0.1' does not appear to be an IPv4 or IPv6 address"
+   },
+   "python_inet_aton": {
+    "error": "OSError: illegal IP address string passed to inet_aton"
+   },
+   "whatwg_host": {
+    "error": "ValueError: Invalid input"
+   },
+   "go": {
+    "net.ParseIP": null,
+    "netip.ParseAddr": null
+   }
+  }
+ },
+ "email_addresses": {
+  "kari.nordmann@example.com": {
+   "python": {
+    "parseaddr": [
+     "",
+     "kari.nordmann@example.com"
+    ],
+    "getaddresses": [
+     [
+      "",
+      "kari.nordmann@example.com"
+     ]
+    ],
+    "headerregistry": "kari.nordmann@example.com"
+   },
+   "go": {
+    "address": "kari.nordmann@example.com",
+    "name": ""
+   }
+  },
+  "Kari Nordmann <kari.nordmann@example.com>": {
+   "python": {
+    "parseaddr": [
+     "Kari Nordmann",
+     "kari.nordmann@example.com"
+    ],
+    "getaddresses": [
+     [
+      "Kari Nordmann",
+      "kari.nordmann@example.com"
+     ]
+    ],
+    "headerregistry": {
+     "error": "ValueError: Invalid addr_spec; only 'Kari Nordmann ' could be parsed from 'Kari Nordmann <kari.nordmann@example.com>'"
+    }
+   },
+   "go": {
+    "address": "kari.nordmann@example.com",
+    "name": "Kari Nordmann"
+   }
+  },
+  "\"kari nordmann\"@example.com": {
+   "python": {
+    "parseaddr": [
+     "",
+     "\"kari nordmann\"@example.com"
+    ],
+    "getaddresses": [
+     [
+      "",
+      "\"kari nordmann\"@example.com"
+     ]
+    ],
+    "headerregistry": "\"kari nordmann\"@example.com"
+   },
+   "go": {
+    "address": "kari nordmann@example.com",
+    "name": ""
+   }
+  },
+  "\"a@b\"@example.com": {
+   "python": {
+    "parseaddr": [
+     "",
+     "\"a@b\"@example.com"
+    ],
+    "getaddresses": [
+     [
+      "",
+      "\"a@b\"@example.com"
+     ]
+    ],
+    "headerregistry": "\"a@b\"@example.com"
+   },
+   "go": {
+    "address": "a@b@example.com",
+    "name": ""
+   }
+  },
+  "kari+tag@example.com": {
+   "python": {
+    "parseaddr": [
+     "",
+     "kari+tag@example.com"
+    ],
+    "getaddresses": [
+     [
+      "",
+      "kari+tag@example.com"
+     ]
+    ],
+    "headerregistry": "kari+tag@example.com"
+   },
+   "go": {
+    "address": "kari+tag@example.com",
+    "name": ""
+   }
+  },
+  "kari@[192.0.2.1]": {
+   "python": {
+    "parseaddr": [
+     "",
+     ""
+    ],
+    "getaddresses": [
+     [
+      "",
+      ""
+     ]
+    ],
+    "headerregistry": "kari@[192.0.2.1]"
+   },
+   "go": {
+    "address": "kari@[192.0.2.1]",
+    "name": ""
+   }
+  },
+  "kari@[IPv6:2001:db8::1]": {
+   "python": {
+    "parseaddr": [
+     "",
+     ""
+    ],
+    "getaddresses": [
+     [
+      "",
+      ""
+     ]
+    ],
+    "headerregistry": "kari@[IPv6:2001:db8::1]"
+   },
+   "go": {
+    "address": "kari@[IPv6:2001:db8::1]",
+    "name": ""
+   }
+  },
+  "kari(comment)@example.com": {
+   "python": {
+    "parseaddr": [
+     "comment comment",
+     "kari@example.com"
+    ],
+    "getaddresses": [
+     [
+      "comment comment",
+      "kari@example.com"
+     ]
+    ],
+    "headerregistry": "kari@example.com"
+   },
+   "go": {
+    "error": "mail: missing '@' or angle-addr"
+   }
+  },
+  "kari@example.com (Kari)": {
+   "python": {
+    "parseaddr": [
+     "Kari",
+     "kari@example.com"
+    ],
+    "getaddresses": [
+     [
+      "Kari",
+      "kari@example.com"
+     ]
+    ],
+    "headerregistry": "kari@example.com"
+   },
+   "go": {
+    "address": "kari@example.com",
+    "name": "Kari"
+   }
+  },
+  "very.unusual.\"@\".unusual.com@example.com": {
+   "python": {
+    "parseaddr": [
+     "",
+     "very.unusual.\"@\".unusual.com@example.com"
+    ],
+    "getaddresses": [
+     [
+      "",
+      "very.unusual.\"@\".unusual.com@example.com"
+     ]
+    ],
+    "headerregistry": {
+     "error": "ObsoleteHeaderDefect: local-part is not a dot-atom (contains CFWS)"
+    }
+   },
+   "go": {
+    "error": "mail: no angle-addr"
+   }
+  },
+  "admin@example.com <attacker@evil.example>": {
+   "python": {
+    "parseaddr": [
+     "",
+     ""
+    ],
+    "getaddresses": [
+     [
+      "",
+      ""
+     ]
+    ],
+    "headerregistry": {
+     "error": "ValueError: Invalid addr_spec; only 'admin@example.com ' could be parsed from 'admin@example.com <attacker@evil.example>'"
+    }
+   },
+   "go": {
+    "error": "mail: expected single address, got \"<attacker@evil.example>\""
+   }
+  },
+  "\"admin@example.com\" <attacker@evil.example>": {
+   "python": {
+    "parseaddr": [
+     "admin@example.com",
+     "attacker@evil.example"
+    ],
+    "getaddresses": [
+     [
+      "admin@example.com",
+      "attacker@evil.example"
+     ]
+    ],
+    "headerregistry": {
+     "error": "ValueError: Invalid addr_spec; only '\"admin@example.com\" ' could be parsed from '\"admin@example.com\" <attacker@evil.example>'"
+    }
+   },
+   "go": {
+    "address": "attacker@evil.example",
+    "name": "admin@example.com"
+   }
+  },
+  "attacker@evil.example,admin@example.com": {
+   "python": {
+    "parseaddr": [
+     "",
+     ""
+    ],
+    "getaddresses": [
+     [
+      "",
+      "attacker@evil.example"
+     ],
+     [
+      "",
+      "admin@example.com"
+     ]
+    ],
+    "headerregistry": {
+     "error": "ValueError: Invalid addr_spec; only 'attacker@evil.example' could be parsed from 'attacker@evil.example,admin@example.com'"
+    }
+   },
+   "go": {
+    "error": "mail: expected single address, got \",admin@example.com\""
+   }
+  },
+  "kari@example.com\r\nBcc: victim@example.com": {
+   "python": {
+    "parseaddr": [
+     "",
+     ""
+    ],
+    "getaddresses": [
+     [
+      "",
+      ""
+     ]
+    ],
+    "headerregistry": {
+     "error": "ValueError: invalid arguments; address parts cannot contain CR or LF"
+    }
+   },
+   "go": {
+    "error": "mail: expected single address, got \"\\r\\nBcc: victim@example.com\""
+   }
+  },
+  "kåre@eksempel.no": {
+   "python": {
+    "parseaddr": [
+     "",
+     "kåre@eksempel.no"
+    ],
+    "getaddresses": [
+     [
+      "",
+      "kåre@eksempel.no"
+     ]
+    ],
+    "headerregistry": "kåre@eksempel.no"
+   },
+   "go": {
+    "address": "kåre@eksempel.no",
+    "name": ""
+   }
+  },
+  "kari@xn--eksmpel-vya.no": {
+   "python": {
+    "parseaddr": [
+     "",
+     "kari@xn--eksmpel-vya.no"
+    ],
+    "getaddresses": [
+     [
+      "",
+      "kari@xn--eksmpel-vya.no"
+     ]
+    ],
+    "headerregistry": "kari@xn--eksmpel-vya.no"
+   },
+   "go": {
+    "address": "kari@xn--eksmpel-vya.no",
+    "name": ""
+   }
+  },
+  ".kari@example.com": {
+   "python": {
+    "parseaddr": [
+     "",
+     ".kari@example.com"
+    ],
+    "getaddresses": [
+     [
+      "",
+      ".kari@example.com"
+     ]
+    ],
+    "headerregistry": {
+     "error": "InvalidHeaderDefect: local-part is not dot-atom, quoted-string, or obs-local-part"
+    }
+   },
+   "go": {
+    "error": "mail: missing '@' or angle-addr"
+   }
+  },
+  "kari..nordmann@example.com": {
+   "python": {
+    "parseaddr": [
+     "",
+     "kari..nordmann@example.com"
+    ],
+    "getaddresses": [
+     [
+      "",
+      "kari..nordmann@example.com"
+     ]
+    ],
+    "headerregistry": {
+     "error": "InvalidHeaderDefect: local-part is not dot-atom, quoted-string, or obs-local-part"
+    }
+   },
+   "go": {
+    "error": "mail: missing '@' or angle-addr"
+   }
+  },
+  "kari@example": {
+   "python": {
+    "parseaddr": [
+     "",
+     "kari@example"
+    ],
+    "getaddresses": [
+     [
+      "",
+      "kari@example"
+     ]
+    ],
+    "headerregistry": "kari@example"
+   },
+   "go": {
+    "address": "kari@example",
+    "name": ""
+   }
+  },
+  "kari@-example.com": {
+   "python": {
+    "parseaddr": [
+     "",
+     "kari@-example.com"
+    ],
+    "getaddresses": [
+     [
+      "",
+      "kari@-example.com"
+     ]
+    ],
+    "headerregistry": "kari@-example.com"
+   },
+   "go": {
+    "address": "kari@-example.com",
+    "name": ""
+   }
+  },
+  "@example.com": {
+   "python": {
+    "parseaddr": [
+     "",
+     "@example.com"
+    ],
+    "getaddresses": [
+     [
+      "",
+      "@example.com"
+     ]
+    ],
+    "headerregistry": {
+     "error": "HeaderParseError: Expected 'atom' or 'quoted-string' but found '@example.com'"
+    }
+   },
+   "go": {
+    "error": "mail: missing word in phrase: mail: invalid string"
+   }
+  },
+  "kari@": {
+   "python": {
+    "parseaddr": [
+     "",
+     ""
+    ],
+    "getaddresses": [
+     [
+      "",
+      ""
+     ]
+    ],
+    "headerregistry": {
+     "error": "HeaderParseError: expected domain but found ''"
+    }
+   },
+   "go": {
+    "error": "mail: missing '@' or angle-addr"
+   }
+  },
+  "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa@example.com": {
+   "python": {
+    "parseaddr": [
+     "",
+     "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa@example.com"
+    ],
+    "getaddresses": [
+     [
+      "",
+      "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa@example.com"
+     ]
+    ],
+    "headerregistry": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa@example.com"
+   },
+   "go": {
+    "address": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa@example.com",
+    "name": ""
+   }
+  },
+  "Group: kari@example.com, ola@example.com;": {
+   "python": {
+    "parseaddr": [
+     "",
+     ""
+    ],
+    "getaddresses": [
+     [
+      "",
+      "kari@example.com"
+     ],
+     [
+      "",
+      "ola@example.com"
+     ]
+    ],
+    "headerregistry": {
+     "error": "ValueError: Invalid addr_spec; only 'Group' could be parsed from 'Group: kari@example.com, ola@example.com;'"
+    }
+   },
+   "go": {
+    "error": "mail: group with multiple addresses"
+   }
+  },
+  "=?utf-8?q?admin=40example.com?= <attacker@evil.example>": {
+   "python": {
+    "parseaddr": [
+     "=?utf-8?q?admin=40example.com?=",
+     "attacker@evil.example"
+    ],
+    "getaddresses": [
+     [
+      "=?utf-8?q?admin=40example.com?=",
+      "attacker@evil.example"
+     ]
+    ],
+    "headerregistry": {
+     "error": "ValueError: Invalid addr_spec; only 'admin@example.com ' could be parsed from '=?utf-8?q?admin=40example.com?= <attacker@evil.example>'"
+    }
+   },
+   "go": {
+    "address": "attacker@evil.example",
+    "name": "admin@example.com"
+   }
+  }
+ }
+}

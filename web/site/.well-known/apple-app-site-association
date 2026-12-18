@@ -1,0 +1,21 @@
+{
+ "applinks": {
+  "details": [
+   {
+    "appIDs": [
+     "ABCDE12345.example.testfiles"
+    ],
+    "components": [
+     {
+      "/": "/posts/*"
+     }
+    ]
+   }
+  ]
+ },
+ "webcredentials": {
+  "apps": [
+   "ABCDE12345.example.testfiles"
+  ]
+ }
+}

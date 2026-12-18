@@ -1,0 +1,13 @@
+{
+ "charset_bom_utf8_vs_meta_windows1252.html": "BOM wins over meta: UTF-8 \"Blåbær\"; meta-only decoders show \"BlÃ¥bÃ¦r\"",
+ "charset_meta_after_1024_bytes.html": "meta beyond the 1024-byte prescan is ignored by browsers",
+ "charset_utf7_meta.html": "UTF-7 must not be honoured (historic XSS)",
+ "mxss_sanitizer_bypass_samples.html": "public mutation-XSS patterns; a sanitiser must not let any alert run after serialise + reparse",
+ "dangling_markup.html": "unterminated attribute captures following markup into a URL",
+ "meta_refresh_javascript_and_external.html": "meta refresh to javascript: and an external page",
+ "base_href_hijack.html": "base element redirects all relative URLs",
+ "form_formaction_override.html": "button formaction overrides the form action",
+ "entities_edge_cases.html": "missing semicolons, NUL, out-of-range, surrogate, C1 remap (128 -> U+20AC), huge numeric",
+ "nested_10000_div.html": "tree depth 10000; parsers cap or recurse",
+ "iframe_srcdoc_and_sandbox_escape.html": "allow-scripts + allow-same-origin can remove its own sandbox"
+}

@@ -1,0 +1,29 @@
+[
+ {
+  "type": "csp-violation",
+  "age": 10,
+  "url": "https://test-files.example/",
+  "user_agent": "test-files/1.0",
+  "body": {
+   "documentURL": "https://test-files.example/",
+   "blockedURL": "inline",
+   "effectiveDirective": "script-src-elem",
+   "originalPolicy": "script-src 'self'; report-to csp",
+   "disposition": "enforce",
+   "statusCode": 200,
+   "sample": "alert(1)",
+   "lineNumber": 3
+  }
+ },
+ {
+  "type": "deprecation",
+  "age": 20,
+  "url": "https://test-files.example/",
+  "user_agent": "test-files/1.0",
+  "body": {
+   "id": "Example",
+   "message": "Example is deprecated",
+   "lineNumber": 1
+  }
+ }
+]

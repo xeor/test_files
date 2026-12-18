@@ -1,0 +1,7 @@
+Contact: mailto:security@test-files.example
+Contact: https://test-files.example/security
+Expires: 2013-06-24T12:00:00.000Z
+Encryption: https://test-files.example/pgp.asc
+Preferred-Languages: en, nb
+Canonical: https://test-files.example/.well-known/security.txt
+Policy: https://test-files.example/disclosure

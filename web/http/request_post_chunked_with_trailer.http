@@ -1,0 +1,13 @@
+POST /upload HTTP/1.1
+Host: test-files.example
+Transfer-Encoding: chunked
+Trailer: X-Checksum
+Content-Type: text/plain
+
+5;ext=1
+Hello
+7
+, world
+0
+X-Checksum: 1234
+

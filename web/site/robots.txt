@@ -1,0 +1,14 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /*.pdf$
+Allow: /admin/public/
+Crawl-delay: 10
+
+User-agent: GPTBot
+User-agent: CCBot
+Disallow: /
+
+# no user-agent line before this group
+Disallow: /orphan
+
+Sitemap: https://test-files.example/sitemap.xml

@@ -1,0 +1,22 @@
+{
+ "version": "https://jsonfeed.org/version/1.1",
+ "title": "Test Files",
+ "home_page_url": "https://test-files.example/",
+ "feed_url": "https://test-files.example/feed.json",
+ "items": [
+  {
+   "id": "https://test-files.example/posts/1",
+   "url": "https://test-files.example/posts/1",
+   "title": "First post",
+   "content_html": "<p>First post</p>",
+   "date_published": "2013-06-24T12:00:00Z"
+  },
+  {
+   "id": "https://test-files.example/posts/2",
+   "url": "https://test-files.example/posts/2",
+   "title": "Second post with <b>markup</b> &amp; entity",
+   "content_html": "<p>Second post with <b>markup</b> &amp; entity</p>",
+   "date_published": "2013-06-25T08:30:00+02:00"
+  }
+ ]
+}

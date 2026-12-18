@@ -1,0 +1,25 @@
+kari.nordmann@example.com
+Kari Nordmann <kari.nordmann@example.com>
+\"kari nordmann\"@example.com
+\"a@b\"@example.com
+kari+tag@example.com
+kari@[192.0.2.1]
+kari@[IPv6:2001:db8::1]
+kari(comment)@example.com
+kari@example.com (Kari)
+very.unusual.\"@\".unusual.com@example.com
+admin@example.com <attacker@evil.example>
+\"admin@example.com\" <attacker@evil.example>
+attacker@evil.example,admin@example.com
+kari@example.com\r\nBcc: victim@example.com
+kåre@eksempel.no
+kari@xn--eksmpel-vya.no
+.kari@example.com
+kari..nordmann@example.com
+kari@example
+kari@-example.com
+@example.com
+kari@
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa@example.com
+Group: kari@example.com, ola@example.com;
+=?utf-8?q?admin=40example.com?= <attacker@evil.example>

@@ -1,0 +1,7 @@
+GET /index.html?q=test HTTP/1.1
+Host: test-files.example
+User-Agent: test-files/1.0
+Accept: text/html
+Accept-Encoding: gzip, br, zstd
+Connection: keep-alive
+

@@ -1,0 +1,7 @@
+HTTP/1.1 204 No Content
+Content-Length: 10
+
+HTTP/1.1 304 Not Modified
+ETag: "x"
+Content-Length: 1234
+

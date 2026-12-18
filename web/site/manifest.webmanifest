@@ -1,0 +1,38 @@
+{
+ "name": "Test Files",
+ "short_name": "Test",
+ "start_url": "/",
+ "scope": "/",
+ "display": "standalone",
+ "background_color": "#ffffff",
+ "theme_color": "#00aa55",
+ "icons": [
+  {
+   "src": "/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ],
+ "share_target": {
+  "action": "/share",
+  "method": "POST",
+  "enctype": "multipart/form-data",
+  "params": {
+   "files": [
+    {
+     "name": "file",
+     "accept": [
+      "image/*"
+     ]
+    }
+   ]
+  }
+ },
+ "protocol_handlers": [
+  {
+   "protocol": "web+testfiles",
+   "url": "/handle?u=%s"
+  }
+ ]
+}

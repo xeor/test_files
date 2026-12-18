@@ -1,0 +1,46 @@
+Content-Type: multipart/related; type="text/html";
+ boundary="----MultipartBoundary--test-files----"
+MIME-Version: 1.0
+From: <Saved by test-files>
+Snapshot-Content-Location: https://test-files.example/index.html
+Subject: Test Files
+Date: Mon, 24 Jun 2013 12:00:00 -0000
+
+------MultipartBoundary--test-files----
+Content-Type: text/html; charset="utf-8"
+MIME-Version: 1.0
+Content-Transfer-Encoding: base64
+Content-Location: https://test-files.example/index.html
+
+PCFkb2N0eXBlIGh0bWw+PGh0bWwgbGFuZz0iZW4iPjxoZWFkPjxtZXRhIGNoYXJzZXQ9InV0Zi04
+Ij48dGl0bGU+VGVzdCBGaWxlczwvdGl0bGU+PGxpbmsgcmVsPSJzdHlsZXNoZWV0IiBocmVmPSJz
+dHlsZS5jc3MiPjwvaGVhZD48Ym9keT48aDE+VGVzdCBGaWxlczwvaDE+PGltZyBzcmM9ImxvZ28u
+cG5nIiBhbHQ9ImxvZ28iPjxwPkxvcmVtIGlwc3VtIGRvbG9yIHNpdCBhbWV0LCBjb25zZWN0ZXR1
+ciBhZGlwaXNpY2luZyBlbGl0LCBzZWQgZG8gZWl1c21vZCB0ZW1wb3IgaW5jaWRpZHVudCB1dCBs
+YWJvcmUgZXQgZG9sb3JlIG1hZ25hIGFsaXF1YS4gVXQgZW5pbSBhZCBtaW5pbSB2ZW5pYW0sIHF1
+aXMgbm9zdHJ1ZCBleGVyY2l0YXRpb24gdWxsYW1jbyBsYWJvcmlzIG5pc2kgdXQgYWxpcXVpcCBl
+eCBlYSBjb21tb2RvIGNvbnNlcXVhdC4gRHVpcyBhdXRlIGlydXJlIGRvbG9yIGluIHJlcHJlaGVu
+ZGVyaXQgaW4gdm9sdXB0YXRlIHZlbGl0IGVzc2UgY2lsbHVtIGRvbG9yZSBldSBmdWdpYXQgbnVs
+bGEgcGFyaWF0dXIuIEV4Y2VwdGV1ciBzaW50IG9jY2FlY2F0IGN1cGlkYXRhdCBub24gcHJvaWRl
+bnQsIHN1bnQgaW4gY3VscGEgcXVpIG9mZmljaWEgZGVzZXJ1bnQgbW9sbGl0IGFuaW0gaWQgZXN0
+IGxhYm9ydW0uPC9wPjwvYm9keT48L2h0bWw+Cg==
+
+------MultipartBoundary--test-files----
+Content-Type: text/css; charset="utf-8"
+MIME-Version: 1.0
+Content-Transfer-Encoding: base64
+Content-Location: https://test-files.example/style.css
+
+Ym9keSB7IGZvbnQtZmFtaWx5OiBzYW5zLXNlcmlmOyBjb2xvcjogIzIyMjsgfQpoMSB7IGNvbG9y
+OiAjMGE1OyB9Cg==
+
+------MultipartBoundary--test-files----
+Content-Type: image/png
+MIME-Version: 1.0
+Content-Transfer-Encoding: base64
+Content-Location: https://test-files.example/logo.png
+
+iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGNgYPgPAAEDAQAIicLs
+AAAAAElFTkSuQmCC
+
+------MultipartBoundary--test-files------

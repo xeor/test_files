@@ -84,6 +84,12 @@
   "text/i18n": "Localisation files",
   "text/pdf": "PDF variants: archival, tagged, signed, forms, encryption, scanned",
   "video": "Video",
+  "web": "HTTP messages, site files, saved pages, HTML edge cases, parser differentials",
+  "web/html": "HTML charset conflicts, mXSS samples, dangling markup, base/formaction/refresh hijacks, see expected.json",
+  "web/http": "Raw HTTP/1.1 requests and responses: chunked, content codings, multipart, cookies, 1xx/204/304",
+  "web/parser_differential": "URLs, IP spellings and email addresses with results per parser in expected.json",
+  "web/saved_page": "The same page as WARC, MHTML, Safari webarchive and single-file HTML",
+  "web/site": "Feeds, sitemaps, robots.txt, .well-known documents, manifest, CSP reports, PAC",
   "wrong_extension": "Extension does not match content, deceptive names, polyglots"
  },
  "files": {
@@ -23444,6 +23450,792 @@
    "extension": "dv",
    "generator": [
     "video/_script/video.sh"
+   ]
+  },
+  "web/html/base_href_hijack.html": {
+   "category": "web/html",
+   "description": "base href hijack",
+   "expect": "hostile",
+   "tags": [
+    "xss"
+   ],
+   "size": 157,
+   "sha256": "e0f03a6de31637c12a92799c09ce4333755585bfd797a499531e770a812c1c90",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "web/_script/web.py"
+   ]
+  },
+  "web/html/charset_bom_utf8_vs_meta_windows1252.html": {
+   "category": "web/html",
+   "description": "charset bom utf8 vs meta windows1252",
+   "expect": "valid",
+   "tags": [
+    "encoding",
+    "xss"
+   ],
+   "size": 85,
+   "sha256": "6e75ddb660dfce1d46c949830cda996977d10a518ff3a5ac7a2734417a144500",
+   "mime": "text/html",
+   "format": "HTML document text, Unicode text, UTF-8 (with BOM) text",
+   "extension": "html",
+   "generator": [
+    "web/_script/web.py"
+   ]
+  },
+  "web/html/charset_meta_after_1024_bytes.html": {
+   "category": "web/html",
+   "description": "charset meta after 1024 bytes",
+   "expect": "valid",
+   "tags": [
+    "encoding",
+    "xss"
+   ],
+   "size": 1179,
+   "sha256": "6a5119e7eb381454fe12a0292931c82514a0bcb1803e7b505bcec4f5f84e11c9",
+   "mime": "text/html",
+   "format": "HTML document text, Unicode text, UTF-8 text, with very long lines (1176)",
+   "extension": "html",
+   "generator": [
+    "web/_script/web.py"
+   ]
+  },
+  "web/html/charset_utf7_meta.html": {
+   "category": "web/html",
+   "description": "charset utf7 meta",
+   "expect": "hostile",
+   "tags": [
+    "xss"
+   ],
+   "size": 99,
+   "sha256": "8eede428e0795e12228b07529bdee11bdf7d6da325da7c1293c7a7704fefd366",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "web/_script/web.py"
+   ]
+  },
+  "web/html/dangling_markup.html": {
+   "category": "web/html",
+   "description": "dangling markup",
+   "expect": "hostile",
+   "tags": [
+    "xss"
+   ],
+   "size": 155,
+   "sha256": "ec751ee517993136386b10d46fb12d861f8f45789bdec5bc944bd7de279d4799",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "web/_script/web.py"
+   ]
+  },
+  "web/html/entities_edge_cases.html": {
+   "category": "web/html",
+   "description": "entities edge cases",
+   "expect": "valid",
+   "tags": [
+    "xss"
+   ],
+   "size": 141,
+   "sha256": "ad8620d8a63cabef1f8dde7033ccac9a0defe5f1a08e92f9247cb946b3943172",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "web/_script/web.py"
+   ]
+  },
+  "web/html/expected.json": {
+   "category": "web/html",
+   "description": "expected",
+   "expect": "valid",
+   "tags": [
+    "xss"
+   ],
+   "size": 1075,
+   "sha256": "f9b1c0304b92bf84653f4d560eff0d225d790d9e57bb2189787b456fca049139",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "web/_script/web.py"
+   ]
+  },
+  "web/html/form_formaction_override.html": {
+   "category": "web/html",
+   "description": "form formaction override",
+   "expect": "hostile",
+   "tags": [
+    "xss"
+   ],
+   "size": 265,
+   "sha256": "31e0f0b37f05ed5b842d334e1520c36e07fa84e3f455f1ee32a4231eae72d311",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "web/_script/web.py"
+   ]
+  },
+  "web/html/iframe_srcdoc_and_sandbox_escape.html": {
+   "category": "web/html",
+   "description": "iframe srcdoc and sandbox escape",
+   "expect": "hostile",
+   "tags": [
+    "xss"
+   ],
+   "size": 150,
+   "sha256": "009cc2ef8e52be5cc4350eaa51dd35328f9ccbfee30b1a221e059853e63ba774",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "web/_script/web.py"
+   ]
+  },
+  "web/html/meta_refresh_javascript_and_external.html": {
+   "category": "web/html",
+   "description": "meta refresh javascript and external",
+   "expect": "hostile",
+   "tags": [
+    "xss"
+   ],
+   "size": 180,
+   "sha256": "45483b83f5ea8d16e0f7f68de0a1badec6ed9ab6cbf709c67c1a3e30d0c7314e",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "web/_script/web.py"
+   ]
+  },
+  "web/html/mxss_sanitizer_bypass_samples.html": {
+   "category": "web/html",
+   "description": "mxss sanitizer bypass samples",
+   "expect": "hostile",
+   "tags": [
+    "xss"
+   ],
+   "size": 615,
+   "sha256": "36264fe9688ee30e31d42aebdf1a444c1bb28f44825e0e3b66d06504d026ff00",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "web/_script/web.py"
+   ]
+  },
+  "web/html/nested_10000_div.html": {
+   "category": "web/html",
+   "description": "nested 10000 div",
+   "expect": "hostile",
+   "tags": [
+    "resource_exhaustion",
+    "xss"
+   ],
+   "size": 110039,
+   "sha256": "c97ba52ef97ac76c573b64fae9d5bf178e33226cda47fd2e09a9a131fa5e8804",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text, with very long lines (65536), with no line terminators",
+   "extension": "html",
+   "generator": [
+    "web/_script/web.py"
+   ]
+  },
+  "web/http/broken_bare_lf_and_space_before_colon.http": {
+   "category": "web/http",
+   "description": "broken bare lf and space before colon",
+   "expect": "broken",
+   "tags": [],
+   "size": 63,
+   "sha256": "76c3465d72504663e7a2c63d50a714d520bc29727e64ac35812020c5a26d053e",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "http",
+   "generator": [
+    "web/_script/web.py"
+   ]
+  },
+  "web/http/request_duplicate_and_folded_headers.http": {
+   "category": "web/http",
+   "description": "request duplicate and folded headers",
+   "expect": "valid",
+   "tags": [],
+   "size": 206,
+   "sha256": "2f1b37f961dd911a5f83da0ac26ca0abe5fd6e018099d25e97d45cdbffe54c35",
+   "mime": "text/plain",
+   "format": "ASCII text, with CRLF line terminators",
+   "extension": "http",
+   "generator": [
+    "web/_script/web.py"
+   ]
+  },
+  "web/http/request_forms_connect_options_absolute.http": {
+   "category": "web/http",
+   "description": "request forms connect options absolute",
+   "expect": "valid",
+   "tags": [],
+   "size": 206,
+   "sha256": "6a99d9d2d03de1ce7808af006fdaa5db2d0809f783e332fc1ed7127dbe0b9096",
+   "mime": "text/plain",
+   "format": "ASCII text, with CRLF line terminators",
+   "extension": "http",
+   "generator": [
+    "web/_script/web.py"
+   ]
+  },
+  "web/http/request_get.http": {
+   "category": "web/http",
+   "description": "request get",
+   "expect": "valid",
+   "tags": [],
+   "size": 165,
+   "sha256": "80a9f9f26cf0f95eee098bf985b53c0bbe6d19f412b8177b0659a10dd07b2e9c",
+   "mime": "text/plain",
+   "format": "ASCII text, with CRLF line terminators",
+   "extension": "http",
+   "generator": [
+    "web/_script/web.py"
+   ]
+  },
+  "web/http/request_multipart_upload_traversal_filename.http": {
+   "category": "web/http",
+   "description": "request multipart upload traversal filename",
+   "expect": "hostile",
+   "tags": [
+    "path_traversal"
+   ],
+   "size": 626,
+   "sha256": "3ebbaf7753a67e87ea45aabc2454eb0b6d9a567635d6c62c0a8be7a84152e05a",
+   "mime": "text/plain",
+   "format": "ASCII text, with CRLF line terminators",
+   "extension": "http",
+   "generator": [
+    "web/_script/web.py"
+   ]
+  },
+  "web/http/request_post_chunked_with_trailer.http": {
+   "category": "web/http",
+   "description": "request post chunked with trailer",
+   "expect": "valid",
+   "tags": [],
+   "size": 177,
+   "sha256": "53edd86d4820caf3667b94f587f693444b8b9011d2bf2ac63ca908b13361864d",
+   "mime": "text/plain",
+   "format": "ASCII text, with CRLF line terminators",
+   "extension": "http",
+   "generator": [
+    "web/_script/web.py"
+   ]
+  },
+  "web/http/response_204_and_304_with_content_length.http": {
+   "category": "web/http",
+   "description": "response 204 and 304 with content length",
+   "expect": "valid",
+   "tags": [],
+   "size": 109,
+   "sha256": "70cff2191bada03fec01855cfad2d3c3abe1ab2edbe06898ada456d2bca7016c",
+   "mime": "text/plain",
+   "format": "ASCII text, with CRLF line terminators",
+   "extension": "http",
+   "generator": [
+    "web/_script/web.py"
+   ]
+  },
+  "web/http/response_chunked_gzip.http": {
+   "category": "web/http",
+   "description": "response chunked gzip",
+   "expect": "valid",
+   "tags": [],
+   "size": 555,
+   "sha256": "60c0edabd322420fbaae9a31ee9d16cb17935774ac880811dae3661a957e221d",
+   "mime": "text/plain",
+   "format": "ASCII text, with CRLF, LF line terminators",
+   "extension": "http",
+   "generator": [
+    "web/_script/web.py"
+   ]
+  },
+  "web/http/response_content_encoding_br.http": {
+   "category": "web/http",
+   "description": "response content encoding br",
+   "expect": "valid",
+   "tags": [],
+   "size": 414,
+   "sha256": "bd176d8ef279a3712375c83bc0823683ed623bda475930c370289165e5b2a579",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "http",
+   "generator": [
+    "web/_script/security_txt_signed.sh",
+    "web/_script/web.py"
+   ]
+  },
+  "web/http/response_content_encoding_gzip.http": {
+   "category": "web/http",
+   "description": "response content encoding gzip",
+   "expect": "valid",
+   "tags": [],
+   "size": 427,
+   "sha256": "4ae3f5bbcf83db072671328c64e57b0d1a2a2b10bb58fc7c9e51a4cf5813f8a7",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "http",
+   "generator": [
+    "web/_script/security_txt_signed.sh",
+    "web/_script/web.py"
+   ]
+  },
+  "web/http/response_content_encoding_gzip_then_br.http": {
+   "category": "web/http",
+   "description": "response content encoding gzip then br",
+   "expect": "valid",
+   "tags": [],
+   "size": 435,
+   "sha256": "7990821b494b42d58e407d59edd8f78012c81f6bbeadb77038d616a576bb47d8",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "http",
+   "generator": [
+    "web/_script/security_txt_signed.sh",
+    "web/_script/web.py"
+   ]
+  },
+  "web/http/response_content_encoding_zstd.http": {
+   "category": "web/http",
+   "description": "response content encoding zstd",
+   "expect": "valid",
+   "tags": [],
+   "size": 428,
+   "sha256": "b2b250d4ac334174cf549de72c9d78849799ea7db2d24fe5fa60a4f44350d002",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "http",
+   "generator": [
+    "web/_script/security_txt_signed.sh",
+    "web/_script/web.py"
+   ]
+  },
+  "web/http/response_informational_100_103_then_200.http": {
+   "category": "web/http",
+   "description": "response informational 100 103 then 200",
+   "expect": "valid",
+   "tags": [],
+   "size": 199,
+   "sha256": "36da8d696a24e9dc2660dcced5f5ae2bd304d159968f7e5e20621b9a67246fa0",
+   "mime": "text/plain",
+   "format": "ASCII text, with CRLF line terminators",
+   "extension": "http",
+   "generator": [
+    "web/_script/web.py"
+   ]
+  },
+  "web/http/response_set_cookie_variants.http": {
+   "category": "web/http",
+   "description": "response set cookie variants",
+   "expect": "valid",
+   "tags": [],
+   "size": 610,
+   "sha256": "3b548da456a3ab9c7fd688c809b5264f76dcde9be1bc26cc355843b05f8b88ba",
+   "mime": "text/plain",
+   "format": "ASCII text, with CRLF line terminators",
+   "extension": "http",
+   "generator": [
+    "web/_script/web.py"
+   ]
+  },
+  "web/parser_differential/email_addresses.txt": {
+   "category": "web/parser_differential",
+   "description": "email addresses",
+   "expect": "valid",
+   "tags": [
+    "parser_differential"
+   ],
+   "size": 758,
+   "sha256": "8a34265ea5ce2199ea278d251ec35ce696f7ef536e704facd71f84293e9aa6e2",
+   "mime": "text/plain",
+   "format": "Unicode text, UTF-8 text",
+   "extension": "txt",
+   "generator": [
+    "web/_script/web.py"
+   ]
+  },
+  "web/parser_differential/expected.json": {
+   "category": "web/parser_differential",
+   "description": "expected",
+   "expect": "valid",
+   "tags": [
+    "parser_differential"
+   ],
+   "size": 35965,
+   "sha256": "27408069ab02166192e686fa95620be4a259000f291048b765b5d079c6651be4",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "web/_script/web.py"
+   ]
+  },
+  "web/parser_differential/ip_addresses.txt": {
+   "category": "web/parser_differential",
+   "description": "ip addresses",
+   "expect": "valid",
+   "tags": [
+    "parser_differential"
+   ],
+   "size": 367,
+   "sha256": "9c0f88eebe7ab2e36b3a40721f2fbc0f9cf359208dd512cb889e4aeedf559017",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "txt",
+   "generator": [
+    "web/_script/web.py"
+   ]
+  },
+  "web/parser_differential/urls.txt": {
+   "category": "web/parser_differential",
+   "description": "urls",
+   "expect": "valid",
+   "tags": [
+    "parser_differential"
+   ],
+   "size": 1145,
+   "sha256": "ff695dc4a33165b07bc36d6eedd4c4ab6154c94c913f1e018a3b56f1c159a193",
+   "mime": "text/html",
+   "format": "HTML document text, Unicode text, UTF-8 text",
+   "extension": "txt",
+   "generator": [
+    "web/_script/web.py"
+   ]
+  },
+  "web/saved_page/page.mhtml": {
+   "category": "web/saved_page",
+   "description": "page",
+   "expect": "valid",
+   "tags": [],
+   "size": 1987,
+   "sha256": "ff51ba20040c85c4b370076267bbf95c944c2859902210c04eb31968f93ff1e5",
+   "mime": "text/plain",
+   "format": "multipart/related; type=\"text/html\";, ASCII text, with CRLF line terminators",
+   "extension": "mhtml",
+   "generator": [
+    "web/_script/web.py"
+   ]
+  },
+  "web/saved_page/page.warc.gz": {
+   "category": "web/saved_page",
+   "description": "page",
+   "expect": "valid",
+   "tags": [],
+   "size": 2692,
+   "sha256": "5cf10d977a27bf410ed1eea5f46c7065ed519b0bd2a610755b2d8b302c1c3bfb",
+   "mime": "application/gzip",
+   "format": "gzip compressed data, max compression, original size modulo 2^32 548",
+   "extension": "gz",
+   "generator": [
+    "web/_script/web.py"
+   ]
+  },
+  "web/saved_page/page.webarchive": {
+   "category": "web/saved_page",
+   "description": "page.webarchive",
+   "expect": "valid",
+   "tags": [],
+   "size": 1219,
+   "sha256": "b113da52d7b26012b3ad20515d862754319cba19882e8e5bb24a152b64d9625e",
+   "mime": "application/octet-stream",
+   "format": "Apple binary property list",
+   "extension": "webarchive",
+   "generator": [
+    "web/_script/web.py"
+   ]
+  },
+  "web/saved_page/page_single_file_data_uri.html": {
+   "category": "web/saved_page",
+   "description": "page single file data uri",
+   "expect": "valid",
+   "tags": [],
+   "size": 865,
+   "sha256": "453296bf9f87f54e3eb7d971b5bab618d6c57c80aa2c28f94f2355895a717cb4",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text, with very long lines (864)",
+   "extension": "html",
+   "generator": [
+    "web/_script/web.py"
+   ]
+  },
+  "web/site/.well-known/apple-app-site-association": {
+   "category": "web/site",
+   "description": "apple-app-site-association (.well-known)",
+   "expect": "valid",
+   "tags": [],
+   "size": 247,
+   "sha256": "167ce4e62f44289e6faee6ef4b23f2100159f4366883bb00549afb1e6e641723",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "",
+   "generator": [
+    "web/_script/web.py"
+   ]
+  },
+  "web/site/.well-known/assetlinks.json": {
+   "category": "web/site",
+   "description": "assetlinks (.well-known)",
+   "expect": "valid",
+   "tags": [],
+   "size": 357,
+   "sha256": "bc1e42fbf08150e90c37cb3f80af45450b2134d3fce84ed16c37a1503e8dc1f1",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "web/_script/web.py"
+   ]
+  },
+  "web/site/.well-known/mta-sts.txt": {
+   "category": "web/site",
+   "description": "mta-sts (.well-known)",
+   "expect": "valid",
+   "tags": [],
+   "size": 106,
+   "sha256": "f4097e41d79c217bf2ef0ba2879fa89f584bc34280ccac54234fe88b5e362448",
+   "mime": "text/plain",
+   "format": "ASCII text, with CRLF line terminators",
+   "extension": "txt",
+   "generator": [
+    "web/_script/web.py"
+   ]
+  },
+  "web/site/.well-known/openid-configuration": {
+   "category": "web/site",
+   "description": "openid-configuration (.well-known)",
+   "expect": "valid",
+   "tags": [],
+   "size": 587,
+   "sha256": "a5df60a49ea9907cec5293c16fc9fe80bcc459f0b1c3b4f5e63d133235aaa50b",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "",
+   "generator": [
+    "web/_script/web.py"
+   ]
+  },
+  "web/site/.well-known/security.txt": {
+   "category": "web/site",
+   "description": "security (.well-known)",
+   "expect": "valid",
+   "tags": [],
+   "size": 307,
+   "sha256": "c9e2b7f73a1b91e9297042dc5adb9cacfc0dabbc5b941d6da6206228c1164c58",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "txt",
+   "generator": [
+    "web/_script/security_txt_signed.sh",
+    "web/_script/web.py"
+   ]
+  },
+  "web/site/.well-known/security_expired.txt": {
+   "category": "web/site",
+   "description": "security expired (.well-known)",
+   "expect": "broken",
+   "tags": [],
+   "size": 307,
+   "sha256": "c6c1e8b99e5471770aa729016c2e1cc4ecbc61cadb97d47cad689a5be1fbe201",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "txt",
+   "generator": [
+    "web/_script/web.py"
+   ]
+  },
+  "web/site/.well-known/webauthn": {
+   "category": "web/site",
+   "description": "webauthn (.well-known)",
+   "expect": "valid",
+   "tags": [],
+   "size": 58,
+   "sha256": "381b12d952184de2c8182621e9ed10e378d16696b0ee5a3c096b0069c5fd642a",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "",
+   "generator": [
+    "web/_script/web.py"
+   ]
+  },
+  "web/site/ads.txt": {
+   "category": "web/site",
+   "description": "ads",
+   "expect": "valid",
+   "tags": [],
+   "size": 98,
+   "sha256": "e7f640e61f1e4830296a1e627fae24dea020ea7e0dd315b934fd57ac029fc0e0",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "txt",
+   "generator": [
+    "web/_script/web.py"
+   ]
+  },
+  "web/site/csp_report.json": {
+   "category": "web/site",
+   "description": "csp report",
+   "expect": "valid",
+   "tags": [],
+   "size": 430,
+   "sha256": "d823fe59bcb5aa3ea67001d514d56bede8bd60c489259c40853a553c78786bba",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "web/_script/web.py"
+   ]
+  },
+  "web/site/feed.json": {
+   "category": "web/site",
+   "description": "feed",
+   "expect": "valid",
+   "tags": [],
+   "size": 691,
+   "sha256": "7001b6e8dc70c88ede1fb469f1cabe3cc01f5f0f7828ad226d7c84936bf9ac4c",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "web/_script/web.py"
+   ]
+  },
+  "web/site/feed_atom.xml": {
+   "category": "web/site",
+   "description": "feed atom",
+   "expect": "valid",
+   "tags": [],
+   "size": 797,
+   "sha256": "efc2dcda4017923844e68e25fb5994ace255f5cb2f8e6fcb8440ecbca080faf8",
+   "mime": "text/xml",
+   "format": "XML 1.0 document text, ASCII text, with very long lines (757)",
+   "extension": "xml",
+   "generator": [
+    "web/_script/web.py"
+   ]
+  },
+  "web/site/feed_rss2.xml": {
+   "category": "web/site",
+   "description": "feed rss2",
+   "expect": "valid",
+   "tags": [],
+   "size": 1076,
+   "sha256": "c6d4f35e1a339203140a46db8306ce96878808b441bbca0e64d48a5bded7a81c",
+   "mime": "text/xml",
+   "format": "XML 1.0 document text, ASCII text, with very long lines (1036)",
+   "extension": "xml",
+   "generator": [
+    "web/_script/web.py"
+   ]
+  },
+  "web/site/feed_rss2_xxe_local_file.xml": {
+   "category": "web/site",
+   "description": "feed rss2 xxe local file",
+   "expect": "hostile",
+   "tags": [
+    "xxe"
+   ],
+   "size": 1136,
+   "sha256": "0412cdf217a13f06092468bad65f044f4ed8e86be8d11ffe128ea66245ce8714",
+   "mime": "text/xml",
+   "format": "XML 1.0 document text, ASCII text, with very long lines (1037)",
+   "extension": "xml",
+   "generator": [
+    "web/_script/web.py"
+   ]
+  },
+  "web/site/manifest.webmanifest": {
+   "category": "web/site",
+   "description": "manifest.webmanifest",
+   "expect": "valid",
+   "tags": [],
+   "size": 599,
+   "sha256": "a4e89d1e7972eefa08680839b58d752c528bb6a39a5c79c0c688fc44e5757625",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "webmanifest",
+   "generator": [
+    "web/_script/web.py"
+   ]
+  },
+  "web/site/proxy.pac": {
+   "category": "web/site",
+   "description": "proxy",
+   "expect": "valid",
+   "tags": [],
+   "size": 379,
+   "sha256": "67ebc6bd35b1ba435e30bb60c8baece7f535cf711ba603d63cdf14e8c8849fbc",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "pac",
+   "generator": [
+    "web/_script/web.py"
+   ]
+  },
+  "web/site/reporting_api_reports.json": {
+   "category": "web/site",
+   "description": "reporting api reports",
+   "expect": "valid",
+   "tags": [],
+   "size": 625,
+   "sha256": "a82d92eeb47c9cd7dfd517d6adc82351c228c31d27709afa129d822bf99bbe4f",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "web/_script/web.py"
+   ]
+  },
+  "web/site/robots.txt": {
+   "category": "web/site",
+   "description": "robots",
+   "expect": "valid",
+   "tags": [],
+   "size": 245,
+   "sha256": "3ee16038d70eb9d89e89df9167732330d15e27c54028df40e63c14bc892ec4e7",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "txt",
+   "generator": [
+    "web/_script/web.py"
+   ]
+  },
+  "web/site/sitemap.xml": {
+   "category": "web/site",
+   "description": "sitemap",
+   "expect": "valid",
+   "tags": [],
+   "size": 534,
+   "sha256": "7f086bb9a5cba14bcd477be86b7ec097766aabdac17d248ab84a3c2a88643114",
+   "mime": "text/xml",
+   "format": "XML 1.0 document text, ASCII text, with very long lines (494)",
+   "extension": "xml",
+   "generator": [
+    "web/_script/web.py"
+   ]
+  },
+  "web/site/sitemap_index.xml": {
+   "category": "web/site",
+   "description": "sitemap index",
+   "expect": "valid",
+   "tags": [],
+   "size": 295,
+   "sha256": "872b2b0c1096f7523819c2bdc408fa160329964b41e5b913998683b227c95d71",
+   "mime": "text/xml",
+   "format": "XML 1.0 document text, ASCII text",
+   "extension": "xml",
+   "generator": [
+    "web/_script/web.py"
    ]
   },
   "wrong_extension/deceptive_name/.hidden.png": {

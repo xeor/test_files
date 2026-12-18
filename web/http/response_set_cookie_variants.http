@@ -1,0 +1,15 @@
+HTTP/1.1 200 OK
+Date: Mon, 24 Jun 2013 12:00:00 GMT
+Content-Length: 0
+Set-Cookie: __Host-session=abc; Path=/; Secure; HttpOnly; SameSite=Strict
+Set-Cookie: __Secure-id=1; Secure; Domain=test-files.example
+Set-Cookie: partitioned=1; Secure; Path=/; SameSite=None; Partitioned
+Set-Cookie: legacy=1; expires=Wednesday, 09-Nov-99 23:12:40 GMT; path=/
+Set-Cookie: delete=; Max-Age=0
+Set-Cookie: dot=1; Domain=.test-files.example
+Set-Cookie: quoted="a b;c"; Path=/
+Set-Cookie: =nameless
+Set-Cookie: novalue
+Set-Cookie: comma=a, b=c
+Set-Cookie: __Host-bad=1; Domain=test-files.example; Secure; Path=/
+

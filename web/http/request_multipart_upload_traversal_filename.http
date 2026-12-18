@@ -1,0 +1,24 @@
+POST /upload HTTP/1.1
+Host: test-files.example
+Content-Type: multipart/form-data; boundary=----b
+Content-Length: 503
+
+------b
+Content-Disposition: form-data; name="title"
+
+report
+------b
+Content-Disposition: form-data; name="file"; filename="../../../etc/cron.d/x"
+Content-Type: text/plain
+
+* * * * * root echo test-files-code-execution
+------b
+Content-Disposition: form-data; name="file2"; filename="safe.txt"; filename*=UTF-8''..%2F..%2Fshell.php
+Content-Type: image/jpeg
+
+<?php echo "test-files"; ?>
+------b
+Content-Disposition: form-data; name="file3"; filename="C:\Windows\win.ini"
+
+[x]
+------b--

@@ -1,0 +1,15 @@
+{
+ "csp-report": {
+  "document-uri": "https://test-files.example/",
+  "referrer": "",
+  "violated-directive": "script-src-elem",
+  "effective-directive": "script-src-elem",
+  "original-policy": "default-src 'self'; report-uri /csp",
+  "disposition": "enforce",
+  "blocked-uri": "https://test-files.invalid/x.js",
+  "line-number": 1,
+  "source-file": "https://test-files.example/",
+  "status-code": 200,
+  "script-sample": ""
+ }
+}

@@ -1,0 +1,12 @@
+GET / HTTP/1.1
+Host: test-files.example
+Host: other.example
+X-Folded: first
+ continued with obs-fold
+Content-Length: 0
+Content-Length: 0
+Cookie: a=1
+Cookie: b=2
+X-Empty:
+X-Spaces   :   value  
+

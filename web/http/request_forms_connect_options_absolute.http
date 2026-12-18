@@ -1,0 +1,11 @@
+CONNECT test-files.example:443 HTTP/1.1
+Host: test-files.example:443
+
+
+OPTIONS * HTTP/1.1
+Host: test-files.example
+
+
+GET http://test-files.example/absolute?x=1 HTTP/1.1
+Host: test-files.example
+
