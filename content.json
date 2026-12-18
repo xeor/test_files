@@ -49,6 +49,7 @@
   "data/ml": "Tiny ML model and tensor files",
   "data/edge_case": "Parser attacks and awkward data: XXE, bombs, deep nesting, CSV quirks",
   "disk_image": "Filesystem, partitioned disk and VM disk images",
+  "disk_image/edge_case": "Partition tables with bad CRCs, hybrid/overlapping/looping MBRs, FAT with a deleted file",
   "email": "Email, mailboxes, calendar and contacts",
   "font": "Fonts",
   "font/bitmap": "BDF and PCF bitmap fonts",
@@ -11383,6 +11384,137 @@
     "data/_script/statistics_ml.py"
    ]
   },
+  "disk_image/edge_case/fat12_deleted_file_recoverable.img": {
+   "category": "disk_image/edge_case",
+   "description": "fat12 deleted file recoverable",
+   "expect": "valid",
+   "tags": [
+    "forensic"
+   ],
+   "size": 131072,
+   "sha256": "76d7462cec9fc570942c5899bb5abfccbbd8f912f2703a38e685c85e17c1e5a3",
+   "mime": "application/octet-stream",
+   "format": "DOS/MBR boot sector, code offset 0x3c+2, OEM-ID \"TESTFILE\", root entries 64, sectors 256 (volumes <=32 MB), Media descriptor 0xf8, sectors/FAT 1, sectors/track 32, serial number 0x13062400, label: \"TESTFILES  \", FAT (12 bit)",
+   "extension": "img",
+   "generator": [
+    "disk_image/_script/filesystems_container.sh",
+    "disk_image/_script/more.py"
+   ]
+  },
+  "disk_image/edge_case/gpt_backup_header_bad_crc.img": {
+   "category": "disk_image/edge_case",
+   "description": "gpt backup header bad crc",
+   "expect": "broken",
+   "tags": [],
+   "size": 172032,
+   "sha256": "fcbde307e871e2b62d78c1ce6aa90ff6614f52082c1d27875c2df17adf491768",
+   "mime": "application/octet-stream",
+   "format": "DOS/MBR boot sector; partition 1 : ID=0xee, start-CHS (0x0,0,2), end-CHS (0x3ff,255,63), startsector 1, 335 sectors, extended partition table (last)",
+   "extension": "img",
+   "generator": [
+    "disk_image/_script/more.py"
+   ]
+  },
+  "disk_image/edge_case/gpt_hybrid_mbr.img": {
+   "category": "disk_image/edge_case",
+   "description": "gpt hybrid mbr",
+   "expect": "valid",
+   "tags": [],
+   "size": 172032,
+   "sha256": "db19a168eca7d2035d989e493b3839d572430e90fcfc105ca430e409128b97e1",
+   "mime": "application/octet-stream",
+   "format": "DOS/MBR boot sector; partition 1 : ID=0xee, start-CHS (0x0,0,2), end-CHS (0x3ff,255,63), startsector 1, 39 sectors; partition 2 : ID=0x1, active, start-CHS (0x3ff,254,63), end-CHS (0x3ff,254,63), startsector 40, 256 sectors",
+   "extension": "img",
+   "generator": [
+    "disk_image/_script/more.py"
+   ]
+  },
+  "disk_image/edge_case/gpt_partition_entries_bad_crc.img": {
+   "category": "disk_image/edge_case",
+   "description": "gpt partition entries bad crc",
+   "expect": "broken",
+   "tags": [],
+   "size": 172032,
+   "sha256": "de24216eda2bfa8508db7f64994a7b4baad50c03d17a58b7d752bcb02d60f5d0",
+   "mime": "application/octet-stream",
+   "format": "DOS/MBR boot sector; partition 1 : ID=0xee, start-CHS (0x0,0,2), end-CHS (0x3ff,255,63), startsector 1, 335 sectors, extended partition table (last)",
+   "extension": "img",
+   "generator": [
+    "disk_image/_script/more.py"
+   ]
+  },
+  "disk_image/edge_case/gpt_primary_header_bad_crc_backup_ok.img": {
+   "category": "disk_image/edge_case",
+   "description": "gpt primary header bad crc backup ok",
+   "expect": "broken",
+   "tags": [],
+   "size": 172032,
+   "sha256": "fe1ab2c517ce99df073b898b5f140595eaf47401e39bc5ba963757f688af8c5a",
+   "mime": "application/octet-stream",
+   "format": "DOS/MBR boot sector; partition 1 : ID=0xee, start-CHS (0x0,0,2), end-CHS (0x3ff,255,63), startsector 1, 335 sectors, extended partition table (last)",
+   "extension": "img",
+   "generator": [
+    "disk_image/_script/more.py"
+   ]
+  },
+  "disk_image/edge_case/gpt_protective_mbr_size_mismatch.img": {
+   "category": "disk_image/edge_case",
+   "description": "gpt protective mbr size mismatch",
+   "expect": "broken",
+   "tags": [],
+   "size": 172032,
+   "sha256": "5922b9ad95ce07569ec69869fce19b4461a8e662c225b23c9ac5a0b91ffbf65c",
+   "mime": "application/octet-stream",
+   "format": "DOS/MBR boot sector; partition 1 : ID=0xee, start-CHS (0x0,0,2), end-CHS (0x3ff,255,63), startsector 1, 100 sectors, extended partition table (last)",
+   "extension": "img",
+   "generator": [
+    "disk_image/_script/more.py"
+   ]
+  },
+  "disk_image/edge_case/mbr_extended_partition_ebr_loop.img": {
+   "category": "disk_image/edge_case",
+   "description": "mbr extended partition ebr loop",
+   "expect": "hostile",
+   "tags": [
+    "resource_exhaustion"
+   ],
+   "size": 139264,
+   "sha256": "92af96e286ca25c19a10e5b2266822e89fed4947159d6d667fc6e1c57b9a218c",
+   "mime": "application/octet-stream",
+   "format": "DOS/MBR boot sector; partition 1 : ID=0x1, active, start-CHS (0x3ff,254,63), end-CHS (0x3ff,254,63), startsector 8, 256 sectors; partition 2 : ID=0x5, start-CHS (0x3ff,254,63), end-CHS (0x3ff,254,63), startsector 264, 8 sectors",
+   "extension": "img",
+   "generator": [
+    "disk_image/_script/more.py"
+   ]
+  },
+  "disk_image/edge_case/mbr_overlapping_partitions.img": {
+   "category": "disk_image/edge_case",
+   "description": "mbr overlapping partitions",
+   "expect": "broken",
+   "tags": [],
+   "size": 135168,
+   "sha256": "116b24ee9d647b62648393577fca2eafd9c21837687d9d2e6a5de2f67f137f44",
+   "mime": "application/octet-stream",
+   "format": "DOS/MBR boot sector; partition 1 : ID=0x1, active, start-CHS (0x3ff,254,63), end-CHS (0x3ff,254,63), startsector 8, 256 sectors; partition 2 : ID=0x83, start-CHS (0x3ff,254,63), end-CHS (0x3ff,254,63), startsector 24, 64 sectors",
+   "extension": "img",
+   "generator": [
+    "disk_image/_script/more.py"
+   ]
+  },
+  "disk_image/edge_case/mbr_partition_beyond_disk_end.img": {
+   "category": "disk_image/edge_case",
+   "description": "mbr partition beyond disk end",
+   "expect": "broken",
+   "tags": [],
+   "size": 135168,
+   "sha256": "e668087ad64629faef6f5a31f07abf29429a9628915230835c747be185aaecc2",
+   "mime": "application/octet-stream",
+   "format": "DOS/MBR boot sector; partition 1 : ID=0x1, active, start-CHS (0x3ff,254,63), end-CHS (0x3ff,254,63), startsector 8, 256 sectors; partition 2 : ID=0x83, start-CHS (0x3ff,254,63), end-CHS (0x3ff,254,63), startsector 1048576, 1048576 sectors",
+   "extension": "img",
+   "generator": [
+    "disk_image/_script/more.py"
+   ]
+  },
   "disk_image/fat12_128KiB.img": {
    "category": "disk_image",
    "description": "fat12 128KiB",
@@ -11394,7 +11526,9 @@
    "format": "DOS/MBR boot sector, code offset 0x3c+2, OEM-ID \"TESTFILE\", root entries 64, sectors 256 (volumes <=32 MB), Media descriptor 0xf8, sectors/FAT 1, sectors/track 32, serial number 0x13062400, label: \"TESTFILES  \", FAT (12 bit)",
    "extension": "img",
    "generator": [
-    "disk_image/_script/disk_image.py"
+    "disk_image/_script/disk_image.py",
+    "disk_image/_script/filesystems_container.sh",
+    "disk_image/_script/more.py"
    ]
   },
   "disk_image/gpt_disk_fat12_partition.img": {
@@ -11408,7 +11542,25 @@
    "format": "DOS/MBR boot sector; partition 1 : ID=0xee, start-CHS (0x0,0,2), end-CHS (0x3ff,255,63), startsector 1, 335 sectors, extended partition table (last)",
    "extension": "img",
    "generator": [
-    "disk_image/_script/disk_image.py"
+    "disk_image/_script/disk_image.py",
+    "disk_image/_script/filesystems_container.sh",
+    "disk_image/_script/more.py"
+   ]
+  },
+  "disk_image/gpt_disk_fat12_partition.img.xz": {
+   "category": "disk_image",
+   "description": "gpt disk fat12 partition",
+   "expect": "valid",
+   "tags": [],
+   "size": 784,
+   "sha256": "154fd2edf1f38f9ecb3164c14f9b151852d24faaec3d30c058837deaefee090f",
+   "mime": "application/x-xz",
+   "format": "XZ compressed data, checksum CRC64",
+   "extension": "xz",
+   "generator": [
+    "disk_image/_script/disk_image.py",
+    "disk_image/_script/filesystems_container.sh",
+    "disk_image/_script/more.py"
    ]
   },
   "disk_image/gpt_disk_fat12_partition.qcow2": {
@@ -11422,7 +11574,25 @@
    "format": "QEMU QCOW2 Image (v3), 172032 bytes",
    "extension": "qcow2",
    "generator": [
-    "disk_image/_script/disk_image.py"
+    "disk_image/_script/disk_image.py",
+    "disk_image/_script/filesystems_container.sh",
+    "disk_image/_script/more.py"
+   ]
+  },
+  "disk_image/gpt_disk_fat12_partition.vdi": {
+   "category": "disk_image",
+   "description": "gpt disk fat12 partition",
+   "expect": "valid",
+   "tags": [],
+   "size": 1049600,
+   "sha256": "df4f9c1ccb546b69ff75d90f6a6148786d87e5ce5e127fd5d23848dd5162fe97",
+   "mime": "application/octet-stream",
+   "format": "VirtualBox Disk Image, major 1, minor 1 (<<< QEMU VM Virtual Disk Image >>>), 172032 bytes",
+   "extension": "vdi",
+   "generator": [
+    "disk_image/_script/disk_image.py",
+    "disk_image/_script/filesystems_container.sh",
+    "disk_image/_script/more.py"
    ]
   },
   "disk_image/gpt_disk_fat12_partition.vhd": {
@@ -11436,7 +11606,25 @@
    "format": "DOS/MBR boot sector; partition 1 : ID=0xee, start-CHS (0x0,0,2), end-CHS (0x3ff,255,63), startsector 1, 335 sectors, extended partition table (last)",
    "extension": "vhd",
    "generator": [
-    "disk_image/_script/disk_image.py"
+    "disk_image/_script/disk_image.py",
+    "disk_image/_script/filesystems_container.sh",
+    "disk_image/_script/more.py"
+   ]
+  },
+  "disk_image/gpt_disk_fat12_partition.vhdx": {
+   "category": "disk_image",
+   "description": "gpt disk fat12 partition",
+   "expect": "valid",
+   "tags": [],
+   "size": 16777216,
+   "sha256": "9c1a98757e72d658f731795125248eea862b797e1e686d89d29abbe492c51c96",
+   "mime": "application/octet-stream",
+   "format": "Microsoft Disk Image eXtended, by QEMU v11.1.4, sequence 0x16ae03f6, NO Log Signature; region, 2 entries, id BAT, at 0x200000, Required 0, id Metadata, at 0x300000, Required 0",
+   "extension": "vhdx",
+   "generator": [
+    "disk_image/_script/disk_image.py",
+    "disk_image/_script/filesystems_container.sh",
+    "disk_image/_script/more.py"
    ]
   },
   "disk_image/gpt_disk_fat12_partition.vmdk": {
@@ -11450,7 +11638,65 @@
    "format": "VMware4 disk image",
    "extension": "vmdk",
    "generator": [
-    "disk_image/_script/disk_image.py"
+    "disk_image/_script/disk_image.py",
+    "disk_image/_script/filesystems_container.sh",
+    "disk_image/_script/more.py"
+   ]
+  },
+  "disk_image/gpt_disk_fat12_partition_dynamic.vhd": {
+   "category": "disk_image",
+   "description": "gpt disk fat12 partition dynamic",
+   "expect": "valid",
+   "tags": [],
+   "size": 2100224,
+   "sha256": "f293347b719e697aa9c4245a3582ae84ef4156993f62240100d42691c35c8fc9",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "vhd",
+   "generator": [
+    "disk_image/_script/more.py"
+   ]
+  },
+  "disk_image/gpt_disk_fat12_partition_monolithic_sparse.vmdk": {
+   "category": "disk_image",
+   "description": "gpt disk fat12 partition monolithic sparse",
+   "expect": "valid",
+   "tags": [],
+   "size": 196608,
+   "sha256": "99304115a5485cccc9fe267ec69eeb6b1cf77f1f78a22fc045d6fdef861d19b9",
+   "mime": "application/octet-stream",
+   "format": "VMware4 disk image",
+   "extension": "vmdk",
+   "generator": [
+    "disk_image/_script/more.py"
+   ]
+  },
+  "disk_image/iso9660_eltorito_no_emulation_boot.iso": {
+   "category": "disk_image",
+   "description": "iso9660 eltorito no emulation boot",
+   "expect": "valid",
+   "tags": [],
+   "size": 75776,
+   "sha256": "4816191f2e3f1d68ee6b559aecbb298ce37bb98a58e7ee5191f880e19bbcd49d",
+   "mime": "application/x-iso9660-image",
+   "format": "ISO 9660 CD-ROM filesystem data 'TESTFILES' (bootable)",
+   "extension": "iso",
+   "generator": [
+    "disk_image/_script/more.py"
+   ]
+  },
+  "disk_image/iso9660_udf_2.60_bridge.iso": {
+   "category": "disk_image",
+   "description": "iso9660 udf 2.60 bridge",
+   "expect": "valid",
+   "tags": [],
+   "size": 573440,
+   "sha256": "ad2ec71971d1d0cbd0bca79ad90d66889b821a8c074fb393c978d22e050c55f1",
+   "mime": "application/x-iso9660-image",
+   "format": "ISO 9660 CD-ROM filesystem data 'TESTFILES'",
+   "extension": "iso",
+   "generator": [
+    "disk_image/_script/more.py"
    ]
   },
   "disk_image/mbr_disk_fat12_partition.img": {
@@ -11464,7 +11710,23 @@
    "format": "DOS/MBR boot sector; partition 1 : ID=0x1, active, start-CHS (0x3ff,254,63), end-CHS (0x3ff,254,63), startsector 8, 256 sectors",
    "extension": "img",
    "generator": [
-    "disk_image/_script/disk_image.py"
+    "disk_image/_script/disk_image.py",
+    "disk_image/_script/more.py"
+   ]
+  },
+  "disk_image/test-files.ova": {
+   "category": "disk_image",
+   "description": "test-files",
+   "expect": "valid",
+   "tags": [],
+   "size": 143360,
+   "sha256": "25230d05f14bd0719b147624ecda30bd900399a1af8e791131f29c189922ff3d",
+   "mime": "application/x-tar",
+   "format": "POSIX tar archive",
+   "extension": "ova",
+   "generator": [
+    "disk_image/_script/filesystems_container.sh",
+    "disk_image/_script/more.py"
    ]
   },
   "email/calendar_contact/calendar.ics": {
