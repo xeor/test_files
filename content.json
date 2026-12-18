@@ -14676,6 +14676,23 @@
     "network/_script/capture.py"
    ]
   },
+  "network/pcap/dhcp_dora_and_rogue_offer.pcap": {
+   "category": "network",
+   "description": "dhcp dora and rogue offer (pcap)",
+   "expect": "hostile",
+   "tags": [
+    "attack_traffic",
+    "fake_secret"
+   ],
+   "size": 1756,
+   "sha256": "02e8a2dd85811b67a3a66d6c4602cf0bd2431ccdc38604e28c455d6855e40017",
+   "mime": "application/vnd.tcpdump.pcap",
+   "format": "pcap capture file, microsecond ts (little-endian) - version 2.4 (Ethernet, capture length 65535)",
+   "extension": "pcap",
+   "generator": [
+    "network/_script/protocols.py"
+   ]
+  },
   "network/pcap/dns_tunnelling_exfiltration.pcap": {
    "category": "network",
    "description": "dns tunnelling exfiltration (pcap)",
@@ -14691,6 +14708,89 @@
    "extension": "pcap",
    "generator": [
     "network/_script/capture.py"
+   ]
+  },
+  "network/pcap/http_request_smuggling.pcap": {
+   "category": "network",
+   "description": "http request smuggling (pcap)",
+   "expect": "hostile",
+   "tags": [
+    "attack_traffic",
+    "fake_secret"
+   ],
+   "size": 2955,
+   "sha256": "6a169c24cd61c3928db0f2da1df9e8d6fc88ba3542c8502df7100e71ceef988a",
+   "mime": "application/vnd.tcpdump.pcap",
+   "format": "pcap capture file, microsecond ts (little-endian) - version 2.4 (Ethernet, capture length 65535)",
+   "extension": "pcap",
+   "generator": [
+    "network/_script/protocols.py"
+   ]
+  },
+  "network/pcap/ipv6_ndp_slaac_dhcpv6_extension_headers.pcap": {
+   "category": "network",
+   "description": "ipv6 ndp slaac dhcpv6 extension headers (pcap)",
+   "expect": "valid",
+   "tags": [
+    "fake_secret"
+   ],
+   "size": 1322,
+   "sha256": "ee92fc9903e34b3f833c0bbb3cad4f9831dbdc70e48f80c22658a94f42fa707a",
+   "mime": "application/vnd.tcpdump.pcap",
+   "format": "pcap capture file, microsecond ts (little-endian) - version 2.4 (Ethernet, capture length 65535)",
+   "extension": "pcap",
+   "generator": [
+    "network/_script/protocols.py"
+   ]
+  },
+  "network/pcap/malformed_packets.pcap": {
+   "category": "network",
+   "description": "malformed packets (pcap)",
+   "expect": "hostile",
+   "tags": [
+    "attack_traffic",
+    "fake_secret"
+   ],
+   "size": 908,
+   "sha256": "0ec36d3e61ccb50f87d21b89bd6f3ff62686f085917c3cf278984c02e7838eb4",
+   "mime": "application/vnd.tcpdump.pcap",
+   "format": "pcap capture file, microsecond ts (little-endian) - version 2.4 (Ethernet, capture length 65535)",
+   "extension": "pcap",
+   "generator": [
+    "network/_script/protocols.py"
+   ]
+  },
+  "network/pcap/mdns_llmnr_nbns_poisoning.pcap": {
+   "category": "network",
+   "description": "mdns llmnr nbns poisoning (pcap)",
+   "expect": "hostile",
+   "tags": [
+    "attack_traffic",
+    "fake_secret"
+   ],
+   "size": 806,
+   "sha256": "d0709e98fbed089701fcb31ae3d0ab0ec3b3a971e8451100f894ca5324d364bc",
+   "mime": "application/vnd.tcpdump.pcap",
+   "format": "pcap capture file, microsecond ts (little-endian) - version 2.4 (Ethernet, capture length 65535)",
+   "extension": "pcap",
+   "generator": [
+    "network/_script/protocols.py"
+   ]
+  },
+  "network/pcap/netflow_v5_v9_ipfix.pcap": {
+   "category": "network",
+   "description": "netflow v5 v9 ipfix (pcap)",
+   "expect": "valid",
+   "tags": [
+    "fake_secret"
+   ],
+   "size": 610,
+   "sha256": "65c56b8c5df34f66cd27de22812d92a9f5cbc76fec949d2a2bafb0bea741a29d",
+   "mime": "application/vnd.tcpdump.pcap",
+   "format": "pcap capture file, microsecond ts (little-endian) - version 2.4 (Ethernet, capture length 65535)",
+   "extension": "pcap",
+   "generator": [
+    "network/_script/protocols.py"
    ]
   },
   "network/pcap/syn_port_scan.pcap": {
@@ -14724,6 +14824,23 @@
    "extension": "txt",
    "generator": [
     "network/_script/capture.py"
+   ]
+  },
+  "network/pcap/vlan_802.1q_qinq_double_tagging.pcap": {
+   "category": "network",
+   "description": "vlan 802.1q qinq double tagging (pcap)",
+   "expect": "hostile",
+   "tags": [
+    "attack_traffic",
+    "fake_secret"
+   ],
+   "size": 322,
+   "sha256": "fa39c63e23f991421a0daa9998396b4ae80f35fc6e3a653346677ab70d00f0ad",
+   "mime": "application/vnd.tcpdump.pcap",
+   "format": "pcap capture file, microsecond ts (little-endian) - version 2.4 (Ethernet, capture length 65535)",
+   "extension": "pcap",
+   "generator": [
+    "network/_script/protocols.py"
    ]
   },
   "scanner_test/antivirus/eicar.com": {
