@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Sanitizer bypass: href is set to javascript: by <set>/<animate>, not written as an attribute. Green: blocked. Red: the link ran on click. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200">
+  <rect id="box" width="200" height="200" fill="green"/>
+  <a href="#">
+    <set attributeName="href" to="javascript:document.getElementById('box').setAttribute('fill','red')"/>
+    <text x="10" y="100" font-size="20" fill="white">click (set)</text>
+  </a>
+  <a>
+    <animate attributeName="href" values="javascript:document.getElementById('box').setAttribute('fill','red')" dur="1s" fill="freeze"/>
+    <text x="10" y="140" font-size="20" fill="white">click (animate)</text>
+  </a>
+</svg>

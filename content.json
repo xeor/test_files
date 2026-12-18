@@ -46,7 +46,7 @@
   "image": "Images",
   "image/barcode": "Barcodes and QR codes, see image/barcode/expected.json",
   "image/color": "Solid colour images",
-  "image/edge_case": "Truncated, bombs, scripted SVG",
+  "image/edge_case": "Truncated, bombs, SVG attacks (script, XXE, external resources)",
   "image/metadata": "EXIF, XMP, PNG text chunks, ICC profiles",
   "image/object": "Photos of objects",
   "image/resolution": "Images with resolution markers",
@@ -8779,6 +8779,7 @@
    "description": "xml xxe ssrf cloud metadata",
    "expect": "hostile",
    "tags": [
+    "ssrf",
     "xxe"
    ],
    "size": 160,
@@ -12937,6 +12938,71 @@
     "image/edge_case/_script/edge_case.py"
    ]
   },
+  "image/edge_case/svg_animate_javascript_href.svg": {
+   "category": "image/edge_case",
+   "description": "svg animate javascript href",
+   "expect": "hostile",
+   "tags": [
+    "script"
+   ],
+   "size": 742,
+   "sha256": "b07bab5390c15b41de357e2dbe59cdf342b55d28ccab86880d5d51f3fd7ae693",
+   "mime": "image/svg+xml",
+   "format": "SVG Scalable Vector Graphics image",
+   "extension": "svg",
+   "generator": [
+    "image/edge_case/_script/edge_case.py"
+   ]
+  },
+  "image/edge_case/svg_billion_laughs.svg": {
+   "category": "image/edge_case",
+   "description": "svg billion laughs",
+   "expect": "hostile",
+   "tags": [
+    "bomb",
+    "resource_exhaustion"
+   ],
+   "size": 959,
+   "sha256": "31c9e545a307130a219f8cf64fd5866df6f809182955cfeb9c96560f88eaa6c1",
+   "mime": "image/svg+xml",
+   "format": "SVG Scalable Vector Graphics image",
+   "extension": "svg",
+   "generator": [
+    "image/edge_case/_script/edge_case.py"
+   ]
+  },
+  "image/edge_case/svg_external_resources_ssrf.svg": {
+   "category": "image/edge_case",
+   "description": "svg external resources ssrf",
+   "expect": "hostile",
+   "tags": [
+    "ssrf"
+   ],
+   "size": 1034,
+   "sha256": "5a95c30bfaa202078b1325ee1ca5b736fa51372af3325020173e4ea719209cea",
+   "mime": "image/svg+xml",
+   "format": "SVG Scalable Vector Graphics image",
+   "extension": "svg",
+   "generator": [
+    "image/edge_case/_script/edge_case.py"
+   ]
+  },
+  "image/edge_case/svg_foreignobject_script.svg": {
+   "category": "image/edge_case",
+   "description": "svg foreignobject script",
+   "expect": "hostile",
+   "tags": [
+    "script"
+   ],
+   "size": 668,
+   "sha256": "2945ee7ddc9c6601f9a15804751f467be565e4049b6e43e896f800b7ac3c0d90",
+   "mime": "image/svg+xml",
+   "format": "SVG Scalable Vector Graphics image",
+   "extension": "svg",
+   "generator": [
+    "image/edge_case/_script/edge_case.py"
+   ]
+  },
   "image/edge_case/svg_with_script.svg": {
    "category": "image/edge_case",
    "description": "svg with script",
@@ -12946,6 +13012,22 @@
    ],
    "size": 662,
    "sha256": "33c4eb2539e31f94d62f438880ddaffdf6aad031d77c25dd56ef89bfbe00f785",
+   "mime": "image/svg+xml",
+   "format": "SVG Scalable Vector Graphics image",
+   "extension": "svg",
+   "generator": [
+    "image/edge_case/_script/edge_case.py"
+   ]
+  },
+  "image/edge_case/svg_xxe_local_file.svg": {
+   "category": "image/edge_case",
+   "description": "svg xxe local file",
+   "expect": "hostile",
+   "tags": [
+    "xxe"
+   ],
+   "size": 392,
+   "sha256": "81ba0a4c47c06762f7fb7d3eb700348389e39b9d85e441be80b87246da34162e",
    "mime": "image/svg+xml",
    "format": "SVG Scalable Vector Graphics image",
    "extension": "svg",

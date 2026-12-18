@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg [
+  <!ENTITY xxe SYSTEM "file:///etc/passwd">
+]>
+<!-- Safe: the text is empty or the parser refuses the DTD. Unsafe: /etc/passwd appears in the image. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="200">
+  <rect width="400" height="200" fill="green"/>
+  <text x="10" y="30" font-size="12" fill="white">&xxe;</text>
+</svg>
