@@ -26,6 +26,7 @@
   "code/edge_case": "Trojan Source, homoglyphs, BOM, line endings, polyglots",
   "code/merge_conflict": "Conflict markers in merge, diff3 and zdiff3 style",
   "code/repo": "Git bundle with a fake secret in its history",
+  "code/syntax_error": "One syntax error per language, see code/syntax_error/expected.json",
   "code/vulnerable": "Deliberately vulnerable code, outdated dependencies, fake secrets",
   "crypto": "Keys, certificates, encrypted files, hashes and tokens",
   "crypto/certificate": "X.509 certificates",
@@ -3745,7 +3746,7 @@
    "format": "Bourne-Again shell script text executable, ASCII text",
    "extension": "bash",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/syntax_error.py"
    ]
   },
   "code/countryinfo/c/countryinfo.c": {
@@ -3759,7 +3760,7 @@
    "format": "c program text, ASCII text",
    "extension": "c",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/syntax_error.py"
    ]
   },
   "code/countryinfo/clojure/countryinfo.clj": {
@@ -3773,7 +3774,7 @@
    "format": "ASCII text",
    "extension": "clj",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/syntax_error.py"
    ]
   },
   "code/countryinfo/clojure/deps.edn": {
@@ -3801,7 +3802,7 @@
    "format": "c program text, ASCII text",
    "extension": "cpp",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/syntax_error.py"
    ]
   },
   "code/countryinfo/csharp/CountryInfo.cs": {
@@ -3815,7 +3816,8 @@
    "format": "ASCII text",
    "extension": "cs",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/repo.py",
+    "code/_script/syntax_error.py"
    ]
   },
   "code/countryinfo/csharp/CountryInfo.csproj": {
@@ -3829,7 +3831,8 @@
    "format": "ASCII text",
    "extension": "csproj",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/repo.py",
+    "code/_script/syntax_error.py"
    ]
   },
   "code/countryinfo/dart/countryinfo.dart": {
@@ -3843,7 +3846,7 @@
    "format": "Java source text, ASCII text",
    "extension": "dart",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/syntax_error.py"
    ]
   },
   "code/countryinfo/dart/pubspec.yaml": {
@@ -3857,7 +3860,8 @@
    "format": "ASCII text",
    "extension": "yaml",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/repo.py",
+    "code/_script/syntax_error.py"
    ]
   },
   "code/countryinfo/elixir/countryinfo.exs": {
@@ -3871,7 +3875,7 @@
    "format": "ASCII text",
    "extension": "exs",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/syntax_error.py"
    ]
   },
   "code/countryinfo/elixir/mix.exs": {
@@ -3885,7 +3889,8 @@
    "format": "Ruby script text, ASCII text",
    "extension": "exs",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/repo.py",
+    "code/_script/syntax_error.py"
    ]
   },
   "code/countryinfo/erlang/countryinfo.erl": {
@@ -3899,7 +3904,7 @@
    "format": "ASCII text",
    "extension": "erl",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/syntax_error.py"
    ]
   },
   "code/countryinfo/erlang/rebar.config": {
@@ -3913,7 +3918,8 @@
    "format": "CSV text",
    "extension": "config",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/repo.py",
+    "code/_script/syntax_error.py"
    ]
   },
   "code/countryinfo/fish/countryinfo.fish": {
@@ -3927,7 +3933,7 @@
    "format": "fish shell script text executable, ASCII text",
    "extension": "fish",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/syntax_error.py"
    ]
   },
   "code/countryinfo/fortran/countryinfo.f90": {
@@ -3941,7 +3947,7 @@
    "format": "ASCII text",
    "extension": "f90",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/syntax_error.py"
    ]
   },
   "code/countryinfo/go/countryinfo.go": {
@@ -3955,7 +3961,7 @@
    "format": "c program text, ASCII text",
    "extension": "go",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/syntax_error.py"
    ]
   },
   "code/countryinfo/go/go.mod": {
@@ -3969,7 +3975,8 @@
    "format": "ASCII text",
    "extension": "mod",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/repo.py",
+    "code/_script/syntax_error.py"
    ]
   },
   "code/countryinfo/haskell/countryinfo.cabal": {
@@ -3983,7 +3990,7 @@
    "format": "ASCII text",
    "extension": "cabal",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/syntax_error.py"
    ]
   },
   "code/countryinfo/haskell/countryinfo.hs": {
@@ -3997,7 +4004,7 @@
    "format": "ASCII text",
    "extension": "hs",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/syntax_error.py"
    ]
   },
   "code/countryinfo/java/CountryInfo.java": {
@@ -4011,7 +4018,8 @@
    "format": "Java source text, ASCII text",
    "extension": "java",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/repo.py",
+    "code/_script/syntax_error.py"
    ]
   },
   "code/countryinfo/java/pom.xml": {
@@ -4025,7 +4033,8 @@
    "format": "XML 1.0 document text, ASCII text",
    "extension": "xml",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/repo.py",
+    "code/_script/syntax_error.py"
    ]
   },
   "code/countryinfo/javascript/countryinfo.mjs": {
@@ -4039,7 +4048,7 @@
    "format": "a /usr/bin/env node script text executable, ASCII text",
    "extension": "mjs",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/syntax_error.py"
    ]
   },
   "code/countryinfo/javascript/package-lock.json": {
@@ -4053,7 +4062,8 @@
    "format": "JSON data",
    "extension": "json",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/repo.py",
+    "code/_script/syntax_error.py"
    ]
   },
   "code/countryinfo/javascript/package.json": {
@@ -4067,7 +4077,8 @@
    "format": "JSON data",
    "extension": "json",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/repo.py",
+    "code/_script/syntax_error.py"
    ]
   },
   "code/countryinfo/julia/Project.toml": {
@@ -4081,7 +4092,8 @@
    "format": "ASCII text",
    "extension": "toml",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/repo.py",
+    "code/_script/syntax_error.py"
    ]
   },
   "code/countryinfo/julia/countryinfo.jl": {
@@ -4095,7 +4107,7 @@
    "format": "ASCII text",
    "extension": "jl",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/syntax_error.py"
    ]
   },
   "code/countryinfo/kotlin/build.gradle.kts": {
@@ -4109,7 +4121,7 @@
    "format": "ASCII text",
    "extension": "kts",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/syntax_error.py"
    ]
   },
   "code/countryinfo/kotlin/countryinfo.main.kts": {
@@ -4123,7 +4135,7 @@
    "format": "ASCII text",
    "extension": "kts",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/syntax_error.py"
    ]
   },
   "code/countryinfo/lua/countryinfo.lua": {
@@ -4137,7 +4149,7 @@
    "format": "ASCII text",
    "extension": "lua",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/syntax_error.py"
    ]
   },
   "code/countryinfo/nim/countryinfo.nim": {
@@ -4151,7 +4163,7 @@
    "format": "ASCII text",
    "extension": "nim",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/syntax_error.py"
    ]
   },
   "code/countryinfo/nim/countryinfo.nimble": {
@@ -4165,7 +4177,7 @@
    "format": "ASCII text",
    "extension": "nimble",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/syntax_error.py"
    ]
   },
   "code/countryinfo/ocaml/countryinfo.ml": {
@@ -4179,7 +4191,7 @@
    "format": "ASCII text",
    "extension": "ml",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/syntax_error.py"
    ]
   },
   "code/countryinfo/ocaml/dune": {
@@ -4193,7 +4205,8 @@
    "format": "ASCII text",
    "extension": "",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/repo.py",
+    "code/_script/syntax_error.py"
    ]
   },
   "code/countryinfo/ocaml/dune-project": {
@@ -4207,7 +4220,8 @@
    "format": "ASCII text",
    "extension": "",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/repo.py",
+    "code/_script/syntax_error.py"
    ]
   },
   "code/countryinfo/perl/countryinfo.pl": {
@@ -4221,7 +4235,7 @@
    "format": "Perl script text executable",
    "extension": "pl",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/syntax_error.py"
    ]
   },
   "code/countryinfo/php/composer.json": {
@@ -4235,7 +4249,8 @@
    "format": "JSON data",
    "extension": "json",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/repo.py",
+    "code/_script/syntax_error.py"
    ]
   },
   "code/countryinfo/php/countryinfo.php": {
@@ -4249,7 +4264,7 @@
    "format": "PHP script text, ASCII text",
    "extension": "php",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/syntax_error.py"
    ]
   },
   "code/countryinfo/powershell/countryinfo.ps1": {
@@ -4263,7 +4278,7 @@
    "format": "ASCII text",
    "extension": "ps1",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/syntax_error.py"
    ]
   },
   "code/countryinfo/python/countryinfo.py": {
@@ -4277,7 +4292,7 @@
    "format": "Python script text executable, ASCII text",
    "extension": "py",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/syntax_error.py"
    ]
   },
   "code/countryinfo/python/pyproject.toml": {
@@ -4291,7 +4306,8 @@
    "format": "ASCII text",
    "extension": "toml",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/repo.py",
+    "code/_script/syntax_error.py"
    ]
   },
   "code/countryinfo/python/uv.lock": {
@@ -4305,7 +4321,8 @@
    "format": "ASCII text",
    "extension": "lock",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/repo.py",
+    "code/_script/syntax_error.py"
    ]
   },
   "code/countryinfo/r/DESCRIPTION": {
@@ -4319,7 +4336,8 @@
    "format": "ASCII text",
    "extension": "",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/repo.py",
+    "code/_script/syntax_error.py"
    ]
   },
   "code/countryinfo/r/countryinfo.R": {
@@ -4333,7 +4351,7 @@
    "format": "ASCII text",
    "extension": "r",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/syntax_error.py"
    ]
   },
   "code/countryinfo/ruby/Gemfile": {
@@ -4347,7 +4365,8 @@
    "format": "ASCII text",
    "extension": "",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/repo.py",
+    "code/_script/syntax_error.py"
    ]
   },
   "code/countryinfo/ruby/Gemfile.lock": {
@@ -4361,7 +4380,8 @@
    "format": "ASCII text",
    "extension": "lock",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/repo.py",
+    "code/_script/syntax_error.py"
    ]
   },
   "code/countryinfo/ruby/countryinfo.rb": {
@@ -4375,7 +4395,7 @@
    "format": "Ruby script text executable, ASCII text",
    "extension": "rb",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/syntax_error.py"
    ]
   },
   "code/countryinfo/rust/Cargo.lock": {
@@ -4389,7 +4409,8 @@
    "format": "ASCII text",
    "extension": "lock",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/repo.py",
+    "code/_script/syntax_error.py"
    ]
   },
   "code/countryinfo/rust/Cargo.toml": {
@@ -4403,7 +4424,8 @@
    "format": "ASCII text",
    "extension": "toml",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/repo.py",
+    "code/_script/syntax_error.py"
    ]
   },
   "code/countryinfo/rust/countryinfo.rs": {
@@ -4417,7 +4439,7 @@
    "format": "c program text, ASCII text",
    "extension": "rs",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/syntax_error.py"
    ]
   },
   "code/countryinfo/scala/countryinfo.scala": {
@@ -4431,7 +4453,7 @@
    "format": "ASCII text",
    "extension": "scala",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/syntax_error.py"
    ]
   },
   "code/countryinfo/sh/countryinfo.sh": {
@@ -4445,7 +4467,7 @@
    "format": "POSIX shell script text executable, ASCII text",
    "extension": "sh",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/syntax_error.py"
    ]
   },
   "code/countryinfo/sql/countryinfo.sql": {
@@ -4459,7 +4481,7 @@
    "format": "ASCII text",
    "extension": "sql",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/syntax_error.py"
    ]
   },
   "code/countryinfo/swift/Package.swift": {
@@ -4473,7 +4495,8 @@
    "format": "ASCII text",
    "extension": "swift",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/repo.py",
+    "code/_script/syntax_error.py"
    ]
   },
   "code/countryinfo/swift/countryinfo.swift": {
@@ -4487,7 +4510,7 @@
    "format": "c program text, ASCII text",
    "extension": "swift",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/syntax_error.py"
    ]
   },
   "code/countryinfo/typescript/countryinfo.ts": {
@@ -4501,7 +4524,7 @@
    "format": "Java source, ASCII text",
    "extension": "ts",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/syntax_error.py"
    ]
   },
   "code/countryinfo/typescript/package-lock.json": {
@@ -4515,7 +4538,8 @@
    "format": "JSON data",
    "extension": "json",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/repo.py",
+    "code/_script/syntax_error.py"
    ]
   },
   "code/countryinfo/typescript/package.json": {
@@ -4529,7 +4553,8 @@
    "format": "JSON data",
    "extension": "json",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/repo.py",
+    "code/_script/syntax_error.py"
    ]
   },
   "code/countryinfo/typescript/tsconfig.json": {
@@ -4543,7 +4568,8 @@
    "format": "JSON data",
    "extension": "json",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/repo.py",
+    "code/_script/syntax_error.py"
    ]
   },
   "code/countryinfo/zig/build.zig": {
@@ -4557,7 +4583,7 @@
    "format": "ASCII text",
    "extension": "zig",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/syntax_error.py"
    ]
   },
   "code/countryinfo/zig/countryinfo.zig": {
@@ -4571,7 +4597,7 @@
    "format": "ASCII text",
    "extension": "zig",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/syntax_error.py"
    ]
   },
   "code/diff/0001-format-patch.patch": {
@@ -4837,7 +4863,8 @@
    "format": "Python script text executable, ASCII text",
    "extension": "py",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/repo.py",
+    "code/_script/syntax_error.py"
    ]
   },
   "code/merge_conflict/app_conflict_merge.py": {
@@ -4853,7 +4880,8 @@
    "format": "Python script text executable, ASCII text",
    "extension": "py",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/repo.py",
+    "code/_script/syntax_error.py"
    ]
   },
   "code/merge_conflict/app_conflict_zdiff3.py": {
@@ -4869,7 +4897,8 @@
    "format": "Python script text executable, ASCII text",
    "extension": "py",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/repo.py",
+    "code/_script/syntax_error.py"
    ]
   },
   "code/merge_conflict/package_conflict.json": {
@@ -4904,6 +4933,532 @@
     "code/_script/repo.py"
    ]
   },
+  "code/syntax_error/SyntaxError.java": {
+   "category": "code/syntax_error",
+   "description": "SyntaxError",
+   "expect": "broken",
+   "tags": [
+    "syntax_error"
+   ],
+   "size": 200,
+   "sha256": "baca8c2ff8e86b56b4340f4bdff372cb29c15b692665f02d1f5717944575edcb",
+   "mime": "text/x-java",
+   "format": "Java source text, ASCII text",
+   "extension": "java",
+   "generator": [
+    "code/_script/syntax_error.py"
+   ]
+  },
+  "code/syntax_error/expected.json": {
+   "category": "code/syntax_error",
+   "description": "expected",
+   "expect": "valid",
+   "tags": [],
+   "size": 5241,
+   "sha256": "b8fde9bdd4e8cf612890fbf2c24aef3e0835ff2f5cc3872bbc891a9adb0c699e",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "code/_script/syntax_error.py"
+   ]
+  },
+  "code/syntax_error/syntax_error.R": {
+   "category": "code/syntax_error",
+   "description": "syntax error",
+   "expect": "broken",
+   "tags": [
+    "syntax_error"
+   ],
+   "size": 73,
+   "sha256": "264b21d81696464187e186a23eba2d53a534caf309e0dc0ec513642a5e9949c8",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "r",
+   "generator": [
+    "code/_script/syntax_error.py"
+   ]
+  },
+  "code/syntax_error/syntax_error.bash": {
+   "category": "code/syntax_error",
+   "description": "syntax error",
+   "expect": "broken",
+   "tags": [
+    "syntax_error"
+   ],
+   "size": 88,
+   "sha256": "2d3a61a09b854ae04b5c785e7f2dacb5ac3a8a5beefefc1ca78a055573ca1be1",
+   "mime": "text/x-shellscript",
+   "format": "Bourne-Again shell script text executable, ASCII text",
+   "extension": "bash",
+   "generator": [
+    "code/_script/syntax_error.py"
+   ]
+  },
+  "code/syntax_error/syntax_error.c": {
+   "category": "code/syntax_error",
+   "description": "syntax error",
+   "expect": "broken",
+   "tags": [
+    "syntax_error"
+   ],
+   "size": 146,
+   "sha256": "a8aa5db33ac5078cc735919db95b63d571090ab3de223f3c2b2c95d6ded4a5c1",
+   "mime": "text/x-c",
+   "format": "c program text, ASCII text",
+   "extension": "c",
+   "generator": [
+    "code/_script/syntax_error.py"
+   ]
+  },
+  "code/syntax_error/syntax_error.clj": {
+   "category": "code/syntax_error",
+   "description": "syntax error",
+   "expect": "broken",
+   "tags": [
+    "syntax_error"
+   ],
+   "size": 69,
+   "sha256": "09a78f7668219a6d02153fa13d6445373e3957a8c85339e8bc5205fb606c776b",
+   "mime": "text/x-clojure",
+   "format": "Clojure module source text, ASCII text",
+   "extension": "clj",
+   "generator": [
+    "code/_script/syntax_error.py"
+   ]
+  },
+  "code/syntax_error/syntax_error.cpp": {
+   "category": "code/syntax_error",
+   "description": "syntax error",
+   "expect": "broken",
+   "tags": [
+    "syntax_error"
+   ],
+   "size": 188,
+   "sha256": "ae83d504e4cc9e9d0ab86d21b28ebcf2e615230c85734d5c6e56616b6de9d23f",
+   "mime": "text/x-c",
+   "format": "c program text, ASCII text",
+   "extension": "cpp",
+   "generator": [
+    "code/_script/syntax_error.py"
+   ]
+  },
+  "code/syntax_error/syntax_error.cs": {
+   "category": "code/syntax_error",
+   "description": "syntax error",
+   "expect": "broken",
+   "tags": [
+    "syntax_error"
+   ],
+   "size": 150,
+   "sha256": "4c49ed4f83f22a22e32d4043fc27196559c9223c71c0e602667f38f001a20110",
+   "mime": "text/x-c++",
+   "format": "C++ source text, ASCII text",
+   "extension": "cs",
+   "generator": [
+    "code/_script/syntax_error.py"
+   ]
+  },
+  "code/syntax_error/syntax_error.dart": {
+   "category": "code/syntax_error",
+   "description": "syntax error",
+   "expect": "broken",
+   "tags": [
+    "syntax_error"
+   ],
+   "size": 129,
+   "sha256": "a68c12f882c157a295b499ca1444634102573ff4ef991ca1735b7c4fd2119e2a",
+   "mime": "text/x-c",
+   "format": "c program text, ASCII text",
+   "extension": "dart",
+   "generator": [
+    "code/_script/syntax_error.py"
+   ]
+  },
+  "code/syntax_error/syntax_error.erl": {
+   "category": "code/syntax_error",
+   "description": "syntax error",
+   "expect": "broken",
+   "tags": [
+    "syntax_error"
+   ],
+   "size": 136,
+   "sha256": "4896e8fd8146ed52cc1a72b58861446ed2860805e5cc431f68f0119fd565786a",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "erl",
+   "generator": [
+    "code/_script/syntax_error.py"
+   ]
+  },
+  "code/syntax_error/syntax_error.exs": {
+   "category": "code/syntax_error",
+   "description": "syntax error",
+   "expect": "broken",
+   "tags": [
+    "syntax_error"
+   ],
+   "size": 105,
+   "sha256": "139f43dc5f047e6ad55b2190ba45bff2ee1baf8664b4e1ca5ad86bb5f9aa166d",
+   "mime": "text/x-ruby",
+   "format": "Ruby script text, ASCII text",
+   "extension": "exs",
+   "generator": [
+    "code/_script/syntax_error.py"
+   ]
+  },
+  "code/syntax_error/syntax_error.f90": {
+   "category": "code/syntax_error",
+   "description": "syntax error",
+   "expect": "broken",
+   "tags": [
+    "syntax_error"
+   ],
+   "size": 126,
+   "sha256": "af34299e676f186ba1361a62f3a9dabef02e088e9f40ff92520ce25cb5c4598f",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "f90",
+   "generator": [
+    "code/_script/syntax_error.py"
+   ]
+  },
+  "code/syntax_error/syntax_error.fish": {
+   "category": "code/syntax_error",
+   "description": "syntax error",
+   "expect": "broken",
+   "tags": [
+    "syntax_error"
+   ],
+   "size": 89,
+   "sha256": "f4d0b85eefc510c85b745a08225a40d2ae0682994be94bd4b95aa273b12f13c0",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "fish",
+   "generator": [
+    "code/_script/syntax_error.py"
+   ]
+  },
+  "code/syntax_error/syntax_error.go": {
+   "category": "code/syntax_error",
+   "description": "syntax error",
+   "expect": "broken",
+   "tags": [
+    "syntax_error"
+   ],
+   "size": 118,
+   "sha256": "40cdc9ab421f571c321e5bb63b69afd2c5cdd11910e9653a004395ee861fc225",
+   "mime": "text/x-c",
+   "format": "c program text, ASCII text",
+   "extension": "go",
+   "generator": [
+    "code/_script/syntax_error.py"
+   ]
+  },
+  "code/syntax_error/syntax_error.hs": {
+   "category": "code/syntax_error",
+   "description": "syntax error",
+   "expect": "broken",
+   "tags": [
+    "syntax_error"
+   ],
+   "size": 93,
+   "sha256": "629108785f7e9d5860027715ddfa43649b5fec78bb09e912dc0a7ff9051eb07c",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "hs",
+   "generator": [
+    "code/_script/syntax_error.py"
+   ]
+  },
+  "code/syntax_error/syntax_error.jl": {
+   "category": "code/syntax_error",
+   "description": "syntax error",
+   "expect": "broken",
+   "tags": [
+    "syntax_error"
+   ],
+   "size": 70,
+   "sha256": "ef3ef5832ac8ec4c1d1d500115748985f6a367ddf1f86a461f8765b04f52c37a",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "jl",
+   "generator": [
+    "code/_script/syntax_error.py"
+   ]
+  },
+  "code/syntax_error/syntax_error.kt": {
+   "category": "code/syntax_error",
+   "description": "syntax error",
+   "expect": "broken",
+   "tags": [
+    "syntax_error"
+   ],
+   "size": 86,
+   "sha256": "048ae555bafebd1cb5b857f1580604d3a68453518f68146f5ccfb723e03348f5",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "kt",
+   "generator": [
+    "code/_script/syntax_error.py"
+   ]
+  },
+  "code/syntax_error/syntax_error.lua": {
+   "category": "code/syntax_error",
+   "description": "syntax error",
+   "expect": "broken",
+   "tags": [
+    "syntax_error"
+   ],
+   "size": 98,
+   "sha256": "bb43ba01940cfd77a370c4106850fc63558c571bbfbfe35d9601bd085660cb09",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "lua",
+   "generator": [
+    "code/_script/syntax_error.py"
+   ]
+  },
+  "code/syntax_error/syntax_error.mjs": {
+   "category": "code/syntax_error",
+   "description": "syntax error",
+   "expect": "broken",
+   "tags": [
+    "syntax_error"
+   ],
+   "size": 73,
+   "sha256": "f631289bd34fd31b3947c90a01c97359b622e190e6a5f4f3f3f026a70a3ba4f0",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "mjs",
+   "generator": [
+    "code/_script/syntax_error.py"
+   ]
+  },
+  "code/syntax_error/syntax_error.ml": {
+   "category": "code/syntax_error",
+   "description": "syntax error",
+   "expect": "broken",
+   "tags": [
+    "syntax_error"
+   ],
+   "size": 96,
+   "sha256": "d1f9eb03b8f52fa2462b41cec23ae3d071836c82021725983192d65701a558f0",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "ml",
+   "generator": [
+    "code/_script/syntax_error.py"
+   ]
+  },
+  "code/syntax_error/syntax_error.nim": {
+   "category": "code/syntax_error",
+   "description": "syntax error",
+   "expect": "broken",
+   "tags": [
+    "syntax_error"
+   ],
+   "size": 80,
+   "sha256": "4284988a93e97414b40fb26f76a3f025648731fd0ceab739180b475de575234b",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "nim",
+   "generator": [
+    "code/_script/syntax_error.py"
+   ]
+  },
+  "code/syntax_error/syntax_error.php": {
+   "category": "code/syntax_error",
+   "description": "syntax error",
+   "expect": "broken",
+   "tags": [
+    "syntax_error"
+   ],
+   "size": 103,
+   "sha256": "f757669fc4fdbcb8ee2be3c1d7328d98da0d4966fdd464b7be23a9f564afdbd3",
+   "mime": "text/x-php",
+   "format": "PHP script text, ASCII text",
+   "extension": "php",
+   "generator": [
+    "code/_script/syntax_error.py"
+   ]
+  },
+  "code/syntax_error/syntax_error.pl": {
+   "category": "code/syntax_error",
+   "description": "syntax error",
+   "expect": "broken",
+   "tags": [
+    "syntax_error"
+   ],
+   "size": 105,
+   "sha256": "2c23124ef697a85589d89363518d8791afd48cac31152086080a5ca954012621",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "pl",
+   "generator": [
+    "code/_script/syntax_error.py"
+   ]
+  },
+  "code/syntax_error/syntax_error.ps1": {
+   "category": "code/syntax_error",
+   "description": "syntax error",
+   "expect": "broken",
+   "tags": [
+    "syntax_error"
+   ],
+   "size": 94,
+   "sha256": "c45411f2eb2e9754bfb462c8ce5bcc7c0307b614caa6bfd6509e00481dab322e",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "ps1",
+   "generator": [
+    "code/_script/syntax_error.py"
+   ]
+  },
+  "code/syntax_error/syntax_error.py": {
+   "category": "code/syntax_error",
+   "description": "syntax error",
+   "expect": "broken",
+   "tags": [
+    "syntax_error"
+   ],
+   "size": 61,
+   "sha256": "ca1ccf544515e28c728e5b2a3eafd553f4896b7f6058fb4c90e768a049208402",
+   "mime": "text/x-script.python",
+   "format": "Python script text executable, ASCII text",
+   "extension": "py",
+   "generator": [
+    "code/_script/syntax_error.py"
+   ]
+  },
+  "code/syntax_error/syntax_error.rb": {
+   "category": "code/syntax_error",
+   "description": "syntax error",
+   "expect": "broken",
+   "tags": [
+    "syntax_error"
+   ],
+   "size": 56,
+   "sha256": "cbe70b65e126a187b1714abed97891b8b4b86670f56c096a4b62e252da8ea514",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "rb",
+   "generator": [
+    "code/_script/syntax_error.py"
+   ]
+  },
+  "code/syntax_error/syntax_error.rs": {
+   "category": "code/syntax_error",
+   "description": "syntax error",
+   "expect": "broken",
+   "tags": [
+    "syntax_error"
+   ],
+   "size": 111,
+   "sha256": "fcf875a1d379e06e88d7f87e171b2cf8b52395f907d07dbf4a0b8294fdc577ae",
+   "mime": "text/x-c",
+   "format": "c program text, ASCII text",
+   "extension": "rs",
+   "generator": [
+    "code/_script/syntax_error.py"
+   ]
+  },
+  "code/syntax_error/syntax_error.scala": {
+   "category": "code/syntax_error",
+   "description": "syntax error",
+   "expect": "broken",
+   "tags": [
+    "syntax_error"
+   ],
+   "size": 148,
+   "sha256": "5b53213ebb1361d455ce9140d2aba03acc56c07210c4ba91b36ca8f1a4647c6d",
+   "mime": "text/x-java",
+   "format": "Java source text, ASCII text",
+   "extension": "scala",
+   "generator": [
+    "code/_script/syntax_error.py"
+   ]
+  },
+  "code/syntax_error/syntax_error.sh": {
+   "category": "code/syntax_error",
+   "description": "syntax error",
+   "expect": "broken",
+   "tags": [
+    "syntax_error"
+   ],
+   "size": 52,
+   "sha256": "3150d93aefc2e0dfad1bff34c7c575d8ebdcfeadcec61ecfe8e506c33810eba5",
+   "mime": "text/x-shellscript",
+   "format": "POSIX shell script text executable, ASCII text",
+   "extension": "sh",
+   "generator": [
+    "code/_script/syntax_error.py"
+   ]
+  },
+  "code/syntax_error/syntax_error.sql": {
+   "category": "code/syntax_error",
+   "description": "syntax error",
+   "expect": "broken",
+   "tags": [
+    "syntax_error"
+   ],
+   "size": 91,
+   "sha256": "b29b664f7231399f61341e4c96dcb35e453473280a846785aa0d0a55e1b4b0da",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "sql",
+   "generator": [
+    "code/_script/syntax_error.py"
+   ]
+  },
+  "code/syntax_error/syntax_error.swift": {
+   "category": "code/syntax_error",
+   "description": "syntax error",
+   "expect": "broken",
+   "tags": [
+    "syntax_error"
+   ],
+   "size": 102,
+   "sha256": "8e2447d1056a680f0ee36601211103ccbbc2f467936f959dfbd68f2857929d52",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "swift",
+   "generator": [
+    "code/_script/syntax_error.py"
+   ]
+  },
+  "code/syntax_error/syntax_error.ts": {
+   "category": "code/syntax_error",
+   "description": "syntax error",
+   "expect": "broken",
+   "tags": [
+    "syntax_error"
+   ],
+   "size": 129,
+   "sha256": "8176fedf3e32f285f54caf5a520a1cf04ee13f7ddd45bf9a2eb8a58342e6f3c2",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "ts",
+   "generator": [
+    "code/_script/syntax_error.py"
+   ]
+  },
+  "code/syntax_error/syntax_error.zig": {
+   "category": "code/syntax_error",
+   "description": "syntax error",
+   "expect": "broken",
+   "tags": [
+    "syntax_error"
+   ],
+   "size": 100,
+   "sha256": "f758cae51e2d8badac1398a849beb0dad9801abae1ec2e68d8f7be1f80a08962",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "zig",
+   "generator": [
+    "code/_script/syntax_error.py"
+   ]
+  },
   "code/vulnerable/c/vuln.c": {
    "category": "code/vulnerable",
    "description": "vuln (c)",
@@ -4917,7 +5472,8 @@
    "format": "c program text, ASCII text",
    "extension": "c",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/repo.py",
+    "code/_script/syntax_error.py"
    ]
   },
   "code/vulnerable/csharp/Controller.cs": {
@@ -4933,7 +5489,8 @@
    "format": "ASCII text",
    "extension": "cs",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/repo.py",
+    "code/_script/syntax_error.py"
    ]
   },
   "code/vulnerable/dependencies/go/go.mod": {
@@ -4949,7 +5506,8 @@
    "format": "ASCII text",
    "extension": "mod",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/repo.py",
+    "code/_script/syntax_error.py"
    ]
   },
   "code/vulnerable/dependencies/java/pom.xml": {
@@ -4965,7 +5523,8 @@
    "format": "XML 1.0 document text, ASCII text",
    "extension": "xml",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/repo.py",
+    "code/_script/syntax_error.py"
    ]
   },
   "code/vulnerable/dependencies/javascript/package-lock.json": {
@@ -4981,7 +5540,8 @@
    "format": "JSON data",
    "extension": "json",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/repo.py",
+    "code/_script/syntax_error.py"
    ]
   },
   "code/vulnerable/dependencies/javascript/package.json": {
@@ -4997,7 +5557,8 @@
    "format": "JSON data",
    "extension": "json",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/repo.py",
+    "code/_script/syntax_error.py"
    ]
   },
   "code/vulnerable/dependencies/python/requirements.txt": {
@@ -5013,7 +5574,8 @@
    "format": "ASCII text",
    "extension": "txt",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/repo.py",
+    "code/_script/syntax_error.py"
    ]
   },
   "code/vulnerable/dependencies/ruby/Gemfile.lock": {
@@ -5029,7 +5591,8 @@
    "format": "ASCII text",
    "extension": "lock",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/repo.py",
+    "code/_script/syntax_error.py"
    ]
   },
   "code/vulnerable/go/main.go": {
@@ -5045,7 +5608,8 @@
    "format": "c program text, ASCII text",
    "extension": "go",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/repo.py",
+    "code/_script/syntax_error.py"
    ]
   },
   "code/vulnerable/java/App.java": {
@@ -5061,7 +5625,8 @@
    "format": "Java source, ASCII text",
    "extension": "java",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/repo.py",
+    "code/_script/syntax_error.py"
    ]
   },
   "code/vulnerable/javascript/app.js": {
@@ -5093,7 +5658,8 @@
    "format": "PHP script text, ASCII text",
    "extension": "php",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/repo.py",
+    "code/_script/syntax_error.py"
    ]
   },
   "code/vulnerable/python/app.py": {
@@ -5142,7 +5708,8 @@
    "format": "ASCII text",
    "extension": "",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/repo.py",
+    "code/_script/syntax_error.py"
    ]
   },
   "code/vulnerable/secrets/.git-credentials": {
@@ -5159,7 +5726,8 @@
    "format": "ASCII text",
    "extension": "",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/repo.py",
+    "code/_script/syntax_error.py"
    ]
   },
   "code/vulnerable/secrets/.npmrc": {
@@ -5176,7 +5744,8 @@
    "format": "ASCII text",
    "extension": "",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/repo.py",
+    "code/_script/syntax_error.py"
    ]
   },
   "code/vulnerable/secrets/.pypirc": {
@@ -5193,7 +5762,8 @@
    "format": "ASCII text",
    "extension": "",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/repo.py",
+    "code/_script/syntax_error.py"
    ]
   },
   "code/vulnerable/secrets/application.yaml": {
@@ -5210,7 +5780,8 @@
    "format": "ASCII text",
    "extension": "yaml",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/repo.py",
+    "code/_script/syntax_error.py"
    ]
   },
   "code/vulnerable/secrets/aws_credentials": {
@@ -5227,7 +5798,8 @@
    "format": "ASCII text",
    "extension": "",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/repo.py",
+    "code/_script/syntax_error.py"
    ]
   },
   "code/vulnerable/secrets/docker_config.json": {
@@ -5244,7 +5816,8 @@
    "format": "JSON data",
    "extension": "json",
    "generator": [
-    "code/_script/repo.py"
+    "code/_script/repo.py",
+    "code/_script/syntax_error.py"
    ]
   },
   "crypto/certificate/chain/chain.p7b": {

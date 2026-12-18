@@ -1,0 +1,194 @@
+{
+  "syntax_error.bash": {
+    "language": "bash",
+    "line": 3,
+    "error": "if without fi",
+    "check": "bash -n syntax_error.bash"
+  },
+  "syntax_error.c": {
+    "language": "c",
+    "line": 4,
+    "error": "missing semicolon",
+    "check": "cc -fsyntax-only syntax_error.c"
+  },
+  "syntax_error.clj": {
+    "language": "clojure",
+    "line": 1,
+    "error": "unbalanced parentheses: defn not closed",
+    "check": "clojure -M -e '(load-file \"syntax_error.clj\")'"
+  },
+  "syntax_error.cpp": {
+    "language": "cpp",
+    "line": 6,
+    "error": "missing semicolon after struct definition",
+    "check": "c++ -fsyntax-only syntax_error.cpp"
+  },
+  "syntax_error.cs": {
+    "language": "csharp",
+    "line": 5,
+    "error": "missing closing parenthesis",
+    "check": "dotnet build"
+  },
+  "syntax_error.dart": {
+    "language": "dart",
+    "line": 6,
+    "error": "list literal closed with ; instead of ]",
+    "check": "dart analyze syntax_error.dart"
+  },
+  "syntax_error.exs": {
+    "language": "elixir",
+    "line": 3,
+    "error": "parenthesis not closed",
+    "check": "elixir syntax_error.exs"
+  },
+  "syntax_error.erl": {
+    "language": "erlang",
+    "line": 5,
+    "error": "function clause ends with , instead of .",
+    "check": "erlc syntax_error.erl"
+  },
+  "syntax_error.fish": {
+    "language": "fish",
+    "line": 1,
+    "error": "function without end (the end closes the if)",
+    "check": "fish --no-execute syntax_error.fish"
+  },
+  "syntax_error.f90": {
+    "language": "fortran",
+    "line": 4,
+    "error": "unterminated character literal",
+    "check": "gfortran -fsyntax-only syntax_error.f90"
+  },
+  "syntax_error.go": {
+    "language": "go",
+    "line": 6,
+    "error": "opening brace on its own line (semicolon inserted after the signature)",
+    "check": "gofmt -e syntax_error.go"
+  },
+  "syntax_error.hs": {
+    "language": "haskell",
+    "line": 5,
+    "error": "let binding without =",
+    "check": "ghc -fno-code syntax_error.hs"
+  },
+  "SyntaxError.java": {
+    "language": "java",
+    "line": 5,
+    "error": "extra closing brace ends the class early",
+    "check": "javac -d /tmp SyntaxError.java"
+  },
+  "syntax_error.mjs": {
+    "language": "javascript",
+    "line": 1,
+    "error": "function body not closed",
+    "check": "node --check syntax_error.mjs"
+  },
+  "syntax_error.jl": {
+    "language": "julia",
+    "line": 2,
+    "error": "unbalanced parenthesis in string interpolation",
+    "check": "julia syntax_error.jl"
+  },
+  "syntax_error.kt": {
+    "language": "kotlin",
+    "line": 2,
+    "error": "string template ${ not closed",
+    "check": "kotlinc syntax_error.kt"
+  },
+  "syntax_error.lua": {
+    "language": "lua",
+    "line": 2,
+    "error": "if without then",
+    "check": "luac -p syntax_error.lua"
+  },
+  "syntax_error.nim": {
+    "language": "nim",
+    "line": 2,
+    "error": "parenthesis not closed",
+    "check": "nim check syntax_error.nim"
+  },
+  "syntax_error.ml": {
+    "language": "ocaml",
+    "line": 5,
+    "error": "dangling in at end of file",
+    "check": "ocamlc -stop-after parsing syntax_error.ml"
+  },
+  "syntax_error.pl": {
+    "language": "perl",
+    "line": 4,
+    "error": "sub body not closed",
+    "check": "perl -c syntax_error.pl"
+  },
+  "syntax_error.php": {
+    "language": "php",
+    "line": 6,
+    "error": "assignment to name without $",
+    "check": "php -l syntax_error.php"
+  },
+  "syntax_error.ps1": {
+    "language": "powershell",
+    "line": 2,
+    "error": "param( not closed",
+    "check": "pwsh -NoProfile -Command \"[System.Management.Automation.Language.Parser]::ParseFile('syntax_error.ps1', [ref]$null, [ref]$e) > $null; $e\""
+  },
+  "syntax_error.py": {
+    "language": "python",
+    "line": 2,
+    "error": "parenthesis never closed",
+    "check": "python3 -m py_compile syntax_error.py"
+  },
+  "syntax_error.R": {
+    "language": "r",
+    "line": 3,
+    "error": "extra closing brace",
+    "check": "Rscript -e 'parse(\"syntax_error.R\")'"
+  },
+  "syntax_error.rb": {
+    "language": "ruby",
+    "line": 1,
+    "error": "def without end",
+    "check": "ruby -c syntax_error.rb"
+  },
+  "syntax_error.rs": {
+    "language": "rust",
+    "line": 6,
+    "error": "missing semicolon after let",
+    "check": "rustc --edition 2024 --emit=metadata -o /dev/null syntax_error.rs"
+  },
+  "syntax_error.scala": {
+    "language": "scala",
+    "line": 6,
+    "error": "val without a right-hand side",
+    "check": "scala compile syntax_error.scala"
+  },
+  "syntax_error.sh": {
+    "language": "sh",
+    "line": 3,
+    "error": "unterminated double-quoted string",
+    "check": "sh -n syntax_error.sh"
+  },
+  "syntax_error.sql": {
+    "language": "sql",
+    "line": 1,
+    "error": "trailing comma before FROM",
+    "check": "sqlite3 :memory: < syntax_error.sql"
+  },
+  "syntax_error.swift": {
+    "language": "swift",
+    "line": 2,
+    "error": "if body without braces",
+    "check": "swiftc -parse syntax_error.swift"
+  },
+  "syntax_error.ts": {
+    "language": "typescript",
+    "line": 5,
+    "error": "array type [ not closed",
+    "check": "deno check syntax_error.ts"
+  },
+  "syntax_error.zig": {
+    "language": "zig",
+    "line": 4,
+    "error": "anonymous struct .{ closed with )",
+    "check": "zig ast-check syntax_error.zig"
+  }
+}
