@@ -62,7 +62,7 @@ Folders starting with `_` hold metadata used to generate the files next to them:
 - `code/`
   - `edge_case/` - Trojan Source (bidi, CVE-2021-42574), homoglyph and invisible identifiers, BOM, CRLF, TabError, no shebang, sh/Python polyglot, minified JS with source map
   - `vulnerable/` - deliberately vulnerable code (SQLi, command injection, path traversal, deserialization, XSS, SSRF, memory bugs) in 8 languages, outdated dependencies with known CVEs, `secrets/` with fake credentials
-  - `countryinfo/<language>/` - the same program in 31 languages: read `data/countryinfo.{json,csv,sqlite}`, sort by population, print a table. Run from the repo root. Each has its project manifest (`pyproject.toml`/`uv.lock`, `Cargo.toml`/`Cargo.lock`, `package.json`/`package-lock.json`, `go.mod`, `pom.xml`, `build.gradle.kts`, `Gemfile.lock`, `composer.json`, ...)
+  - `countryinfo/<language>/` - the same program in 32 languages: read `data/countryinfo.{json,csv,sqlite}`, sort by population, print a table. Run from the repo root. Each has its project manifest (`pyproject.toml`/`uv.lock`, `Cargo.toml`/`Cargo.lock`, `package.json`/`package-lock.json`, `go.mod`, `pom.xml`, `build.gradle.kts`, `Gemfile.lock`, `composer.json`, ...)
 - `crypto/`
   - `certificate/` - self-signed certificate, private key and CSR (RSA 2048, PEM)
     - `chain/` - root -> intermediate -> leaf (`test-files.example`), as PEM, DER, PKCS#7, PKCS#12 (`p4ssw0rd`)
@@ -132,7 +132,7 @@ Folders starting with `_` hold metadata used to generate the files next to them:
   - `edge_case/` - moov at end, fragmented MP4, 90 degree display matrix, HEVC 10-bit HDR10 (BT.2020, PQ), VP9 with alpha, interlaced, 321x241, 60 fps, variable frame rate, two audio tracks (eng, nor), video only, audio only, single frame, truncated
   - `streaming/` - HLS (`index.m3u8` + TS) and DASH (`manifest.mpd` + fMP4), 1 s segments
   - `subtitle/` - SRT, WebVTT, ASS, TTML, SBV; embedded SRT + ASS in MKV, `mov_text` in MP4, burned in
-  - `type/` - 2 s 320x240 test pattern with 440 Hz tone: H.264, HEVC, AV1, VP8, VP9, ProRes 422 HQ, MPEG-1/2, FLV1, MJPEG, WMV2, Theora, FFV1, H.263, DV in MP4, WebM, MKV, MOV, TS, MPG, FLV, AVI, WMV, OGV, 3GP, DV
+  - `type/` - 2 s 320x240 test pattern with 440 Hz tone: H.264, HEVC, AV1, VP8, VP9, ProRes 422 HQ, MPEG-1/2, FLV1, MJPEG, WMV2, Theora, FFV1, H.263, DV; containers MP4, WebM, MKV, MOV, TS, MPG, FLV, AVI, WMV, OGV, 3GP, DV
 - `wrong_extension/`
   - `mismatch/` - extension does not match the content: PNG/JPG swapped, ZIP as DOCX and back, EXE as JPG, ELF as TXT, PDF as TXT, HTML and SVG with script as PNG, text as EXE, empty PDF
   - `deceptive_name/` - `invoice.pdf.exe`, padded double extension, RTLO (`invoice_<U+202E>fdp.exe` shows as `invoice_exe.pdf`), no extension, uppercase/mixed-case extension, hidden file
