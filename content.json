@@ -7233,6 +7233,7 @@
    "description": "jwt attack kid path traversal empty key",
    "expect": "hostile",
    "tags": [
+    "path_traversal",
     "token_attack"
    ],
    "size": 365,
@@ -10993,7 +10994,8 @@
    "description": "path traversal (qr/content)",
    "expect": "hostile",
    "tags": [
-    "injection"
+    "injection",
+    "path_traversal"
    ],
    "size": 1211,
    "sha256": "416573f7c33e764bc476ede34c29c03baf6b30cb6380b749ad50f97086eeb5b0",
@@ -14974,6 +14976,62 @@
     "size/_script/all.sh"
    ]
   },
+  "sound/cd_image/two_tracks.bin": {
+   "category": "sound",
+   "description": "two tracks (cd_image)",
+   "expect": "valid",
+   "tags": [],
+   "size": 82320,
+   "sha256": "04c52caa26825d207b820a8adb937f833bf47d640580dff93c2331a73286a45b",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "bin",
+   "generator": [
+    "sound/_script/more.py"
+   ]
+  },
+  "sound/cd_image/two_tracks.flac": {
+   "category": "sound",
+   "description": "two tracks (cd_image)",
+   "expect": "valid",
+   "tags": [],
+   "size": 15396,
+   "sha256": "ccaedde5edd437aa5105b12a30223b3856d295763efcc9e0d9f2f42171b451b3",
+   "mime": "audio/flac",
+   "format": "FLAC audio bitstream data, 16 bit, stereo, 44.1 kHz, 20580 samples",
+   "extension": "flac",
+   "generator": [
+    "sound/_script/more.py"
+   ]
+  },
+  "sound/cd_image/two_tracks_bin.cue": {
+   "category": "sound",
+   "description": "two tracks bin (cd_image)",
+   "expect": "valid",
+   "tags": [],
+   "size": 250,
+   "sha256": "bd8b200e744ae793d963b91bdbe5e205c34483744e3c78543b22a3a075ad69ca",
+   "mime": "text/plain",
+   "format": "ASCII text, with CRLF line terminators",
+   "extension": "cue",
+   "generator": [
+    "sound/_script/more.py"
+   ]
+  },
+  "sound/cd_image/two_tracks_flac.cue": {
+   "category": "sound",
+   "description": "two tracks flac (cd_image)",
+   "expect": "valid",
+   "tags": [],
+   "size": 249,
+   "sha256": "984310558f060439147e9c2dfea243a955eeae506238cc58809225b52a7489bf",
+   "mime": "text/plain",
+   "format": "ASCII text, with CRLF line terminators",
+   "extension": "cue",
+   "generator": [
+    "sound/_script/more.py"
+   ]
+  },
   "sound/channel/stereo_phase_inverted_cancels_in_mono_1s.wav": {
    "category": "sound",
    "description": "stereo phase inverted cancels in mono 1s (channel)",
@@ -15044,6 +15102,38 @@
    "extension": "wav",
    "generator": [
     "sound/_script/sound.sh"
+   ]
+  },
+  "sound/edge_case/mp3_vbr_with_xing_header.mp3": {
+   "category": "sound",
+   "description": "mp3 vbr with xing header (edge_case)",
+   "expect": "valid",
+   "tags": [
+    "edge_case"
+   ],
+   "size": 10976,
+   "sha256": "a0e4fecc327fe1ddf9f2d5007cb3d3772a2368430f1fc503dfff110b9682d6b5",
+   "mime": "audio/mpeg",
+   "format": "MPEG ADTS, layer III, v2,  64 kbps, 22.05 kHz, Monaural",
+   "extension": "mp3",
+   "generator": [
+    "sound/_script/more.py"
+   ]
+  },
+  "sound/edge_case/mp3_vbr_without_xing_header.mp3": {
+   "category": "sound",
+   "description": "mp3 vbr without xing header (edge_case)",
+   "expect": "valid",
+   "tags": [
+    "edge_case"
+   ],
+   "size": 10768,
+   "sha256": "4031c817ef2a42fd4fd9a62a2ac4df5a03b1b063211619c05c59d9c171a6d5bb",
+   "mime": "audio/mpeg",
+   "format": "MPEG ADTS, layer III, v2,  96 kbps, 22.05 kHz, Monaural",
+   "extension": "mp3",
+   "generator": [
+    "sound/_script/more.py"
    ]
   },
   "sound/edge_case/riff_and_data_size_0xffffffff_streaming.wav": {
@@ -15137,6 +15227,7 @@
    "format": "RIFF (little-endian) data, WAVE audio, Microsoft PCM, 16 bit, mono 44100 Hz",
    "extension": "wav",
    "generator": [
+    "sound/_script/more.py",
     "sound/_script/sound.sh"
    ]
   },
@@ -15165,6 +15256,7 @@
    "format": "RIFF (little-endian) data, WAVE audio, Microsoft PCM, 16 bit, mono 44100 Hz",
    "extension": "wav",
    "generator": [
+    "sound/_script/more.py",
     "sound/_script/sound.sh"
    ]
   },
@@ -15179,6 +15271,22 @@
    "format": "Audio file with ID3 version 2.3.0, contains: MPEG ADTS, layer III, v1, 56 kbps, 44.1 kHz, Monaural",
    "extension": "mp3",
    "generator": [
+    "sound/_script/more.py",
+    "sound/_script/sound.sh"
+   ]
+  },
+  "sound/metadata/id3v2.4_chapters_lyrics.mp3": {
+   "category": "sound",
+   "description": "id3v2.4 chapters lyrics (metadata)",
+   "expect": "valid",
+   "tags": [],
+   "size": 13600,
+   "sha256": "c5f253b8865e03c9c98006adb06ca1e7f68f7aa684baac78098a32e9815cb513",
+   "mime": "audio/mpeg",
+   "format": "Audio file with ID3 version 2.4.0, contains:",
+   "extension": "mp3",
+   "generator": [
+    "sound/_script/more.py",
     "sound/_script/sound.sh"
    ]
   },
@@ -15193,6 +15301,7 @@
    "format": "Audio file with ID3 version 2.4.0, contains: MPEG ADTS, layer III, v1, 56 kbps, 44.1 kHz, Monaural",
    "extension": "mp3",
    "generator": [
+    "sound/_script/more.py",
     "sound/_script/sound.sh"
    ]
   },
@@ -15252,6 +15361,79 @@
     "sound/_script/sound.sh"
    ]
   },
+  "sound/playlist/playlist.m3u": {
+   "category": "sound",
+   "description": "playlist (playlist)",
+   "expect": "valid",
+   "tags": [],
+   "size": 79,
+   "sha256": "cbf2b867b8d43104b25f0878d62c4057e946337acc48cecd50594a280252f9d4",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "m3u",
+   "generator": [
+    "sound/_script/more.py"
+   ]
+  },
+  "sound/playlist/playlist.pls": {
+   "category": "sound",
+   "description": "playlist (playlist)",
+   "expect": "valid",
+   "tags": [],
+   "size": 265,
+   "sha256": "60adb1783554142a49a7f1c42487306848ff9f3a920e1eb8a19d143176edbb7a",
+   "mime": "text/plain",
+   "format": "PLS playlist text, Unicode text, UTF-8 text",
+   "extension": "pls",
+   "generator": [
+    "sound/_script/more.py"
+   ]
+  },
+  "sound/playlist/playlist.xspf": {
+   "category": "sound",
+   "description": "playlist (playlist)",
+   "expect": "valid",
+   "tags": [],
+   "size": 555,
+   "sha256": "e1f2b07ad3f45c4220818ccd591434d5a07dfd3fad1fc8e37a5b1648a2f726ae",
+   "mime": "text/xml",
+   "format": "XML 1.0 document text, Unicode text, UTF-8 text",
+   "extension": "xspf",
+   "generator": [
+    "sound/_script/more.py"
+   ]
+  },
+  "sound/playlist/playlist_extended_utf8.m3u8": {
+   "category": "sound",
+   "description": "playlist extended utf8 (playlist)",
+   "expect": "valid",
+   "tags": [],
+   "size": 255,
+   "sha256": "af68a51c32ed7148d049861c4378443c681a3791d37f39576ff23980ccb53ae9",
+   "mime": "text/plain",
+   "format": "M3U playlist text, Unicode text, UTF-8 text",
+   "extension": "m3u8",
+   "generator": [
+    "sound/_script/more.py"
+   ]
+  },
+  "sound/playlist/playlist_ssrf_path_traversal_unc.m3u": {
+   "category": "sound",
+   "description": "playlist ssrf path traversal unc (playlist)",
+   "expect": "hostile",
+   "tags": [
+    "path_traversal",
+    "ssrf"
+   ],
+   "size": 386,
+   "sha256": "d386249c49a971927f1b5ce9f1c6919497e5f707ca31b0802ec145827f034b7e",
+   "mime": "text/plain",
+   "format": "M3U playlist text, ASCII text",
+   "extension": "m3u",
+   "generator": [
+    "sound/_script/more.py"
+   ]
+  },
   "sound/sample_format/sine_440hz_1s_192000hz.wav": {
    "category": "sound",
    "description": "sine 440hz 1s 192000hz (sample_format)",
@@ -15263,6 +15445,7 @@
    "format": "RIFF (little-endian) data, WAVE audio, mono 192000 Hz",
    "extension": "wav",
    "generator": [
+    "sound/_script/more.py",
     "sound/_script/sound.sh"
    ]
   },
@@ -15277,6 +15460,7 @@
    "format": "RIFF (little-endian) data, WAVE audio, Microsoft PCM, 16 bit, mono 22050 Hz",
    "extension": "wav",
    "generator": [
+    "sound/_script/more.py",
     "sound/_script/sound.sh"
    ]
   },
@@ -15291,6 +15475,7 @@
    "format": "RIFF (little-endian) data, WAVE audio, Microsoft PCM, 16 bit, mono 48000 Hz",
    "extension": "wav",
    "generator": [
+    "sound/_script/more.py",
     "sound/_script/sound.sh"
    ]
   },
@@ -15305,7 +15490,7 @@
    "format": "RIFF (little-endian) data, WAVE audio, Microsoft PCM, 16 bit, mono 8000 Hz",
    "extension": "wav",
    "generator": [
-    "sound/_script/sound.sh"
+    "sound/_script/more.py"
    ]
   },
   "sound/sample_format/sine_440hz_1s_96000hz.wav": {
@@ -15319,6 +15504,7 @@
    "format": "RIFF (little-endian) data, WAVE audio, mono 96000 Hz",
    "extension": "wav",
    "generator": [
+    "sound/_script/more.py",
     "sound/_script/sound.sh"
    ]
   },
@@ -15333,6 +15519,7 @@
    "format": "RIFF (little-endian) data, WAVE audio, IMA ADPCM, mono 44100 Hz",
    "extension": "wav",
    "generator": [
+    "sound/_script/more.py",
     "sound/_script/sound.sh"
    ]
   },
@@ -15347,6 +15534,7 @@
    "format": "RIFF (little-endian) data, WAVE audio, Microsoft ADPCM, mono 44100 Hz",
    "extension": "wav",
    "generator": [
+    "sound/_script/more.py",
     "sound/_script/sound.sh"
    ]
   },
@@ -15361,6 +15549,7 @@
    "format": "RIFF (little-endian) data, WAVE audio, ITU G.711 A-law, mono 44100 Hz",
    "extension": "wav",
    "generator": [
+    "sound/_script/more.py",
     "sound/_script/sound.sh"
    ]
   },
@@ -15375,6 +15564,7 @@
    "format": "RIFF (little-endian) data, WAVE audio, IEEE Float, mono 44100 Hz",
    "extension": "wav",
    "generator": [
+    "sound/_script/more.py",
     "sound/_script/sound.sh"
    ]
   },
@@ -15389,6 +15579,7 @@
    "format": "RIFF (little-endian) data, WAVE audio, IEEE Float, mono 44100 Hz",
    "extension": "wav",
    "generator": [
+    "sound/_script/more.py",
     "sound/_script/sound.sh"
    ]
   },
@@ -15403,6 +15594,7 @@
    "format": "RIFF (little-endian) data, WAVE audio, ITU G.711 mu-law, mono 44100 Hz",
    "extension": "wav",
    "generator": [
+    "sound/_script/more.py",
     "sound/_script/sound.sh"
    ]
   },
@@ -15417,6 +15609,7 @@
    "format": "RIFF (little-endian) data, WAVE audio, Microsoft PCM, 16 bit, mono 44100 Hz",
    "extension": "wav",
    "generator": [
+    "sound/_script/more.py",
     "sound/_script/sound.sh"
    ]
   },
@@ -15431,6 +15624,7 @@
    "format": "RIFF (little-endian) data, WAVE audio, mono 44100 Hz",
    "extension": "wav",
    "generator": [
+    "sound/_script/more.py",
     "sound/_script/sound.sh"
    ]
   },
@@ -15445,6 +15639,7 @@
    "format": "RIFF (little-endian) data, WAVE audio, mono 44100 Hz",
    "extension": "wav",
    "generator": [
+    "sound/_script/more.py",
     "sound/_script/sound.sh"
    ]
   },
@@ -15459,6 +15654,7 @@
    "format": "RIFF (little-endian) data, WAVE audio, Microsoft PCM, 8 bit, mono 44100 Hz",
    "extension": "wav",
    "generator": [
+    "sound/_script/more.py",
     "sound/_script/sound.sh"
    ]
   },
@@ -15571,6 +15767,7 @@
    "format": "RIFF (little-endian) data, WAVE audio, Microsoft PCM, 16 bit, mono 44100 Hz",
    "extension": "wav",
    "generator": [
+    "sound/_script/more.py",
     "sound/_script/sound.sh"
    ]
   },
@@ -15616,6 +15813,21 @@
     "sound/_script/sound.sh"
    ]
   },
+  "sound/type/c_major_scale.it": {
+   "category": "sound",
+   "description": "c major scale (type)",
+   "expect": "valid",
+   "tags": [],
+   "size": 386,
+   "sha256": "b1fb11f26872dfe045c9974b77554439b537abd22f50ba8d7fb0c1bb35dd0d83",
+   "mime": "audio/x-mod",
+   "format": "Impulse Tracker module sound data - \"test_files scale\" compatible w/ITv214 created w/ITv214",
+   "extension": "it",
+   "generator": [
+    "sound/_script/more.py",
+    "sound/_script/sound.sh"
+   ]
+  },
   "sound/type/c_major_scale.mid": {
    "category": "sound",
    "description": "c major scale (type)",
@@ -15627,7 +15839,81 @@
    "format": "Standard MIDI data (format 0) using 1 track at 1/480",
    "extension": "mid",
    "generator": [
+    "sound/_script/more.py",
     "sound/_script/sound.sh"
+   ]
+  },
+  "sound/type/c_major_scale.mod": {
+   "category": "sound",
+   "description": "c major scale (type)",
+   "expect": "valid",
+   "tags": [],
+   "size": 2140,
+   "sha256": "b6129c14182e4e98f92f86ac94770a19776b4453362c102aaad1fe24fefc1f54",
+   "mime": "audio/x-mod",
+   "format": "4-channel Protracker module sound data Title: \"test_files scale\"",
+   "extension": "mod",
+   "generator": [
+    "sound/_script/more.py",
+    "sound/_script/sound.sh"
+   ]
+  },
+  "sound/type/c_major_scale.xm": {
+   "category": "sound",
+   "description": "c major scale (type)",
+   "expect": "valid",
+   "tags": [],
+   "size": 1320,
+   "sha256": "b77718c7dc70a3b76cca1fe68b752b7278263bc65435e34ca92d797fa0c01d06",
+   "mime": "audio/x-mod",
+   "format": "Fasttracker II module sound data Title: \"test_files scale\"",
+   "extension": "xm",
+   "generator": [
+    "sound/_script/more.py",
+    "sound/_script/sound.sh"
+   ]
+  },
+  "sound/type/sine.sf2": {
+   "category": "sound",
+   "description": "sine (type)",
+   "expect": "valid",
+   "tags": [],
+   "size": 2140,
+   "sha256": "bfe3973f9f8b41cee26525cd77834528574a53b76fe80de2afe63e5f72677e4e",
+   "mime": "audio/x-sfbk",
+   "format": "RIFF (little-endian) data, SoundFont/Bank",
+   "extension": "sf2",
+   "generator": [
+    "sound/_script/more.py",
+    "sound/_script/sound.sh"
+   ]
+  },
+  "sound/type/sine_440hz_100ms_dsd64.dff": {
+   "category": "sound",
+   "description": "sine 440hz 100ms dsd64 (type)",
+   "expect": "valid",
+   "tags": [],
+   "size": 35406,
+   "sha256": "9a9ddb002129d8255d1025f3670d20a029dd837fe52a24fc376819e614c80914",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "dff",
+   "generator": [
+    "sound/_script/more.py"
+   ]
+  },
+  "sound/type/sine_440hz_100ms_dsd64.dsf": {
+   "category": "sound",
+   "description": "sine 440hz 100ms dsd64 (type)",
+   "expect": "valid",
+   "tags": [],
+   "size": 36956,
+   "sha256": "3a726a710a59108b7753c5f08db039adff8d2903d808973ec1659b7591bc3494",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "dsf",
+   "generator": [
+    "sound/_script/more.py"
    ]
   },
   "sound/type/sine_440hz_1s.ac3": {
@@ -15641,6 +15927,7 @@
    "format": "ATSC A/52 aka AC-3 aka Dolby Digital stream, 44.1 kHz,, complete main (CM) 1 front/0 rear,, 96 kbit/s",
    "extension": "ac3",
    "generator": [
+    "sound/_script/more.py",
     "sound/_script/sound.sh"
    ]
   },
@@ -15655,6 +15942,7 @@
    "format": "IFF data, AIFF audio",
    "extension": "aiff",
    "generator": [
+    "sound/_script/more.py",
     "sound/_script/sound.sh"
    ]
   },
@@ -15669,6 +15957,7 @@
    "format": "Sun/NeXT audio data: 16-bit linear PCM, mono, 44100 Hz",
    "extension": "au",
    "generator": [
+    "sound/_script/more.py",
     "sound/_script/sound.sh"
    ]
   },
@@ -15683,6 +15972,7 @@
    "format": "CoreAudio Format audio file version 1",
    "extension": "caf",
    "generator": [
+    "sound/_script/more.py",
     "sound/_script/sound.sh"
    ]
   },
@@ -15697,6 +15987,7 @@
    "format": "ATSC A/52 aka AC-3 aka Dolby Digital stream, 44.1 kHz,, karaoke 2 front/2 rear,",
    "extension": "eac3",
    "generator": [
+    "sound/_script/more.py",
     "sound/_script/sound.sh"
    ]
   },
@@ -15711,6 +16002,7 @@
    "format": "FLAC audio bitstream data, 16 bit, mono, 44.1 kHz, 44100 samples",
    "extension": "flac",
    "generator": [
+    "sound/_script/more.py",
     "sound/_script/sound.sh"
    ]
   },
@@ -15725,6 +16017,7 @@
    "format": "ISO Media, Apple iTunes ALAC/AAC-LC (.M4A) Audio",
    "extension": "m4a",
    "generator": [
+    "sound/_script/more.py",
     "sound/_script/sound.sh"
    ]
   },
@@ -15739,6 +16032,7 @@
    "format": "Matroska data",
    "extension": "mka",
    "generator": [
+    "sound/_script/more.py",
     "sound/_script/sound.sh"
    ]
   },
@@ -15753,6 +16047,7 @@
    "format": "MPEG ADTS, layer II, v1, 384 kbps, 44.1 kHz, Monaural",
    "extension": "mp2",
    "generator": [
+    "sound/_script/more.py",
     "sound/_script/sound.sh"
    ]
   },
@@ -15767,6 +16062,7 @@
    "format": "Audio file with ID3 version 2.4.0, contains: MPEG ADTS, layer III, v1, 56 kbps, 44.1 kHz, Monaural",
    "extension": "mp3",
    "generator": [
+    "sound/_script/more.py",
     "sound/_script/sound.sh"
    ]
   },
@@ -15781,6 +16077,7 @@
    "format": "Ogg data, Opus audio, version 0.1, mono, 48000 Hz (Input Sample Rate)",
    "extension": "opus",
    "generator": [
+    "sound/_script/more.py",
     "sound/_script/sound.sh"
    ]
   },
@@ -15795,6 +16092,7 @@
    "format": "True Audio Lossless Audio",
    "extension": "tta",
    "generator": [
+    "sound/_script/more.py",
     "sound/_script/sound.sh"
    ]
   },
@@ -15809,6 +16107,7 @@
    "format": "Sony Wave64 RIFF data, WAVE 64 audio, mono 44100 Hz",
    "extension": "w64",
    "generator": [
+    "sound/_script/more.py",
     "sound/_script/sound.sh"
    ]
   },
@@ -15823,6 +16122,7 @@
    "format": "RIFF (little-endian) data, WAVE audio, Microsoft PCM, 16 bit, mono 44100 Hz",
    "extension": "wav",
    "generator": [
+    "sound/_script/more.py",
     "sound/_script/sound.sh"
    ]
   },
@@ -15837,6 +16137,7 @@
    "format": "Microsoft ASF",
    "extension": "wma",
    "generator": [
+    "sound/_script/more.py",
     "sound/_script/sound.sh"
    ]
   },
@@ -15851,7 +16152,22 @@
    "format": "WavPack Lossless Audio",
    "extension": "wv",
    "generator": [
+    "sound/_script/more.py",
     "sound/_script/sound.sh"
+   ]
+  },
+  "sound/type/sine_440hz_1s_8000hz_ilbc.caf": {
+   "category": "sound",
+   "description": "sine 440hz 1s 8000hz ilbc (type)",
+   "expect": "valid",
+   "tags": [],
+   "size": 6034,
+   "sha256": "83361f28fa539b36947670ffaf4012a017bdc99470ec1f87398f994be7c6cc8c",
+   "mime": "application/octet-stream",
+   "format": "CoreAudio Format audio file version 1",
+   "extension": "caf",
+   "generator": [
+    "sound/_script/more.py"
    ]
   },
   "sound/type/sine_440hz_1s_alac.m4a": {

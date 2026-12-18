@@ -103,6 +103,7 @@ RULES = [
     ('*absolute_path*', {'expect': 'hostile', 'tags': ['path_traversal']}),
     ('*_outside*', {'expect': 'hostile', 'tags': ['path_traversal']}),
     ('*write_through*', {'expect': 'hostile', 'tags': ['path_traversal']}),
+    ('*path_traversal*', {'expect': 'hostile', 'tags': ['path_traversal']}),
     ('*awkward_filenames*', {'expect': 'hostile', 'tags': ['filename']}),
     ('archive_compressed/edge_case/zip_*', {'expect': 'hostile'}),
     ('archive_compressed/edge_case/tar_*', {'expect': 'hostile'}),

@@ -139,13 +139,15 @@ Folders starting with `_` hold metadata used to generate the files next to them:
   - `spam/` - GTUBE as `.eml` and plain text
 - `size/` - files of exact sizes: `0B`, `1KB`, `1KiB`, `1MB`, `1MiB`
 - `sound/`
+  - `cd_image/` - two tracks (440, 880 Hz) with a 5-sector pregap: CUE + BIN (raw CD-DA) and CUE + FLAC
   - `channel/` - 5.1 and 7.1 (each channel its own frequency), 5.1 AC-3, stereo with inverted phase (silent in mono)
-  - `edge_case/` - truncated MP3/WAV, RIFF/data size `0xFFFFFFFF` (streaming), zero samples, FLAC named `.wav`
+  - `edge_case/` - truncated MP3/WAV, RIFF/data size `0xFFFFFFFF` (streaming), zero samples, FLAC named `.wav`, VBR MP3 with and without Xing header (without: ffprobe says 7.05 s, real 3.06 s)
   - `length/` - 440 Hz sine: 0 s, 100 ms, 1 s, 10 s
-  - `metadata/` - ID3v2.4 + ID3v1 and ID3v2.3 with cover, FLAC and Ogg Vorbis comments, iTunes tags with cover, RIFF INFO
+  - `metadata/` - ID3v2.4 + ID3v1 and ID3v2.3 with cover, FLAC and Ogg Vorbis comments, iTunes tags with cover, RIFF INFO, ID3v2.4 chapters (CTOC/CHAP) with unsynced and synced lyrics (USLT/SYLT)
+  - `playlist/` - M3U, extended M3U8 (UTF-8 titles), PLS, XSPF; hostile M3U with path traversal, `file://`, cloud metadata URL, UNC and SMB paths, `C:\con\con`
   - `sample_format/` - WAV as u8, s16, s24, s32, f32, f64, mu-law, A-law, IMA/MS ADPCM; 8, 22.05, 48, 96, 192 kHz
   - `tone/` - 440/1000 Hz sine, silence, white and pink noise, stereo with different left/right, 10 Hz, 21 kHz, 20 Hz-20 kHz sweep, clipped, DTMF `123A`
-  - `type/` - WAV, AIFF, FLAC, MP3, MP2, Ogg Vorbis, Opus, AAC and ALAC (M4A), AC-3, E-AC-3, WMA, AU, CAF, W64, TTA, WavPack, MKA, raw s16le, MIDI
+  - `type/` - WAV, AIFF, FLAC, MP3, MP2, Ogg Vorbis, Opus, AAC and ALAC (M4A), AC-3, E-AC-3, WMA, AU, CAF, W64, TTA, WavPack, MKA, raw s16le, MIDI, iLBC in CAF (Core Audio only, ffmpeg refuses it), DSD64 as DSF and DSDIFF (0.1 s), C major scale as MOD, XM and IT (one looped sine sample), SoundFont 2 (`sine.sf2`)
 - `text/`
   - `doc/` - DOCX, DOC (Word 97, via textutil), ODT, PPTX, ODP, RTF, HTML, Markdown, PostScript, EPS, XPS, VSDX (minimal, untested in Visio)
   - `edge_case/`

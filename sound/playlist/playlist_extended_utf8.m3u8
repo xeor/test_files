@@ -1,0 +1,8 @@
+#EXTM3U
+#PLAYLIST:test_files
+#EXTINF:1,test_files - Sine 440 Hz (MP3)
+../type/sine_440hz_1s.mp3
+#EXTINF:1,test_files - Blåbærsyltetøy – 正弦波 (FLAC)
+../type/sine_440hz_1s.flac
+#EXTINF:8,test_files - C major scale (MIDI)
+../type/c_major_scale.mid
