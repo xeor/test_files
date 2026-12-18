@@ -28,6 +28,7 @@ CATEGORIES = {
     'binary': 'Compiled binaries and packages',
     'binary/bytecode': 'Java, Python and Lua bytecode',
     'binary/executable': 'Hello world executables: ELF, Mach-O, PE, WASI',
+    'binary/firmware': 'Firmware image formats',
     'binary/library': 'Shared and static libraries, object files',
     'binary/noise': 'Noise data and control characters',
     'binary/package': 'Software packages with install hooks',

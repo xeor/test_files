@@ -15,6 +15,7 @@
   "binary": "Compiled binaries and packages",
   "binary/bytecode": "Java, Python and Lua bytecode",
   "binary/executable": "Hello world executables: ELF, Mach-O, PE, WASI",
+  "binary/firmware": "Firmware image formats",
   "binary/library": "Shared and static libraries, object files",
   "binary/noise": "Noise data and control characters",
   "binary/package": "Software packages with install hooks",
@@ -1574,6 +1575,62 @@
    "extension": "",
    "generator": [
     "binary/executable/_script/more.sh"
+   ]
+  },
+  "binary/firmware/firmware_0x08000000.bin": {
+   "category": "binary/firmware",
+   "description": "firmware 0x08000000",
+   "expect": "valid",
+   "tags": [],
+   "size": 512,
+   "sha256": "44028dc4a726ec10de339b77903b75b04a50a3b32aeadb44cabcf4ddf862ba4a",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "bin",
+   "generator": [
+    "binary/firmware/_script/firmware.py"
+   ]
+  },
+  "binary/firmware/firmware_0x08000000.hex": {
+   "category": "binary/firmware",
+   "description": "firmware 0x08000000",
+   "expect": "valid",
+   "tags": [],
+   "size": 1456,
+   "sha256": "7e581ffd58d19f4afa1c0d9d03ac153848e8c6a90eda99c298fa14608fe44249",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "hex",
+   "generator": [
+    "binary/firmware/_script/firmware.py"
+   ]
+  },
+  "binary/firmware/firmware_0x08000000.srec": {
+   "category": "binary/firmware",
+   "description": "firmware 0x08000000",
+   "expect": "valid",
+   "tags": [],
+   "size": 1561,
+   "sha256": "7c7892855e120dba3165208f4698d42c2999894b482b2ebc8c81b9443e65efda",
+   "mime": "text/plain",
+   "format": "Motorola S-Record; binary data in text format",
+   "extension": "srec",
+   "generator": [
+    "binary/firmware/_script/firmware.py"
+   ]
+  },
+  "binary/firmware/firmware_0x08000000.uimage": {
+   "category": "binary/firmware",
+   "description": "firmware 0x08000000.uimage",
+   "expect": "valid",
+   "tags": [],
+   "size": 576,
+   "sha256": "c2e63ed9c9eadf2cc89731a97bddffd4cd581f48916638312ad27a2593672051",
+   "mime": "application/octet-stream",
+   "format": "u-boot legacy uImage, test_files firmware, Firmware/ARM, Firmware Image (Not compressed), 512 bytes, Mon Jun 24 00:00:00 2013, Load Address: 0X8000000, Entry Point: 0X8000000, Header CRC: 0X4E2050B7, Data CRC: 0XB713B003",
+   "extension": "uimage",
+   "generator": [
+    "binary/firmware/_script/firmware.py"
    ]
   },
   "binary/library/hello_linux_x86_64.o": {

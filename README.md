@@ -52,6 +52,7 @@ Folders starting with `_` hold metadata used to generate the files next to them:
 - `binary/`
   - `bytecode/` - Java class (Java 8 and 25), runnable JAR, Python `.pyc` (hash-based), Lua bytecode
   - `executable/` - hello world as Linux ELF (x86_64, aarch64, i386, armhf, riscv64; static, static PIE, dynamic glibc, with debug info), Mach-O (x86_64, arm64 ad-hoc signed and unsigned, universal), Windows PE (x86_64, aarch64, i386), WASI WebAssembly; Authenticode-signed PE (signer cert from `crypto/certificate/chain` intermediate, verified with signify and LIEF) and the same file changed after signing; Go binary with build info and old `golang.org/x/text` (known CVEs), Rust binary (macOS arm64) with `cargo auditable` dependency data and `smallvec` 1.6.0 (RUSTSEC-2021-0003), eBPF XDP object
+  - `firmware/` - 512-byte blob at 0x08000000 as raw binary, Intel HEX, Motorola S-record, U-Boot legacy uImage
   - `library/` - shared library (`.so` x86_64/aarch64, `.dylib`, `.dll`), static library (`.a`), object file (`.o`)
   - `package/` - Python wheel and sdist, Debian `.deb` (with `postinst`), RPM (noarch, with `%post`, built by hand), npm tarball (with `postinstall`), RubyGem, Rust `.crate`, NuGet `.nupkg`, unsigned iOS `.ipa`
   - `noise/` - noise data and control characters, useful for testing input filters
