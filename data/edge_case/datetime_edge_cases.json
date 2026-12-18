@@ -1,0 +1,314 @@
+[
+ {
+  "value": "2013-03-31T02:30:00",
+  "format": "iso8601_local",
+  "valid": false,
+  "note": "Europe/Oslo: does not exist, clocks jump from 02:00 to 03:00 (DST start)"
+ },
+ {
+  "value": "2013-10-27T02:30:00",
+  "format": "iso8601_local",
+  "valid": true,
+  "note": "Europe/Oslo: ambiguous, happens twice (DST end, +02:00 and +01:00)"
+ },
+ {
+  "value": "2013-10-27T02:30:00+02:00",
+  "format": "iso8601",
+  "valid": true,
+  "note": "first 02:30 on DST end day in Europe/Oslo"
+ },
+ {
+  "value": "2013-10-27T02:30:00+01:00",
+  "format": "iso8601",
+  "valid": true,
+  "note": "second 02:30 on DST end day in Europe/Oslo"
+ },
+ {
+  "value": "2016-12-31T23:59:60Z",
+  "format": "iso8601",
+  "valid": true,
+  "note": "leap second; many libraries reject second 60"
+ },
+ {
+  "value": "1970-01-01T00:00:00Z",
+  "format": "iso8601",
+  "valid": true,
+  "note": "Unix epoch, timestamp 0 (often treated as \"no value\")"
+ },
+ {
+  "value": "1969-12-31T23:59:59Z",
+  "format": "iso8601",
+  "valid": true,
+  "note": "Unix timestamp -1 (error value for mktime)"
+ },
+ {
+  "value": "2038-01-19T03:14:07Z",
+  "format": "iso8601",
+  "valid": true,
+  "note": "last second of signed 32-bit time_t (2147483647)"
+ },
+ {
+  "value": "2038-01-19T03:14:08Z",
+  "format": "iso8601",
+  "valid": true,
+  "note": "first second after signed 32-bit time_t overflow"
+ },
+ {
+  "value": "2106-02-07T06:28:15Z",
+  "format": "iso8601",
+  "valid": true,
+  "note": "last second of unsigned 32-bit time_t (4294967295)"
+ },
+ {
+  "value": "1900-02-29",
+  "format": "date",
+  "valid": false,
+  "note": "does not exist (1900 not a leap year), but Excel serial 60"
+ },
+ {
+  "value": "2000-02-29",
+  "format": "date",
+  "valid": true,
+  "note": "exists: divisible by 400"
+ },
+ {
+  "value": "2100-02-29",
+  "format": "date",
+  "valid": false,
+  "note": "does not exist: divisible by 100, not by 400"
+ },
+ {
+  "value": "2013-02-30",
+  "format": "date",
+  "valid": false,
+  "note": "day out of range"
+ },
+ {
+  "value": "2013-13-01",
+  "format": "date",
+  "valid": false,
+  "note": "month out of range"
+ },
+ {
+  "value": "0000-01-01",
+  "format": "date",
+  "valid": true,
+  "note": "year 0 exists in ISO 8601 (proleptic Gregorian, = 1 BC); Python datetime rejects it"
+ },
+ {
+  "value": "9999-12-31T23:59:59.999999Z",
+  "format": "iso8601",
+  "valid": true,
+  "note": "maximum for many date types"
+ },
+ {
+  "value": "+10000-01-01",
+  "format": "iso8601_expanded",
+  "valid": true,
+  "note": "expanded year with sign (ISO 8601 by agreement)"
+ },
+ {
+  "value": "-0044-03-15",
+  "format": "iso8601_expanded",
+  "valid": true,
+  "note": "negative (BC) year"
+ },
+ {
+  "value": "1582-10-10",
+  "format": "date",
+  "valid": true,
+  "note": "does not exist in the Julian-to-Gregorian switch (1582-10-05..14 skipped in Catholic countries)"
+ },
+ {
+  "value": "2013-06-24T24:00:00",
+  "format": "iso8601_local",
+  "valid": true,
+  "note": "24:00 = end of day (ISO 8601-1:2019 removed it)"
+ },
+ {
+  "value": "2013-06-24T12:00:00+14:00",
+  "format": "iso8601",
+  "valid": true,
+  "note": "largest offset (Pacific/Kiritimati)"
+ },
+ {
+  "value": "2013-06-24T12:00:00-12:00",
+  "format": "iso8601",
+  "valid": true,
+  "note": "smallest offset (Baker Island)"
+ },
+ {
+  "value": "2013-06-24T12:00:00+05:45",
+  "format": "iso8601",
+  "valid": true,
+  "note": "45-minute offset (Asia/Kathmandu)"
+ },
+ {
+  "value": "2013-06-24T12:00:00+13:45",
+  "format": "iso8601",
+  "valid": true,
+  "note": "Pacific/Chatham daylight time"
+ },
+ {
+  "value": "2013-06-24T12:00:00-00:00",
+  "format": "rfc3339",
+  "valid": true,
+  "note": "RFC 3339: UTC, local offset unknown"
+ },
+ {
+  "value": "2013-06-24T12:00:00+0200",
+  "format": "iso8601_basic_offset",
+  "valid": true,
+  "note": "offset without colon"
+ },
+ {
+  "value": "2013-06-24 12:00:00Z",
+  "format": "rfc3339",
+  "valid": true,
+  "note": "space instead of T (allowed by RFC 3339, not ISO 8601)"
+ },
+ {
+  "value": "2013-06-24t12:00:00z",
+  "format": "rfc3339",
+  "valid": true,
+  "note": "lowercase t and z"
+ },
+ {
+  "value": "20130624T120000Z",
+  "format": "iso8601_basic",
+  "valid": true,
+  "note": "basic format without separators"
+ },
+ {
+  "value": "2013-W26-1",
+  "format": "iso8601_week",
+  "valid": true,
+  "note": "ISO week date = 2013-06-24"
+ },
+ {
+  "value": "2015-W53-7",
+  "format": "iso8601_week",
+  "valid": true,
+  "note": "week 53 exists in 2015 (= 2016-01-03)"
+ },
+ {
+  "value": "2013-W53-1",
+  "format": "iso8601_week",
+  "valid": false,
+  "note": "2013 has only 52 ISO weeks"
+ },
+ {
+  "value": "2013-175",
+  "format": "iso8601_ordinal",
+  "valid": true,
+  "note": "ordinal date, day 175 = 2013-06-24"
+ },
+ {
+  "value": "2013-06-24T12:00:00.123456789Z",
+  "format": "iso8601",
+  "valid": true,
+  "note": "nanoseconds; truncated or rejected by microsecond types"
+ },
+ {
+  "value": "2013-06-24T12:00:00,5Z",
+  "format": "iso8601",
+  "valid": true,
+  "note": "comma as decimal separator"
+ },
+ {
+  "value": "Mon, 24 Jun 2013 12:00:00 +0000",
+  "format": "rfc2822",
+  "valid": true,
+  "note": "email Date header"
+ },
+ {
+  "value": "Mon, 24 Jun 2013 12:00:00 GMT",
+  "format": "rfc7231",
+  "valid": true,
+  "note": "HTTP date"
+ },
+ {
+  "value": "Tue, 24 Jun 2013 12:00:00 +0000",
+  "format": "rfc2822",
+  "valid": false,
+  "note": "wrong weekday (24 June 2013 was a Monday)"
+ },
+ {
+  "value": "Monday, 24-Jun-13 12:00:00 GMT",
+  "format": "rfc850",
+  "valid": true,
+  "note": "obsolete HTTP date with two-digit year"
+ },
+ {
+  "value": "06/07/2013",
+  "format": "ambiguous",
+  "valid": true,
+  "note": "US 7 June or European 6 July"
+ },
+ {
+  "value": "24.06.13",
+  "format": "two_digit_year",
+  "valid": true,
+  "note": "two-digit year: 1913 or 2013"
+ },
+ {
+  "value": "1372075200",
+  "format": "unix_seconds",
+  "valid": true,
+  "note": "2013-06-24T12:00:00Z"
+ },
+ {
+  "value": "1372075200000",
+  "format": "unix_milliseconds",
+  "valid": true,
+  "note": "2013-06-24T12:00:00Z; parsed as seconds it is year 45450"
+ },
+ {
+  "value": "41449.5",
+  "format": "excel_serial_1900",
+  "valid": true,
+  "note": "2013-06-24T12:00:00 in the 1900 date system"
+ },
+ {
+  "value": "39987.5",
+  "format": "excel_serial_1904",
+  "valid": true,
+  "note": "2013-06-24T12:00:00 in the 1904 date system"
+ },
+ {
+  "value": "130165488000000000",
+  "format": "windows_filetime",
+  "valid": true,
+  "note": "2013-06-24T12:00:00Z, 100 ns ticks since 1601"
+ },
+ {
+  "value": "",
+  "format": "empty",
+  "valid": false,
+  "note": "empty string"
+ },
+ {
+  "value": "0000-00-00 00:00:00",
+  "format": "mysql_zero_date",
+  "valid": false,
+  "note": "MySQL zero date"
+ },
+ {
+  "value": "now",
+  "format": "keyword",
+  "valid": false,
+  "note": "keyword accepted by some parsers (PostgreSQL, date -d)"
+ },
+ {
+  "value": "P1Y2M10DT2H30M",
+  "format": "iso8601_duration",
+  "valid": true,
+  "note": "duration"
+ },
+ {
+  "value": "2013-06-24T12:00:00Z/P1D",
+  "format": "iso8601_interval",
+  "valid": true,
+  "note": "interval: start and duration"
+ }
+]

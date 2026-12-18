@@ -7859,6 +7859,34 @@
     "data/_script/countryinfo.py"
    ]
   },
+  "data/edge_case/datetime_edge_cases.csv": {
+   "category": "data/edge_case",
+   "description": "datetime edge cases",
+   "expect": "valid",
+   "tags": [],
+   "size": 3886,
+   "sha256": "62273761f03e8934237c03b00087caef4c26cde03e0a446226ef71948e917fdc",
+   "mime": "text/csv",
+   "format": "CSV text",
+   "extension": "csv",
+   "generator": [
+    "data/_script/datetime_edge_cases.py"
+   ]
+  },
+  "data/edge_case/datetime_edge_cases.json": {
+   "category": "data/edge_case",
+   "description": "datetime edge cases",
+   "expect": "valid",
+   "tags": [],
+   "size": 6900,
+   "sha256": "9b7e5fb23bdba41d39573cda49cdc042171e55132afa0d3c2f801d60c521f485",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "data/_script/datetime_edge_cases.py"
+   ]
+  },
   "data/edge_case/json_big_numbers.json": {
    "category": "data/edge_case",
    "description": "json big numbers",
