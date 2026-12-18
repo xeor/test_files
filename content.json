@@ -2704,8 +2704,23 @@
    "generator": [
     "binary/executable/_script/build.sh",
     "binary/executable/_script/edge_case.py",
+    "binary/executable/_script/entitlements.sh",
     "binary/executable/_script/extra.sh",
     "binary/executable/_script/more.sh"
+   ]
+  },
+  "binary/executable/c_hello_world_osx_mach-o_arm64_adhoc_entitlements": {
+   "category": "binary/executable",
+   "description": "c hello world osx mach-o arm64 adhoc entitlements",
+   "expect": "valid",
+   "tags": [],
+   "size": 50560,
+   "sha256": "e686abe208feea938d8263c4d8f7f639246083688a63c5b650fd94eef690cf72",
+   "mime": "application/x-mach-binary",
+   "format": "Mach-O 64-bit executable arm64",
+   "extension": "",
+   "generator": [
+    "binary/executable/_script/entitlements.sh"
    ]
   },
   "binary/executable/c_hello_world_osx_mach-o_arm64_dsym": {
@@ -2775,6 +2790,7 @@
    "format": "Mach-O 64-bit executable arm64",
    "extension": "",
    "generator": [
+    "binary/executable/_script/entitlements.sh",
     "binary/executable/_script/more.sh"
    ]
   },
@@ -3236,6 +3252,7 @@
     "binary/executable/_script/authenticode.py",
     "binary/executable/_script/build.sh",
     "binary/executable/_script/edge_case.py",
+    "binary/executable/_script/entitlements.sh",
     "binary/executable/_script/extra.sh",
     "binary/executable/_script/more.sh"
    ]
@@ -3254,6 +3271,7 @@
     "binary/executable/_script/authenticode.py",
     "binary/executable/_script/build.sh",
     "binary/executable/_script/edge_case.py",
+    "binary/executable/_script/entitlements.sh",
     "binary/executable/_script/extra.sh",
     "binary/executable/_script/more.sh"
    ]
@@ -3272,6 +3290,7 @@
     "binary/executable/_script/authenticode.py",
     "binary/executable/_script/build.sh",
     "binary/executable/_script/edge_case.py",
+    "binary/executable/_script/entitlements.sh",
     "binary/executable/_script/extra.sh",
     "binary/executable/_script/more.sh"
    ]
@@ -3290,6 +3309,7 @@
     "binary/executable/_script/authenticode.py",
     "binary/executable/_script/build.sh",
     "binary/executable/_script/edge_case.py",
+    "binary/executable/_script/entitlements.sh",
     "binary/executable/_script/extra.sh",
     "binary/executable/_script/more.sh"
    ]
@@ -3308,6 +3328,7 @@
     "binary/executable/_script/authenticode.py",
     "binary/executable/_script/build.sh",
     "binary/executable/_script/edge_case.py",
+    "binary/executable/_script/entitlements.sh",
     "binary/executable/_script/extra.sh",
     "binary/executable/_script/more.sh"
    ]
@@ -3326,6 +3347,7 @@
     "binary/executable/_script/authenticode.py",
     "binary/executable/_script/build.sh",
     "binary/executable/_script/edge_case.py",
+    "binary/executable/_script/entitlements.sh",
     "binary/executable/_script/extra.sh",
     "binary/executable/_script/more.sh"
    ]
@@ -3344,6 +3366,7 @@
     "binary/executable/_script/authenticode.py",
     "binary/executable/_script/build.sh",
     "binary/executable/_script/edge_case.py",
+    "binary/executable/_script/entitlements.sh",
     "binary/executable/_script/extra.sh",
     "binary/executable/_script/more.sh"
    ]
@@ -3362,6 +3385,7 @@
     "binary/executable/_script/authenticode.py",
     "binary/executable/_script/build.sh",
     "binary/executable/_script/edge_case.py",
+    "binary/executable/_script/entitlements.sh",
     "binary/executable/_script/extra.sh",
     "binary/executable/_script/more.sh"
    ]
@@ -3380,6 +3404,7 @@
     "binary/executable/_script/authenticode.py",
     "binary/executable/_script/build.sh",
     "binary/executable/_script/edge_case.py",
+    "binary/executable/_script/entitlements.sh",
     "binary/executable/_script/extra.sh",
     "binary/executable/_script/more.sh"
    ]
@@ -3398,6 +3423,7 @@
     "binary/executable/_script/authenticode.py",
     "binary/executable/_script/build.sh",
     "binary/executable/_script/edge_case.py",
+    "binary/executable/_script/entitlements.sh",
     "binary/executable/_script/extra.sh",
     "binary/executable/_script/more.sh"
    ]
@@ -3818,6 +3844,7 @@
    "generator": [
     "binary/package/_script/build.py",
     "binary/package/_script/ecosystems.py",
+    "binary/package/_script/macos_pkg.sh",
     "binary/package/_script/more.py"
    ]
   },
@@ -3836,6 +3863,7 @@
    "generator": [
     "binary/package/_script/build.py",
     "binary/package/_script/ecosystems.py",
+    "binary/package/_script/macos_pkg.sh",
     "binary/package/_script/more.py"
    ]
   },
@@ -3871,6 +3899,7 @@
    "generator": [
     "binary/package/_script/build.py",
     "binary/package/_script/ecosystems.py",
+    "binary/package/_script/macos_pkg.sh",
     "binary/package/_script/more.py"
    ]
   },
@@ -3951,6 +3980,7 @@
    "generator": [
     "binary/package/_script/build.py",
     "binary/package/_script/ecosystems.py",
+    "binary/package/_script/macos_pkg.sh",
     "binary/package/_script/more.py"
    ]
   },
@@ -3967,6 +3997,7 @@
    "generator": [
     "binary/package/_script/build.py",
     "binary/package/_script/ecosystems.py",
+    "binary/package/_script/macos_pkg.sh",
     "binary/package/_script/more.py"
    ]
   },
@@ -3983,6 +4014,7 @@
    "generator": [
     "binary/package/_script/build.py",
     "binary/package/_script/ecosystems.py",
+    "binary/package/_script/macos_pkg.sh",
     "binary/package/_script/more.py"
    ]
   },
@@ -4002,6 +4034,7 @@
    "generator": [
     "binary/package/_script/build.py",
     "binary/package/_script/ecosystems.py",
+    "binary/package/_script/macos_pkg.sh",
     "binary/package/_script/more.py"
    ]
   },
@@ -4021,6 +4054,7 @@
    "generator": [
     "binary/package/_script/build.py",
     "binary/package/_script/ecosystems.py",
+    "binary/package/_script/macos_pkg.sh",
     "binary/package/_script/more.py"
    ]
   },
@@ -4040,6 +4074,7 @@
    "generator": [
     "binary/package/_script/build.py",
     "binary/package/_script/ecosystems.py",
+    "binary/package/_script/macos_pkg.sh",
     "binary/package/_script/more.py"
    ]
   },
@@ -4059,6 +4094,7 @@
    "generator": [
     "binary/package/_script/build.py",
     "binary/package/_script/ecosystems.py",
+    "binary/package/_script/macos_pkg.sh",
     "binary/package/_script/more.py"
    ]
   },
@@ -4078,6 +4114,7 @@
    "generator": [
     "binary/package/_script/build.py",
     "binary/package/_script/ecosystems.py",
+    "binary/package/_script/macos_pkg.sh",
     "binary/package/_script/more.py"
    ]
   },
@@ -4094,6 +4131,7 @@
    "generator": [
     "binary/package/_script/build.py",
     "binary/package/_script/ecosystems.py",
+    "binary/package/_script/macos_pkg.sh",
     "binary/package/_script/more.py"
    ]
   },
@@ -4108,7 +4146,8 @@
    "format": "Zip archive data, at least v2.0 to extract, compression method=store",
    "extension": "conda",
    "generator": [
-    "binary/package/_script/ecosystems.py"
+    "binary/package/_script/ecosystems.py",
+    "binary/package/_script/macos_pkg.sh"
    ]
   },
   "binary/package/test-files-hello-1.0.0-0.tar.bz2": {
@@ -4122,7 +4161,8 @@
    "format": "bzip2 compressed data, block size = 900k",
    "extension": "bz2",
    "generator": [
-    "binary/package/_script/ecosystems.py"
+    "binary/package/_script/ecosystems.py",
+    "binary/package/_script/macos_pkg.sh"
    ]
   },
   "binary/package/test-files-hello-1.0.0-1-x86_64.pkg.tar.zst": {
@@ -4136,7 +4176,8 @@
    "format": "Zstandard compressed data (v0.8+), Dictionary ID: None",
    "extension": "zst",
    "generator": [
-    "binary/package/_script/ecosystems.py"
+    "binary/package/_script/ecosystems.py",
+    "binary/package/_script/macos_pkg.sh"
    ]
   },
   "binary/package/test-files-hello-1.0.0-1.noarch.rpm": {
@@ -4150,7 +4191,8 @@
    "format": "RPM v3.0 bin",
    "extension": "rpm",
    "generator": [
-    "binary/package/_script/ecosystems.py"
+    "binary/package/_script/ecosystems.py",
+    "binary/package/_script/macos_pkg.sh"
    ]
   },
   "binary/package/test-files-hello-1.0.0-r0.apk": {
@@ -4166,7 +4208,8 @@
    "format": "gzip compressed data, original size modulo 2^32 10240",
    "extension": "apk",
    "generator": [
-    "binary/package/_script/ecosystems.py"
+    "binary/package/_script/ecosystems.py",
+    "binary/package/_script/macos_pkg.sh"
    ]
   },
   "binary/package/test-files-hello-1.0.0.crate": {
@@ -4180,7 +4223,8 @@
    "format": "gzip compressed data, was \"test-files-hello-1.0.0.crate\", max compression, original size modulo 2^32 5632",
    "extension": "crate",
    "generator": [
-    "binary/package/_script/ecosystems.py"
+    "binary/package/_script/ecosystems.py",
+    "binary/package/_script/macos_pkg.sh"
    ]
   },
   "binary/package/test-files-hello-1.0.0.crx": {
@@ -4196,7 +4240,8 @@
    "format": "Google Chrome extension, version 3",
    "extension": "crx",
    "generator": [
-    "binary/package/_script/ecosystems.py"
+    "binary/package/_script/ecosystems.py",
+    "binary/package/_script/macos_pkg.sh"
    ]
   },
   "binary/package/test-files-hello-1.0.0.gem": {
@@ -4210,7 +4255,8 @@
    "format": "POSIX tar archive",
    "extension": "gem",
    "generator": [
-    "binary/package/_script/ecosystems.py"
+    "binary/package/_script/ecosystems.py",
+    "binary/package/_script/macos_pkg.sh"
    ]
   },
   "binary/package/test-files-hello-1.0.0.jar": {
@@ -4224,7 +4270,23 @@
    "format": "Zip archive data, at least v2.0 to extract, compression method=deflate",
    "extension": "jar",
    "generator": [
-    "binary/package/_script/ecosystems.py"
+    "binary/package/_script/ecosystems.py",
+    "binary/package/_script/macos_pkg.sh"
+   ]
+  },
+  "binary/package/test-files-hello-1.0.0.pkg": {
+   "category": "binary/package",
+   "description": "test-files-hello-1",
+   "expect": "valid",
+   "tags": [],
+   "size": 3004,
+   "sha256": "eeee313bde081bd81f384efc21b9e32c4b8851e3bfc06bdf7187abbb90707e18",
+   "mime": "application/x-xar",
+   "format": "xar archive compressed TOC: 596, SHA-1 checksum, contains  zlib compressed data",
+   "extension": "pkg",
+   "generator": [
+    "binary/package/_script/ecosystems.py",
+    "binary/package/_script/macos_pkg.sh"
    ]
   },
   "binary/package/test-files-hello-1.0.0.pom": {
@@ -4238,7 +4300,8 @@
    "format": "XML 1.0 document text, ASCII text",
    "extension": "pom",
    "generator": [
-    "binary/package/_script/ecosystems.py"
+    "binary/package/_script/ecosystems.py",
+    "binary/package/_script/macos_pkg.sh"
    ]
   },
   "binary/package/test-files-hello-1.0.0.tgz": {
@@ -4252,7 +4315,8 @@
    "format": "gzip compressed data, original size modulo 2^32 10240",
    "extension": "tgz",
    "generator": [
-    "binary/package/_script/ecosystems.py"
+    "binary/package/_script/ecosystems.py",
+    "binary/package/_script/macos_pkg.sh"
    ]
   },
   "binary/package/test-files-hello-1.0.0.war": {
@@ -4266,7 +4330,8 @@
    "format": "Zip archive data, at least v2.0 to extract, compression method=deflate",
    "extension": "war",
    "generator": [
-    "binary/package/_script/ecosystems.py"
+    "binary/package/_script/ecosystems.py",
+    "binary/package/_script/macos_pkg.sh"
    ]
   },
   "binary/package/test-files-hello-1.0.0.xpi": {
@@ -4280,7 +4345,8 @@
    "format": "Zip archive data, at least v2.0 to extract, compression method=deflate",
    "extension": "xpi",
    "generator": [
-    "binary/package/_script/ecosystems.py"
+    "binary/package/_script/ecosystems.py",
+    "binary/package/_script/macos_pkg.sh"
    ]
   },
   "binary/package/test-files-hello_1.0.0_amd64.deb": {
@@ -4296,6 +4362,7 @@
    "generator": [
     "binary/package/_script/build.py",
     "binary/package/_script/ecosystems.py",
+    "binary/package/_script/macos_pkg.sh",
     "binary/package/_script/more.py"
    ]
   },
@@ -4312,6 +4379,7 @@
    "generator": [
     "binary/package/_script/build.py",
     "binary/package/_script/ecosystems.py",
+    "binary/package/_script/macos_pkg.sh",
     "binary/package/_script/more.py"
    ]
   },
@@ -4328,6 +4396,7 @@
    "generator": [
     "binary/package/_script/build.py",
     "binary/package/_script/ecosystems.py",
+    "binary/package/_script/macos_pkg.sh",
     "binary/package/_script/more.py"
    ]
   },
@@ -4344,6 +4413,7 @@
    "generator": [
     "binary/package/_script/build.py",
     "binary/package/_script/ecosystems.py",
+    "binary/package/_script/macos_pkg.sh",
     "binary/package/_script/more.py"
    ]
   },
@@ -4360,6 +4430,7 @@
    "generator": [
     "binary/package/_script/build.py",
     "binary/package/_script/ecosystems.py",
+    "binary/package/_script/macos_pkg.sh",
     "binary/package/_script/more.py"
    ]
   },
