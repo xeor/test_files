@@ -14450,6 +14450,21 @@
     "image/type/_script/formats.py"
    ]
   },
+  "model_3d/cube.3ds": {
+   "category": "model_3d",
+   "description": "cube",
+   "expect": "valid",
+   "tags": [],
+   "size": 257,
+   "sha256": "a16b4c9c507cc31ad1bc566de098fd0e73b131e241e0251f88c0bbec5b6f2a14",
+   "mime": "image/x-3ds",
+   "format": "3D Studio model",
+   "extension": "3ds",
+   "generator": [
+    "model_3d/_script/model.py",
+    "model_3d/_script/more.py"
+   ]
+  },
   "model_3d/cube.3mf": {
    "category": "model_3d",
    "description": "cube",
@@ -14461,7 +14476,8 @@
    "format": "Zip archive data, at least v2.0 to extract, compression method=store",
    "extension": "3mf",
    "generator": [
-    "model_3d/_script/model.py"
+    "model_3d/_script/model.py",
+    "model_3d/_script/more.py"
    ]
   },
   "model_3d/cube.bin": {
@@ -14475,7 +14491,23 @@
    "format": "data",
    "extension": "bin",
    "generator": [
-    "model_3d/_script/model.py"
+    "model_3d/_script/model.py",
+    "model_3d/_script/more.py"
+   ]
+  },
+  "model_3d/cube.dae": {
+   "category": "model_3d",
+   "description": "cube",
+   "expect": "valid",
+   "tags": [],
+   "size": 1406,
+   "sha256": "17fbb99fe445545a5d49b1f8c4c7a87df03e487508331c82b5e3ed56aa8854f1",
+   "mime": "model/vnd.collada+xml",
+   "format": "COLLADA model, XML document",
+   "extension": "dae",
+   "generator": [
+    "model_3d/_script/model.py",
+    "model_3d/_script/more.py"
    ]
   },
   "model_3d/cube.glb": {
@@ -14489,7 +14521,8 @@
    "format": "glTF binary model, version 2, length 808 bytes",
    "extension": "glb",
    "generator": [
-    "model_3d/_script/model.py"
+    "model_3d/_script/model.py",
+    "model_3d/_script/more.py"
    ]
   },
   "model_3d/cube.gltf": {
@@ -14503,7 +14536,8 @@
    "format": "JSON data",
    "extension": "gltf",
    "generator": [
-    "model_3d/_script/model.py"
+    "model_3d/_script/model.py",
+    "model_3d/_script/more.py"
    ]
   },
   "model_3d/cube.mtl": {
@@ -14517,7 +14551,8 @@
    "format": "ASCII text",
    "extension": "mtl",
    "generator": [
-    "model_3d/_script/model.py"
+    "model_3d/_script/model.py",
+    "model_3d/_script/more.py"
    ]
   },
   "model_3d/cube.obj": {
@@ -14531,7 +14566,8 @@
    "format": "ASCII text",
    "extension": "obj",
    "generator": [
-    "model_3d/_script/model.py"
+    "model_3d/_script/model.py",
+    "model_3d/_script/more.py"
    ]
   },
   "model_3d/cube.off": {
@@ -14545,7 +14581,8 @@
    "format": "ASCII text",
    "extension": "off",
    "generator": [
-    "model_3d/_script/model.py"
+    "model_3d/_script/model.py",
+    "model_3d/_script/more.py"
    ]
   },
   "model_3d/cube.usda": {
@@ -14559,7 +14596,110 @@
    "format": "USD ASCII, version 1.0",
    "extension": "usda",
    "generator": [
-    "model_3d/_script/model.py"
+    "model_3d/_script/model.py",
+    "model_3d/_script/more.py"
+   ]
+  },
+  "model_3d/cube.usdc": {
+   "category": "model_3d",
+   "description": "cube",
+   "expect": "valid",
+   "tags": [],
+   "size": 1149,
+   "sha256": "2ba78e691182aa7361f4df195b7bdd4b394385670b1e8353fadb6cbe6134dcc6",
+   "mime": "application/octet-stream",
+   "format": "USD crate, version 0.8.0",
+   "extension": "usdc",
+   "generator": [
+    "model_3d/_script/model.py",
+    "model_3d/_script/more.py"
+   ]
+  },
+  "model_3d/cube.usdz": {
+   "category": "model_3d",
+   "description": "cube",
+   "expect": "valid",
+   "tags": [],
+   "size": 1315,
+   "sha256": "a0047d1abccf93728ab864d94c97b7b81d0ae2f34a9782bc5a8e456acdea9a8d",
+   "mime": "application/zip",
+   "format": "Zip archive data, at least v2.0 to extract, compression method=store",
+   "extension": "usdz",
+   "generator": [
+    "model_3d/_script/model.py",
+    "model_3d/_script/more.py"
+   ]
+  },
+  "model_3d/cube.x3d": {
+   "category": "model_3d",
+   "description": "cube",
+   "expect": "valid",
+   "tags": [],
+   "size": 585,
+   "sha256": "377f26d1c17829bf649df9cc5ff7d9394f16700ad8df8019592178b2f088ce45",
+   "mime": "model/x3d+xml",
+   "format": "X3D (Extensible 3D) model, XML document",
+   "extension": "x3d",
+   "generator": [
+    "model_3d/_script/model.py",
+    "model_3d/_script/more.py"
+   ]
+  },
+  "model_3d/cube_10mm.igs": {
+   "category": "model_3d",
+   "description": "cube 10mm",
+   "expect": "valid",
+   "tags": [],
+   "size": 12393,
+   "sha256": "bb16a95de610066d98b0a83e6bf93f7fe18b29c9893ae099376773e686158dd4",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "igs",
+   "generator": [
+    "model_3d/_script/more.py"
+   ]
+  },
+  "model_3d/cube_10mm.step": {
+   "category": "model_3d",
+   "description": "cube 10mm",
+   "expect": "valid",
+   "tags": [],
+   "size": 15416,
+   "sha256": "d400bc894a0cbdeb44f816b088c2bcf658594d85c0223f8b7293b9e62d45e714",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "step",
+   "generator": [
+    "model_3d/_script/more.py"
+   ]
+  },
+  "model_3d/cube_10mm_marlin.gcode": {
+   "category": "model_3d",
+   "description": "cube 10mm marlin",
+   "expect": "valid",
+   "tags": [],
+   "size": 682,
+   "sha256": "ec227923cdc1727dc057e84bee21cdd8a47ce46a7d44b634b0a90151ea0dcef5",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "gcode",
+   "generator": [
+    "model_3d/_script/more.py"
+   ]
+  },
+  "model_3d/cube_ascii.fbx": {
+   "category": "model_3d",
+   "description": "cube ascii",
+   "expect": "valid",
+   "tags": [],
+   "size": 529,
+   "sha256": "f564b51bea442fa087e6936901d3cde707932a989c2e8e8986262d378a990466",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "fbx",
+   "generator": [
+    "model_3d/_script/model.py",
+    "model_3d/_script/more.py"
    ]
   },
   "model_3d/cube_ascii.ply": {
@@ -14573,7 +14713,8 @@
    "format": "PLY model, ASCII, version 1.0",
    "extension": "ply",
    "generator": [
-    "model_3d/_script/model.py"
+    "model_3d/_script/model.py",
+    "model_3d/_script/more.py"
    ]
   },
   "model_3d/cube_ascii.stl": {
@@ -14587,7 +14728,23 @@
    "format": "ASCII text",
    "extension": "stl",
    "generator": [
-    "model_3d/_script/model.py"
+    "model_3d/_script/model.py",
+    "model_3d/_script/more.py"
+   ]
+  },
+  "model_3d/cube_binary.fbx": {
+   "category": "model_3d",
+   "description": "cube binary",
+   "expect": "valid",
+   "tags": [],
+   "size": 1116,
+   "sha256": "ab006dd083eba05fd205bc3be0aa85f52814c728e267b4384615cbb72211fcbe",
+   "mime": "application/octet-stream",
+   "format": "Kaydara FBX model, version 7400",
+   "extension": "fbx",
+   "generator": [
+    "model_3d/_script/model.py",
+    "model_3d/_script/more.py"
    ]
   },
   "model_3d/cube_binary.ply": {
@@ -14601,7 +14758,8 @@
    "format": "PLY model, binary, little endian, version 1.0",
    "extension": "ply",
    "generator": [
-    "model_3d/_script/model.py"
+    "model_3d/_script/model.py",
+    "model_3d/_script/more.py"
    ]
   },
   "model_3d/cube_binary.stl": {
@@ -14615,7 +14773,8 @@
    "format": "data",
    "extension": "stl",
    "generator": [
-    "model_3d/_script/model.py"
+    "model_3d/_script/model.py",
+    "model_3d/_script/more.py"
    ]
   },
   "model_3d/cube_binary_header_starts_with_solid.stl": {
@@ -14644,6 +14803,48 @@
    "extension": "gltf",
    "generator": [
     "model_3d/_script/model.py"
+   ]
+  },
+  "model_3d/drawing_r12.dxf": {
+   "category": "model_3d",
+   "description": "drawing r12",
+   "expect": "valid",
+   "tags": [],
+   "size": 7001,
+   "sha256": "7aedf04f623f64c2b1809d54729019136bbcdda3880ba6a71d501fb91fc2b5b1",
+   "mime": "application/x-dxf",
+   "format": "AutoCAD Drawing Exchange Format, R11/R12",
+   "extension": "dxf",
+   "generator": [
+    "model_3d/_script/more.py"
+   ]
+  },
+  "model_3d/drawing_r2018.dxf": {
+   "category": "model_3d",
+   "description": "drawing r2018",
+   "expect": "valid",
+   "tags": [],
+   "size": 18662,
+   "sha256": "ace1d4404b426561a7dae1e690673eaefc79c14c803b67a0d602743486a68385",
+   "mime": "application/x-dxf",
+   "format": "AutoCAD Drawing Exchange Format, version 2018",
+   "extension": "dxf",
+   "generator": [
+    "model_3d/_script/more.py"
+   ]
+  },
+  "model_3d/drawing_r2018_binary.dxf": {
+   "category": "model_3d",
+   "description": "drawing r2018 binary",
+   "expect": "valid",
+   "tags": [],
+   "size": 16340,
+   "sha256": "72fd114d4a70ecbbc12ddf7f7d750549f71fc0f19a897f670d30f5cd94bba04c",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "dxf",
+   "generator": [
+    "model_3d/_script/more.py"
    ]
   },
   "network/dns/100.51.198.in-addr.arpa.zone": {
