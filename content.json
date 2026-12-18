@@ -14924,6 +14924,38 @@
     "network/_script/protocols.py"
    ]
   },
+  "network/pcap/wireguard_handshake_ping.pcap": {
+   "category": "network",
+   "description": "wireguard handshake ping (pcap)",
+   "expect": "valid",
+   "tags": [
+    "fake_secret"
+   ],
+   "size": 778,
+   "sha256": "e56b002b59a076518ce5dbbcf36bead1409fd188c4d15a0d9cc16bbae140df3f",
+   "mime": "application/vnd.tcpdump.pcap",
+   "format": "pcap capture file, microsecond ts (little-endian) - version 2.4 (Ethernet, capture length 65535)",
+   "extension": "pcap",
+   "generator": [
+    "network/_script/wireguard.py"
+   ]
+  },
+  "network/pcap/wireguard_keylog.txt": {
+   "category": "network",
+   "description": "wireguard keylog (pcap)",
+   "expect": "valid",
+   "tags": [
+    "fake_secret"
+   ],
+   "size": 280,
+   "sha256": "ee9773e6a4fb4fe357f04722fa6bf32f950625eb363520a61713a100ef87d490",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "txt",
+   "generator": [
+    "network/_script/wireguard.py"
+   ]
+  },
   "scanner_test/antivirus/eicar.com": {
    "category": "scanner_test",
    "description": "eicar (antivirus)",
