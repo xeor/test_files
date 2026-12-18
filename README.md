@@ -58,7 +58,7 @@ Folders starting with `_` hold metadata used to generate the files next to them:
 - `cloud_native/` - minimal examples, namespace `test-files`, domain `test-files.example`
   - `api/` - OpenAPI 3.1, AsyncAPI 3, protobuf/gRPC, GraphQL, JSON Schema for `data/countryinfo.json`, CloudEvent
   - `ci_cd/` - GitHub Actions (least privilege, OIDC; and an insecure `pull_request_target`), GitLab CI, Tekton, Argo Workflows, Argo CD, Flux, Renovate, Dependabot
-  - `container/` - `Containerfile` (hardened, build from repo root), multi-stage to `scratch`, deliberately insecure one, `compose.yaml`, devcontainer, `oci_layout/` (runnable: `podman run oci:cloud_native/container/oci_layout`)
+  - `container/` - `Containerfile` (hardened, build from repo root), multi-stage to `scratch`, deliberately insecure one, `compose.yaml`, devcontainer, `oci_layout/` (runnable: `podman run oci:cloud_native/container/oci_layout`), the same image as `docker save` tarball (`oci_layout_docker_save.tar`, `docker load -i`)
   - `iac/` - Terraform/OpenTofu (`local/` applies without a cloud account; `aws_secure/`, `aws_insecure/` with fake tfvars/tfstate), CloudFormation, Bicep, Ansible (localhost), Crossplane
   - `kubernetes/` - `kubectl apply -f namespace.yaml -f config/ -f secure/` gives running pods
     - `secure/` - hardened Deployment, Service, NetworkPolicy, PDB, HPA, ServiceAccount
@@ -67,7 +67,7 @@ Folders starting with `_` hold metadata used to generate the files next to them:
     - `networking/` - Ingress, Gateway API Gateway + HTTPRoute
     - `config/` - ConfigMap, Secret (fake), ResourceQuota, LimitRange, RBAC
     - `crd/` - CustomResourceDefinition with CEL validation, and a custom resource
-    - `kustomize/`, `helm/` - base + overlay, minimal chart
+    - `kustomize/`, `helm/` - base + overlay, minimal chart and the packaged chart `.tgz`
     - `all_in_one.yaml` (multi-document), `kubeconfig.yaml` (fake)
   - `log/` - one consistent incident (scan, command injection, reverse shell, token theft) across nginx, app JSON, CRI container log, Kubernetes audit, Falco, CloudTrail, VPC Flow Logs, syslog (RFC 3164/5424), journald, auditd
   - `observability/` - OpenTelemetry Collector, Prometheus config and rules, Alertmanager, ServiceMonitor/PrometheusRule, Grafana dashboard
