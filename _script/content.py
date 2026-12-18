@@ -139,6 +139,8 @@ RULES = [
     ('code/vulnerable/*', {'expect': 'hostile', 'tags': ['vulnerable']}),
     ('code/vulnerable/secrets/*', {'tags': ['fake_secret']}),
     ('code/edge_case/trojan_source*', {'expect': 'hostile', 'tags': ['trojan_source']}),
+    ('image/barcode/qr/passkey/*', {'tags': ['passkey']}),
+    ('image/barcode/qr/passkey/hostile_*', {'expect': 'hostile', 'tags': ['resource_exhaustion']}),
     ('code/syntax_error/[sS]yntax[_E]*', {'expect': 'broken', 'tags': ['syntax_error']}),
     ('code/merge_conflict/*', {'expect': 'broken', 'tags': ['merge_conflict']}),
     ('code/spdx/invalid/*', {'expect': 'broken'}),

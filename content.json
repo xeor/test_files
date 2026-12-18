@@ -11828,13 +11828,14 @@
    "description": "expected",
    "expect": "valid",
    "tags": [],
-   "size": 59892,
-   "sha256": "33b2365a00394a7a0d1889b93d6fcd16c011271be89a424a41666ca6aa6dffd8",
+   "size": 91736,
+   "sha256": "af691b8be8ba6a15f636ef331ad67335a99fb89940d478add7bd5132c5e692c0",
    "mime": "application/json",
    "format": "JSON data",
    "extension": "json",
    "generator": [
-    "image/barcode/_script/barcode.py"
+    "image/barcode/_script/barcode.py",
+    "image/barcode/_script/passkey.py"
    ]
   },
   "image/barcode/linear_1d/australia_post.png": {
@@ -13289,7 +13290,8 @@
    "format": "PNG image data, 392 x 392, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
-    "image/barcode/_script/barcode.py"
+    "image/barcode/_script/barcode.py",
+    "image/barcode/_script/passkey.py"
    ]
   },
   "image/barcode/qr/damaged/blur_gaussian_r4.png": {
@@ -13305,7 +13307,8 @@
    "format": "PNG image data, 392 x 392, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
-    "image/barcode/_script/barcode.py"
+    "image/barcode/_script/barcode.py",
+    "image/barcode/_script/passkey.py"
    ]
   },
   "image/barcode/qr/damaged/blur_gaussian_r8.png": {
@@ -13321,7 +13324,8 @@
    "format": "PNG image data, 392 x 392, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
-    "image/barcode/_script/barcode.py"
+    "image/barcode/_script/barcode.py",
+    "image/barcode/_script/passkey.py"
    ]
   },
   "image/barcode/qr/damaged/blur_motion.png": {
@@ -13401,7 +13405,8 @@
    "format": "PNG image data, 392 x 392, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
-    "image/barcode/_script/barcode.py"
+    "image/barcode/_script/barcode.py",
+    "image/barcode/_script/passkey.py"
    ]
   },
   "image/barcode/qr/damaged/flipped_modules_1pct_ec_l.png": {
@@ -13417,7 +13422,8 @@
    "format": "PNG image data, 296 x 296, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
-    "image/barcode/_script/barcode.py"
+    "image/barcode/_script/barcode.py",
+    "image/barcode/_script/passkey.py"
    ]
   },
   "image/barcode/qr/damaged/flipped_modules_3pct_ec_h.png": {
@@ -13433,7 +13439,8 @@
    "format": "PNG image data, 392 x 392, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
-    "image/barcode/_script/barcode.py"
+    "image/barcode/_script/barcode.py",
+    "image/barcode/_script/passkey.py"
    ]
   },
   "image/barcode/qr/damaged/flipped_modules_3pct_ec_l.png": {
@@ -13449,7 +13456,8 @@
    "format": "PNG image data, 296 x 296, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
-    "image/barcode/_script/barcode.py"
+    "image/barcode/_script/barcode.py",
+    "image/barcode/_script/passkey.py"
    ]
   },
   "image/barcode/qr/damaged/flipped_modules_8pct_ec_h.png": {
@@ -13465,7 +13473,8 @@
    "format": "PNG image data, 392 x 392, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
-    "image/barcode/_script/barcode.py"
+    "image/barcode/_script/barcode.py",
+    "image/barcode/_script/passkey.py"
    ]
   },
   "image/barcode/qr/damaged/flipped_modules_8pct_ec_l.png": {
@@ -13481,7 +13490,8 @@
    "format": "PNG image data, 296 x 296, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
-    "image/barcode/_script/barcode.py"
+    "image/barcode/_script/barcode.py",
+    "image/barcode/_script/passkey.py"
    ]
   },
   "image/barcode/qr/damaged/format_information_inverted.png": {
@@ -13561,7 +13571,8 @@
    "format": "PNG image data, 392 x 392, 8-bit grayscale, non-interlaced",
    "extension": "png",
    "generator": [
-    "image/barcode/_script/barcode.py"
+    "image/barcode/_script/barcode.py",
+    "image/barcode/_script/passkey.py"
    ]
   },
   "image/barcode/qr/damaged/noise_gaussian_sigma20_ec_l.png": {
@@ -13577,7 +13588,8 @@
    "format": "PNG image data, 296 x 296, 8-bit grayscale, non-interlaced",
    "extension": "png",
    "generator": [
-    "image/barcode/_script/barcode.py"
+    "image/barcode/_script/barcode.py",
+    "image/barcode/_script/passkey.py"
    ]
   },
   "image/barcode/qr/damaged/noise_gaussian_sigma60_ec_h.png": {
@@ -13593,7 +13605,8 @@
    "format": "PNG image data, 392 x 392, 8-bit grayscale, non-interlaced",
    "extension": "png",
    "generator": [
-    "image/barcode/_script/barcode.py"
+    "image/barcode/_script/barcode.py",
+    "image/barcode/_script/passkey.py"
    ]
   },
   "image/barcode/qr/damaged/noise_gaussian_sigma60_ec_l.png": {
@@ -13609,7 +13622,8 @@
    "format": "PNG image data, 296 x 296, 8-bit grayscale, non-interlaced",
    "extension": "png",
    "generator": [
-    "image/barcode/_script/barcode.py"
+    "image/barcode/_script/barcode.py",
+    "image/barcode/_script/passkey.py"
    ]
   },
   "image/barcode/qr/damaged/noise_gaussian_sigma90_ec_h.png": {
@@ -13625,7 +13639,8 @@
    "format": "PNG image data, 392 x 392, 8-bit grayscale, non-interlaced",
    "extension": "png",
    "generator": [
-    "image/barcode/_script/barcode.py"
+    "image/barcode/_script/barcode.py",
+    "image/barcode/_script/passkey.py"
    ]
   },
   "image/barcode/qr/damaged/noise_gaussian_sigma90_ec_l.png": {
@@ -13641,7 +13656,8 @@
    "format": "PNG image data, 296 x 296, 8-bit grayscale, non-interlaced",
    "extension": "png",
    "generator": [
-    "image/barcode/_script/barcode.py"
+    "image/barcode/_script/barcode.py",
+    "image/barcode/_script/passkey.py"
    ]
   },
   "image/barcode/qr/damaged/noise_salt_pepper_10pct_ec_h.png": {
@@ -13657,7 +13673,8 @@
    "format": "PNG image data, 392 x 392, 8-bit grayscale, non-interlaced",
    "extension": "png",
    "generator": [
-    "image/barcode/_script/barcode.py"
+    "image/barcode/_script/barcode.py",
+    "image/barcode/_script/passkey.py"
    ]
   },
   "image/barcode/qr/damaged/noise_salt_pepper_10pct_ec_l.png": {
@@ -13673,7 +13690,8 @@
    "format": "PNG image data, 296 x 296, 8-bit grayscale, non-interlaced",
    "extension": "png",
    "generator": [
-    "image/barcode/_script/barcode.py"
+    "image/barcode/_script/barcode.py",
+    "image/barcode/_script/passkey.py"
    ]
   },
   "image/barcode/qr/damaged/noise_salt_pepper_1pct_ec_h.png": {
@@ -13689,7 +13707,8 @@
    "format": "PNG image data, 392 x 392, 8-bit grayscale, non-interlaced",
    "extension": "png",
    "generator": [
-    "image/barcode/_script/barcode.py"
+    "image/barcode/_script/barcode.py",
+    "image/barcode/_script/passkey.py"
    ]
   },
   "image/barcode/qr/damaged/noise_salt_pepper_1pct_ec_l.png": {
@@ -13705,7 +13724,8 @@
    "format": "PNG image data, 296 x 296, 8-bit grayscale, non-interlaced",
    "extension": "png",
    "generator": [
-    "image/barcode/_script/barcode.py"
+    "image/barcode/_script/barcode.py",
+    "image/barcode/_script/passkey.py"
    ]
   },
   "image/barcode/qr/damaged/noise_salt_pepper_3pct_ec_h.png": {
@@ -13721,7 +13741,8 @@
    "format": "PNG image data, 392 x 392, 8-bit grayscale, non-interlaced",
    "extension": "png",
    "generator": [
-    "image/barcode/_script/barcode.py"
+    "image/barcode/_script/barcode.py",
+    "image/barcode/_script/passkey.py"
    ]
   },
   "image/barcode/qr/damaged/noise_salt_pepper_3pct_ec_l.png": {
@@ -13737,7 +13758,8 @@
    "format": "PNG image data, 296 x 296, 8-bit grayscale, non-interlaced",
    "extension": "png",
    "generator": [
-    "image/barcode/_script/barcode.py"
+    "image/barcode/_script/barcode.py",
+    "image/barcode/_script/passkey.py"
    ]
   },
   "image/barcode/qr/damaged/occluded_15pct_ec_h.png": {
@@ -13753,7 +13775,8 @@
    "format": "PNG image data, 392 x 392, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
-    "image/barcode/_script/barcode.py"
+    "image/barcode/_script/barcode.py",
+    "image/barcode/_script/passkey.py"
    ]
   },
   "image/barcode/qr/damaged/occluded_15pct_ec_l.png": {
@@ -13769,7 +13792,8 @@
    "format": "PNG image data, 296 x 296, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
-    "image/barcode/_script/barcode.py"
+    "image/barcode/_script/barcode.py",
+    "image/barcode/_script/passkey.py"
    ]
   },
   "image/barcode/qr/damaged/occluded_25pct_ec_h.png": {
@@ -13785,7 +13809,8 @@
    "format": "PNG image data, 392 x 392, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
-    "image/barcode/_script/barcode.py"
+    "image/barcode/_script/barcode.py",
+    "image/barcode/_script/passkey.py"
    ]
   },
   "image/barcode/qr/damaged/occluded_25pct_ec_l.png": {
@@ -13801,7 +13826,8 @@
    "format": "PNG image data, 296 x 296, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
-    "image/barcode/_script/barcode.py"
+    "image/barcode/_script/barcode.py",
+    "image/barcode/_script/passkey.py"
    ]
   },
   "image/barcode/qr/damaged/occluded_3pct_ec_h.png": {
@@ -13817,7 +13843,8 @@
    "format": "PNG image data, 392 x 392, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
-    "image/barcode/_script/barcode.py"
+    "image/barcode/_script/barcode.py",
+    "image/barcode/_script/passkey.py"
    ]
   },
   "image/barcode/qr/damaged/occluded_3pct_ec_l.png": {
@@ -13833,7 +13860,8 @@
    "format": "PNG image data, 296 x 296, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
-    "image/barcode/_script/barcode.py"
+    "image/barcode/_script/barcode.py",
+    "image/barcode/_script/passkey.py"
    ]
   },
   "image/barcode/qr/damaged/photographed_perspective_blur_noise_shadow.jpg": {
@@ -13914,7 +13942,8 @@
    "format": "PNG image data, 392 x 392, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
-    "image/barcode/_script/barcode.py"
+    "image/barcode/_script/barcode.py",
+    "image/barcode/_script/passkey.py"
    ]
   },
   "image/barcode/qr/damaged/uneven_lighting.png": {
@@ -13960,7 +13989,8 @@
    "format": "ASCII text, with escape sequences",
    "extension": "ans",
    "generator": [
-    "image/barcode/_script/barcode.py"
+    "image/barcode/_script/barcode.py",
+    "image/barcode/_script/passkey.py"
    ]
   },
   "image/barcode/qr/format/qr.eps": {
@@ -13974,7 +14004,8 @@
    "format": "PostScript document text conforming DSC level 3.0, type EPS",
    "extension": "eps",
    "generator": [
-    "image/barcode/_script/barcode.py"
+    "image/barcode/_script/barcode.py",
+    "image/barcode/_script/passkey.py"
    ]
   },
   "image/barcode/qr/format/qr.pam": {
@@ -13988,7 +14019,8 @@
    "format": "Netpbm PAM image file, size = 164 x 164",
    "extension": "pam",
    "generator": [
-    "image/barcode/_script/barcode.py"
+    "image/barcode/_script/barcode.py",
+    "image/barcode/_script/passkey.py"
    ]
   },
   "image/barcode/qr/format/qr.pbm": {
@@ -14002,7 +14034,8 @@
    "format": "Netpbm image data, size = 164 x 164, rawbits, bitmap",
    "extension": "pbm",
    "generator": [
-    "image/barcode/_script/barcode.py"
+    "image/barcode/_script/barcode.py",
+    "image/barcode/_script/passkey.py"
    ]
   },
   "image/barcode/qr/format/qr.pdf": {
@@ -14016,7 +14049,8 @@
    "format": "PDF document, version 1.4, 1 pages",
    "extension": "pdf",
    "generator": [
-    "image/barcode/_script/barcode.py"
+    "image/barcode/_script/barcode.py",
+    "image/barcode/_script/passkey.py"
    ]
   },
   "image/barcode/qr/format/qr.ppm": {
@@ -14030,7 +14064,8 @@
    "format": "Netpbm image data, size = 164 x 164, rawbits, pixmap",
    "extension": "ppm",
    "generator": [
-    "image/barcode/_script/barcode.py"
+    "image/barcode/_script/barcode.py",
+    "image/barcode/_script/passkey.py"
    ]
   },
   "image/barcode/qr/format/qr.svg": {
@@ -14044,7 +14079,8 @@
    "format": "SVG Scalable Vector Graphics image",
    "extension": "svg",
    "generator": [
-    "image/barcode/_script/barcode.py"
+    "image/barcode/_script/barcode.py",
+    "image/barcode/_script/passkey.py"
    ]
   },
   "image/barcode/qr/format/qr.tex": {
@@ -14058,7 +14094,8 @@
    "format": "LaTeX document text, ASCII text",
    "extension": "tex",
    "generator": [
-    "image/barcode/_script/barcode.py"
+    "image/barcode/_script/barcode.py",
+    "image/barcode/_script/passkey.py"
    ]
   },
   "image/barcode/qr/format/qr.txt": {
@@ -14072,7 +14109,8 @@
    "format": "ASCII text",
    "extension": "txt",
    "generator": [
-    "image/barcode/_script/barcode.py"
+    "image/barcode/_script/barcode.py",
+    "image/barcode/_script/passkey.py"
    ]
   },
   "image/barcode/qr/format/qr.xbm": {
@@ -14086,7 +14124,8 @@
    "format": "xbm image (164x164), ASCII text",
    "extension": "xbm",
    "generator": [
-    "image/barcode/_script/barcode.py"
+    "image/barcode/_script/barcode.py",
+    "image/barcode/_script/passkey.py"
    ]
   },
   "image/barcode/qr/format/qr.xpm": {
@@ -14100,7 +14139,8 @@
    "format": "X pixmap image text, ASCII text",
    "extension": "xpm",
    "generator": [
-    "image/barcode/_script/barcode.py"
+    "image/barcode/_script/barcode.py",
+    "image/barcode/_script/passkey.py"
    ]
   },
   "image/barcode/qr/format/qr_ascii_hash.txt": {
@@ -14157,6 +14197,442 @@
    "extension": "svg",
    "generator": [
     "image/barcode/_script/barcode.py"
+   ]
+  },
+  "image/barcode/qr/passkey/broken_fido_chunk_overflow.png": {
+   "category": "image/barcode",
+   "description": "broken fido chunk overflow (qr/passkey)",
+   "expect": "broken",
+   "tags": [
+    "passkey"
+   ],
+   "size": 2735,
+   "sha256": "e9a60f730950c46295f85de47f0fcdbc1d067b7b3a8da5dc9b02952fddcc9e0f",
+   "mime": "image/png",
+   "format": "PNG image data, 424 x 424, 8-bit/color RGB, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/barcode/_script/passkey.py"
+   ]
+  },
+  "image/barcode/qr/passkey/broken_fido_digit_count.png": {
+   "category": "image/barcode",
+   "description": "broken fido digit count (qr/passkey)",
+   "expect": "broken",
+   "tags": [
+    "passkey"
+   ],
+   "size": 2749,
+   "sha256": "5a191ccf4617b0326a857ee18a948c3e49b750d8efc5986c28dd25c8831b46b6",
+   "mime": "image/png",
+   "format": "PNG image data, 424 x 424, 8-bit/color RGB, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/barcode/_script/passkey.py"
+   ]
+  },
+  "image/barcode/qr/passkey/broken_fido_domain_count_uint64_max.png": {
+   "category": "image/barcode",
+   "description": "broken fido domain count uint64 max (qr/passkey)",
+   "expect": "broken",
+   "tags": [
+    "passkey"
+   ],
+   "size": 3088,
+   "sha256": "93f31168287ee52da5612b848d95c317c72c64599e966378fb44881819c7e525",
+   "mime": "image/png",
+   "format": "PNG image data, 456 x 456, 8-bit/color RGB, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/barcode/_script/passkey.py"
+   ]
+  },
+  "image/barcode/qr/passkey/broken_fido_duplicate_key.png": {
+   "category": "image/barcode",
+   "description": "broken fido duplicate key (qr/passkey)",
+   "expect": "broken",
+   "tags": [
+    "passkey"
+   ],
+   "size": 3493,
+   "sha256": "1217c711a6a8a28f4caff7c9d7b097570dd4ff6c3ce6e1b73fd04b82f14a4d57",
+   "mime": "image/png",
+   "format": "PNG image data, 488 x 488, 8-bit/color RGB, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/barcode/_script/passkey.py"
+   ]
+  },
+  "image/barcode/qr/passkey/broken_fido_empty_payload.png": {
+   "category": "image/barcode",
+   "description": "broken fido empty payload (qr/passkey)",
+   "expect": "broken",
+   "tags": [
+    "passkey"
+   ],
+   "size": 1000,
+   "sha256": "1421af5701fc1659675c6bd5c92cbebc730ab12b1a8a7063a8f2bcadc54c8812",
+   "mime": "image/png",
+   "format": "PNG image data, 232 x 232, 8-bit/color RGB, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/barcode/_script/passkey.py"
+   ]
+  },
+  "image/barcode/qr/passkey/broken_fido_missing_public_key.png": {
+   "category": "image/barcode",
+   "description": "broken fido missing public key (qr/passkey)",
+   "expect": "broken",
+   "tags": [
+    "passkey"
+   ],
+   "size": 1717,
+   "sha256": "41b7f97ee73e2c70f853ad077fe896f9c25881d822e0a991fb5f1672498d7a27",
+   "mime": "image/png",
+   "format": "PNG image data, 328 x 328, 8-bit/color RGB, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/barcode/_script/passkey.py"
+   ]
+  },
+  "image/barcode/qr/passkey/broken_fido_negative_domain_count.png": {
+   "category": "image/barcode",
+   "description": "broken fido negative domain count (qr/passkey)",
+   "expect": "broken",
+   "tags": [
+    "passkey"
+   ],
+   "size": 2713,
+   "sha256": "db68eff217daf77068f27bf6b50886a43c9e5c37595f8b72cb18ffcd8f7881fc",
+   "mime": "image/png",
+   "format": "PNG image data, 424 x 424, 8-bit/color RGB, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/barcode/_script/passkey.py"
+   ]
+  },
+  "image/barcode/qr/passkey/broken_fido_non_canonical_cbor.png": {
+   "category": "image/barcode",
+   "description": "broken fido non canonical cbor (qr/passkey)",
+   "expect": "broken",
+   "tags": [
+    "passkey"
+   ],
+   "size": 2394,
+   "sha256": "ad6cf49bde37b563099616bd6a8e7a4ec1fd8e5013505717727de5f75c42dbe9",
+   "mime": "image/png",
+   "format": "PNG image data, 392 x 392, 8-bit/color RGB, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/barcode/_script/passkey.py"
+   ]
+  },
+  "image/barcode/qr/passkey/broken_fido_non_digit.png": {
+   "category": "image/barcode",
+   "description": "broken fido non digit (qr/passkey)",
+   "expect": "broken",
+   "tags": [
+    "passkey"
+   ],
+   "size": 2714,
+   "sha256": "698f70dc0edaea2fc6162f59a4e5554797caa0e66b4904ef28fc2910377900b0",
+   "mime": "image/png",
+   "format": "PNG image data, 424 x 424, 8-bit/color RGB, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/barcode/_script/passkey.py"
+   ]
+  },
+  "image/barcode/qr/passkey/broken_fido_not_a_map.png": {
+   "category": "image/barcode",
+   "description": "broken fido not a map (qr/passkey)",
+   "expect": "broken",
+   "tags": [
+    "passkey"
+   ],
+   "size": 2432,
+   "sha256": "40e2adf24eb96cb25e79bf7f5913a184429cd0b364e3283fae5963414d6e4b25",
+   "mime": "image/png",
+   "format": "PNG image data, 392 x 392, 8-bit/color RGB, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/barcode/_script/passkey.py"
+   ]
+  },
+  "image/barcode/qr/passkey/broken_fido_public_key_not_on_curve.png": {
+   "category": "image/barcode",
+   "description": "broken fido public key not on curve (qr/passkey)",
+   "expect": "broken",
+   "tags": [
+    "passkey"
+   ],
+   "size": 2653,
+   "sha256": "2234f6c7c62f84e1e148be44e79ea1dccfa2a67af31647bd4a77b3aaa98277a9",
+   "mime": "image/png",
+   "format": "PNG image data, 424 x 424, 8-bit/color RGB, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/barcode/_script/passkey.py"
+   ]
+  },
+  "image/barcode/qr/passkey/broken_fido_public_key_uncompressed.png": {
+   "category": "image/barcode",
+   "description": "broken fido public key uncompressed (qr/passkey)",
+   "expect": "broken",
+   "tags": [
+    "passkey"
+   ],
+   "size": 3480,
+   "sha256": "c124675820efdfd41a559262ca82eb3a873afa1231c1c1a7d1a52f330e1d8e9c",
+   "mime": "image/png",
+   "format": "PNG image data, 488 x 488, 8-bit/color RGB, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/barcode/_script/passkey.py"
+   ]
+  },
+  "image/barcode/qr/passkey/broken_fido_secret_15_bytes.png": {
+   "category": "image/barcode",
+   "description": "broken fido secret 15 bytes (qr/passkey)",
+   "expect": "broken",
+   "tags": [
+    "passkey"
+   ],
+   "size": 2731,
+   "sha256": "eb119aef2160e160e044e47c45bf470093b178fde3d8281b771e0f4cc2dfd6a1",
+   "mime": "image/png",
+   "format": "PNG image data, 424 x 424, 8-bit/color RGB, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/barcode/_script/passkey.py"
+   ]
+  },
+  "image/barcode/qr/passkey/broken_fido_truncated_cbor.png": {
+   "category": "image/barcode",
+   "description": "broken fido truncated cbor (qr/passkey)",
+   "expect": "broken",
+   "tags": [
+    "passkey",
+    "truncated"
+   ],
+   "size": 2407,
+   "sha256": "6e0377ccbcd4e69a89a55541d6f7b26ab5bae189e15fc4ccaf88e56edf688ecc",
+   "mime": "image/png",
+   "format": "PNG image data, 392 x 392, 8-bit/color RGB, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/barcode/_script/passkey.py"
+   ]
+  },
+  "image/barcode/qr/passkey/broken_fido_wrong_types.png": {
+   "category": "image/barcode",
+   "description": "broken fido wrong types (qr/passkey)",
+   "expect": "broken",
+   "tags": [
+    "passkey"
+   ],
+   "size": 3497,
+   "sha256": "d6164f84a79600003451ed9260ad18bd16d9fab7790b60ac9ca6a96b92382be0",
+   "mime": "image/png",
+   "format": "PNG image data, 488 x 488, 8-bit/color RGB, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/barcode/_script/passkey.py"
+   ]
+  },
+  "image/barcode/qr/passkey/fido_hybrid_byte_mode.png": {
+   "category": "image/barcode",
+   "description": "fido hybrid byte mode (qr/passkey)",
+   "expect": "valid",
+   "tags": [
+    "passkey"
+   ],
+   "size": 3404,
+   "sha256": "1c90e8668b3c841b5718525a7945e3b0e26f018d70bf71caf3496871cdebb1a0",
+   "mime": "image/png",
+   "format": "PNG image data, 488 x 488, 8-bit/color RGB, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/barcode/_script/barcode.py"
+   ]
+  },
+  "image/barcode/qr/passkey/fido_hybrid_get_assertion.png": {
+   "category": "image/barcode",
+   "description": "fido hybrid get assertion (qr/passkey)",
+   "expect": "valid",
+   "tags": [
+    "passkey"
+   ],
+   "size": 2700,
+   "sha256": "8894acd77310d72681b5b50a3b8d2716f3e6b80e114a2db13e4012ad74cc47d8",
+   "mime": "image/png",
+   "format": "PNG image data, 424 x 424, 8-bit/color RGB, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/barcode/_script/barcode.py",
+    "image/barcode/_script/passkey.py"
+   ]
+  },
+  "image/barcode/qr/passkey/fido_hybrid_lowercase_scheme.png": {
+   "category": "image/barcode",
+   "description": "fido hybrid lowercase scheme (qr/passkey)",
+   "expect": "valid",
+   "tags": [
+    "passkey"
+   ],
+   "size": 3424,
+   "sha256": "74b8c9e62e2a5aa45bead617e64c8950ec5c03f4bceb4f9f2baff374dd96d75a",
+   "mime": "image/png",
+   "format": "PNG image data, 488 x 488, 8-bit/color RGB, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/barcode/_script/passkey.py"
+   ]
+  },
+  "image/barcode/qr/passkey/fido_hybrid_make_credential.png": {
+   "category": "image/barcode",
+   "description": "fido hybrid make credential (qr/passkey)",
+   "expect": "valid",
+   "tags": [
+    "passkey"
+   ],
+   "size": 3056,
+   "sha256": "eb0403bb08a23f0169b17b814df22d56eafcd604ce8c0ce0171f2495f24d176c",
+   "mime": "image/png",
+   "format": "PNG image data, 456 x 456, 8-bit/color RGB, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/barcode/_script/passkey.py"
+   ]
+  },
+  "image/barcode/qr/passkey/fido_hybrid_no_linking.png": {
+   "category": "image/barcode",
+   "description": "fido hybrid no linking (qr/passkey)",
+   "expect": "valid",
+   "tags": [
+    "passkey"
+   ],
+   "size": 2732,
+   "sha256": "2d13bf1f612975ed3b5a9731a2de2cf123dac40f67dcab27d25964f005b0d77b",
+   "mime": "image/png",
+   "format": "PNG image data, 424 x 424, 8-bit/color RGB, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/barcode/_script/passkey.py"
+   ]
+  },
+  "image/barcode/qr/passkey/fido_hybrid_required_keys_only.png": {
+   "category": "image/barcode",
+   "description": "fido hybrid required keys only (qr/passkey)",
+   "expect": "valid",
+   "tags": [
+    "passkey"
+   ],
+   "size": 2414,
+   "sha256": "947c5aae8477847761cee91ab9e296da6478da06c06198fb067b08b2d831d05b",
+   "mime": "image/png",
+   "format": "PNG image data, 392 x 392, 8-bit/color RGB, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/barcode/_script/passkey.py"
+   ]
+  },
+  "image/barcode/qr/passkey/fido_hybrid_timestamp_2013.png": {
+   "category": "image/barcode",
+   "description": "fido hybrid timestamp 2013 (qr/passkey)",
+   "expect": "valid",
+   "tags": [
+    "passkey"
+   ],
+   "size": 2710,
+   "sha256": "7cd9c15a61395a71c316dfe1fe6d69fec680cc5af7b922b7b85b044a9b3ecb36",
+   "mime": "image/png",
+   "format": "PNG image data, 424 x 424, 8-bit/color RGB, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/barcode/_script/passkey.py"
+   ]
+  },
+  "image/barcode/qr/passkey/fido_hybrid_timestamp_2099.png": {
+   "category": "image/barcode",
+   "description": "fido hybrid timestamp 2099 (qr/passkey)",
+   "expect": "valid",
+   "tags": [
+    "passkey"
+   ],
+   "size": 2739,
+   "sha256": "0d7c3ee048c091929d6b383797d122443ca83544f8a1f7ec3a6506fecfafed84",
+   "mime": "image/png",
+   "format": "PNG image data, 424 x 424, 8-bit/color RGB, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/barcode/_script/passkey.py"
+   ]
+  },
+  "image/barcode/qr/passkey/fido_hybrid_unknown_key_100.png": {
+   "category": "image/barcode",
+   "description": "fido hybrid unknown key 100 (qr/passkey)",
+   "expect": "valid",
+   "tags": [
+    "passkey"
+   ],
+   "size": 3020,
+   "sha256": "42fac1a8d03e0b9eacdbeff1476dc9806eff398e49f3b08cd00afebe063c9848",
+   "mime": "image/png",
+   "format": "PNG image data, 456 x 456, 8-bit/color RGB, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/barcode/_script/passkey.py"
+   ]
+  },
+  "image/barcode/qr/passkey/fido_hybrid_unknown_request_type.png": {
+   "category": "image/barcode",
+   "description": "fido hybrid unknown request type (qr/passkey)",
+   "expect": "valid",
+   "tags": [
+    "passkey"
+   ],
+   "size": 2724,
+   "sha256": "686092d627d123ccba209658b3cc9262dceed6850da24074745b03f1d165567e",
+   "mime": "image/png",
+   "format": "PNG image data, 424 x 424, 8-bit/color RGB, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/barcode/_script/passkey.py"
+   ]
+  },
+  "image/barcode/qr/passkey/hostile_fido_large_byte_string.png": {
+   "category": "image/barcode",
+   "description": "hostile fido large byte string (qr/passkey)",
+   "expect": "hostile",
+   "tags": [
+    "passkey",
+    "resource_exhaustion"
+   ],
+   "size": 18771,
+   "sha256": "ab4d607e71b910fd62beab747d5d8fcbfa45552f3c256edbf5f5810fcbcf9281",
+   "mime": "image/png",
+   "format": "PNG image data, 1448 x 1448, 8-bit/color RGB, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/barcode/_script/passkey.py"
+   ]
+  },
+  "image/barcode/qr/passkey/hostile_fido_nested_cbor_depth_500.png": {
+   "category": "image/barcode",
+   "description": "hostile fido nested cbor depth 500 (qr/passkey)",
+   "expect": "hostile",
+   "tags": [
+    "passkey",
+    "resource_exhaustion"
+   ],
+   "size": 12344,
+   "sha256": "cedde41e19bd3ac0fcc12463e1eb9daa958d90713b39cc6b83cb23dc3c0659b3",
+   "mime": "image/png",
+   "format": "PNG image data, 1000 x 1000, 8-bit/color RGB, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/barcode/_script/passkey.py"
    ]
   },
   "image/barcode/qr/variant/blended_into_photo.jpg": {
@@ -14226,7 +14702,8 @@
    "format": "PNG image data, 392 x 392, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
-    "image/barcode/_script/barcode.py"
+    "image/barcode/_script/barcode.py",
+    "image/barcode/_script/passkey.py"
    ]
   },
   "image/barcode/qr/variant/error_correction_l.png": {
@@ -14240,7 +14717,8 @@
    "format": "PNG image data, 296 x 296, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
-    "image/barcode/_script/barcode.py"
+    "image/barcode/_script/barcode.py",
+    "image/barcode/_script/passkey.py"
    ]
   },
   "image/barcode/qr/variant/error_correction_m.png": {
@@ -14254,7 +14732,8 @@
    "format": "PNG image data, 328 x 328, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
-    "image/barcode/_script/barcode.py"
+    "image/barcode/_script/barcode.py",
+    "image/barcode/_script/passkey.py"
    ]
   },
   "image/barcode/qr/variant/error_correction_q.png": {
@@ -14268,7 +14747,8 @@
    "format": "PNG image data, 360 x 360, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
-    "image/barcode/_script/barcode.py"
+    "image/barcode/_script/barcode.py",
+    "image/barcode/_script/passkey.py"
    ]
   },
   "image/barcode/qr/variant/four_codes_in_one_image.png": {
@@ -14324,7 +14804,8 @@
    "format": "PNG image data, 328 x 328, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
-    "image/barcode/_script/barcode.py"
+    "image/barcode/_script/barcode.py",
+    "image/barcode/_script/passkey.py"
    ]
   },
   "image/barcode/qr/variant/mask_1.png": {
@@ -14338,7 +14819,8 @@
    "format": "PNG image data, 328 x 328, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
-    "image/barcode/_script/barcode.py"
+    "image/barcode/_script/barcode.py",
+    "image/barcode/_script/passkey.py"
    ]
   },
   "image/barcode/qr/variant/mask_2.png": {
@@ -14352,7 +14834,8 @@
    "format": "PNG image data, 328 x 328, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
-    "image/barcode/_script/barcode.py"
+    "image/barcode/_script/barcode.py",
+    "image/barcode/_script/passkey.py"
    ]
   },
   "image/barcode/qr/variant/mask_3.png": {
@@ -14366,7 +14849,8 @@
    "format": "PNG image data, 328 x 328, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
-    "image/barcode/_script/barcode.py"
+    "image/barcode/_script/barcode.py",
+    "image/barcode/_script/passkey.py"
    ]
   },
   "image/barcode/qr/variant/mask_4.png": {
@@ -14380,7 +14864,8 @@
    "format": "PNG image data, 328 x 328, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
-    "image/barcode/_script/barcode.py"
+    "image/barcode/_script/barcode.py",
+    "image/barcode/_script/passkey.py"
    ]
   },
   "image/barcode/qr/variant/mask_5.png": {
@@ -14394,7 +14879,8 @@
    "format": "PNG image data, 328 x 328, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
-    "image/barcode/_script/barcode.py"
+    "image/barcode/_script/barcode.py",
+    "image/barcode/_script/passkey.py"
    ]
   },
   "image/barcode/qr/variant/mask_6.png": {
@@ -14408,7 +14894,8 @@
    "format": "PNG image data, 328 x 328, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
-    "image/barcode/_script/barcode.py"
+    "image/barcode/_script/barcode.py",
+    "image/barcode/_script/passkey.py"
    ]
   },
   "image/barcode/qr/variant/mask_7.png": {
@@ -14422,7 +14909,8 @@
    "format": "PNG image data, 328 x 328, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
-    "image/barcode/_script/barcode.py"
+    "image/barcode/_script/barcode.py",
+    "image/barcode/_script/passkey.py"
    ]
   },
   "image/barcode/qr/variant/micro_qr_m1.png": {
@@ -14436,7 +14924,8 @@
    "format": "PNG image data, 120 x 120, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
-    "image/barcode/_script/barcode.py"
+    "image/barcode/_script/barcode.py",
+    "image/barcode/_script/passkey.py"
    ]
   },
   "image/barcode/qr/variant/micro_qr_m2.png": {
@@ -14450,7 +14939,8 @@
    "format": "PNG image data, 136 x 136, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
-    "image/barcode/_script/barcode.py"
+    "image/barcode/_script/barcode.py",
+    "image/barcode/_script/passkey.py"
    ]
   },
   "image/barcode/qr/variant/micro_qr_m3.png": {
@@ -14464,7 +14954,8 @@
    "format": "PNG image data, 152 x 152, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
-    "image/barcode/_script/barcode.py"
+    "image/barcode/_script/barcode.py",
+    "image/barcode/_script/passkey.py"
    ]
   },
   "image/barcode/qr/variant/micro_qr_m4.png": {
@@ -14478,7 +14969,8 @@
    "format": "PNG image data, 168 x 168, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
-    "image/barcode/_script/barcode.py"
+    "image/barcode/_script/barcode.py",
+    "image/barcode/_script/passkey.py"
    ]
   },
   "image/barcode/qr/variant/mirrored.png": {
@@ -14688,7 +15180,8 @@
    "format": "PNG image data, 456 x 456, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
-    "image/barcode/_script/barcode.py"
+    "image/barcode/_script/barcode.py",
+    "image/barcode/_script/passkey.py"
    ]
   },
   "image/barcode/qr/variant/structured_append_2_of_3.png": {
@@ -14702,7 +15195,8 @@
    "format": "PNG image data, 456 x 456, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
-    "image/barcode/_script/barcode.py"
+    "image/barcode/_script/barcode.py",
+    "image/barcode/_script/passkey.py"
    ]
   },
   "image/barcode/qr/variant/structured_append_3_of_3.png": {
@@ -14716,7 +15210,8 @@
    "format": "PNG image data, 456 x 456, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
-    "image/barcode/_script/barcode.py"
+    "image/barcode/_script/barcode.py",
+    "image/barcode/_script/passkey.py"
    ]
   },
   "image/barcode/qr/variant/structured_append_all_in_one.png": {

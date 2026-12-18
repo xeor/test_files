@@ -1,7 +1,7 @@
 #!/usr/bin/env -S uv run --script
 # /// script
 # requires-python = ">=3.12"
-# dependencies = ["segno", "zint-bindings", "zxing-cpp", "pillow", "numpy"]
+# dependencies = ["segno", "zint-bindings", "zxing-cpp", "pillow", "numpy", "cryptography"]
 # ///
 import base64
 import io
@@ -16,6 +16,8 @@ import segno
 import zint
 import zxingcpp
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
+
+import passkey
 
 barcode = Path(__file__).resolve().parent.parent
 repo = barcode.parent.parent
@@ -177,6 +179,15 @@ for name, value in content.items():
     save_qr(f'qr/content/{name}.png', value, error='m')
 
 save_qr('qr/content/text_utf8_eci.png', text_utf8, encoding='utf-8', eci=True)
+
+# Passkeys: FIDO hybrid transport codes as a desktop shows them, valid, broken and hostile (see passkey.py)
+for name, (text, expect, note) in passkey.PAYLOADS.items():
+    save_qr(f'qr/passkey/{name}.png', text, error='m')
+    expected[f'qr/passkey/{name}.png'].update({'expect': expect, 'note': note, **passkey.decoded(text)})
+text, expect, note = passkey.PAYLOADS['fido_hybrid_get_assertion']
+save_qr('qr/passkey/fido_hybrid_byte_mode.png', text, error='m', mode='byte')
+expected['qr/passkey/fido_hybrid_byte_mode.png'].update({'expect': expect, 'note': 'same as get_assertion, QR byte mode instead of alphanumeric',
+                                                          **passkey.decoded(text)})
 save_qr('qr/content/text_utf8_no_eci.png', text_utf8, encoding='utf-8')
 save_qr('qr/content/text_latin1.png', 'Blåbærsyltetøy', encoding='iso-8859-1')
 save_qr('qr/content/kanji_mode.png', '点茗漢字', mode='kanji')
