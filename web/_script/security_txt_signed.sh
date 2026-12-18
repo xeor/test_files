@@ -7,5 +7,5 @@ home=$(mktemp -d)
 trap 'gpgconf --homedir "$home" --kill all; rm -rf "$home"' EXIT
 gpg() { command gpg --homedir "$home" --batch --yes --pinentry-mode loopback --passphrase p4ssw0rd "$@"; }
 gpg --import ../../../crypto/openpgp/ed25519_secret_p4ssw0rd.asc
-gpg --faked-system-time 20130624T120000! --local-user ed25519@test-files.example --clearsign \
+gpg --faked-system-time 20261219T000000! --local-user ed25519@test-files.example --clearsign \
   --output security_signed.txt security.txt

@@ -25839,6 +25839,20 @@
     "web/_script/web.py"
    ]
   },
+  "web/site/.well-known/security_signed.txt": {
+   "category": "web/site",
+   "description": "security signed (.well-known)",
+   "expect": "valid",
+   "tags": [],
+   "size": 661,
+   "sha256": "ea9c476ccbb8d48951edbe83517e00578e46c3e9a64a53ae007fc64d28e62eda",
+   "mime": "text/PGP",
+   "format": "PGP signed message",
+   "extension": "txt",
+   "generator": [
+    "web/_script/security_txt_signed.sh"
+   ]
+  },
   "web/site/.well-known/webauthn": {
    "category": "web/site",
    "description": "webauthn (.well-known)",
