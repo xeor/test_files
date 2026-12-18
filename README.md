@@ -50,7 +50,7 @@ Too large or too odd for git, created on demand (deterministic, not in `content.
 Folders starting with `_` hold metadata used to generate the files next to them:
 
 - `_sourcefiles/` - input files, e.g. `archive_compressed/_sourcefiles/` is the source for all archives.
-- `_script/` - scripts that generate the files in the parent folder.
+- `_script/` - scripts that generate the files in the parent folder. With a `Containerfile` there, the tools come from a container: `_script/container.sh <dir>`.
 - `_source/` - source code for compiled files.
 
 `code/` and `cloud_native/` are examples to look at and parse: not all of them are validated, and not everything necessarily works.
