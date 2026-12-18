@@ -40,13 +40,14 @@ Folders starting with `_` hold metadata used to generate the files next to them:
 `code/` and `cloud_native/` are examples to look at and parse: not all of them are validated, and not everything necessarily works.
 
 - `archive_compressed/`
-  - `archive/` - uncompressed archives: `.tar` (pax, ustar, GNU), `.wim`, `.7z`, `.zip`, ZIP64, zip with comments, split zip (`.z01`, `.z02`, `.zip`), cpio, `ar`, xar, ISO 9660 (Joliet, Rock Ridge), shar
-  - `compressed/` - compressed archives: `.7z`, `.tgz`, `.tar.gz`, `.tar.bz2`, `.tar.xz`, `.tar.zst`, `.zip`, password-protected `.zip` (ZipCrypto, AES-256); single files: `.gz`, `.bz2`, `.xz`, `.lzma`, `.zst`, `.br`, `.lz4`, `.Z`, `.zlib`
+  - `archive/` - uncompressed archives: `.tar` (pax, ustar, GNU), `.wim`, `.7z`, `.zip`, ZIP64, zip with comments, split zip (`.z01`, `.z02`, `.zip`), cpio, `ar`, xar, ISO 9660 (Joliet, Rock Ridge), shar, CAB, LZH (`-lh0-`), 7z split in volumes (`.7z.001`...)
+  - `compressed/` - compressed archives: `.7z`, `.tgz`, `.tar.gz`, `.tar.bz2`, `.tar.xz`, `.tar.zst`, `.zip`, password-protected `.zip` (ZipCrypto, AES-256); single files: `.gz`, `.bz2`, `.xz`, `.lzma`, `.zst`, `.br`, `.lz4`, `.Z`, `.zlib`, zstd with a trained dictionary
   - `edge_case/`
     - path traversal (zip slip `../` and `..\`, absolute, symlinks, hardlink), nested, empty, truncated, Unicode filenames
     - bombs: nested zip (12 KB -> 16 GiB), gzip (1 MB -> 1 GiB), double gzip (2 KB -> 1 GiB)
     - zip confusion: duplicate entries, local/central name mismatch, CRC mismatch, data prepended (SFX style)
-    - tar: devices and FIFO, setuid and world-writable, uid > 2^32, mtime in year 10000
+    - zip: streamed (data descriptors), directories only, AES and plain entries mixed (`p4ssw0rd`), Unix extra fields with mode, uid and symlink
+    - tar: devices and FIFO, setuid and world-writable, uid > 2^32, mtime in year 10000, PAX xattrs and ACL, PAX sparse 1.0 (1 MiB file in 10 KiB)
     - `awkward_filenames.{zip,tar}` - Windows reserved names, trailing dot/space, newline, control and ANSI characters, shell metacharacters, case collisions, NFC vs NFD, RTLO, zero-width, 255-byte names, 100-level deep path
 - `binary/`
   - `bytecode/` - Java class (Java 8 and 25), runnable JAR, Python `.pyc` (hash-based), Lua bytecode
