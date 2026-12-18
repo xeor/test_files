@@ -1,0 +1,7 @@
+$ORIGIN 100.51.198.in-addr.arpa.
+$TTL 3600
+@   IN SOA ns1.test-files.example. hostmaster.test-files.example. 2013062401 7200 3600 1209600 300
+    IN NS  ns1.test-files.example.
+20  IN PTR test-files.example.
+25  IN PTR mail.test-files.example.
+53  IN PTR ns1.test-files.example.

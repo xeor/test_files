@@ -54,6 +54,7 @@
   "image/type": "One image per format",
   "model_3d": "3D models",
   "network": "Network captures and HAR",
+  "network/dns": "BIND zone files: forward, reverse, DNSSEC-signed, broken",
   "network/log": "Zeek (TSV, JSON) and Suricata EVE logs of the events in network/pcap",
   "scanner_test": "Industry test signatures (EICAR, GTUBE), harmless but detected on purpose",
   "size": "Files of exact sizes",
@@ -14645,6 +14646,139 @@
     "model_3d/_script/model.py"
    ]
   },
+  "network/dns/100.51.198.in-addr.arpa.zone": {
+   "category": "network/dns",
+   "description": "100.51.198.in-addr",
+   "expect": "valid",
+   "tags": [
+    "fake_secret"
+   ],
+   "size": 279,
+   "sha256": "aa1d682553b47b2a64133ca00c59c61708dba8dbe693dae53b7f32067316ee96",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "zone",
+   "generator": [
+    "network/_script/capture.py",
+    "network/_script/dns_zone.py",
+    "network/_script/logs.py",
+    "network/_script/protocols.py",
+    "network/_script/sessions.py",
+    "network/_script/windows_auth.py",
+    "network/_script/wireguard.py"
+   ]
+  },
+  "network/dns/broken_cname_and_other_data.zone": {
+   "category": "network/dns",
+   "description": "broken cname and other data",
+   "expect": "broken",
+   "tags": [
+    "fake_secret"
+   ],
+   "size": 206,
+   "sha256": "edf76e55ee5c6cf4767d06533c7bb284d4fd75e18ac97971ad8292e041c89947",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "zone",
+   "generator": [
+    "network/_script/dns_zone.py"
+   ]
+  },
+  "network/dns/broken_missing_soa.zone": {
+   "category": "network/dns",
+   "description": "broken missing soa",
+   "expect": "broken",
+   "tags": [
+    "fake_secret"
+   ],
+   "size": 73,
+   "sha256": "f6b4eb78f834b2acbc0a71eaf69d83245121ed0af7bdbac3be318af1b7d0bc75",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "zone",
+   "generator": [
+    "network/_script/dns_zone.py"
+   ]
+  },
+  "network/dns/broken_unbalanced_parentheses.zone": {
+   "category": "network/dns",
+   "description": "broken unbalanced parentheses",
+   "expect": "broken",
+   "tags": [
+    "fake_secret"
+   ],
+   "size": 123,
+   "sha256": "3bea7d353f3ff08de0bd274c88cc9207eafde32192d4f2aa39380a2652d60a2e",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "zone",
+   "generator": [
+    "network/_script/dns_zone.py"
+   ]
+  },
+  "network/dns/test-files.example.ds": {
+   "category": "network/dns",
+   "description": "test-files.example",
+   "expect": "valid",
+   "tags": [
+    "fake_secret"
+   ],
+   "size": 76,
+   "sha256": "34effeadd5727e7fff37b8eeacffeffd7313f4129f58c3f69802326a78dc4c8b",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "ds",
+   "generator": [
+    "network/_script/capture.py",
+    "network/_script/dns_zone.py",
+    "network/_script/logs.py",
+    "network/_script/protocols.py",
+    "network/_script/sessions.py",
+    "network/_script/windows_auth.py"
+   ]
+  },
+  "network/dns/test-files.example.signed.zone": {
+   "category": "network/dns",
+   "description": "test-files.example.signed",
+   "expect": "valid",
+   "tags": [
+    "fake_secret"
+   ],
+   "size": 13885,
+   "sha256": "c3d5761652aeeace85af7ed4338ac825d60ec77e47bc68294f33660bffecc39f",
+   "mime": "text/plain",
+   "format": "ASCII text, with very long lines (426)",
+   "extension": "zone",
+   "generator": [
+    "network/_script/capture.py",
+    "network/_script/dns_zone.py",
+    "network/_script/logs.py",
+    "network/_script/protocols.py",
+    "network/_script/sessions.py",
+    "network/_script/windows_auth.py"
+   ]
+  },
+  "network/dns/test-files.example.zone": {
+   "category": "network/dns",
+   "description": "test-files.example",
+   "expect": "valid",
+   "tags": [
+    "fake_secret"
+   ],
+   "size": 2149,
+   "sha256": "2cf019dc89c5a0d37b6e0dbf51f7c5cafbf65f89c7380152fc76757f412af65b",
+   "mime": "text/plain",
+   "format": "Unicode text, UTF-8 text, with very long lines (401)",
+   "extension": "zone",
+   "generator": [
+    "network/_script/capture.py",
+    "network/_script/dns_zone.py",
+    "network/_script/logs.py",
+    "network/_script/protocols.py",
+    "network/_script/sessions.py",
+    "network/_script/windows_auth.py"
+   ]
+  },
   "network/har/countryinfo_with_credentials.har": {
    "category": "network",
    "description": "countryinfo with credentials (har)",
@@ -14674,6 +14808,7 @@
    "format": "JSON data",
    "extension": "json",
    "generator": [
+    "network/_script/dns_zone.py",
     "network/_script/logs.py",
     "network/_script/sessions.py",
     "network/_script/windows_auth.py"
@@ -14713,6 +14848,7 @@
    "extension": "log",
    "generator": [
     "network/_script/capture.py",
+    "network/_script/dns_zone.py",
     "network/_script/logs.py",
     "network/_script/protocols.py"
    ]
@@ -14770,6 +14906,7 @@
    "extension": "log",
    "generator": [
     "network/_script/capture.py",
+    "network/_script/dns_zone.py",
     "network/_script/logs.py",
     "network/_script/protocols.py"
    ]

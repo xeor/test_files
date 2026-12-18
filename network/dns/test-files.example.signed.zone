@@ -1,0 +1,99 @@
+test-files.example. 3600 IN SOA ns1.test-files.example. hostmaster.test-files.example. 2013062401 7200 3600 1209600 300
+test-files.example. 3600 IN NS ns1.test-files.example.
+test-files.example. 3600 IN NS ns2.test-files.example.
+test-files.example. 3600 IN A 198.51.100.20
+test-files.example. 3600 IN AAAA 2001:db8::20
+test-files.example. 3600 IN MX 10 mail.test-files.example.
+test-files.example. 3600 IN MX 20 mail-backup.example.net.
+test-files.example. 3600 IN TXT "v=spf1 mx ip4:198.51.100.0/24 -all"
+test-files.example. 3600 IN CAA 0 issue "letsencrypt.org"
+test-files.example. 3600 IN CAA 0 iodef "mailto:security@test-files.example"
+test-files.example. 3600 IN HTTPS 1 . alpn="h3,h2" ipv4hint="198.51.100.20" ipv6hint="2001:db8::20"
+test-files.example. 3600 IN NAPTR 100 10 "S" "SIP+D2U" "" _sip._udp.test-files.example.
+test-files.example. 3600 IN DNSKEY 257 3 15 f1S6bn2oyIiB7wD+sAbDBE6NTrg+7GB8 Qrzxb7bHCGM=
+test-files.example. 3600 IN RRSIG SOA 15 2 3600 20430624000000 20130624000000 43522 test-files.example. v7/6w7st4lnUsfcZ8gLeEUM5M3uLFS/D /rmMRXIB6uaYycxm7cxZg2MQ1bHrc0zt axNl1djeYpoSQD27jGJhAg==
+test-files.example. 3600 IN RRSIG NS 15 2 3600 20430624000000 20130624000000 43522 test-files.example. M5Ht+tMY1kpkQeeLbNJSL1CKV5eLoQFE D2dQM78l4vJ++NiPPEkF5ZbJjjQ9M/OP dmfYAp1vogO0LN62YTPjCA==
+test-files.example. 3600 IN RRSIG A 15 2 3600 20430624000000 20130624000000 43522 test-files.example. 06EUqjaexa26gI3oeX0FRQZwy0Sgo/oo hUYlNZYXFwaNf2jVY4UAluqZgcY3mwjO Ha90OH+4sajVD7JDCiGKDQ==
+test-files.example. 3600 IN RRSIG AAAA 15 2 3600 20430624000000 20130624000000 43522 test-files.example. hcNB2TVRLmQ385TIZtQ5Xz0lXD8v9Zlh 23ZC9f5NJvFpfBEkaqKaHLfBoRvjJ+g6 gSOwUsaKkmehRZcA/LRkCw==
+test-files.example. 3600 IN RRSIG MX 15 2 3600 20430624000000 20130624000000 43522 test-files.example. CeQD0+h7g3ySH3RhzfTCC02hmkXUltbn T5z7IbLVDVzlAMyG0WgDEbmUzpZK6ZXQ /1lV7y7/YunLtwh2sGz6Dw==
+test-files.example. 3600 IN RRSIG TXT 15 2 3600 20430624000000 20130624000000 43522 test-files.example. VjODKqcTDEIPGbderhYRY9S2Mp9qHBmK 59SDyi9w7V/WFiM0A18VAhNMkoHPLJSo ezJpoeKb4SYzRMD7E9iEAw==
+test-files.example. 3600 IN RRSIG CAA 15 2 3600 20430624000000 20130624000000 43522 test-files.example. DKHWuBLc7fm/JN4C6csiPP4M4wE3f0St KrBmD2wzWJ5ctaAO6Ma9pMhhJ5tc/8/0 vLfz1Xjtu8dNn0RV9WryBg==
+test-files.example. 3600 IN RRSIG HTTPS 15 2 3600 20430624000000 20130624000000 43522 test-files.example. Lz0v9XcY2ZSiRhmeAWhMKgPGjX16Lx/9 xr03m7m3stlIdQ52BCOx1lJgkzmQ1k8X jip67poLAwPRmT2OGcOdAQ==
+test-files.example. 3600 IN RRSIG NAPTR 15 2 3600 20430624000000 20130624000000 43522 test-files.example. y45z2my0cRVFPrh6vFoPcpWN4XJHt8x1 oMdYM0eSrlGS7mAM/+GV2irr751BSr0q bzc0K6QTOXNR/VdB/SjRCQ==
+test-files.example. 3600 IN RRSIG DNSKEY 15 2 3600 20430624000000 20130624000000 43522 test-files.example. Akl1Bn54D4S8UUOo16jZn0TPhbMlh//+ pB7wqhP90lenBYxfOID6tMzW/3fk2vGo debO5VrKYWuq7vwOANFIAQ==
+test-files.example. 300 IN NSEC _dmarc.test-files.example. A NS SOA MX TXT AAAA NAPTR RRSIG NSEC DNSKEY HTTPS CAA
+test-files.example. 300 IN RRSIG NSEC 15 2 300 20430624000000 20130624000000 43522 test-files.example. SbaB1YGH2mjt1AY3PrKOK2JGEqyGUAnZ BSmdkcsQWYBDdD9NPjJ1yMh6UZbyzdda SQ3kmPpDQAZ0Jwqn3XdKAQ==
+_dmarc.test-files.example. 3600 IN TXT "v=DMARC1; p=reject; rua=mailto:dmarc@test-files.example"
+_dmarc.test-files.example. 3600 IN RRSIG TXT 15 3 3600 20430624000000 20130624000000 43522 test-files.example. nK6Aol0Be3/sZqNIuLxxro4xc7lWsnJc OQbYYlPN/B7az7K5TYzcga8MbRyp5LZy UjY8R1CjYI7Fc6CnX2SmDA==
+_dmarc.test-files.example. 300 IN NSEC selector1._domainkey.test-files.example. TXT RRSIG NSEC
+_dmarc.test-files.example. 300 IN RRSIG NSEC 15 3 300 20430624000000 20130624000000 43522 test-files.example. /iNkQxeP4usy8W/5Heos/m109DpfMuaP aLvApYR35c2z6IiX24ksylq241yboiOV 0ey06+JeIbVq7Kxl/4YfAA==
+selector1._domainkey.test-files.example. 3600 IN TXT "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx" "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxIDAQAB"
+selector1._domainkey.test-files.example. 3600 IN RRSIG TXT 15 4 3600 20430624000000 20130624000000 43522 test-files.example. H1hrbtZcA/ivOkJbmqype7TFGWtBYMgV x+5Mc23Q9hdlpgG5Tf9eCQo2BPjWEKHx VyEDwP7kR7/fCit7pkxzAg==
+selector1._domainkey.test-files.example. 300 IN NSEC _sip._tcp.test-files.example. TXT RRSIG NSEC
+selector1._domainkey.test-files.example. 300 IN RRSIG NSEC 15 4 300 20430624000000 20130624000000 43522 test-files.example. uSCy8HoSE+k+TIeLNM83W1FXWnY/qKN4 5OsW4UYtjFUc0sWDJS+7d/7uAM4qLSDG 8o9pVfTsDiqT9I5lmXTLBQ==
+_sip._tcp.test-files.example. 3600 IN SRV 10 60 5060 sip.test-files.example.
+_sip._tcp.test-files.example. 3600 IN RRSIG SRV 15 4 3600 20430624000000 20130624000000 43522 test-files.example. zdnqMFoluMPaiyxbfMabP6A9kPdDHLAW XmMcWnsOKh7XuRm0lRgofElvCf1FSL0/ ZN0pAcl5qqNOKiqnZ0a7BQ==
+_sip._tcp.test-files.example. 300 IN NSEC _xmpp-server._tcp.test-files.example. SRV RRSIG NSEC
+_sip._tcp.test-files.example. 300 IN RRSIG NSEC 15 4 300 20430624000000 20130624000000 43522 test-files.example. AXGaHvf15lqAQjQk9b+wmYUMx7+/z1zX Fa9uS0Qz0zQx2+JgChYe8YpETe4CP5WJ Yqa3xutJGr4+Uo7BWRx0Aw==
+_xmpp-server._tcp.test-files.example. 3600 IN SRV 5 0 5269 xmpp.test-files.example.
+_xmpp-server._tcp.test-files.example. 3600 IN RRSIG SRV 15 4 3600 20430624000000 20130624000000 43522 test-files.example. SEsvXZq1UuMltY4zD/Z6vTXhS1dFiPYT +f3KzcSx/ffCUM9MGcX6JYpsSpK2S19R sak7JoSbTC/sVSlcUTVHCA==
+_xmpp-server._tcp.test-files.example. 300 IN NSEC *.apps.test-files.example. SRV RRSIG NSEC
+_xmpp-server._tcp.test-files.example. 300 IN RRSIG NSEC 15 4 300 20430624000000 20130624000000 43522 test-files.example. 0tWz4oSbpR07ULbPt+lbDyAfIlCczEpk lhOQMXDKHZXkq3yo+73NhyquIVH7sYLL gV+e820OFMcGzBdkiXUaAg==
+*.apps.test-files.example. 3600 IN A 198.51.100.80
+*.apps.test-files.example. 3600 IN RRSIG A 15 3 3600 20430624000000 20130624000000 43522 test-files.example. LUAY0ZjHy5aqlVil2jX/U7VMg6jUN+Oo QnhQhQsIBv76kdLpeKfhVOM59MgwToK8 4rA6YaJX6SYIN55qclKSBQ==
+*.apps.test-files.example. 300 IN NSEC ftp.test-files.example. A RRSIG NSEC
+*.apps.test-files.example. 300 IN RRSIG NSEC 15 3 300 20430624000000 20130624000000 43522 test-files.example. r+g3XrcgN7ZhgZ92z4qmeLFeWk62aXNQ W7d0iWpnkSbbwTsp/IvDl4ezjsYfUqol xDpdVktZC7vd/GsRFrjLAw==
+ftp.test-files.example. 3600 IN CNAME www.test-files.example.
+ftp.test-files.example. 3600 IN RRSIG CNAME 15 3 3600 20430624000000 20130624000000 43522 test-files.example. dPDAmZhs9eLStZV5lE5QXn9Pnl5m4U6l glgxuTS9xZScsitUh1HPKX1cwtOGOxVM VH9x9TRUXl9egMgt8zNbDg==
+ftp.test-files.example. 300 IN NSEC mixed.CASE.Labels.test-files.example. CNAME RRSIG NSEC
+ftp.test-files.example. 300 IN RRSIG NSEC 15 3 300 20430624000000 20130624000000 43522 test-files.example. MkkQZzioASqeWwfd6qBzq1wTv2nFKhTZ e8onbLwcYL0zKoxCBtzedulGHV+oxqOM sqO5zck7eZFsQjpUVq5pCg==
+mixed.CASE.Labels.test-files.example. 3600 IN A 198.51.100.22
+mixed.CASE.Labels.test-files.example. 3600 IN RRSIG A 15 5 3600 20430624000000 20130624000000 43522 test-files.example. 8NUd0O+EytlUnsbdZNYT4ib0N1XCbc+I lc9kB7MekwZIC3jivaDVcz94jwsP3W2h JFpvmz/5ja6Ez/3zyZncCA==
+mixed.CASE.Labels.test-files.example. 300 IN NSEC lo-ttl.test-files.example. A RRSIG NSEC
+mixed.CASE.Labels.test-files.example. 300 IN RRSIG NSEC 15 5 300 20430624000000 20130624000000 43522 test-files.example. fQfgLQMqHFUg3nbsmqOoXDTuaIvTzxWz +xLWhFvUwvggHXbDqgEhVQJTX9PrpUeh skvOzAcWfXXJyTPY+4TyDQ==
+lo-ttl.test-files.example. 0 IN A 198.51.100.23
+lo-ttl.test-files.example. 0 IN RRSIG A 15 3 0 20430624000000 20130624000000 43522 test-files.example. fctIE7575tVrfmReB4+6DM+3gdCKF758 F6MWYDoilpBs+qWltrmyqY9p/NfmGVcJ 87vcuxOAdiujuYYo2Km2Aw==
+lo-ttl.test-files.example. 300 IN NSEC mail.test-files.example. A RRSIG NSEC
+lo-ttl.test-files.example. 300 IN RRSIG NSEC 15 3 300 20430624000000 20130624000000 43522 test-files.example. NmvLoUB7tlT/eF45OOfeAQKd2PdjHDDd WsgDgDwL4QW5+96y9mqmKOdxLYz5HpYE mM9uwlJ2wi5mNcgwzCz3Bw==
+mail.test-files.example. 3600 IN A 198.51.100.25
+mail.test-files.example. 3600 IN RRSIG A 15 3 3600 20430624000000 20130624000000 43522 test-files.example. vgLczdp5zu+WZyCuOsHB89zFiWkithpN ZJKhjPQOZwgI1SM8jqr1KA/qjE1ATSIy hFfIYP5Xf+TvQGtVi2GlAA==
+mail.test-files.example. 300 IN NSEC ns1.test-files.example. A RRSIG NSEC
+mail.test-files.example. 300 IN RRSIG NSEC 15 3 300 20430624000000 20130624000000 43522 test-files.example. UTiHGsSaZwHOTk+jSIeyP4adUifguKD7 Uzj9BnQDJd0+/Ub53eZs3gvEpOgvS18X G072iKUKSPAtkaUNhzx9CQ==
+ns1.test-files.example. 3600 IN A 198.51.100.53
+ns1.test-files.example. 3600 IN SSHFP 4 2 eb89ca41fd955c20e5ba8f7ba7fee5367eb96188f80e9dd971f09797899348cd
+ns1.test-files.example. 3600 IN RRSIG A 15 3 3600 20430624000000 20130624000000 43522 test-files.example. lLKHmgekOE4Tb75gqAa47DKCB0OBCwiC WrgXe0Ghye/iuLmJQL0036TOYr5gVgKo r+jk0437vH9VhL+l0eqcBg==
+ns1.test-files.example. 3600 IN RRSIG SSHFP 15 3 3600 20430624000000 20130624000000 43522 test-files.example. GnrihPOLNUaSWfL9LW1Wv0F2Mt62Jqvf vAryFJCdjlK7DnaZRwqAwxYUWIHFuOup h0HQTKvHEOoyf6Phd/0KBQ==
+ns1.test-files.example. 300 IN NSEC ns2.test-files.example. A SSHFP RRSIG NSEC
+ns1.test-files.example. 300 IN RRSIG NSEC 15 3 300 20430624000000 20130624000000 43522 test-files.example. wmTxEroHJSmSR+YyDdiblZdeeyj9Q7WR kboam0yc4/jZ3GqLu8fmAxE7V/UYVaek +VWzdJZ6XZ6b0ydcEIjSDA==
+ns2.test-files.example. 3600 IN A 203.0.113.53
+ns2.test-files.example. 3600 IN RRSIG A 15 3 3600 20430624000000 20130624000000 43522 test-files.example. hdsBLG0hd3szqJsSpaAMnbz9NYm1hMs3 Mhrtf+Vm3fuw3vZgjaYmkN08bE//rtTY CU1pWLhducZ/9n6xH/jYBA==
+ns2.test-files.example. 300 IN NSEC sip.test-files.example. A RRSIG NSEC
+ns2.test-files.example. 300 IN RRSIG NSEC 15 3 300 20430624000000 20130624000000 43522 test-files.example. RxFSfwoT7budJ8y1syyCWvIQKjKMATcS pKtsl4yfGtrjHoq+W5zrv4UZpqnXhdm8 FXMiFddWhgp6sjR9wmU+Aw==
+sip.test-files.example. 3600 IN A 198.51.100.60
+sip.test-files.example. 3600 IN RRSIG A 15 3 3600 20430624000000 20130624000000 43522 test-files.example. gL+HWprPpcmHyEgvbqYnrHa7qi33FWQh zcMpWa/OyQeWjIpkYEg22gLoS62ZwXp3 uvr7prG2OJ5YhEKEs3z0AQ==
+sip.test-files.example. 300 IN NSEC svc.test-files.example. A RRSIG NSEC
+sip.test-files.example. 300 IN RRSIG NSEC 15 3 300 20430624000000 20130624000000 43522 test-files.example. pUZk5FqFGkHBVLIKg4V/81pDs+jBzEAs 3lk5JRpFk2YosE0U1+6ijYp6HrRUl5Ag CXHN8IqOj4lNRudMJvFbBA==
+svc.test-files.example. 3600 IN SVCB 1 svc-backend.test-files.example. alpn="h2" port="8443"
+svc.test-files.example. 3600 IN RRSIG SVCB 15 3 3600 20430624000000 20130624000000 43522 test-files.example. 2s290QHgZuc5FbY7OjKX2T9dxlgSZEsJ WCbtqJuUuuy6IhdRO8kiZfnB0mnHfefu VWZ8b3gWuEu9Vv3+UJY5Bg==
+svc.test-files.example. 300 IN NSEC svc-backend.test-files.example. RRSIG NSEC SVCB
+svc.test-files.example. 300 IN RRSIG NSEC 15 3 300 20430624000000 20130624000000 43522 test-files.example. FaLzFgboKJd4ZsBYK+Bd4dHamZ18uTYq ovYHAQZ2j7fRhGdSUwh8ca1sQgjYaIaM ltGHGfI4HH8tV77m94WjBg==
+svc-backend.test-files.example. 3600 IN A 198.51.100.90
+svc-backend.test-files.example. 3600 IN RRSIG A 15 3 3600 20430624000000 20130624000000 43522 test-files.example. eZe+fvP968RlpGfddvhTxXJp23dVx7Hw zk46whE/Q8VXDFF4I7YoObD1iUDE8Nhk nMhqYqa8elfeJ2B0ff1+DQ==
+svc-backend.test-files.example. 300 IN NSEC www.test-files.example. A RRSIG NSEC
+svc-backend.test-files.example. 300 IN RRSIG NSEC 15 3 300 20430624000000 20130624000000 43522 test-files.example. 5xeOUVqaswdSugZwrIAx+bYnchiUkEko YI6dEYGVy8ibww39BsSr0Fp6BDZFHVj8 c74qwSJw8sdPkY5hzqLkBQ==
+www.test-files.example. 300 IN CNAME test-files.example.
+www.test-files.example. 300 IN RRSIG CNAME 15 3 300 20430624000000 20130624000000 43522 test-files.example. sBHAhvQD9OGbkcOqzw6Xn00NL9xiuOvr 2Z0XlQ87gGDr+2hNCBgN+SjWyg6yfQKn 88I8iDCnh1Y/RPK6x52SCQ==
+www.test-files.example. 300 IN NSEC _443._tcp.www.test-files.example. CNAME RRSIG NSEC
+www.test-files.example. 300 IN RRSIG NSEC 15 3 300 20430624000000 20130624000000 43522 test-files.example. pG+mx2Z00neo+bIIJa//3JqkDIZeGjRI yMUdvpzrdMuwpDQblBMP0TEIOq2lNQK8 qzKXjCPEWi3Gp6XFze+tDg==
+_443._tcp.www.test-files.example. 3600 IN TLSA 3 1 1 969ce0c374db7b072dc531dfd438303b3d53622a4409f4c71b989b394c5194ab
+_443._tcp.www.test-files.example. 3600 IN RRSIG TLSA 15 5 3600 20430624000000 20130624000000 43522 test-files.example. Kwh8ec+RYqGqEN2TP7pvunLklVIwCkaG sFnkAoMTfD1gqqrj5K7GjRUC2Ikx91D8 RcmVP2AMxLmEUklOs36tCA==
+_443._tcp.www.test-files.example. 300 IN NSEC xmpp.test-files.example. RRSIG NSEC TLSA
+_443._tcp.www.test-files.example. 300 IN RRSIG NSEC 15 5 300 20430624000000 20130624000000 43522 test-files.example. t+nfs5PvaCacV/qJQptk65qNl35H3QVd PjzG/XonFO/hDzDhmC9OAF9xKiuj6fE2 j4Uv795aVb92tah0V9hNBA==
+xmpp.test-files.example. 3600 IN A 198.51.100.61
+xmpp.test-files.example. 3600 IN RRSIG A 15 3 3600 20430624000000 20130624000000 43522 test-files.example. Qwsigf+mc5mQJVXxo6k08Z07ZfeHRyyB RkTgBPO3mu9Yu4mWGwh7kkKvnZKpI01x veu06IhmpXoBaz/mJu+/CQ==
+xmpp.test-files.example. 300 IN NSEC xn--blbrsyltety-y8ao3x.test-files.example. A RRSIG NSEC
+xmpp.test-files.example. 300 IN RRSIG NSEC 15 3 300 20430624000000 20130624000000 43522 test-files.example. hZFPIrKDxoAqSiQgL3wZ9CRsFRdPAyQ5 OCBXWLNppkPpsXOvsGQ6XigyzHH/4Sp9 ZrVDzdtaxLUVbN1qohZaCg==
+xn--blbrsyltety-y8ao3x.test-files.example. 3600 IN A 198.51.100.21
+xn--blbrsyltety-y8ao3x.test-files.example. 3600 IN RRSIG A 15 3 3600 20430624000000 20130624000000 43522 test-files.example. 0jEVYhwqjEHZXYyir3evdd0mWhm2whmA 2KLrQbsEiQPww3f4F6ussavOeZk7b4E0 8OWivAOlblktwvkErfe6Bw==
+xn--blbrsyltety-y8ao3x.test-files.example. 300 IN NSEC test-files.example. A RRSIG NSEC
+xn--blbrsyltety-y8ao3x.test-files.example. 300 IN RRSIG NSEC 15 3 300 20430624000000 20130624000000 43522 test-files.example. I6VkpUj5Z808TLvCd2XgNIN8ZUFtf1ZA vSXJS8f+WS7dNi4SANCSlacTrgYTKIUS xX3HeFnE8oHM+yfOyb0pDA==

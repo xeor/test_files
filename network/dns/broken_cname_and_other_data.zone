@@ -1,0 +1,7 @@
+$ORIGIN test-files.example.
+$TTL 3600
+@ IN SOA ns1 hostmaster 1 7200 3600 1209600 300
+@ IN NS ns1
+ns1 IN A 198.51.100.53
+www IN CNAME @
+www IN A 198.51.100.20 ; not allowed next to a CNAME (RFC 1034 3.6.2)
