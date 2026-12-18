@@ -38,7 +38,7 @@
   "crypto/encrypted": "Encrypted files (gpg, age, sops, KeePass, openssl enc)",
   "crypto/hash": "Password hashes of p4ssw0rd",
   "crypto/key": "Private and public keys",
-  "crypto/pgp": "OpenPGP keys, signatures and encrypted messages",
+  "crypto/openpgp": "OpenPGP keys, signatures and encrypted messages",
   "crypto/ssh": "OpenSSH keys and certificates",
   "crypto/token": "JWT, JWE, JWK, PASETO, SAML incl. attack variants",
   "data": "The same data (data/countryinfo) in many serialisation formats",
@@ -8216,6 +8216,247 @@
    "extension": "pem",
    "generator": [
     "crypto/key/_script/keys.py"
+   ]
+  },
+  "crypto/openpgp/ed25519_public.asc": {
+   "category": "crypto/openpgp",
+   "description": "ed25519 public",
+   "expect": "valid",
+   "tags": [],
+   "size": 738,
+   "sha256": "3fb0ce2eae4a31ca4d2e81e15252a7cd75e8da24f19e4f4161e98df71df2b60e",
+   "mime": "application/pgp-keys",
+   "format": "PGP public key block Public-Key (old)",
+   "extension": "asc",
+   "generator": [
+    "crypto/openpgp/_script/openpgp.sh"
+   ]
+  },
+  "crypto/openpgp/ed25519_public.gpg": {
+   "category": "crypto/openpgp",
+   "description": "ed25519 public",
+   "expect": "valid",
+   "tags": [],
+   "size": 486,
+   "sha256": "335276244d585a7240be793d63f5210d270cb412ad37751e17bfb33a4285b5bc",
+   "mime": "application/octet-stream",
+   "format": "OpenPGP Public Key Version 4, Created Fri Dec 18 20:13:28 2026, EdDSA; User ID; Signature; OpenPGP Certificate",
+   "extension": "gpg",
+   "generator": [
+    "crypto/openpgp/_script/openpgp.sh"
+   ]
+  },
+  "crypto/openpgp/ed25519_revocation.asc": {
+   "category": "crypto/openpgp",
+   "description": "ed25519 revocation",
+   "expect": "valid",
+   "tags": [],
+   "size": 1228,
+   "sha256": "64eba672345e4fc94ff91b7126702d5c103ce7a6ff4408a4057b6d68924eb30a",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "asc",
+   "generator": [
+    "crypto/openpgp/_script/openpgp.sh"
+   ]
+  },
+  "crypto/openpgp/ed25519_secret_p4ssw0rd.asc": {
+   "category": "crypto/openpgp",
+   "description": "ed25519 secret p4ssw0rd",
+   "expect": "valid",
+   "tags": [
+    "password",
+    "private_key"
+   ],
+   "size": 967,
+   "sha256": "b035db80a68998a92281e425ce6071d6d277d5c9581650c1ff787f9216f0a6cb",
+   "mime": "application/pgp-keys",
+   "format": "PGP private key block",
+   "extension": "asc",
+   "password": "p4ssw0rd",
+   "generator": [
+    "crypto/openpgp/_script/Containerfile",
+    "crypto/openpgp/_script/openpgp.sh"
+   ]
+  },
+  "crypto/openpgp/expired_public.asc": {
+   "category": "crypto/openpgp",
+   "description": "expired public",
+   "expect": "valid",
+   "tags": [],
+   "size": 465,
+   "sha256": "d5c9256c7171d00c9bc23af12445ab9efadfba4646cfed08ddf7e11b4fdbedbc",
+   "mime": "application/pgp-keys",
+   "format": "PGP public key block Public-Key (old)",
+   "extension": "asc",
+   "generator": [
+    "crypto/openpgp/_script/openpgp.sh"
+   ]
+  },
+  "crypto/openpgp/kyber768_x25519_public.asc": {
+   "category": "crypto/openpgp",
+   "description": "kyber768 x25519 public",
+   "expect": "valid",
+   "tags": [],
+   "size": 2379,
+   "sha256": "cfb34f364869cd805e2d83023e363169e1e735ea1eacaf1d24216839440eec57",
+   "mime": "application/pgp-keys",
+   "format": "PGP public key block Public-Key (old)",
+   "extension": "asc",
+   "generator": [
+    "crypto/openpgp/_script/Containerfile",
+    "crypto/openpgp/_script/openpgp.sh"
+   ]
+  },
+  "crypto/openpgp/kyber768_x25519_secret_p4ssw0rd.asc": {
+   "category": "crypto/openpgp",
+   "description": "kyber768 x25519 secret p4ssw0rd",
+   "expect": "valid",
+   "tags": [
+    "password",
+    "private_key"
+   ],
+   "size": 8162,
+   "sha256": "f6b2b9fc627fdf3a1ea8f22d785cb99bf73654a03e561527e5ada0e92eadb54a",
+   "mime": "application/pgp-keys",
+   "format": "PGP private key block",
+   "extension": "asc",
+   "password": "p4ssw0rd",
+   "generator": [
+    "crypto/openpgp/_script/Containerfile",
+    "crypto/openpgp/_script/openpgp.sh"
+   ]
+  },
+  "crypto/openpgp/lorem.txt.asc": {
+   "category": "crypto/openpgp",
+   "description": "lorem",
+   "expect": "valid",
+   "tags": [],
+   "size": 305,
+   "sha256": "bac82c622bbec1aef7812f07cb9dcb9e43f7406b3493f683d0a834477a481cf8",
+   "mime": "application/pgp-signature",
+   "format": "PGP signature Signature (old)",
+   "extension": "asc",
+   "generator": [
+    "crypto/openpgp/_script/openpgp.sh"
+   ]
+  },
+  "crypto/openpgp/lorem.txt.sig": {
+   "category": "crypto/openpgp",
+   "description": "lorem",
+   "expect": "valid",
+   "tags": [],
+   "size": 175,
+   "sha256": "bb1683f0cc82c376e42af3314294f7bbf50bc33979be851faf96a0cd23e3736b",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "sig",
+   "generator": [
+    "crypto/openpgp/_script/openpgp.sh"
+   ]
+  },
+  "crypto/openpgp/lorem_clearsigned.asc": {
+   "category": "crypto/openpgp",
+   "description": "lorem clearsigned",
+   "expect": "valid",
+   "tags": [],
+   "size": 804,
+   "sha256": "6f974b57b04e1c81bc0ae12c133d99ddb2ef10ff756e82c374cc2f214f123df3",
+   "mime": "text/PGP",
+   "format": "PGP signed message",
+   "extension": "asc",
+   "generator": [
+    "crypto/openpgp/_script/openpgp.sh"
+   ]
+  },
+  "crypto/openpgp/lorem_encrypted_to_ed25519.asc": {
+   "category": "crypto/openpgp",
+   "description": "lorem encrypted to ed25519",
+   "expect": "valid",
+   "tags": [],
+   "size": 675,
+   "sha256": "2ba136e79896bf974879bfe616daf8e7a179ffadbfdb85f17ed591aad0b2a470",
+   "mime": "application/pgp-encrypted",
+   "format": "PGP message Public-Key Encrypted Session Key (old)",
+   "extension": "asc",
+   "generator": [
+    "crypto/openpgp/_script/openpgp.sh"
+   ]
+  },
+  "crypto/openpgp/lorem_encrypted_to_kyber768_x25519.asc": {
+   "category": "crypto/openpgp",
+   "description": "lorem encrypted to kyber768 x25519",
+   "expect": "valid",
+   "tags": [],
+   "size": 2141,
+   "sha256": "d124fbdfb6955924ebbff14a235917226753d9124263c5a7f1a2b26d77b7c857",
+   "mime": "application/pgp-encrypted",
+   "format": "PGP message Public-Key Encrypted Session Key (old)",
+   "extension": "asc",
+   "generator": [
+    "crypto/openpgp/_script/openpgp.sh"
+   ]
+  },
+  "crypto/openpgp/lorem_signed_encrypted_two_recipients.asc": {
+   "category": "crypto/openpgp",
+   "description": "lorem signed encrypted two recipients",
+   "expect": "valid",
+   "tags": [],
+   "size": 2020,
+   "sha256": "411ec4b834f2c55469a5501add047eddc7fd112b4f3db32efd70f121066021b6",
+   "mime": "application/pgp-encrypted",
+   "format": "PGP message Public-Key Encrypted Session Key (old)",
+   "extension": "asc",
+   "generator": [
+    "crypto/openpgp/_script/openpgp.sh"
+   ]
+  },
+  "crypto/openpgp/lorem_signed_rsa3072.gpg": {
+   "category": "crypto/openpgp",
+   "description": "lorem signed rsa3072",
+   "expect": "valid",
+   "tags": [],
+   "size": 885,
+   "sha256": "0b54a709312f50e3a664d84ae5266478af333759626b587ee0e0e3e374bef033",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "gpg",
+   "generator": [
+    "crypto/openpgp/_script/openpgp.sh"
+   ]
+  },
+  "crypto/openpgp/rsa3072_public.asc": {
+   "category": "crypto/openpgp",
+   "description": "rsa3072 public",
+   "expect": "valid",
+   "tags": [],
+   "size": 2537,
+   "sha256": "5f0148bcda4b14b6ebea501b0942976d530835d1501edf9a558146557c4269e7",
+   "mime": "application/pgp-keys",
+   "format": "PGP public key block Public-Key (old)",
+   "extension": "asc",
+   "generator": [
+    "crypto/openpgp/_script/Containerfile",
+    "crypto/openpgp/_script/openpgp.sh"
+   ]
+  },
+  "crypto/openpgp/rsa3072_secret_p4ssw0rd.asc": {
+   "category": "crypto/openpgp",
+   "description": "rsa3072 secret p4ssw0rd",
+   "expect": "valid",
+   "tags": [
+    "password",
+    "private_key"
+   ],
+   "size": 5294,
+   "sha256": "60f1dce7031faa6901b93d38a7ddb4be87c334e0fa0251e619dfd06d15474e69",
+   "mime": "application/pgp-keys",
+   "format": "PGP private key block",
+   "extension": "asc",
+   "password": "p4ssw0rd",
+   "generator": [
+    "crypto/openpgp/_script/Containerfile",
+    "crypto/openpgp/_script/openpgp.sh"
    ]
   },
   "crypto/ssh/authorized_keys": {
