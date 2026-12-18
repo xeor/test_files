@@ -17532,6 +17532,22 @@
     "text/_script/pdf_variants.py"
    ]
   },
+  "text/pdf/signed_pades_signer_cert.pem": {
+   "category": "text/pdf",
+   "description": "signed pades signer cert",
+   "expect": "valid",
+   "tags": [
+    "signature"
+   ],
+   "size": 794,
+   "sha256": "ae22bdd8e9a35c10fff69e35496d3edf044f46c63b2285074a8fb957324a37fa",
+   "mime": "text/plain",
+   "format": "PEM certificate",
+   "extension": "pem",
+   "generator": [
+    "text/_script/pdf_variants.py"
+   ]
+  },
   "text/pdf/xfa_dynamic_form.pdf": {
    "category": "text/pdf",
    "description": "xfa dynamic form",
