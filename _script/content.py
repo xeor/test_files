@@ -151,6 +151,8 @@ RULES = [
     ('text/edge_case/*macro*', {'expect': 'hostile', 'tags': ['macro']}),
     ('text/edge_case/*vba*', {'expect': 'hostile', 'tags': ['macro']}),
     ('text/edge_case/*xlm*', {'expect': 'hostile', 'tags': ['macro']}),
+    ('text/edge_case/docx_*', {'expect': 'hostile', 'tags': ['external_content']}),
+    ('text/edge_case/xlsx_external*', {'expect': 'hostile', 'tags': ['external_content']}),
     ('text/edge_case/*iqy*', {'expect': 'hostile', 'tags': ['external_content']}),
     ('wrong_extension/*', {'expect': 'hostile', 'tags': ['type_confusion']}),
     ('wrong_extension/mismatch/empty_named_as.pdf', {'expect': 'broken'}),

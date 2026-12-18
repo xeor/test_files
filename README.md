@@ -145,6 +145,7 @@ Folders starting with `_` hold metadata used to generate the files next to them:
   - `edge_case/`
     - PDF: JavaScript on open, Launch action, link text differs from URI, embedded file, AcroForm fields, hidden white text (prompt injection), incremental update that changes the amount, content changed after a PAdES signature, broken xref, no `%%EOF`, 1000 pages
     - macros (harmless MsgBox/alert): `.docm` (AutoOpen, Document_Open) and `.xlsm` (Workbook_Open, Auto_Open) with a hand-built `vbaProject.bin` (olevba-verified, untested in Office), ODT with LibreOffice Basic on open, SYLK Excel 4.0 `Auto_Open`, `.iqy` web query
+    - external content (targets `example.invalid`): DOCX remote template injection, DDEAUTO field (`cmd /k echo`), INCLUDEPICTURE external image, XLSX external workbook link
   - `pdf/` - PDF/A-2b and tagged PDF/UA-1 (embedded font, not veraPDF-validated), PDF 2.0, dynamic XFA form, linearized, owner password `p4ssw0rd` only (no print/copy), PAdES signature (signer cert from `crypto/certificate/chain` intermediate), scanned page without text layer (OCR)
   - `read/` - PDF (plain and AES-256 `p4ssw0rd`), EPUB, MOBI, FB2, CBZ comic with `ComicInfo.xml`
   - `txt/` - long lines, lorem ipsum, Unicode (emoji, ZWJ, RTL), line endings, encodings (UTF-8/16, BOM, Latin-1)

@@ -14267,6 +14267,54 @@
     "text/_script/vba.py"
    ]
   },
+  "text/edge_case/docx_dde_field_cmd_echo.docx": {
+   "category": "text",
+   "description": "docx dde field cmd echo (edge_case)",
+   "expect": "hostile",
+   "tags": [
+    "external_content"
+   ],
+   "size": 37011,
+   "sha256": "96a9258a0328ac8ae82538d0d7a1a9bab849565c855080f19b3387f591eecffd",
+   "mime": "application/octet-stream",
+   "format": "Microsoft OOXML",
+   "extension": "docx",
+   "generator": [
+    "text/_script/office_external.py"
+   ]
+  },
+  "text/edge_case/docx_includepicture_external_image.docx": {
+   "category": "text",
+   "description": "docx includepicture external image (edge_case)",
+   "expect": "hostile",
+   "tags": [
+    "external_content"
+   ],
+   "size": 37009,
+   "sha256": "5656d42f36e308e3ef4253c6c77bb81ab435d0357f3626c8bd01a93c58662383",
+   "mime": "application/octet-stream",
+   "format": "Microsoft OOXML",
+   "extension": "docx",
+   "generator": [
+    "text/_script/office_external.py"
+   ]
+  },
+  "text/edge_case/docx_remote_template_injection.docx": {
+   "category": "text",
+   "description": "docx remote template injection (edge_case)",
+   "expect": "hostile",
+   "tags": [
+    "external_content"
+   ],
+   "size": 37253,
+   "sha256": "d5c59c72a4aaefa6abddd403dbe42249b1b0aeff6e038d55cad9e2c99b1d3f8a",
+   "mime": "application/octet-stream",
+   "format": "Microsoft OOXML",
+   "extension": "docx",
+   "generator": [
+    "text/_script/office_external.py"
+   ]
+  },
   "text/edge_case/iqy_excel_web_query.iqy": {
    "category": "text",
    "description": "iqy excel web query (edge_case)",
@@ -14500,6 +14548,22 @@
    "extension": "xlsm",
    "generator": [
     "text/_script/vba.py"
+   ]
+  },
+  "text/edge_case/xlsx_external_workbook_link.xlsx": {
+   "category": "text",
+   "description": "xlsx external workbook link (edge_case)",
+   "expect": "hostile",
+   "tags": [
+    "external_content"
+   ],
+   "size": 6076,
+   "sha256": "e70ff9d932a541df558afc8707ca3851faded868c8ce4db5d435ff491b0cd039",
+   "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+   "format": "Microsoft Excel 2007+",
+   "extension": "xlsx",
+   "generator": [
+    "text/_script/office_external.py"
    ]
   },
   "text/pdf/linearized_fast_web_view.pdf": {
