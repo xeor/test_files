@@ -38,6 +38,7 @@
   "data": "The same data (data/countryinfo) in many serialisation formats",
   "data/ml": "Tiny ML model and tensor files",
   "data/edge_case": "Parser attacks and awkward data: XXE, bombs, deep nesting, CSV quirks",
+  "disk_image": "Filesystem, partitioned disk and VM disk images",
   "email": "Email, mailboxes, calendar and contacts",
   "font": "Fonts",
   "geo": "Geospatial formats",
@@ -8713,6 +8714,90 @@
    "extension": "pt",
    "generator": [
     "data/_script/statistics_ml.py"
+   ]
+  },
+  "disk_image/fat12_128KiB.img": {
+   "category": "disk_image",
+   "description": "fat12 128KiB",
+   "expect": "valid",
+   "tags": [],
+   "size": 131072,
+   "sha256": "162aa2740875fd48ddee0bcd68aaad53bb0348371993e02cf00c91742b5457f9",
+   "mime": "application/octet-stream",
+   "format": "DOS/MBR boot sector, code offset 0x3c+2, OEM-ID \"TESTFILE\", root entries 64, sectors 256 (volumes <=32 MB), Media descriptor 0xf8, sectors/FAT 1, sectors/track 32, serial number 0x13062400, label: \"TESTFILES  \", FAT (12 bit)",
+   "extension": "img",
+   "generator": [
+    "disk_image/_script/disk_image.py"
+   ]
+  },
+  "disk_image/gpt_disk_fat12_partition.img": {
+   "category": "disk_image",
+   "description": "gpt disk fat12 partition",
+   "expect": "valid",
+   "tags": [],
+   "size": 172032,
+   "sha256": "3ffa76c2f723de68282f186f2bad99db1e92653abb2995282cdaac233ec6499d",
+   "mime": "application/octet-stream",
+   "format": "DOS/MBR boot sector; partition 1 : ID=0xee, start-CHS (0x0,0,2), end-CHS (0x3ff,255,63), startsector 1, 335 sectors, extended partition table (last)",
+   "extension": "img",
+   "generator": [
+    "disk_image/_script/disk_image.py"
+   ]
+  },
+  "disk_image/gpt_disk_fat12_partition.qcow2": {
+   "category": "disk_image",
+   "description": "gpt disk fat12 partition",
+   "expect": "valid",
+   "tags": [],
+   "size": 40960,
+   "sha256": "a11a649db39599eded99ee46d50b3abf73002c0393073219fc2bd8d44a48a41c",
+   "mime": "application/octet-stream",
+   "format": "QEMU QCOW2 Image (v3), 172032 bytes",
+   "extension": "qcow2",
+   "generator": [
+    "disk_image/_script/disk_image.py"
+   ]
+  },
+  "disk_image/gpt_disk_fat12_partition.vhd": {
+   "category": "disk_image",
+   "description": "gpt disk fat12 partition",
+   "expect": "valid",
+   "tags": [],
+   "size": 174592,
+   "sha256": "754f299f9d0ff54e0084d33aed4d4650a6e27a46c748e49217ef3518e6d7f4a2",
+   "mime": "application/octet-stream",
+   "format": "DOS/MBR boot sector; partition 1 : ID=0xee, start-CHS (0x0,0,2), end-CHS (0x3ff,255,63), startsector 1, 335 sectors, extended partition table (last)",
+   "extension": "vhd",
+   "generator": [
+    "disk_image/_script/disk_image.py"
+   ]
+  },
+  "disk_image/gpt_disk_fat12_partition.vmdk": {
+   "category": "disk_image",
+   "description": "gpt disk fat12 partition",
+   "expect": "valid",
+   "tags": [],
+   "size": 132096,
+   "sha256": "dbdc07caa7ae13295f7937f3a526f1255268cfa184f32dbf6247e75564f24474",
+   "mime": "application/octet-stream",
+   "format": "VMware4 disk image",
+   "extension": "vmdk",
+   "generator": [
+    "disk_image/_script/disk_image.py"
+   ]
+  },
+  "disk_image/mbr_disk_fat12_partition.img": {
+   "category": "disk_image",
+   "description": "mbr disk fat12 partition",
+   "expect": "valid",
+   "tags": [],
+   "size": 135168,
+   "sha256": "09fbd5de8ce39c39ca2c4bf0a55691f64c665a3b295c53686c538aca8e99ba21",
+   "mime": "application/octet-stream",
+   "format": "DOS/MBR boot sector; partition 1 : ID=0x1, active, start-CHS (0x3ff,254,63), end-CHS (0x3ff,254,63), startsector 8, 256 sectors",
+   "extension": "img",
+   "generator": [
+    "disk_image/_script/disk_image.py"
    ]
   },
   "email/calendar_contact/calendar.ics": {
