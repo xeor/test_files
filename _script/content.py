@@ -67,6 +67,7 @@ CATEGORIES = {
     'image/type': 'One image per format',
     'model_3d': '3D models',
     'network': 'Network captures and HAR',
+    'network/log': 'Zeek (TSV, JSON) and Suricata EVE logs of the events in network/pcap',
     'scanner_test': 'Industry test signatures (EICAR, GTUBE), harmless but detected on purpose',
     'size': 'Files of exact sizes',
     'sound': 'Audio',

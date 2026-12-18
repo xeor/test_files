@@ -1,0 +1,15 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	dns
+#open	2013-06-24-12-00-00
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	proto	trans_id	rtt	query	qclass	qclass_name	qtype	qtype_name	rcode	rcode_name	AA	TC	RD	RA	Z	answers	TTLs	rejected
+#types	time	string	addr	port	addr	port	enum	count	interval	string	count	string	count	string	count	string	bool	bool	bool	bool	count	vector[string]	vector[interval]	bool
+1372075200.003000	CHEyhxUQ4Fu0d4Vj7x	192.0.2.10	53003	192.0.2.53	53	udp	4098	0.001000	test-files.example	1	C_INTERNET	1	A	0	NOERROR	T	F	T	T	0	198.51.100.20	300.000000	F
+1372075200.005000	CPRYp839dqjXVdTvLc	192.0.2.10	53005	192.0.2.53	53	udp	4100	0.001000	test-files.example	1	C_INTERNET	28	AAAA	0	NOERROR	T	F	T	T	0	2001:db8::20	300.000000	F
+1372075200.007000	CDNkB8rCXBU4EsNe2D	192.0.2.10	53007	192.0.2.53	53	udp	4102	0.001000	test-files.example	1	C_INTERNET	16	TXT	0	NOERROR	T	F	T	T	0	TXT 11 v=spf1 -all	300.000000	F
+1372075320.000000	C65gYaNIzBhpPQfvIZ	192.0.2.10	54000	192.0.2.53	53	udp	0	-	46414b4520657866696c74726174656420646174.0.t.attacker.example	1	C_INTERNET	16	TXT	-	-	F	F	T	F	0	-	-	F
+1372075320.500000	CAvSdDOCMvg0ChS8oc	192.0.2.10	54020	192.0.2.53	53	udp	20	-	613a20414b4941494f53464f444e4e374558414d.20.t.attacker.example	1	C_INTERNET	16	TXT	-	-	F	F	T	F	0	-	-	F
+1372075321.000000	CSJHQvFrBsvXD4n75x	192.0.2.10	54040	192.0.2.53	53	udp	40	-	504c45.40.t.attacker.example	1	C_INTERNET	16	TXT	-	-	F	F	T	F	0	-	-	F
+#close	2013-06-24-12-05-00

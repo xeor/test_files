@@ -54,6 +54,7 @@
   "image/type": "One image per format",
   "model_3d": "3D models",
   "network": "Network captures and HAR",
+  "network/log": "Zeek (TSV, JSON) and Suricata EVE logs of the events in network/pcap",
   "scanner_test": "Industry test signatures (EICAR, GTUBE), harmless but detected on purpose",
   "size": "Files of exact sizes",
   "sound": "Audio",
@@ -14658,6 +14659,168 @@
    "extension": "har",
    "generator": [
     "network/_script/capture.py"
+   ]
+  },
+  "network/log/suricata/eve.json": {
+   "category": "network/log",
+   "description": "eve (suricata)",
+   "expect": "valid",
+   "tags": [
+    "fake_secret"
+   ],
+   "size": 7108,
+   "sha256": "2ab210166e767dec42695f2d933e4c860463b8ce2d7c9296a1869c583410e1c6",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "network/_script/logs.py",
+    "network/_script/sessions.py",
+    "network/_script/windows_auth.py"
+   ]
+  },
+  "network/log/zeek/conn.log": {
+   "category": "network/log",
+   "description": "conn (zeek)",
+   "expect": "valid",
+   "tags": [
+    "fake_secret"
+   ],
+   "size": 3447,
+   "sha256": "5667f0d7fb0249603c259f4299cc11380eeca7940de1a20f3061e40c20765b9d",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "log",
+   "generator": [
+    "network/_script/capture.py",
+    "network/_script/logs.py",
+    "network/_script/protocols.py",
+    "network/_script/sessions.py",
+    "network/_script/windows_auth.py"
+   ]
+  },
+  "network/log/zeek/dns.log": {
+   "category": "network/log",
+   "description": "dns (zeek)",
+   "expect": "valid",
+   "tags": [
+    "fake_secret"
+   ],
+   "size": 1491,
+   "sha256": "12b06db3009722480efbb626015a501b3c041604dec033435426b547724a854a",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "log",
+   "generator": [
+    "network/_script/capture.py",
+    "network/_script/logs.py",
+    "network/_script/protocols.py"
+   ]
+  },
+  "network/log/zeek/http.log": {
+   "category": "network/log",
+   "description": "http (zeek)",
+   "expect": "valid",
+   "tags": [
+    "fake_secret"
+   ],
+   "size": 1110,
+   "sha256": "103bdcbc55f40e709df0b17bf803031c484291e1579afae94e6a2f243e221e3e",
+   "mime": "text/plain",
+   "format": "ASCII text, with very long lines (309)",
+   "extension": "log",
+   "generator": [
+    "network/_script/capture.py",
+    "network/_script/logs.py",
+    "network/_script/protocols.py",
+    "network/_script/sessions.py"
+   ]
+  },
+  "network/log/zeek/json/conn.log": {
+   "category": "network/log",
+   "description": "conn (zeek/json)",
+   "expect": "valid",
+   "tags": [
+    "fake_secret"
+   ],
+   "size": 8519,
+   "sha256": "f384c2e8e59c6bfa09574a6cea004799c5d34c9672c5da5c270e80f5c098ec85",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "log",
+   "generator": [
+    "network/_script/capture.py",
+    "network/_script/logs.py",
+    "network/_script/protocols.py",
+    "network/_script/sessions.py",
+    "network/_script/windows_auth.py"
+   ]
+  },
+  "network/log/zeek/json/dns.log": {
+   "category": "network/log",
+   "description": "dns (zeek/json)",
+   "expect": "valid",
+   "tags": [
+    "fake_secret"
+   ],
+   "size": 2294,
+   "sha256": "e8207a8a791a5f03b82219ffaa99a4a763f3d9b332ab481d4210f75feca99fa4",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "log",
+   "generator": [
+    "network/_script/capture.py",
+    "network/_script/logs.py",
+    "network/_script/protocols.py"
+   ]
+  },
+  "network/log/zeek/notice.log": {
+   "category": "network/log",
+   "description": "notice (zeek)",
+   "expect": "valid",
+   "tags": [
+    "fake_secret"
+   ],
+   "size": 639,
+   "sha256": "4542061343856818a0618a0b77410b7927fa9fdb1234616a9e1b75c8d1b12160",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "log",
+   "generator": [
+    "network/_script/logs.py"
+   ]
+  },
+  "network/log/zeek/ssl.log": {
+   "category": "network/log",
+   "description": "ssl (zeek)",
+   "expect": "valid",
+   "tags": [
+    "fake_secret"
+   ],
+   "size": 618,
+   "sha256": "80cf97e56b4cda769a72c209943bc4c2f7dcf12bab4d65bf2484c1d20b3f8406",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "log",
+   "generator": [
+    "network/_script/capture.py",
+    "network/_script/logs.py"
+   ]
+  },
+  "network/log/zeek/weird.log": {
+   "category": "network/log",
+   "description": "weird (zeek)",
+   "expect": "valid",
+   "tags": [
+    "fake_secret"
+   ],
+   "size": 409,
+   "sha256": "22ed4aacfba45b0ec5a09cc90ab5d67cdb97cb30a4eeede38e5fd2615583ef64",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "log",
+   "generator": [
+    "network/_script/logs.py"
    ]
   },
   "network/pcap/arp_dns_icmp_http_tls.pcapng": {

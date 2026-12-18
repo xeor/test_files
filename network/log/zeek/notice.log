@@ -1,0 +1,10 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	notice
+#open	2013-06-24-12-00-00
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	fuid	file_mime_type	file_desc	proto	note	msg	sub	src	dst	p	n	peer_descr	actions	email_dest	suppress_for
+#types	time	string	addr	port	addr	port	string	string	string	enum	enum	string	string	addr	addr	port	count	string	set[enum]	set[string]	interval
+1372075261.000000	-	-	-	-	-	-	-	-	tcp	Scan::Port_Scan	203.0.113.66 scanned at least 15 unique ports of host 198.51.100.20 in 0m0s	local	203.0.113.66	198.51.100.20	-	-	-	Notice::ACTION_LOG	-	3600.000000
+#close	2013-06-24-12-05-00

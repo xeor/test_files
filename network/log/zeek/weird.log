@@ -1,0 +1,10 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	weird
+#open	2013-06-24-12-00-00
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	name	addl	notice	peer	source
+#types	time	string	addr	port	addr	port	string	string	bool	string	string
+1372075200.012000	CBwXE4yeWgz57sgSC3	192.0.2.10	49153	198.51.100.20	443	unescaped_special_URI_char	(empty)	F	zeek	HTTP
+#close	2013-06-24-12-05-00
