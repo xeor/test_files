@@ -54,6 +54,7 @@
   "size": "Files of exact sizes",
   "sound": "Audio",
   "text": "Text and documents",
+  "text/pdf": "PDF variants: archival, tagged, signed, forms, encryption, scanned",
   "video": "Video",
   "wrong_extension": "Extension does not match content, deceptive names, polyglots"
  },
@@ -13907,6 +13908,24 @@
     "sound/_script/sound.sh"
    ]
   },
+  "text/doc/lorem.doc": {
+   "category": "text",
+   "description": "lorem (doc)",
+   "expect": "valid",
+   "tags": [],
+   "size": 20480,
+   "sha256": "4362ab7e5852f64585392aeedce3d61aac5dc65988296a953b3cd8b3859c3892",
+   "mime": "application/msword",
+   "format": "Composite Document File V2 Document, Little Endian, Os: MacOS, Version 10.4, Code page: -535",
+   "extension": "doc",
+   "generator": [
+    "text/_script/documents.py",
+    "text/_script/edge_case.py",
+    "text/_script/formats.py",
+    "text/_script/pdf_variants.py",
+    "text/_script/vba.py"
+   ]
+  },
   "text/doc/lorem.docx": {
    "category": "text",
    "description": "lorem (doc)",
@@ -13920,6 +13939,26 @@
    "generator": [
     "text/_script/documents.py",
     "text/_script/edge_case.py",
+    "text/_script/formats.py",
+    "text/_script/pdf_variants.py",
+    "text/_script/vba.py"
+   ]
+  },
+  "text/doc/lorem.eps": {
+   "category": "text",
+   "description": "lorem (doc)",
+   "expect": "valid",
+   "tags": [],
+   "size": 227,
+   "sha256": "73d944f8905a5372e60fcee3bfac2537ef3806f636e17b427651cb0321c486b0",
+   "mime": "application/postscript",
+   "format": "PostScript document text conforming DSC level 3.0, type EPS",
+   "extension": "eps",
+   "generator": [
+    "text/_script/documents.py",
+    "text/_script/edge_case.py",
+    "text/_script/formats.py",
+    "text/_script/pdf_variants.py",
     "text/_script/vba.py"
    ]
   },
@@ -13936,6 +13975,8 @@
    "generator": [
     "text/_script/documents.py",
     "text/_script/edge_case.py",
+    "text/_script/formats.py",
+    "text/_script/pdf_variants.py",
     "text/_script/vba.py"
    ]
   },
@@ -13952,6 +13993,8 @@
    "generator": [
     "text/_script/documents.py",
     "text/_script/edge_case.py",
+    "text/_script/formats.py",
+    "text/_script/pdf_variants.py",
     "text/_script/vba.py"
    ]
   },
@@ -13968,6 +14011,8 @@
    "generator": [
     "text/_script/documents.py",
     "text/_script/edge_case.py",
+    "text/_script/formats.py",
+    "text/_script/pdf_variants.py",
     "text/_script/vba.py"
    ]
   },
@@ -13984,6 +14029,8 @@
    "generator": [
     "text/_script/documents.py",
     "text/_script/edge_case.py",
+    "text/_script/formats.py",
+    "text/_script/pdf_variants.py",
     "text/_script/vba.py"
    ]
   },
@@ -14000,6 +14047,26 @@
    "generator": [
     "text/_script/documents.py",
     "text/_script/edge_case.py",
+    "text/_script/formats.py",
+    "text/_script/pdf_variants.py",
+    "text/_script/vba.py"
+   ]
+  },
+  "text/doc/lorem.ps": {
+   "category": "text",
+   "description": "lorem (doc)",
+   "expect": "valid",
+   "tags": [],
+   "size": 1457,
+   "sha256": "b23b1bb15efff3a658c90fdd13d3d2a80c2abfeae3e10b8226143c511476a7fb",
+   "mime": "application/postscript",
+   "format": "PostScript document text conforming DSC level 3.0",
+   "extension": "ps",
+   "generator": [
+    "text/_script/documents.py",
+    "text/_script/edge_case.py",
+    "text/_script/formats.py",
+    "text/_script/pdf_variants.py",
     "text/_script/vba.py"
    ]
   },
@@ -14016,6 +14083,44 @@
    "generator": [
     "text/_script/documents.py",
     "text/_script/edge_case.py",
+    "text/_script/formats.py",
+    "text/_script/pdf_variants.py",
+    "text/_script/vba.py"
+   ]
+  },
+  "text/doc/lorem.vsdx": {
+   "category": "text",
+   "description": "lorem (doc)",
+   "expect": "valid",
+   "tags": [],
+   "size": 2322,
+   "sha256": "6435b10fc22ec07850bcb8816538ccd332f35cf34e2f39924291eb060ebf1de0",
+   "mime": "application/vnd.ms-visio.drawing.main+xml",
+   "format": "Microsoft Visio 2013+",
+   "extension": "vsdx",
+   "generator": [
+    "text/_script/documents.py",
+    "text/_script/edge_case.py",
+    "text/_script/formats.py",
+    "text/_script/pdf_variants.py",
+    "text/_script/vba.py"
+   ]
+  },
+  "text/doc/lorem.xps": {
+   "category": "text",
+   "description": "lorem (doc)",
+   "expect": "valid",
+   "tags": [],
+   "size": 10786,
+   "sha256": "dd4c3f0918481ab7a3af8a893361285d043d1243bed20009aad7fcbd32ec4789",
+   "mime": "application/octet-stream",
+   "format": "Microsoft OOXML",
+   "extension": "xps",
+   "generator": [
+    "text/_script/documents.py",
+    "text/_script/edge_case.py",
+    "text/_script/formats.py",
+    "text/_script/pdf_variants.py",
     "text/_script/vba.py"
    ]
   },
@@ -14253,6 +14358,20 @@
     "text/_script/vba.py"
    ]
   },
+  "text/pdf/scanned_image_only_no_text_layer.pdf": {
+   "category": "text/pdf",
+   "description": "scanned image only no text layer",
+   "expect": "valid",
+   "tags": [],
+   "size": 114359,
+   "sha256": "9b998db76f8c5635eb5bb6ff7aadfa6033fa6d396ead50a1e1fc2941d1917668",
+   "mime": "application/pdf",
+   "format": "PDF document, version 1.3, 1 pages",
+   "extension": "pdf",
+   "generator": [
+    "text/_script/formats.py"
+   ]
+  },
   "text/read/lorem.epub": {
    "category": "text",
    "description": "lorem (read)",
@@ -14266,6 +14385,44 @@
    "generator": [
     "text/_script/documents.py",
     "text/_script/edge_case.py",
+    "text/_script/formats.py",
+    "text/_script/pdf_variants.py",
+    "text/_script/vba.py"
+   ]
+  },
+  "text/read/lorem.fb2": {
+   "category": "text",
+   "description": "lorem (read)",
+   "expect": "valid",
+   "tags": [],
+   "size": 1506,
+   "sha256": "a35e26e931e658bd11dc075fcb580ee427022bc67e2d5e7316601c3a2c6816cc",
+   "mime": "text/xml",
+   "format": "XML 1.0 document text, ASCII text, with very long lines (453)",
+   "extension": "fb2",
+   "generator": [
+    "text/_script/documents.py",
+    "text/_script/edge_case.py",
+    "text/_script/formats.py",
+    "text/_script/pdf_variants.py",
+    "text/_script/vba.py"
+   ]
+  },
+  "text/read/lorem.mobi": {
+   "category": "text",
+   "description": "lorem (read)",
+   "expect": "valid",
+   "tags": [],
+   "size": 1412,
+   "sha256": "8dc02d94aea3a7b3b38b6ef018a4310cb88dae81b7c241b138efe90de7593fd1",
+   "mime": "application/octet-stream",
+   "format": "Mobipocket E-book \"Lorem ipsum\", uncompressed, version 6, codepage 65001",
+   "extension": "mobi",
+   "generator": [
+    "text/_script/documents.py",
+    "text/_script/edge_case.py",
+    "text/_script/formats.py",
+    "text/_script/pdf_variants.py",
     "text/_script/vba.py"
    ]
   },
@@ -14282,6 +14439,8 @@
    "generator": [
     "text/_script/documents.py",
     "text/_script/edge_case.py",
+    "text/_script/formats.py",
+    "text/_script/pdf_variants.py",
     "text/_script/vba.py"
    ]
   },
@@ -14300,6 +14459,20 @@
    "password": "p4ssw0rd",
    "generator": [
     "text/_script/documents.py"
+   ]
+  },
+  "text/read/lorem_comic.cbz": {
+   "category": "text",
+   "description": "lorem comic (read)",
+   "expect": "valid",
+   "tags": [],
+   "size": 11823,
+   "sha256": "6e3c6e06094ff3d7f196fe91b0c62f6b4f72d09041e673b4572076e85bcea215",
+   "mime": "application/zip",
+   "format": "Zip archive data, at least v2.0 to extract, compression method=deflate",
+   "extension": "cbz",
+   "generator": [
+    "text/_script/formats.py"
    ]
   },
   "text/txt/100x100_x.txt": {
