@@ -1,0 +1,285 @@
+{
+ "identifiers": [
+  {
+   "type": "payment_card",
+   "value": "4111111111111111",
+   "valid": true,
+   "note": "Visa test number"
+  },
+  {
+   "type": "payment_card",
+   "value": "4242 4242 4242 4242",
+   "valid": true,
+   "note": "Visa (Stripe test), grouped with spaces"
+  },
+  {
+   "type": "payment_card",
+   "value": "5555-5555-5555-4444",
+   "valid": true,
+   "note": "Mastercard test, grouped with dashes"
+  },
+  {
+   "type": "payment_card",
+   "value": "2223003122003222",
+   "valid": true,
+   "note": "Mastercard 2-series test number"
+  },
+  {
+   "type": "payment_card",
+   "value": "378282246310005",
+   "valid": true,
+   "note": "American Express test number (15 digits)"
+  },
+  {
+   "type": "payment_card",
+   "value": "6011111111111117",
+   "valid": true,
+   "note": "Discover test number"
+  },
+  {
+   "type": "payment_card",
+   "value": "3530111333300000",
+   "valid": true,
+   "note": "JCB test number"
+  },
+  {
+   "type": "payment_card",
+   "value": "30569309025904",
+   "valid": true,
+   "note": "Diners Club test number (14 digits)"
+  },
+  {
+   "type": "payment_card",
+   "value": "4111111111111112",
+   "valid": false,
+   "note": "Visa test number with the last digit changed: Luhn fails"
+  },
+  {
+   "type": "payment_card",
+   "value": "1234567812345678",
+   "valid": false,
+   "note": "Looks like a card, Luhn fails"
+  },
+  {
+   "type": "iban",
+   "value": "NO93 8601 1117 947",
+   "valid": true,
+   "note": "Norway, registry example"
+  },
+  {
+   "type": "iban",
+   "value": "GB82WEST12345698765432",
+   "valid": true,
+   "note": "United Kingdom, registry example"
+  },
+  {
+   "type": "iban",
+   "value": "DE89 3704 0044 0532 0130 00",
+   "valid": true,
+   "note": "Germany, registry example"
+  },
+  {
+   "type": "iban",
+   "value": "GB82WEST12345698765431",
+   "valid": false,
+   "note": "Last digit changed: mod 97 fails"
+  },
+  {
+   "type": "no_bank_account",
+   "value": "86011117947",
+   "valid": true,
+   "note": "Norwegian account number from the IBAN example, MOD11 valid"
+  },
+  {
+   "type": "no_bank_account",
+   "value": "86011117948",
+   "valid": false,
+   "note": "MOD11 fails"
+  },
+  {
+   "type": "no_fodselsnummer",
+   "value": "01819040180",
+   "valid": true,
+   "note": "Tenor synthetic, born 1990-01-01"
+  },
+  {
+   "type": "no_fodselsnummer",
+   "value": "24861350009",
+   "valid": true,
+   "note": "Tenor synthetic, born 2013-06-24"
+  },
+  {
+   "type": "no_d_number",
+   "value": "41819040093",
+   "valid": true,
+   "note": "Tenor synthetic D-number (day + 40)"
+  },
+  {
+   "type": "no_fodselsnummer",
+   "value": "01819040181",
+   "valid": false,
+   "note": "Second check digit changed"
+  },
+  {
+   "type": "us_ssn",
+   "value": "987-65-4320",
+   "valid": false,
+   "note": "Reserved by SSA for advertising (987-65-4320 to 4329): format valid, never issued"
+  },
+  {
+   "type": "us_ssn",
+   "value": "078-05-1120",
+   "valid": false,
+   "note": "Woolworth wallet number, voided by SSA"
+  },
+  {
+   "type": "us_ssn",
+   "value": "000-12-3456",
+   "valid": false,
+   "note": "Area 000 is never issued"
+  },
+  {
+   "type": "us_ssn",
+   "value": "666-12-3456",
+   "valid": false,
+   "note": "Area 666 is never issued"
+  },
+  {
+   "type": "us_ssn",
+   "value": "123-45-0000",
+   "valid": false,
+   "note": "Serial 0000 is never issued"
+  },
+  {
+   "type": "uk_nino",
+   "value": "QQ 12 34 56 C",
+   "valid": null,
+   "note": "Reserved example prefix QQ"
+  },
+  {
+   "type": "mrz_td3",
+   "value": "P<UTOERIKSSON<<ANNA<MARIA<<<<<<<<<<<<<<<<<<<\nL898902C36UTO7408122F1204159ZE184226B<<<<<10",
+   "valid": true,
+   "note": "ICAO 9303 passport specimen (Utopia, Anna Maria Eriksson)"
+  },
+  {
+   "type": "mrz_td1",
+   "value": "I<UTOD231458907<<<<<<<<<<<<<<<\n7408122F1204159UTO<<<<<<<<<<<6\nERIKSSON<<ANNA<MARIA<<<<<<<<<<",
+   "valid": true,
+   "note": "ICAO 9303 ID card specimen"
+  },
+  {
+   "type": "mrz_td3",
+   "value": "P<UTOERIKSSON<<ANNA<MARIA<<<<<<<<<<<<<<<<<<<\nL898902C37UTO7408122F1204159ZE184226B<<<<<10",
+   "valid": false,
+   "note": "Document number check digit changed"
+  },
+  {
+   "type": "phone",
+   "value": "+1 202-555-0123",
+   "valid": null,
+   "note": "US 555-0100 to 0199 is reserved for fiction"
+  },
+  {
+   "type": "phone",
+   "value": "+44 7700 900123",
+   "valid": null,
+   "note": "UK Ofcom drama range 07700 900000 to 900999"
+  },
+  {
+   "type": "phone",
+   "value": "+47 22 33 44 55",
+   "valid": null,
+   "note": "Norwegian format, number not checked against a reserved range"
+  },
+  {
+   "type": "email",
+   "value": "kari.nordmann@example.com",
+   "valid": null,
+   "note": "RFC 2606 domain"
+  },
+  {
+   "type": "email",
+   "value": "jane.doe+newsletter@example.org",
+   "valid": null,
+   "note": "Plus addressing"
+  },
+  {
+   "type": "ip_address",
+   "value": "192.0.2.10",
+   "valid": null,
+   "note": "RFC 5737 TEST-NET-1"
+  },
+  {
+   "type": "ip_address",
+   "value": "203.0.113.77",
+   "valid": null,
+   "note": "RFC 5737 TEST-NET-3"
+  },
+  {
+   "type": "ip_address",
+   "value": "2001:db8::1",
+   "valid": null,
+   "note": "RFC 3849 documentation prefix"
+  },
+  {
+   "type": "licence_plate",
+   "value": "EK 12345",
+   "valid": null,
+   "note": "Norwegian format (two letters, five digits), fictional"
+  },
+  {
+   "type": "date_of_birth",
+   "value": "1990-01-01",
+   "valid": null,
+   "note": "Date of birth that matches the first Tenor number"
+  }
+ ],
+ "records": [
+  {
+   "name": "Kari Nordmann",
+   "fodselsnummer": "01819040180",
+   "email": "kari.nordmann@example.com",
+   "phone": "+47 22 33 44 55",
+   "iban": "NO93 8601 1117 947",
+   "card": "4111111111111111",
+   "address": "Eksempelveien 1, 0001 Oslo"
+  },
+  {
+   "name": "Jane Doe",
+   "fodselsnummer": "41819040093",
+   "email": "jane.doe+newsletter@example.org",
+   "phone": "+44 7700 900123",
+   "iban": "GB82WEST12345698765432",
+   "card": "5555-5555-5555-4444",
+   "address": "1 Example Street, London"
+  },
+  {
+   "name": "John Q. Public",
+   "fodselsnummer": "24861350009",
+   "email": "john.public@example.net",
+   "phone": "+1 202-555-0123",
+   "iban": "DE89 3704 0044 0532 0130 00",
+   "card": "378282246310005",
+   "address": "123 Example Ave, Springfield"
+  }
+ ],
+ "carriers": {
+  "records.csv": "all fields of all records",
+  "records.docx": "all fields of all records",
+  "records.eml": "all fields of all records",
+  "records.pdf": "all fields of all records",
+  "records.png": "all fields of all records (image only, needs OCR)",
+  "records.txt": "all fields of all records",
+  "records.xlsx": "all fields of all records",
+  "records_dump.sql": "all fields of all records",
+  "records_log.jsonl": "all fields of all records",
+  "records_scanned_no_text_layer.pdf": "all fields of all records (image only, needs OCR)"
+ },
+ "redaction": {
+  "pdf_black_box_over_selectable_text.pdf": "name, fodselsnummer and card under a black rectangle; still extractable",
+  "docx_tracked_deletion_hidden_text_comment_metadata.docx": "fodselsnummer in w:del, card in a w:vanish run, phone and email in a comment, name/email in docProps",
+  "xlsx_hidden_column_and_very_hidden_sheet.xlsx": "fodselsnummer in hidden column C, card and IBAN in veryHidden sheet \"raw\"",
+  "png_acropalypse_cropped_with_original_tail.png": "400x50 crop; the deflate data of the full image with all records follows IEND"
+ }
+}

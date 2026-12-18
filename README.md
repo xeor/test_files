@@ -170,6 +170,10 @@ Folders starting with `_` hold metadata used to generate the files next to them:
   - `log/` - Zeek 7 TSV (`conn`, `dns`, `http` with the login password, `ssl`, `notice` port scan, `weird`) and JSON (`conn`, `dns`), Suricata EVE (`alert`, `dns`, `http`, `tls` with JA3/JA4, `flow`, `anomaly`, `stats`); same events as `pcap/`
   - `dns/` - BIND zones: `test-files.example` (SOA, NS, A/AAAA, MX, SPF/DKIM (TXT > 255 bytes)/DMARC, CNAME, wildcard, SRV, CAA, TLSA, SSHFP, NAPTR, HTTPS/SVCB, IDN, TTL 0), reverse zone, DNSSEC-signed copy (Ed25519, NSEC, valid until 2043) + DS; broken: no SOA, CNAME and other data, unbalanced parentheses
   - `har/` - HAR 1.2 with cookies, bearer token and form password (fake)
+- `pii/` - synthetic personal data, only from published test, specimen and reserved ranges; `expected.json` has type, checksum validity and note per value
+  - `identifiers.txt` - PSP test card numbers (Luhn valid and invalid), IBAN registry examples, Norwegian account number, Tenor synthetic fødselsnummer and D-number (month + 80), never-issued US SSNs, UK NINO `QQ` prefix, ICAO 9303 specimen MRZ (TD3, TD1, bad check digit), reserved phone numbers, RFC 2606/5737/3849 addresses
+  - `carrier/` - three records in TXT, CSV, JSONL log, SQL dump, XLSX, DOCX, PDF, PNG (OCR), scanned PDF without text layer, EML
+  - `redaction/` - hidden, not removed: black box over PDF text, DOCX tracked deletion + `w:vanish` + comment + `docProps` author, XLSX hidden column and veryHidden sheet, aCropalypse PNG (full image after `IEND`)
 - `scanner_test/` - industry test signatures, harmless but detected on purpose
   - `antivirus/` - EICAR: plain, zip, zip in zip, gzip, tar.gz, ZipCrypto and AES-256 zip (`p4ssw0rd`)
   - `spam/` - GTUBE as `.eml` and plain text

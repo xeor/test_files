@@ -70,6 +70,9 @@
   "network": "Network captures and HAR",
   "network/dns": "BIND zone files: forward, reverse, DNSSEC-signed, broken",
   "network/log": "Zeek (TSV, JSON) and Suricata EVE logs of the events in network/pcap",
+  "pii": "Synthetic personal data from test and reserved ranges, see pii/expected.json",
+  "pii/carrier": "The same synthetic records in many file formats",
+  "pii/redaction": "Personal data hidden but not removed (black box, tracked change, hidden cells, aCropalypse)",
   "scanner_test": "Industry test signatures (EICAR, GTUBE), harmless but detected on purpose",
   "size": "Files of exact sizes",
   "sound": "Audio",
@@ -18697,6 +18700,266 @@
    "extension": "txt",
    "generator": [
     "network/_script/wireguard.py"
+   ]
+  },
+  "pii/carrier/records.csv": {
+   "category": "pii/carrier",
+   "description": "records",
+   "expect": "valid",
+   "tags": [
+    "pii"
+   ],
+   "size": 499,
+   "sha256": "cabcaeb6bb83f18263b15208364f94eebda66367e132ed1d846f018f0ab973dd",
+   "mime": "text/csv",
+   "format": "CSV text",
+   "extension": "csv",
+   "generator": [
+    "pii/_script/pii.py"
+   ]
+  },
+  "pii/carrier/records.docx": {
+   "category": "pii/carrier",
+   "description": "records",
+   "expect": "valid",
+   "tags": [
+    "pii"
+   ],
+   "size": 1941,
+   "sha256": "215d3d65b580e2a617071b7220669fb114ef9fc508415216ae523bf289c3cffd",
+   "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+   "format": "Microsoft Word 2007+",
+   "extension": "docx",
+   "generator": [
+    "pii/_script/pii.py"
+   ]
+  },
+  "pii/carrier/records.eml": {
+   "category": "pii/carrier",
+   "description": "records",
+   "expect": "valid",
+   "tags": [
+    "pii"
+   ],
+   "size": 867,
+   "sha256": "9222614ce910c8bdb32fb9152b2a4caa33f909c11fafaecefc90013c3331f8ad",
+   "mime": "message/rfc822",
+   "format": "news or mail text, ASCII text, with CRLF line terminators",
+   "extension": "eml",
+   "generator": [
+    "pii/_script/pii.py"
+   ]
+  },
+  "pii/carrier/records.pdf": {
+   "category": "pii/carrier",
+   "description": "records",
+   "expect": "valid",
+   "tags": [
+    "pii"
+   ],
+   "size": 15776,
+   "sha256": "002c9299c03d5618afbcf32a682b689a88802fc568fb272986de512a8b238ab3",
+   "mime": "application/pdf",
+   "format": "PDF document, version 1.3, 1 pages",
+   "extension": "pdf",
+   "generator": [
+    "pii/_script/pii.py"
+   ]
+  },
+  "pii/carrier/records.png": {
+   "category": "pii/carrier",
+   "description": "records",
+   "expect": "valid",
+   "tags": [
+    "pii"
+   ],
+   "size": 42895,
+   "sha256": "85fa6d9e7104eea9b16f8aa0870f2b8bbf85637b4377a57de7adaf9fbc99637c",
+   "mime": "image/png",
+   "format": "PNG image data, 1000 x 1072, 8-bit grayscale, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "pii/_script/pii.py"
+   ]
+  },
+  "pii/carrier/records.txt": {
+   "category": "pii/carrier",
+   "description": "records",
+   "expect": "valid",
+   "tags": [
+    "pii"
+   ],
+   "size": 594,
+   "sha256": "ef478f550c1a400a43ee9c489845a8acf251726ec364615c4106ab00fd2b9964",
+   "mime": "text/csv",
+   "format": "CSV text",
+   "extension": "txt",
+   "generator": [
+    "pii/_script/pii.py"
+   ]
+  },
+  "pii/carrier/records.xlsx": {
+   "category": "pii/carrier",
+   "description": "records",
+   "expect": "valid",
+   "tags": [
+    "pii"
+   ],
+   "size": 5251,
+   "sha256": "9080b4badaf395ff8cfff7c44084f914df4e3da3b1180512ee4943108006315d",
+   "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+   "format": "Microsoft Excel 2007+",
+   "extension": "xlsx",
+   "generator": [
+    "pii/_script/pii.py"
+   ]
+  },
+  "pii/carrier/records_dump.sql": {
+   "category": "pii/carrier",
+   "description": "records dump",
+   "expect": "valid",
+   "tags": [
+    "pii"
+   ],
+   "size": 676,
+   "sha256": "525adc1ed36f3d9fc79f5b8ae72e62ae4f11d7df673cf42948a0bc9b2483fb89",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "sql",
+   "generator": [
+    "pii/_script/pii.py"
+   ]
+  },
+  "pii/carrier/records_log.jsonl": {
+   "category": "pii/carrier",
+   "description": "records log",
+   "expect": "valid",
+   "tags": [
+    "pii"
+   ],
+   "size": 948,
+   "sha256": "4aabbe80e5528ddc3b99ceb14c58b9ee7e851e1b1ef50ff142a1cbe99511f5de",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "jsonl",
+   "generator": [
+    "pii/_script/pii.py"
+   ]
+  },
+  "pii/carrier/records_scanned_no_text_layer.pdf": {
+   "category": "pii/carrier",
+   "description": "records scanned no text layer",
+   "expect": "valid",
+   "tags": [
+    "pii"
+   ],
+   "size": 48006,
+   "sha256": "d11402803d3f7c4f9cdf7f3263f4919b33718e2bf7b835a9fe22c08d05f2a928",
+   "mime": "application/pdf",
+   "format": "PDF document, version 1.3, 1 pages",
+   "extension": "pdf",
+   "generator": [
+    "pii/_script/pii.py"
+   ]
+  },
+  "pii/expected.json": {
+   "category": "pii",
+   "description": "expected",
+   "expect": "valid",
+   "tags": [
+    "pii"
+   ],
+   "size": 7241,
+   "sha256": "aeed84dbcacc6efd44cb4ca2c7f39b8e882ed11553c113d4df6af5cee037b4c9",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "pii/_script/pii.py"
+   ]
+  },
+  "pii/identifiers.txt": {
+   "category": "pii",
+   "description": "identifiers",
+   "expect": "valid",
+   "tags": [
+    "pii"
+   ],
+   "size": 847,
+   "sha256": "52044e8fce4691dbde9e503550df23b5e73333ae07f9ba21e64c846cf80d9548",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "txt",
+   "generator": [
+    "pii/_script/pii.py"
+   ]
+  },
+  "pii/redaction/docx_tracked_deletion_hidden_text_comment_metadata.docx": {
+   "category": "pii/redaction",
+   "description": "docx tracked deletion hidden text comment metadata",
+   "expect": "hostile",
+   "tags": [
+    "incomplete_redaction",
+    "pii"
+   ],
+   "size": 2308,
+   "sha256": "3c48876b1be6c5f6adc07b0ecc3beaa9aba75a3ec8b195c52707372e00093f0c",
+   "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+   "format": "Microsoft Word 2007+",
+   "extension": "docx",
+   "generator": [
+    "pii/_script/pii.py"
+   ]
+  },
+  "pii/redaction/pdf_black_box_over_selectable_text.pdf": {
+   "category": "pii/redaction",
+   "description": "pdf black box over selectable text",
+   "expect": "hostile",
+   "tags": [
+    "incomplete_redaction",
+    "pii"
+   ],
+   "size": 11186,
+   "sha256": "1f4f2d6d2b63999486d365639ed5203e726fc4a2fd2dd1d95feca363248a79e9",
+   "mime": "application/pdf",
+   "format": "PDF document, version 1.3, 1 pages",
+   "extension": "pdf",
+   "generator": [
+    "pii/_script/pii.py"
+   ]
+  },
+  "pii/redaction/png_acropalypse_cropped_with_original_tail.png": {
+   "category": "pii/redaction",
+   "description": "png acropalypse cropped with original tail",
+   "expect": "hostile",
+   "tags": [
+    "incomplete_redaction",
+    "pii"
+   ],
+   "size": 44156,
+   "sha256": "2b7e76625ff13a21cb425d9d5d7727267d615f02f6e83ce11a5087c43db4268e",
+   "mime": "image/png",
+   "format": "PNG image data, 400 x 50, 8-bit grayscale, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "pii/_script/pii.py"
+   ]
+  },
+  "pii/redaction/xlsx_hidden_column_and_very_hidden_sheet.xlsx": {
+   "category": "pii/redaction",
+   "description": "xlsx hidden column and very hidden sheet",
+   "expect": "hostile",
+   "tags": [
+    "incomplete_redaction",
+    "pii"
+   ],
+   "size": 5645,
+   "sha256": "aa25d42bf38125fec16647d4fd019d5d47fa421e85b94cb2e5a5d130a4bec567",
+   "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+   "format": "Microsoft Excel 2007+",
+   "extension": "xlsx",
+   "generator": [
+    "pii/_script/pii.py"
    ]
   },
   "scanner_test/antivirus/eicar.com": {
