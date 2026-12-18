@@ -1260,6 +1260,20 @@
     "binary/bytecode/_script/build.sh"
    ]
   },
+  "binary/executable/authenticode_signer_cert.pem": {
+   "category": "binary/executable",
+   "description": "authenticode signer cert",
+   "expect": "valid",
+   "tags": [],
+   "size": 969,
+   "sha256": "872ed29d0e5f839c3df8467c001e2a0ba7bb53f7220b667db9940bda232266d9",
+   "mime": "text/plain",
+   "format": "PEM certificate",
+   "extension": "pem",
+   "generator": [
+    "binary/executable/_script/authenticode.py"
+   ]
+  },
   "binary/executable/c_hello_world_linux_elf_aarch64": {
    "category": "binary/executable",
    "description": "c hello world linux elf aarch64",
@@ -1327,7 +1341,8 @@
    "format": "ELF 64-bit LSB executable, x86-64, version 1 (SYSV), statically linked, stripped",
    "extension": "",
    "generator": [
-    "binary/executable/_script/build.sh"
+    "binary/executable/_script/build.sh",
+    "binary/executable/_script/more.sh"
    ]
   },
   "binary/executable/c_hello_world_linux_elf_x86_64_debug_symbols": {
@@ -1369,7 +1384,8 @@
    "format": "Mach-O 64-bit executable arm64",
    "extension": "",
    "generator": [
-    "binary/executable/_script/build.sh"
+    "binary/executable/_script/build.sh",
+    "binary/executable/_script/more.sh"
    ]
   },
   "binary/executable/c_hello_world_osx_mach-o_universal": {
@@ -1453,7 +1469,41 @@
    "format": "PE32+ executable (console) x86-64, for MS Windows",
    "extension": "exe",
    "generator": [
+    "binary/executable/_script/authenticode.py",
     "binary/executable/_script/build.sh"
+   ]
+  },
+  "binary/executable/c_hello_world_windows_pe_x86_64_authenticode_signed.exe": {
+   "category": "binary/executable",
+   "description": "c hello world windows pe x86 64 authenticode signed",
+   "expect": "valid",
+   "tags": [
+    "signature"
+   ],
+   "size": 60224,
+   "sha256": "4689545151064e5050936804ff9ba28ba71eb84117d00f8d134293df3934518d",
+   "mime": "application/x-dosexec",
+   "format": "PE32+ executable (console) x86-64, for MS Windows",
+   "extension": "exe",
+   "generator": [
+    "binary/executable/_script/authenticode.py"
+   ]
+  },
+  "binary/executable/c_hello_world_windows_pe_x86_64_authenticode_tampered.exe": {
+   "category": "binary/executable",
+   "description": "c hello world windows pe x86 64 authenticode tampered",
+   "expect": "broken",
+   "tags": [
+    "signature",
+    "tampering"
+   ],
+   "size": 60224,
+   "sha256": "a6c07c62847241c6f41858817f61cf72202dd5817b82fc182a41a6df9049fd72",
+   "mime": "application/x-dosexec",
+   "format": "PE32+ executable (console) x86-64, for MS Windows",
+   "extension": "exe",
+   "generator": [
+    "binary/executable/_script/authenticode.py"
    ]
   },
   "binary/library/hello_linux_x86_64.o": {

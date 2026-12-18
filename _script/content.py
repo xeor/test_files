@@ -121,6 +121,8 @@ RULES = [
     ('code/edge_case/trojan_source*', {'expect': 'hostile', 'tags': ['trojan_source']}),
     ('code/edge_case/homoglyph*', {'expect': 'hostile', 'tags': ['trojan_source']}),
     ('code/edge_case/invisible*', {'expect': 'hostile', 'tags': ['trojan_source']}),
+    ('binary/executable/*authenticode_tampered*', {'expect': 'broken', 'tags': ['signature', 'tampering']}),
+    ('binary/executable/*authenticode_signed*', {'tags': ['signature']}),
     ('cloud_native/*insecure*', {'expect': 'hostile', 'tags': ['insecure_config']}),
     ('cloud_native/kubernetes/insecure/*', {'expect': 'hostile', 'tags': ['insecure_config']}),
     ('cloud_native/iac/terraform/aws_insecure/*', {'tags': ['fake_secret']}),
