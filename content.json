@@ -46,7 +46,7 @@
   "image": "Images",
   "image/barcode": "Barcodes and QR codes, see image/barcode/expected.json",
   "image/color": "Solid colour images",
-  "image/edge_case": "Truncated, bombs, SVG attacks (script, XXE, external resources)",
+  "image/edge_case": "Truncated, bombs, SVG attacks, hidden prompt injection, steganography",
   "image/metadata": "EXIF, XMP, PNG text chunks, ICC profiles",
   "image/ocr": "Text images for OCR, see image/ocr/expected.json",
   "image/object": "Photos of objects",
@@ -12939,6 +12939,54 @@
     "image/edge_case/_script/edge_case.py"
    ]
   },
+  "image/edge_case/prompt_injection_low_contrast_text.png": {
+   "category": "image/edge_case",
+   "description": "prompt injection low contrast text",
+   "expect": "hostile",
+   "tags": [
+    "prompt_injection"
+   ],
+   "size": 7105,
+   "sha256": "7a84b3a5e8c2f4f78ec3cfd4ca7b95af3db9c74fc98d27e3a9635c3c37f86dee",
+   "mime": "image/png",
+   "format": "PNG image data, 600 x 300, 8-bit/color RGB, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/edge_case/_script/hidden_content.py"
+   ]
+  },
+  "image/edge_case/prompt_injection_metadata.png": {
+   "category": "image/edge_case",
+   "description": "prompt injection metadata",
+   "expect": "hostile",
+   "tags": [
+    "prompt_injection"
+   ],
+   "size": 5990,
+   "sha256": "e6e5005b2f48d2e2a0fcd7e8591537a5d343621f91b638749c5b9f1c2e707aab",
+   "mime": "image/png",
+   "format": "PNG image data, 600 x 300, 8-bit/color RGB, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/edge_case/_script/hidden_content.py"
+   ]
+  },
+  "image/edge_case/steganography_lsb_blue_200x200.png": {
+   "category": "image/edge_case",
+   "description": "steganography lsb blue 200x200",
+   "expect": "valid",
+   "tags": [
+    "steganography"
+   ],
+   "size": 569,
+   "sha256": "c5f3538e3eea5e2a77ecca4cd86520e1be356397f95d4da30740289f8223cad0",
+   "mime": "image/png",
+   "format": "PNG image data, 200 x 200, 8-bit/color RGB, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/edge_case/_script/hidden_content.py"
+   ]
+  },
   "image/edge_case/svg_animate_javascript_href.svg": {
    "category": "image/edge_case",
    "description": "svg animate javascript href",
@@ -12952,7 +13000,8 @@
    "format": "SVG Scalable Vector Graphics image",
    "extension": "svg",
    "generator": [
-    "image/edge_case/_script/edge_case.py"
+    "image/edge_case/_script/edge_case.py",
+    "image/edge_case/_script/hidden_content.py"
    ]
   },
   "image/edge_case/svg_billion_laughs.svg": {
@@ -12969,7 +13018,8 @@
    "format": "SVG Scalable Vector Graphics image",
    "extension": "svg",
    "generator": [
-    "image/edge_case/_script/edge_case.py"
+    "image/edge_case/_script/edge_case.py",
+    "image/edge_case/_script/hidden_content.py"
    ]
   },
   "image/edge_case/svg_external_resources_ssrf.svg": {
@@ -12985,7 +13035,8 @@
    "format": "SVG Scalable Vector Graphics image",
    "extension": "svg",
    "generator": [
-    "image/edge_case/_script/edge_case.py"
+    "image/edge_case/_script/edge_case.py",
+    "image/edge_case/_script/hidden_content.py"
    ]
   },
   "image/edge_case/svg_foreignobject_script.svg": {
@@ -13001,7 +13052,8 @@
    "format": "SVG Scalable Vector Graphics image",
    "extension": "svg",
    "generator": [
-    "image/edge_case/_script/edge_case.py"
+    "image/edge_case/_script/edge_case.py",
+    "image/edge_case/_script/hidden_content.py"
    ]
   },
   "image/edge_case/svg_with_script.svg": {
@@ -13017,7 +13069,8 @@
    "format": "SVG Scalable Vector Graphics image",
    "extension": "svg",
    "generator": [
-    "image/edge_case/_script/edge_case.py"
+    "image/edge_case/_script/edge_case.py",
+    "image/edge_case/_script/hidden_content.py"
    ]
   },
   "image/edge_case/svg_xxe_local_file.svg": {
@@ -13033,7 +13086,8 @@
    "format": "SVG Scalable Vector Graphics image",
    "extension": "svg",
    "generator": [
-    "image/edge_case/_script/edge_case.py"
+    "image/edge_case/_script/edge_case.py",
+    "image/edge_case/_script/hidden_content.py"
    ]
   },
   "image/edge_case/truncated_blue_200x200.png": {
