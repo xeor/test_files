@@ -1,0 +1,6 @@
+# Archive formats without Python writers. amd64: Debian ships rar (non-free) only for x86. Run: _script/container.sh archive_compressed
+FROM --platform=linux/amd64 docker.io/library/debian:trixie-slim
+RUN sed -i 's/^Components: main$/Components: main non-free/' /etc/apt/sources.list.d/debian.sources \
+ && apt-get update && apt-get install -y --no-install-recommends rar lzip lzop arj zpaq 7zip squashfs-tools \
+ && rm -rf /var/lib/apt/lists/*
+CMD ["sh", "_script/formats_container.sh"]

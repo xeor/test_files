@@ -610,6 +610,24 @@
     "archive_compressed/_script/streams.py"
    ]
   },
+  "archive_compressed/archive/2_files_lorem.squashfs": {
+   "category": "archive_compressed/archive",
+   "description": "2 files lorem.squashfs",
+   "expect": "valid",
+   "tags": [],
+   "size": 4096,
+   "sha256": "a72b5772913babb2df1c33d3cd4a994055088cf5c0db89ac0962b30ebe47d86e",
+   "mime": "application/octet-stream",
+   "format": "Squashfs filesystem, little endian, version 4.0, zlib compressed, 663 bytes, 3 inodes, blocksize: 131072 bytes, created: Mon Jun 24 00:00:00 2013",
+   "extension": "squashfs",
+   "generator": [
+    "archive_compressed/_script/compressed.py",
+    "archive_compressed/_script/edge_case.py",
+    "archive_compressed/_script/formats_container.sh",
+    "archive_compressed/_script/more.py",
+    "archive_compressed/_script/streams.py"
+   ]
+  },
   "archive_compressed/archive/2_files_lorem.tar": {
    "category": "archive_compressed/archive",
    "description": "2 files lorem",
@@ -955,6 +973,23 @@
     "archive_compressed/_script/streams.py"
    ]
   },
+  "archive_compressed/compressed/1_file_lorem.txt.lz": {
+   "category": "archive_compressed/compressed",
+   "description": "1 file lorem",
+   "expect": "valid",
+   "tags": [],
+   "size": 350,
+   "sha256": "ab6630dce9d30da9e6b8a4507e1671e004a20c301a46630fd945c539ddc39523",
+   "mime": "application/x-lzip",
+   "format": "lzip compressed data, version: 1",
+   "extension": "lz",
+   "generator": [
+    "archive_compressed/_script/compressed.py",
+    "archive_compressed/_script/formats_container.sh",
+    "archive_compressed/_script/more.py",
+    "archive_compressed/_script/streams.py"
+   ]
+  },
   "archive_compressed/compressed/1_file_lorem.txt.lz4": {
    "category": "archive_compressed/compressed",
    "description": "1 file lorem",
@@ -999,6 +1034,23 @@
    "mime": "application/x-lzma",
    "format": "LZMA compressed data, streamed",
    "extension": "lzma",
+   "generator": [
+    "archive_compressed/_script/compressed.py",
+    "archive_compressed/_script/formats_container.sh",
+    "archive_compressed/_script/more.py",
+    "archive_compressed/_script/streams.py"
+   ]
+  },
+  "archive_compressed/compressed/1_file_lorem.txt.lzo": {
+   "category": "archive_compressed/compressed",
+   "description": "1 file lorem",
+   "expect": "valid",
+   "tags": [],
+   "size": 445,
+   "sha256": "1054a90d1ae7817f76d8654eb62875a924e3c1d7479dd5aa6fd4495108386d60",
+   "mime": "application/octet-stream",
+   "format": "lzop compressed data - version 1.040, LZO1X-999, os: Unix",
+   "extension": "lzo",
    "generator": [
     "archive_compressed/_script/compressed.py",
     "archive_compressed/_script/formats_container.sh",
@@ -1109,6 +1161,42 @@
     "archive_compressed/_script/streams.py"
    ]
   },
+  "archive_compressed/compressed/2_files_lorem.arj": {
+   "category": "archive_compressed/compressed",
+   "description": "2 files lorem",
+   "expect": "valid",
+   "tags": [],
+   "size": 737,
+   "sha256": "9e1a15ba42377ee79c5a70cdbb9086473a317ff10e8a2a1cac89b2727173d8bb",
+   "mime": "application/x-arj",
+   "format": "ARJ archive data, v11, slash-switched, original name: , os: Unix",
+   "extension": "arj",
+   "generator": [
+    "archive_compressed/_script/compressed.py",
+    "archive_compressed/_script/edge_case.py",
+    "archive_compressed/_script/formats_container.sh",
+    "archive_compressed/_script/more.py",
+    "archive_compressed/_script/streams.py"
+   ]
+  },
+  "archive_compressed/compressed/2_files_lorem.rar": {
+   "category": "archive_compressed/compressed",
+   "description": "2 files lorem",
+   "expect": "valid",
+   "tags": [],
+   "size": 704,
+   "sha256": "16035fd86c50d0168716f6dd6d21301cb4e7c50f4c7130809eb142493593cec1",
+   "mime": "application/x-rar",
+   "format": "RAR archive data, v5",
+   "extension": "rar",
+   "generator": [
+    "archive_compressed/_script/compressed.py",
+    "archive_compressed/_script/edge_case.py",
+    "archive_compressed/_script/formats_container.sh",
+    "archive_compressed/_script/more.py",
+    "archive_compressed/_script/streams.py"
+   ]
+  },
   "archive_compressed/compressed/2_files_lorem.tar.br": {
    "category": "archive_compressed/compressed",
    "description": "2 files lorem",
@@ -1155,6 +1243,24 @@
    "mime": "application/gzip",
    "format": "gzip compressed data, was \"2_files_lorem.tar\", last modified: Wed Dec 16 21:04:21 2026, original size modulo 2^32 10240",
    "extension": "gz",
+   "generator": [
+    "archive_compressed/_script/compressed.py",
+    "archive_compressed/_script/edge_case.py",
+    "archive_compressed/_script/formats_container.sh",
+    "archive_compressed/_script/more.py",
+    "archive_compressed/_script/streams.py"
+   ]
+  },
+  "archive_compressed/compressed/2_files_lorem.tar.lz": {
+   "category": "archive_compressed/compressed",
+   "description": "2 files lorem",
+   "expect": "valid",
+   "tags": [],
+   "size": 476,
+   "sha256": "5165e19626550b23123d32b00fcb3a7be33968808b3a6db99b478ad866790a4a",
+   "mime": "application/x-lzip",
+   "format": "lzip compressed data, version: 1",
+   "extension": "lz",
    "generator": [
     "archive_compressed/_script/compressed.py",
     "archive_compressed/_script/edge_case.py",
@@ -1253,6 +1359,24 @@
     "archive_compressed/_script/streams.py"
    ]
   },
+  "archive_compressed/compressed/2_files_lorem.zpaq": {
+   "category": "archive_compressed/compressed",
+   "description": "2 files lorem",
+   "expect": "valid",
+   "tags": [],
+   "size": 1566,
+   "sha256": "ce19dea80d2fc9cab9e0f14326a8f332fab61890de94ad7b5bcb8fcdf9e900cc",
+   "mime": "application/octet-stream",
+   "format": "ZPAQ file",
+   "extension": "zpaq",
+   "generator": [
+    "archive_compressed/_script/compressed.py",
+    "archive_compressed/_script/edge_case.py",
+    "archive_compressed/_script/formats_container.sh",
+    "archive_compressed/_script/more.py",
+    "archive_compressed/_script/streams.py"
+   ]
+  },
   "archive_compressed/compressed/2_files_lorem_aes256_p4ssw0rd.zip": {
    "category": "archive_compressed/compressed",
    "description": "2 files lorem aes256 p4ssw0rd",
@@ -1275,6 +1399,7 @@
    "description": "2 files lorem encrypted headers p4ssw0rd",
    "expect": "valid",
    "tags": [
+    "encrypted",
     "password"
    ],
    "size": 587,
@@ -1282,6 +1407,25 @@
    "mime": "application/x-7z-compressed",
    "format": "7-zip archive data, version 0.4",
    "extension": "7z",
+   "password": "p4ssw0rd",
+   "generator": [
+    "archive_compressed/_script/formats_container.sh",
+    "archive_compressed/_script/streams.py"
+   ]
+  },
+  "archive_compressed/compressed/2_files_lorem_encrypted_headers_p4ssw0rd.rar": {
+   "category": "archive_compressed/compressed",
+   "description": "2 files lorem encrypted headers p4ssw0rd",
+   "expect": "valid",
+   "tags": [
+    "encrypted",
+    "password"
+   ],
+   "size": 942,
+   "sha256": "c15ec79b4fb175704ee3078ec25942a1eec66cb13baac5440f85d1731d65b2c6",
+   "mime": "application/x-rar",
+   "format": "RAR archive data, v5",
+   "extension": "rar",
    "password": "p4ssw0rd",
    "generator": [
     "archive_compressed/_script/formats_container.sh",
@@ -1307,6 +1451,20 @@
     "archive_compressed/_script/streams.py"
    ]
   },
+  "archive_compressed/compressed/2_files_lorem_method_deflate64.zip": {
+   "category": "archive_compressed/compressed",
+   "description": "2 files lorem method deflate64",
+   "expect": "valid",
+   "tags": [],
+   "size": 816,
+   "sha256": "da8cb82f1a536a4ad2423afaa7f1fc166f8162d822d8f8ace85a24dc0ba418d4",
+   "mime": "application/zip",
+   "format": "Zip archive data, at least v2.1 to extract, compression method=deflate64",
+   "extension": "zip",
+   "generator": [
+    "archive_compressed/_script/formats_container.sh"
+   ]
+  },
   "archive_compressed/compressed/2_files_lorem_method_lzma.zip": {
    "category": "archive_compressed/compressed",
    "description": "2 files lorem method lzma",
@@ -1324,6 +1482,20 @@
     "archive_compressed/_script/formats_container.sh",
     "archive_compressed/_script/more.py",
     "archive_compressed/_script/streams.py"
+   ]
+  },
+  "archive_compressed/compressed/2_files_lorem_method_ppmd.zip": {
+   "category": "archive_compressed/compressed",
+   "description": "2 files lorem method ppmd",
+   "expect": "valid",
+   "tags": [],
+   "size": 804,
+   "sha256": "61b3af34c9acdb16a44436d9e1d739b481ef34939e7d6c298eef47f1becb847f",
+   "mime": "application/zip",
+   "format": "Zip archive data, at least v6.3 to extract, compression method=PPMd",
+   "extension": "zip",
+   "generator": [
+    "archive_compressed/_script/formats_container.sh"
    ]
   },
   "archive_compressed/compressed/2_files_lorem_method_zstd.zip": {
@@ -1345,6 +1517,51 @@
     "archive_compressed/_script/streams.py"
    ]
   },
+  "archive_compressed/compressed/2_files_lorem_p4ssw0rd.rar": {
+   "category": "archive_compressed/compressed",
+   "description": "2 files lorem p4ssw0rd",
+   "expect": "valid",
+   "tags": [
+    "password"
+   ],
+   "size": 814,
+   "sha256": "73d3ca07bb02bf1d9701bd004625cf68c0a4883c3d98666188145615d8e1babc",
+   "mime": "application/x-rar",
+   "format": "RAR archive data, v5",
+   "extension": "rar",
+   "password": "p4ssw0rd",
+   "generator": [
+    "archive_compressed/_script/formats_container.sh"
+   ]
+  },
+  "archive_compressed/compressed/2_files_lorem_recovery_record.rar": {
+   "category": "archive_compressed/compressed",
+   "description": "2 files lorem recovery record",
+   "expect": "valid",
+   "tags": [],
+   "size": 1511,
+   "sha256": "4bd0047c0ce53a8e0776a39de7801a96752da09e5a035c7d5a8acb8b11100b7b",
+   "mime": "application/x-rar",
+   "format": "RAR archive data, v5",
+   "extension": "rar",
+   "generator": [
+    "archive_compressed/_script/formats_container.sh"
+   ]
+  },
+  "archive_compressed/compressed/2_files_lorem_solid.rar": {
+   "category": "archive_compressed/compressed",
+   "description": "2 files lorem solid",
+   "expect": "valid",
+   "tags": [],
+   "size": 436,
+   "sha256": "00e197b63b5414f16e7341758203d2c139ff58c286385cccbe7d7d48dd9594c8",
+   "mime": "application/x-rar",
+   "format": "RAR archive data, v5",
+   "extension": "rar",
+   "generator": [
+    "archive_compressed/_script/formats_container.sh"
+   ]
+  },
   "archive_compressed/compressed/2_files_lorem_zipcrypto_p4ssw0rd.zip": {
    "category": "archive_compressed/compressed",
    "description": "2 files lorem zipcrypto p4ssw0rd",
@@ -1360,6 +1577,62 @@
    "password": "p4ssw0rd",
    "generator": [
     "archive_compressed/_script/compressed.py"
+   ]
+  },
+  "archive_compressed/compressed/hello_elf_multivolume.part1.rar": {
+   "category": "archive_compressed/compressed",
+   "description": "hello elf multivolume",
+   "expect": "valid",
+   "tags": [],
+   "size": 2048,
+   "sha256": "e2b0d7892692bfc6e1e671770d1106844ee0204a4b1b3ce2b126c833f26fe5d7",
+   "mime": "application/x-rar",
+   "format": "RAR archive data, v5",
+   "extension": "rar",
+   "generator": [
+    "archive_compressed/_script/formats_container.sh"
+   ]
+  },
+  "archive_compressed/compressed/hello_elf_multivolume.part2.rar": {
+   "category": "archive_compressed/compressed",
+   "description": "hello elf multivolume",
+   "expect": "valid",
+   "tags": [],
+   "size": 2048,
+   "sha256": "fd5154056b4d0485fd05df0063fb9beb58dfb36fdb0f9dd8b91445c404e72571",
+   "mime": "application/x-rar",
+   "format": "RAR archive data, v5",
+   "extension": "rar",
+   "generator": [
+    "archive_compressed/_script/formats_container.sh"
+   ]
+  },
+  "archive_compressed/compressed/hello_elf_multivolume.part3.rar": {
+   "category": "archive_compressed/compressed",
+   "description": "hello elf multivolume",
+   "expect": "valid",
+   "tags": [],
+   "size": 2048,
+   "sha256": "7f181c92800ca3448fa39cff6147a965cd29f9c2117b49550c0407fb3b9c1f02",
+   "mime": "application/x-rar",
+   "format": "RAR archive data, v5",
+   "extension": "rar",
+   "generator": [
+    "archive_compressed/_script/formats_container.sh"
+   ]
+  },
+  "archive_compressed/compressed/hello_elf_multivolume.part4.rar": {
+   "category": "archive_compressed/compressed",
+   "description": "hello elf multivolume",
+   "expect": "valid",
+   "tags": [],
+   "size": 730,
+   "sha256": "1b9af176b2f16373e3599b937a7eb67992aa3a6acb0f11e3419f60027edb4297",
+   "mime": "application/x-rar",
+   "format": "RAR archive data, v5",
+   "extension": "rar",
+   "generator": [
+    "archive_compressed/_script/formats_container.sh"
    ]
   },
   "archive_compressed/compressed/lorem_zstd_dictionary.dict": {
@@ -1607,6 +1880,22 @@
    "extension": "gz",
    "generator": [
     "archive_compressed/_script/edge_case.py"
+   ]
+  },
+  "archive_compressed/edge_case/rar_symlink_outside.rar": {
+   "category": "archive_compressed/edge_case",
+   "description": "rar symlink outside",
+   "expect": "hostile",
+   "tags": [
+    "path_traversal"
+   ],
+   "size": 188,
+   "sha256": "28f293d119f4a8138795636e144d3c55c6338bf3e8e331969f49c29e10459fcc",
+   "mime": "application/x-rar",
+   "format": "RAR archive data, v5",
+   "extension": "rar",
+   "generator": [
+    "archive_compressed/_script/formats_container.sh"
    ]
   },
   "archive_compressed/edge_case/tar_absolute_path.tar": {

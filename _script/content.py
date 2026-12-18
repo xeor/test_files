@@ -137,6 +137,7 @@ RULES = [
     ('*_slip_*', {'expect': 'hostile', 'tags': ['path_traversal']}),
     ('*absolute_path*', {'expect': 'hostile', 'tags': ['path_traversal']}),
     ('*_outside*', {'expect': 'hostile', 'tags': ['path_traversal']}),
+    ('archive_compressed/*encrypted_headers_p4ssw0rd*', {'tags': ['encrypted']}),
     ('*write_through*', {'expect': 'hostile', 'tags': ['path_traversal']}),
     ('*path_traversal*', {'expect': 'hostile', 'tags': ['path_traversal']}),
     ('font/edge_case/*_loop.*', {'expect': 'hostile', 'tags': ['resource_exhaustion']}),
