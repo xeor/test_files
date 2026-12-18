@@ -58,7 +58,7 @@ CATEGORIES = {
     'geo': 'Geospatial formats',
     'image': 'Images',
     'image/barcode': 'Barcodes and QR codes, see image/barcode/expected.json',
-    'image/color': 'Solid colour images',
+    'image/color': 'Solid colours and test charts (SMPTE bars, ramps, gamma, ColorChecker)',
     'image/edge_case': 'Truncated, bombs, SVG attacks, hidden prompt injection, steganography',
     'image/metadata': 'EXIF, XMP, PNG text chunks, ICC profiles',
     'image/ocr': 'Text images for OCR, see image/ocr/expected.json',

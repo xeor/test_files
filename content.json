@@ -45,7 +45,7 @@
   "geo": "Geospatial formats",
   "image": "Images",
   "image/barcode": "Barcodes and QR codes, see image/barcode/expected.json",
-  "image/color": "Solid colour images",
+  "image/color": "Solid colours and test charts (SMPTE bars, ramps, gamma, ColorChecker)",
   "image/edge_case": "Truncated, bombs, SVG attacks, hidden prompt injection, steganography",
   "image/metadata": "EXIF, XMP, PNG text chunks, ICC profiles",
   "image/ocr": "Text images for OCR, see image/ocr/expected.json",
@@ -12876,7 +12876,80 @@
    "sha256": "4e9fe2ab03fe68e9b000cab96b5ccabd16c028b82e4bcce1824daa8297413258",
    "mime": "image/png",
    "format": "PNG image data, 200 x 200, 8-bit/color RGB, non-interlaced",
-   "extension": "png"
+   "extension": "png",
+   "generator": [
+    "image/color/_script/charts.py"
+   ]
+  },
+  "image/color/colorchecker_24_srgb.json": {
+   "category": "image/color",
+   "description": "colorchecker 24 srgb",
+   "expect": "valid",
+   "tags": [],
+   "size": 3219,
+   "sha256": "7a7ff77926a2a2036b13f61f1a65a2a0e48b45ac7f625757367e3ae0204e9ba9",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "image/color/_script/charts.py"
+   ]
+  },
+  "image/color/colorchecker_24_srgb.png": {
+   "category": "image/color",
+   "description": "colorchecker 24 srgb",
+   "expect": "valid",
+   "tags": [],
+   "size": 1054,
+   "sha256": "75390d0c97343f3dd48f750f99a0a9e4ac46c9b73836c07d3612a27c100663a8",
+   "mime": "image/png",
+   "format": "PNG image data, 430 x 290, 8-bit/color RGB, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/color/_script/charts.py"
+   ]
+  },
+  "image/color/gamma_lines_vs_186_and_128_384x128.png": {
+   "category": "image/color",
+   "description": "gamma lines vs 186 and 128 384x128",
+   "expect": "valid",
+   "tags": [],
+   "size": 340,
+   "sha256": "6c7734c38899fc20a71a985516ec40faec815e168bc0cc8fc7cddb999835e474",
+   "mime": "image/png",
+   "format": "PNG image data, 384 x 128, 8-bit grayscale, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/color/_script/charts.py"
+   ]
+  },
+  "image/color/gradient_gray_16bit_1024x64.png": {
+   "category": "image/color",
+   "description": "gradient gray 16bit 1024x64",
+   "expect": "valid",
+   "tags": [],
+   "size": 338,
+   "sha256": "be4b3ec0ed001d3825a8e8ed80a42b1e696739ed03a307ac263a23f2febc560e",
+   "mime": "image/png",
+   "format": "PNG image data, 1024 x 64, 16-bit grayscale, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/color/_script/charts.py"
+   ]
+  },
+  "image/color/gradient_gray_8bit_256x64.png": {
+   "category": "image/color",
+   "description": "gradient gray 8bit 256x64",
+   "expect": "valid",
+   "tags": [],
+   "size": 154,
+   "sha256": "703a4fd08f7410211b621ced91e9436b0eb23cd54d250d61602a69ace313aa6b",
+   "mime": "image/png",
+   "format": "PNG image data, 256 x 64, 8-bit grayscale, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/color/_script/charts.py"
+   ]
   },
   "image/color/green_200x200.png": {
    "category": "image/color",
@@ -12887,7 +12960,24 @@
    "sha256": "23ad265a427fa91a37ecaa31e83559926bd62a1c799df674cde2e1d34fffa9ab",
    "mime": "image/png",
    "format": "PNG image data, 200 x 200, 8-bit/color RGBA, non-interlaced",
-   "extension": "png"
+   "extension": "png",
+   "generator": [
+    "image/color/_script/charts.py"
+   ]
+  },
+  "image/color/hue_sweep_360x64.png": {
+   "category": "image/color",
+   "description": "hue sweep 360x64",
+   "expect": "valid",
+   "tags": [],
+   "size": 317,
+   "sha256": "9d9be1d473a4cd4757127a2ad13ee5dceebb41c2fd4687ccf6331a62b5361709",
+   "mime": "image/png",
+   "format": "PNG image data, 360 x 64, 8-bit/color RGB, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/color/_script/charts.py"
+   ]
   },
   "image/color/red_200x200.png": {
    "category": "image/color",
@@ -12898,7 +12988,10 @@
    "sha256": "3e03e20b716822ff941b6da3f5a8eec6209c471cb1bfb16512e0eaa9b40a46d0",
    "mime": "image/png",
    "format": "PNG image data, 200 x 200, 8-bit/color RGB, non-interlaced",
-   "extension": "png"
+   "extension": "png",
+   "generator": [
+    "image/color/_script/charts.py"
+   ]
   },
   "image/color/shades_of_red_200x200.png": {
    "category": "image/color",
@@ -12909,7 +13002,38 @@
    "sha256": "d5c7dc3ea0bff9d82896371f5e3f47953f761e5c26a2655f6e4d69e691ba2b94",
    "mime": "image/png",
    "format": "PNG image data, 200 x 200, 8-bit/color RGBA, non-interlaced",
-   "extension": "png"
+   "extension": "png",
+   "generator": [
+    "image/color/_script/charts.py"
+   ]
+  },
+  "image/color/smpte_color_bars_700x480.png": {
+   "category": "image/color",
+   "description": "smpte color bars 700x480",
+   "expect": "valid",
+   "tags": [],
+   "size": 1830,
+   "sha256": "2175e77e88d2e696212ebe7047b65e565ba3c073209bf7ad0230b198c64c01d0",
+   "mime": "image/png",
+   "format": "PNG image data, 700 x 480, 8-bit/color RGB, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/color/_script/charts.py"
+   ]
+  },
+  "image/color/step_wedge_17_steps_544x64.png": {
+   "category": "image/color",
+   "description": "step wedge 17 steps 544x64",
+   "expect": "valid",
+   "tags": [],
+   "size": 197,
+   "sha256": "0562ab9b796a61a5a7923e79d7ba3983e95edbcf28d95de28bec8bdd19f3b875",
+   "mime": "image/png",
+   "format": "PNG image data, 544 x 64, 8-bit grayscale, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/color/_script/charts.py"
+   ]
   },
   "image/color/yellow_8x8.png": {
    "category": "image/color",
@@ -12920,7 +13044,10 @@
    "sha256": "cadf78d9e711e07091b5ae3711d37d0ed2687a91d8c564fd86fcc7adfeb0ac09",
    "mime": "image/png",
    "format": "PNG image data, 8 x 8, 8-bit/color RGBA, non-interlaced",
-   "extension": "png"
+   "extension": "png",
+   "generator": [
+    "image/color/_script/charts.py"
+   ]
   },
   "image/edge_case/decompression_bomb_50000x50000.png": {
    "category": "image/edge_case",
