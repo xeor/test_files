@@ -11719,6 +11719,21 @@
     "disk_image/_script/dmg_macos.sh"
    ]
   },
+  "disk_image/btrfs.img": {
+   "category": "disk_image",
+   "description": "btrfs",
+   "expect": "valid",
+   "tags": [],
+   "size": 13631488,
+   "sha256": "806c513a97a1b928b4eb6d3e14b62c39466e9b86475f0cfba41e0fcf6a0fb3f6",
+   "mime": "application/octet-stream",
+   "format": "BTRFS Filesystem label \"TESTFILES\", sectorsize 4096, nodesize 4096, leafsize 4096, UUID=13062400-0000-4000-8000-746573746669, 36864/13631488 bytes used, 1 devices",
+   "extension": "img",
+   "generator": [
+    "disk_image/_script/Containerfile",
+    "disk_image/_script/filesystems_container.sh"
+   ]
+  },
   "disk_image/edge_case/fat12_deleted_file_recoverable.img": {
    "category": "disk_image/edge_case",
    "description": "fat12 deleted file recoverable",
@@ -11850,6 +11865,49 @@
     "disk_image/_script/more.py"
    ]
   },
+  "disk_image/erofs.img": {
+   "category": "disk_image",
+   "description": "erofs",
+   "expect": "valid",
+   "tags": [],
+   "size": 4096,
+   "sha256": "8d8d50f94574fe8ebd3648444d3c63543ddc4e3979a5e9a587a1c603c8b8ed8b",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "img",
+   "generator": [
+    "disk_image/_script/Containerfile",
+    "disk_image/_script/filesystems_container.sh"
+   ]
+  },
+  "disk_image/exfat_empty_8MiB.img": {
+   "category": "disk_image",
+   "description": "exfat empty 8MiB",
+   "expect": "valid",
+   "tags": [],
+   "size": 8388608,
+   "sha256": "7d65e0f1c1433c6d014a38a35be66548540f24ff4c16e8d9e738015680996184",
+   "mime": "application/octet-stream",
+   "format": "DOS/MBR boot sector",
+   "extension": "img",
+   "generator": [
+    "disk_image/_script/filesystems_container.sh"
+   ]
+  },
+  "disk_image/ext4_4MiB.img": {
+   "category": "disk_image",
+   "description": "ext4 4MiB",
+   "expect": "valid",
+   "tags": [],
+   "size": 4194304,
+   "sha256": "ee9b167b7f33d52d0c4bf02390b7ec75c755622808d3be385643cc6917ed4421",
+   "mime": "application/octet-stream",
+   "format": "Linux rev 1.0 ext4 filesystem data, UUID=13062400-0000-4000-8000-746573746669, volume name \"TESTFILES\" (extents) (64bit) (large files) (huge files)",
+   "extension": "img",
+   "generator": [
+    "disk_image/_script/filesystems_container.sh"
+   ]
+  },
   "disk_image/fat12_128KiB.img": {
    "category": "disk_image",
    "description": "fat12 128KiB",
@@ -11860,6 +11918,22 @@
    "mime": "application/octet-stream",
    "format": "DOS/MBR boot sector, code offset 0x3c+2, OEM-ID \"TESTFILE\", root entries 64, sectors 256 (volumes <=32 MB), Media descriptor 0xf8, sectors/FAT 1, sectors/track 32, serial number 0x13062400, label: \"TESTFILES  \", FAT (12 bit)",
    "extension": "img",
+   "generator": [
+    "disk_image/_script/disk_image.py",
+    "disk_image/_script/filesystems_container.sh",
+    "disk_image/_script/more.py"
+   ]
+  },
+  "disk_image/gpt_disk_fat12_partition.E01": {
+   "category": "disk_image",
+   "description": "gpt disk fat12 partition",
+   "expect": "valid",
+   "tags": [],
+   "size": 4745,
+   "sha256": "7f7c53f5d30e8ce15f468f4a2dfc3c167eade24db8ee24afb823c40a52c0e3d0",
+   "mime": "application/octet-stream",
+   "format": "EWF/Expert Witness/EnCase image file format",
+   "extension": "e01",
    "generator": [
     "disk_image/_script/disk_image.py",
     "disk_image/_script/filesystems_container.sh",
@@ -12048,6 +12122,50 @@
     "disk_image/_script/more.py"
    ]
   },
+  "disk_image/luks1_p4ssw0rd_fat12.img": {
+   "category": "disk_image",
+   "description": "luks1 p4ssw0rd fat12",
+   "expect": "valid",
+   "tags": [
+    "encrypted",
+    "password"
+   ],
+   "size": 2228224,
+   "sha256": "7d65ae05e1f8c110cb7c54a74c71904cac3c26ac83374822de0ae6302c348d1d",
+   "mime": "application/octet-stream",
+   "format": "LUKS encrypted file, ver 1 [aes, xts-plain64, sha256] UUID: f84bf02b-b442-4dd7-b653-d2378d6e3592",
+   "extension": "img",
+   "password": "p4ssw0rd",
+   "generator": [
+    "disk_image/_script/Containerfile",
+    "disk_image/_script/disk_image.py",
+    "disk_image/_script/dmg_macos.sh",
+    "disk_image/_script/filesystems_container.sh",
+    "disk_image/_script/more.py"
+   ]
+  },
+  "disk_image/luks2_p4ssw0rd_fat12.img": {
+   "category": "disk_image",
+   "description": "luks2 p4ssw0rd fat12",
+   "expect": "valid",
+   "tags": [
+    "encrypted",
+    "password"
+   ],
+   "size": 1179648,
+   "sha256": "1a40ef05d787f4c7b9babca1c458481334e2e740834e4b666875ea3bc18e84a3",
+   "mime": "application/octet-stream",
+   "format": "LUKS encrypted file, ver 2 [, , sha256] UUID: 4870d946-5821-47d3-82c6-d7f3273a3439",
+   "extension": "img",
+   "password": "p4ssw0rd",
+   "generator": [
+    "disk_image/_script/Containerfile",
+    "disk_image/_script/disk_image.py",
+    "disk_image/_script/dmg_macos.sh",
+    "disk_image/_script/filesystems_container.sh",
+    "disk_image/_script/more.py"
+   ]
+  },
   "disk_image/mbr_disk_fat12_partition.img": {
    "category": "disk_image",
    "description": "mbr disk fat12 partition",
@@ -12061,6 +12179,20 @@
    "generator": [
     "disk_image/_script/disk_image.py",
     "disk_image/_script/more.py"
+   ]
+  },
+  "disk_image/ntfs_2MiB.img": {
+   "category": "disk_image",
+   "description": "ntfs 2MiB",
+   "expect": "valid",
+   "tags": [],
+   "size": 2097152,
+   "sha256": "d1adde7ca5af04b63512b65973288aae4bb77082ea4ed37f2f69f581713bfa98",
+   "mime": "application/octet-stream",
+   "format": "DOS/MBR boot sector, code offset 0x52+2, OEM-ID \"NTFS    \", sectors/cluster 8, Media descriptor 0xf8, sectors/track 0, dos < 4.0 BootSector (0x80), FAT (1Y bit by descriptor); NTFS, sectors 4095, $MFT start cluster 4, $MFTMirror start cluster 255, bytes/RecordSegment 2^(-1*246), clusters/index block 1, serial number 071de5daf429cc352",
+   "extension": "img",
+   "generator": [
+    "disk_image/_script/filesystems_container.sh"
    ]
   },
   "disk_image/test-files.ova": {

@@ -1,0 +1,6 @@
+# Filesystems without userspace writers on macOS, EWF and LUKS. Run: _script/container.sh disk_image
+FROM docker.io/library/debian:trixie-slim
+RUN apt-get update && apt-get install -y --no-install-recommends e2fsprogs btrfs-progs erofs-utils exfatprogs ntfs-3g \
+    mtools gdisk fdisk ewf-tools cryptsetup-bin python3 python3-cryptography \
+ && rm -rf /var/lib/apt/lists/*
+CMD ["sh", "_script/filesystems_container.sh"]
