@@ -95,11 +95,12 @@ Folders starting with `_` hold metadata used to generate the files next to them:
     - JWT HS256 (secret `secret`), RS256, PS256, ES256, EdDSA; expired, not yet valid, wrong audience; JWE (RSA-OAEP-256, nested ECDH-ES); JWK/JWKS; PASETO v4 local/public
     - attacks: `alg: none`, RS256/HS256 confusion, `kid` traversal/SQLi, `jku`, embedded `jwk` (CVE-2018-0114), tampered payload, malformed
     - SAML 2.0 Response: unsigned, signed assertion (ECDSA), tampered, XML signature wrapping (signature still verifies)
-- `data/` - the same data as JSON, JSON5, JSONC, NDJSON, YAML, TOML, INI, HCL, EDN, Java properties, CSV, XML, plist (XML, binary), MessagePack, CBOR, BSON, protobuf (`cloud_native/api/countryinfo.proto`), Avro, Parquet, ORC, Arrow (file, stream), Feather, HDF5, SQLite, XLSX, XLS (BIFF8), Apple Numbers, ODS and Python pickle, plus invalid JSON/YAML
+- `data/` - the same data as JSON, JSON5, JSONC, NDJSON, YAML, TOML, INI, HCL, EDN, Java properties, CSV, XML, plist (XML, binary), MessagePack, CBOR, BSON, protobuf (`cloud_native/api/countryinfo.proto`), Avro, Parquet, ORC, Arrow (file, stream), Feather, HDF5, SQLite, XLSX, XLS (BIFF8), Apple Numbers, ODS, Python pickle, SPSS (`.sav`, `.por`), Stata, SAS transport (`.xpt`), R (`.rds`, `.RData`), NumPy (`.npy`, `.npz`), Jupyter notebook, plus invalid JSON/YAML
+  - `ml/` - tiny linear model (2x2 weight, bias) as safetensors, ONNX (runs in onnxruntime), GGUF, PyTorch state dict
   - `edge_case/`
     - JSON nested 10000 levels, duplicate keys, numbers beyond int64/float64, Unicode escapes (lone surrogate, NUL); YAML 1.1 "Norway problem"
     - XXE (local file, cloud metadata SSRF, out-of-band parameter entity), XInclude, billion laughs (XML, YAML), quadratic blowup
-    - code execution on load: YAML `!!python/object/apply`, pickle (both run `echo`)
+    - code execution on load: YAML `!!python/object/apply`, pickle, PyTorch checkpoint (`torch.load(weights_only=False)`) (all run `echo`)
     - XLSX: formulas without cached values (circular, `#DIV/0!`, defined name), merged cells, hidden and veryHidden sheets, validation, comments; 1904 date system; 1900 leap year bug (serial 60); last cell XFD1048576
     - CSV: formula injection, quoted newlines, `;` and decimal comma, ragged rows, null spellings, BOM, CRLF, no/duplicate header, leading zeros, TSV
 - `email/`

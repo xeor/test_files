@@ -49,6 +49,7 @@ CATEGORIES = {
     'crypto/ssh': 'OpenSSH keys and certificates',
     'crypto/token': 'JWT, JWE, JWK, PASETO, SAML incl. attack variants',
     'data': 'The same data (data/countryinfo) in many serialisation formats',
+    'data/ml': 'Tiny ML model and tensor files',
     'data/edge_case': 'Parser attacks and awkward data: XXE, bombs, deep nesting, CSV quirks',
     'email': 'Email, mailboxes, calendar and contacts',
     'font': 'Fonts',
