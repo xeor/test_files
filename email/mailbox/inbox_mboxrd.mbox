@@ -1,0 +1,24 @@
+From jane.doe@example.com Mon Jun 24 12:00:00 2013
+From: Jane Doe <jane.doe@example.com>
+To: John Doe <john.doe@test-files.example>
+Subject: mboxrd message 1
+Date: Mon, 24 Jun 2013 12:00:00 +0000
+Message-ID: <variants-6@example.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=us-ascii
+
+>From here on the line starts with From.
+>>From an already quoted line.
+End.
+
+From jane.doe@example.com Mon Jun 24 12:00:00 2013
+From: Jane Doe <jane.doe@example.com>
+To: John Doe <john.doe@test-files.example>
+Subject: mboxrd message 2
+Date: Mon, 24 Jun 2013 12:00:00 +0000
+Message-ID: <variants-7@example.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=us-ascii
+
+Second message.
+

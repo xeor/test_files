@@ -1,0 +1,17 @@
+From: Jane Doe <jane.doe@example.com>
+To: John Doe <john.doe@test-files.example>
+Subject: yEnc encoded attachment
+Date: Mon, 24 Jun 2013 12:00:00 +0000
+Message-ID: <variants-3@example.com>
+MIME-Version: 1.0
+Newsgroups: alt.binaries.test
+Content-Type: text/plain; charset=us-ascii
+
+=ybegin line=128 size=703 name=all_bytes_and_lorem.bin
+*+,-./0123456789:;<=}>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_`abcdefghijklmnopqrstuvwxyz{|}~€‚ƒ„…†‡ˆ‰Š‹Œ‘’“”•–—˜™š›œŸ ¡¢£¤¥¦§¨
+©ª«¬­®¯°±²³´µ¶·¸¹º»¼½¾¿ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏĞÑÒÓÔÕÖ×ØÙÚÛÜİŞßàáâãäåæçèéêëìíîïğñòóôõö÷øùúûüışÿ=@	=J=M !"#$%
+&'()v™œ—J“šŸ—J™–™œJ“J‹—VJ™˜ŸœJ‹“š“““˜‘J–“VJJ™J“Ÿ—™J—š™œJ“˜““Ÿ˜JŸJ–‹Œ™œJJ™–™œJ—‹‘˜‹J‹–“›Ÿ‹X
+JJ˜“—J‹J—“˜“—J ˜“‹—VJ›Ÿ“J˜™œŸJ¢œ“‹“™˜JŸ––‹—™J–‹Œ™œ“J˜““JŸJ‹–“›Ÿ“šJ¢J‹J™——™™J™˜›Ÿ‹XJnŸ“J‹ŸJ“œŸœJ™–
+™œJ“˜Jœšœ’˜œ“J“˜J ™–Ÿš‹J –“JJ“––Ÿ—J™–™œJŸJŸ‘“‹J˜Ÿ––‹Jš‹œ“‹ŸœXJo¢šŸœJ“˜J™‹‹JŸš“‹‹J˜™˜Jšœ™“
+˜VJŸ˜J“˜JŸ–š‹J›Ÿ“J™““‹JœŸ˜J—™––“J‹˜“—J“JJ–‹Œ™œŸ—X4
+=yend size=703 crc32=90e7f230

@@ -1,0 +1,28 @@
+ARC-Seal: i=1; cv=none; a=rsa-sha256; d=example.com; s=test-files;
+ t=1372075200;
+ b=ItLE51uJfD/nC0+4JT5yGO7xa1tHhbsVP1v94iAoPfkDQ+CRyTPwda8rS8Lq8EA6oHlfk
+ UqqS9k4RrTmlWNo5VzaiSfOYdSuM98+aX0yDkGhzwxehz1S0tdFLBFNe59f0bTIivJdjqj0
+ +ojOAoYa5TSYe1rru7ULJwXJaZ7GVQjQyKaJSvCQVg/nS4rI4TeE26zW6MwbDD9HD8v6R5a
+ Z1SMfaSOtN6eH3jkr9inSJaarnioEDtjgtp+jvEzFMDG0Jh/bz5qT0MOBWXdKhkklAzCu4x
+ /81rxCoQkOhjsWZ2r/Uzw+g/2KvNwtS1TODGIHCsYv3NHYNR1SIfrMOLaDsQ==
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed;
+ d=example.com; s=test-files; t=1372075200; h=from : to : subject :
+ date : message-id; bh=YxEi9DgWaDyKzUQ+9u2PnqrKDfXoAVD0L+OXG62818M=;
+ b=mV6OY45d5FE9afz6TK8JGTqfcncpLUTBeqkO2TmJwtRkYgVYn9XUDDdvlpEWsV6b3I20M
+ MKPakmJnWT+fbOw9RE/ND/vbDvRSuUafhmhyx3c9/QGLMNoKuSiNLUh+odZIVmJrexIYcCZ
+ vEM7OA9oYOXwmB69EmdQmFB0v7JHZYtkpnXKQfp2wn8irTB1XHz8nH+P+VVWnX7JMHLARV0
+ au8CQbSpI2ra6C2VjsyKWh9hzWDxXfKoSsmpTfrcB9tR/F04V3B8bkYCyaqbyV4H8Y02qpD
+ sEJJfG8rfBdQzdKq2cgR7yq7AXmZSqkQLqKSNi05mYmkI/GUpG6M3BuSTJCQ==
+ARC-Authentication-Results: i=1; lists.example.com;
+ dkim=pass header.d=example.com header.s=test-files;
+ spf=pass smtp.mailfrom=example.com
+From: Jane Doe <jane.doe@example.com>
+To: John Doe <john.doe@test-files.example>
+Subject: ARC sealed by a mailing list
+Date: Mon, 24 Jun 2013 12:00:00 +0000
+Message-ID: <variants-1@example.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Authentication-Results: lists.example.com; dkim=pass header.d=example.com header.s=test-files; spf=pass smtp.mailfrom=example.com
+
+Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.

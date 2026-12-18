@@ -1,0 +1,23 @@
+From: Jane Doe <jane.doe@example.com>
+To: John Doe <john.doe@test-files.example>
+Subject: uuencoded attachment in the body
+Date: Mon, 24 Jun 2013 12:00:00 +0000
+Message-ID: <variants-2@example.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=us-ascii
+
+See attachment.
+
+begin 644 lorem.txt
+M3&]R96T@:7!S=6T@9&]L;W(@<VET(&%M970L(&-O;G-E8W1E='5R(&%D:7!I
+M<VEC:6YG(&5L:70L('-E9"!D;R!E:75S;6]D('1E;7!O<B!I;F-I9&ED=6YT
+M('5T(&QA8F]R92!E="!D;VQO<F4@;6%G;F$@86QI<75A+B!5="!E;FEM(&%D
+M(&UI;FEM('9E;FEA;2P@<75I<R!N;W-T<G5D(&5X97)C:71A=&EO;B!U;&QA
+M;6-O(&QA8F]R:7,@;FES:2!U="!A;&EQ=6EP(&5X(&5A(&-O;6UO9&\@8V]N
+M<V5Q=6%T+B!$=6ES(&%U=&4@:7)U<F4@9&]L;W(@:6X@<F5P<F5H96YD97)I
+M="!I;B!V;VQU<'1A=&4@=F5L:70@97-S92!C:6QL=6T@9&]L;W)E(&5U(&9U
+M9VEA="!N=6QL82!P87)I871U<BX@17AC97!T975R('-I;G0@;V-C865C870@
+M8W5P:61A=&%T(&YO;B!P<F]I9&5N="P@<W5N="!I;B!C=6QP82!Q=6D@;V9F
+J:6-I82!D97-E<G5N="!M;VQL:70@86YI;2!I9"!E<W0@;&%B;W)U;2X*
+`
+end

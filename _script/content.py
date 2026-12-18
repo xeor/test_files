@@ -123,6 +123,7 @@ RULES = [
     ('email/message/*phishing*', {'expect': 'hostile', 'tags': ['phishing']}),
     ('email/message/*dangerous*', {'expect': 'hostile', 'tags': ['dangerous_attachment']}),
     ('email/message/*body_modified*', {'expect': 'broken', 'tags': ['signature']}),
+    ('email/message/quoted_printable_broken*', {'expect': 'broken'}),
     ('email/message/dkim_private_key.pem', {'tags': ['fake_secret']}),
     ('image/edge_case/svg_with_script*', {'expect': 'hostile', 'tags': ['script']}),
     ('image/barcode/qr/content/ansi_escape*', {'expect': 'hostile', 'tags': ['injection']}),

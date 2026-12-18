@@ -7914,6 +7914,63 @@
     "email/_script/variants.py"
    ]
   },
+  "email/mailbox/inbox_mboxrd.mbox": {
+   "category": "email",
+   "description": "inbox mboxrd (mailbox)",
+   "expect": "valid",
+   "tags": [],
+   "size": 685,
+   "sha256": "0e0d8ba6c7eb3ed880b19d434e0a971704941e8d124bfd40bc3bea7861a46f69",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "mbox",
+   "generator": [
+    "email/_script/variants.py"
+   ]
+  },
+  "email/mailbox/maildir/cur/1372075201.M2P100.test-files:2,S": {
+   "category": "email",
+   "description": "1372075201.M2P100.test-files:2,S (mailbox/maildir/cur)",
+   "expect": "valid",
+   "tags": [],
+   "size": 687,
+   "sha256": "a04ab222d12678317c626df686efd12604f56ef4239fa445ffdb9f41a67d6b6b",
+   "mime": "message/rfc822",
+   "format": "news or mail text, ASCII text, with very long lines (446)",
+   "extension": "test-files:2,s",
+   "generator": [
+    "email/_script/variants.py"
+   ]
+  },
+  "email/mailbox/maildir/cur/1372075202.M3P100.test-files:2,FRS": {
+   "category": "email",
+   "description": "1372075202.M3P100.test-files:2,FRS (mailbox/maildir/cur)",
+   "expect": "valid",
+   "tags": [],
+   "size": 698,
+   "sha256": "2a2b3aa301e850f3367b453c90c285b3fde2b0a367e736c98efcc834dede4c39",
+   "mime": "message/rfc822",
+   "format": "news or mail text, ASCII text, with very long lines (446)",
+   "extension": "test-files:2,frs",
+   "generator": [
+    "email/_script/variants.py"
+   ]
+  },
+  "email/mailbox/maildir/new/1372075200.M1P100.test-files": {
+   "category": "email",
+   "description": "1372075200.M1P100.test-files (mailbox/maildir/new)",
+   "expect": "valid",
+   "tags": [],
+   "size": 689,
+   "sha256": "8493c210d11670f889071c293e52f7b60ba750a6a8993df68e82f5e7f1dd0c7a",
+   "mime": "message/rfc822",
+   "format": "news or mail text, ASCII text, with very long lines (446)",
+   "extension": "test-files",
+   "generator": [
+    "email/_script/messages.py",
+    "email/_script/variants.py"
+   ]
+  },
   "email/mailbox/plain_text.emlx": {
    "category": "email",
    "description": "plain text (mailbox)",
@@ -7926,6 +7983,20 @@
    "extension": "emlx",
    "generator": [
     "email/_script/messages.py"
+   ]
+  },
+  "email/message/arc_sealed_mailing_list.eml": {
+   "category": "email",
+   "description": "arc sealed mailing list (message)",
+   "expect": "valid",
+   "tags": [],
+   "size": 1991,
+   "sha256": "5bc1575371c03d94c30f4dc592ff4c82bf3cc5003d3642fb7dd8e45e1a5a2933",
+   "mime": "text/plain",
+   "format": "ASCII text, with very long lines (446), with CRLF line terminators",
+   "extension": "eml",
+   "generator": [
+    "email/_script/variants.py"
    ]
   },
   "email/message/attachments_pdf_png.eml": {
@@ -8149,6 +8220,20 @@
     "email/_script/messages.py"
    ]
   },
+  "email/message/quoted_printable_broken_escapes_long_lines.eml": {
+   "category": "email",
+   "description": "quoted printable broken escapes long lines (message)",
+   "expect": "broken",
+   "tags": [],
+   "size": 1707,
+   "sha256": "2c540ad90dc7dc530bd73c57770ae437fc0df3e01fa410ffb80cc25d1b45069f",
+   "mime": "message/rfc822",
+   "format": "news or mail text, ASCII text, with very long lines (1122), with CRLF line terminators",
+   "extension": "eml",
+   "generator": [
+    "email/_script/variants.py"
+   ]
+  },
   "email/message/smime_encrypted_aes256gcm.eml": {
    "category": "email",
    "description": "smime encrypted aes256gcm (message)",
@@ -8191,6 +8276,20 @@
     "email/_script/messages.py"
    ]
   },
+  "email/message/smtputf8_raw_utf8_headers_and_addresses.eml": {
+   "category": "email",
+   "description": "smtputf8 raw utf8 headers and addresses (message)",
+   "expect": "valid",
+   "tags": [],
+   "size": 415,
+   "sha256": "16213bd949cf330f98adf3ce664447363a047bb87c033aead7c3816d2a731ea2",
+   "mime": "message/rfc822",
+   "format": "news or mail text, Unicode text, UTF-8 text, with CRLF line terminators",
+   "extension": "eml",
+   "generator": [
+    "email/_script/variants.py"
+   ]
+  },
   "email/message/tnef_winmail_dat_attachment.eml": {
    "category": "email",
    "description": "tnef winmail dat attachment (message)",
@@ -8219,6 +8318,20 @@
     "email/_script/messages.py"
    ]
   },
+  "email/message/uuencode_body_attachment.eml": {
+   "category": "email",
+   "description": "uuencode body attachment (message)",
+   "expect": "valid",
+   "tags": [],
+   "size": 942,
+   "sha256": "cb5780ce8dda19e335a4db8881cc345024408bbb84860fa75ddec59f9a6bc8f5",
+   "mime": "message/rfc822",
+   "format": "news or mail text, ASCII text, with CRLF line terminators",
+   "extension": "eml",
+   "generator": [
+    "email/_script/variants.py"
+   ]
+  },
   "email/message/winmail.dat": {
    "category": "email",
    "description": "winmail (message)",
@@ -8231,6 +8344,20 @@
    "extension": "dat",
    "generator": [
     "email/_script/outlook.py"
+   ]
+  },
+  "email/message/yenc_body_attachment.eml": {
+   "category": "email",
+   "description": "yenc body attachment (message)",
+   "expect": "valid",
+   "tags": [],
+   "size": 1096,
+   "sha256": "d8d03b516c08ffa428f76583b932acfcd128f87e079295c19c62c370183aaba6",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "eml",
+   "generator": [
+    "email/_script/variants.py"
    ]
   },
   "font/test_files.otf": {
