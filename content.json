@@ -14923,6 +14923,73 @@
     "text/_script/edge_case.py"
    ]
   },
+  "text/edge_case/long_word_10k_no_break.txt": {
+   "category": "text",
+   "description": "long word 10k no break (edge_case)",
+   "expect": "valid",
+   "tags": [],
+   "size": 9991,
+   "sha256": "e6ef658433accb0999eb89132320c65f3073298610dcefb89b724eeeff9eed6d",
+   "mime": "text/plain",
+   "format": "ASCII text, with very long lines (9990)",
+   "extension": "txt",
+   "generator": [
+    "text/_script/documents.py",
+    "text/_script/edge_case.py",
+    "text/_script/font.py",
+    "text/_script/formats.py",
+    "text/_script/i18n.py",
+    "text/_script/office_external.py",
+    "text/_script/pdf_variants.py",
+    "text/_script/vba.py"
+   ]
+  },
+  "text/edge_case/mojibake_utf8_as_cp1252.txt": {
+   "category": "text",
+   "description": "mojibake utf8 as cp1252 (edge_case)",
+   "expect": "valid",
+   "tags": [
+    "encoding"
+   ],
+   "size": 278,
+   "sha256": "9878afe0855c5f1b43cb2fa2b2202936ce511112adfd6af00981e8c71d744229",
+   "mime": "text/csv",
+   "format": "CSV text",
+   "extension": "txt",
+   "generator": [
+    "text/_script/documents.py",
+    "text/_script/edge_case.py",
+    "text/_script/font.py",
+    "text/_script/formats.py",
+    "text/_script/i18n.py",
+    "text/_script/office_external.py",
+    "text/_script/pdf_variants.py",
+    "text/_script/vba.py"
+   ]
+  },
+  "text/edge_case/naughty_strings.txt": {
+   "category": "text",
+   "description": "naughty strings (edge_case)",
+   "expect": "hostile",
+   "tags": [
+    "injection"
+   ],
+   "size": 1915,
+   "sha256": "0c7220b39339d3a97fc601a4834ab8edbfb6fb40c1f485011f79a216b40e0117",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "txt",
+   "generator": [
+    "text/_script/documents.py",
+    "text/_script/edge_case.py",
+    "text/_script/font.py",
+    "text/_script/formats.py",
+    "text/_script/i18n.py",
+    "text/_script/office_external.py",
+    "text/_script/pdf_variants.py",
+    "text/_script/vba.py"
+   ]
+  },
   "text/edge_case/odt_libreoffice_basic_macro_on_open.odt": {
    "category": "text",
    "description": "odt libreoffice basic macro on open (edge_case)",
@@ -15126,6 +15193,73 @@
     "text/_script/edge_case.py"
    ]
   },
+  "text/edge_case/unicode_normalization_nfc_nfd_nfkc_nfkd.txt": {
+   "category": "text",
+   "description": "unicode normalization nfc nfd nfkc nfkd (edge_case)",
+   "expect": "valid",
+   "tags": [],
+   "size": 3318,
+   "sha256": "299a4b41a57aec3ce594786ff2586454043bdcb56ed12cf355ed23f6c6520951",
+   "mime": "text/plain",
+   "format": "Unicode text, UTF-8 text",
+   "extension": "txt",
+   "generator": [
+    "text/_script/documents.py",
+    "text/_script/edge_case.py",
+    "text/_script/font.py",
+    "text/_script/formats.py",
+    "text/_script/i18n.py",
+    "text/_script/office_external.py",
+    "text/_script/pdf_variants.py",
+    "text/_script/vba.py"
+   ]
+  },
+  "text/edge_case/utf8_cesu8_surrogate_pairs.txt": {
+   "category": "text",
+   "description": "utf8 cesu8 surrogate pairs (edge_case)",
+   "expect": "broken",
+   "tags": [
+    "encoding"
+   ],
+   "size": 21,
+   "sha256": "8c70a7fd2d656b3f40fbb7223558e7d41893ca7c3077138077d1866fef70ddf3",
+   "mime": "text/plain",
+   "format": "Non-ISO extended-ASCII text",
+   "extension": "txt",
+   "generator": [
+    "text/_script/documents.py",
+    "text/_script/edge_case.py",
+    "text/_script/font.py",
+    "text/_script/formats.py",
+    "text/_script/i18n.py",
+    "text/_script/office_external.py",
+    "text/_script/pdf_variants.py",
+    "text/_script/vba.py"
+   ]
+  },
+  "text/edge_case/utf8_invalid_sequences.txt": {
+   "category": "text",
+   "description": "utf8 invalid sequences (edge_case)",
+   "expect": "broken",
+   "tags": [
+    "encoding"
+   ],
+   "size": 276,
+   "sha256": "e28d6355befc738fe4a3116a63341ab195bfc26d82e9fd5b57e53d389350b325",
+   "mime": "text/plain",
+   "format": "Non-ISO extended-ASCII text",
+   "extension": "txt",
+   "generator": [
+    "text/_script/documents.py",
+    "text/_script/edge_case.py",
+    "text/_script/font.py",
+    "text/_script/formats.py",
+    "text/_script/i18n.py",
+    "text/_script/office_external.py",
+    "text/_script/pdf_variants.py",
+    "text/_script/vba.py"
+   ]
+  },
   "text/edge_case/xlsm_vba_workbook_open_msgbox.xlsm": {
    "category": "text",
    "description": "xlsm vba workbook open msgbox (edge_case)",
@@ -15156,6 +15290,27 @@
    "extension": "xlsx",
    "generator": [
     "text/_script/office_external.py"
+   ]
+  },
+  "text/edge_case/zalgo_combining_marks.txt": {
+   "category": "text",
+   "description": "zalgo combining marks (edge_case)",
+   "expect": "valid",
+   "tags": [],
+   "size": 657,
+   "sha256": "7dcd3666ddcd1e81ce5020e770d439290288055462fa654b318ddc286518cd2b",
+   "mime": "text/plain",
+   "format": "Unicode text, UTF-8 text, with very long lines (336)",
+   "extension": "txt",
+   "generator": [
+    "text/_script/documents.py",
+    "text/_script/edge_case.py",
+    "text/_script/font.py",
+    "text/_script/formats.py",
+    "text/_script/i18n.py",
+    "text/_script/office_external.py",
+    "text/_script/pdf_variants.py",
+    "text/_script/vba.py"
    ]
   },
   "text/pdf/linearized_fast_web_view.pdf": {
@@ -15396,6 +15551,193 @@
     "text/txt/_script/100x100_x.py"
    ]
   },
+  "text/txt/encoding_big5.txt": {
+   "category": "text",
+   "description": "encoding big5 (txt)",
+   "expect": "valid",
+   "tags": [],
+   "size": 27,
+   "sha256": "dc4633a5b9bedd367add43b1bb41337379ddae38c963720d70f4218cfa596835",
+   "mime": "text/plain",
+   "format": "ISO-8859 text",
+   "extension": "txt",
+   "generator": [
+    "text/txt/_script/100x100_x.py",
+    "text/txt/_script/encodings_line_endings.py",
+    "text/txt/_script/encodings_more.py",
+    "text/txt/_script/long_line_10k_characters.py"
+   ]
+  },
+  "text/txt/encoding_cp437.txt": {
+   "category": "text",
+   "description": "encoding cp437 (txt)",
+   "expect": "valid",
+   "tags": [],
+   "size": 36,
+   "sha256": "59204fba47abf55e51d98c8d4c0af08227d723ac765c3b505781536be25863a7",
+   "mime": "text/plain",
+   "format": "ISO-8859 text",
+   "extension": "txt",
+   "generator": [
+    "text/txt/_script/100x100_x.py",
+    "text/txt/_script/encodings_line_endings.py",
+    "text/txt/_script/encodings_more.py",
+    "text/txt/_script/long_line_10k_characters.py"
+   ]
+  },
+  "text/txt/encoding_ebcdic_cp500.txt": {
+   "category": "text",
+   "description": "encoding ebcdic cp500 (txt)",
+   "expect": "valid",
+   "tags": [],
+   "size": 38,
+   "sha256": "d96a9c15b4e32bf7ee3f064c55bac9178cebfa055fbf3d40ece5e3228ce69ac6",
+   "mime": "text/plain",
+   "format": "OpenPGP Secret Key",
+   "extension": "txt",
+   "generator": [
+    "text/txt/_script/100x100_x.py",
+    "text/txt/_script/encodings_line_endings.py",
+    "text/txt/_script/encodings_more.py",
+    "text/txt/_script/long_line_10k_characters.py"
+   ]
+  },
+  "text/txt/encoding_euc-jp.txt": {
+   "category": "text",
+   "description": "encoding euc-jp (txt)",
+   "expect": "valid",
+   "tags": [],
+   "size": 39,
+   "sha256": "5e5a1944908db9d6ec4f592a9ff1543ec6f8bbf0abdf04a72faf3c160af09567",
+   "mime": "text/plain",
+   "format": "ISO-8859 text",
+   "extension": "txt",
+   "generator": [
+    "text/txt/_script/100x100_x.py",
+    "text/txt/_script/encodings_line_endings.py",
+    "text/txt/_script/encodings_more.py",
+    "text/txt/_script/long_line_10k_characters.py"
+   ]
+  },
+  "text/txt/encoding_euc-kr.txt": {
+   "category": "text",
+   "description": "encoding euc-kr (txt)",
+   "expect": "valid",
+   "tags": [],
+   "size": 38,
+   "sha256": "d4dd3172f9c5898b5a195913231c8f8500fa41cd4adb3b2a88da022db564e94a",
+   "mime": "text/plain",
+   "format": "ISO-8859 text",
+   "extension": "txt",
+   "generator": [
+    "text/txt/_script/100x100_x.py",
+    "text/txt/_script/encodings_line_endings.py",
+    "text/txt/_script/encodings_more.py",
+    "text/txt/_script/long_line_10k_characters.py"
+   ]
+  },
+  "text/txt/encoding_gb18030.txt": {
+   "category": "text",
+   "description": "encoding gb18030 (txt)",
+   "expect": "valid",
+   "tags": [],
+   "size": 31,
+   "sha256": "f7df51a9cb20674eddc0b1f1a4e731ad56b894d0f892638fa879064b868db243",
+   "mime": "text/plain",
+   "format": "Non-ISO extended-ASCII text",
+   "extension": "txt",
+   "generator": [
+    "text/txt/_script/100x100_x.py",
+    "text/txt/_script/encodings_line_endings.py",
+    "text/txt/_script/encodings_more.py",
+    "text/txt/_script/long_line_10k_characters.py"
+   ]
+  },
+  "text/txt/encoding_gbk.txt": {
+   "category": "text",
+   "description": "encoding gbk (txt)",
+   "expect": "valid",
+   "tags": [],
+   "size": 27,
+   "sha256": "0028428c81596bd996e4354b7a8f677dfb373484da8fe4f8df8d78514579dc23",
+   "mime": "text/plain",
+   "format": "ISO-8859 text",
+   "extension": "txt",
+   "generator": [
+    "text/txt/_script/100x100_x.py",
+    "text/txt/_script/encodings_line_endings.py",
+    "text/txt/_script/encodings_more.py",
+    "text/txt/_script/long_line_10k_characters.py"
+   ]
+  },
+  "text/txt/encoding_iso-2022-jp.txt": {
+   "category": "text",
+   "description": "encoding iso-2022-jp (txt)",
+   "expect": "valid",
+   "tags": [],
+   "size": 45,
+   "sha256": "e5a50d5c0208bb89130cafeb4604cc37eeb18f78d46562d1f193551f8a114e6e",
+   "mime": "text/plain",
+   "format": "ASCII text, with escape sequences",
+   "extension": "txt",
+   "generator": [
+    "text/txt/_script/100x100_x.py",
+    "text/txt/_script/encodings_line_endings.py",
+    "text/txt/_script/encodings_more.py",
+    "text/txt/_script/long_line_10k_characters.py"
+   ]
+  },
+  "text/txt/encoding_iso-8859-15.txt": {
+   "category": "text",
+   "description": "encoding iso-8859-15 (txt)",
+   "expect": "valid",
+   "tags": [],
+   "size": 23,
+   "sha256": "e2f7a7132220d9d41a88ffec14c54ffdb8533e79e4c49c2328f5c5bf29bac7ad",
+   "mime": "text/plain",
+   "format": "ISO-8859 text",
+   "extension": "txt",
+   "generator": [
+    "text/txt/_script/100x100_x.py",
+    "text/txt/_script/encodings_line_endings.py",
+    "text/txt/_script/encodings_more.py",
+    "text/txt/_script/long_line_10k_characters.py"
+   ]
+  },
+  "text/txt/encoding_iso-8859-7.txt": {
+   "category": "text",
+   "description": "encoding iso-8859-7 (txt)",
+   "expect": "valid",
+   "tags": [],
+   "size": 34,
+   "sha256": "a4c220459e6bdf13c8463ed2f4f05e1b0e8278190d11f9a450fdf628af2883f7",
+   "mime": "text/plain",
+   "format": "ISO-8859 text",
+   "extension": "txt",
+   "generator": [
+    "text/txt/_script/100x100_x.py",
+    "text/txt/_script/encodings_line_endings.py",
+    "text/txt/_script/encodings_more.py",
+    "text/txt/_script/long_line_10k_characters.py"
+   ]
+  },
+  "text/txt/encoding_koi8-r.txt": {
+   "category": "text",
+   "description": "encoding koi8-r (txt)",
+   "expect": "valid",
+   "tags": [],
+   "size": 28,
+   "sha256": "1474a846763121e3a6557ce81fc5e116c41c2d5d3e0b2e31e35f9b3c0ee743c0",
+   "mime": "text/plain",
+   "format": "ISO-8859 text",
+   "extension": "txt",
+   "generator": [
+    "text/txt/_script/100x100_x.py",
+    "text/txt/_script/encodings_line_endings.py",
+    "text/txt/_script/encodings_more.py",
+    "text/txt/_script/long_line_10k_characters.py"
+   ]
+  },
   "text/txt/encoding_latin-1.txt": {
    "category": "text",
    "description": "encoding latin-1 (txt)",
@@ -15408,6 +15750,57 @@
    "extension": "txt",
    "generator": [
     "text/txt/_script/encodings_line_endings.py"
+   ]
+  },
+  "text/txt/encoding_mac_roman.txt": {
+   "category": "text",
+   "description": "encoding mac roman (txt)",
+   "expect": "valid",
+   "tags": [],
+   "size": 35,
+   "sha256": "cad8c756586ff9118adb20c225b9bc9599b986ba91471c6ec39cf31944a54611",
+   "mime": "text/plain",
+   "format": "Non-ISO extended-ASCII text",
+   "extension": "txt",
+   "generator": [
+    "text/txt/_script/100x100_x.py",
+    "text/txt/_script/encodings_line_endings.py",
+    "text/txt/_script/encodings_more.py",
+    "text/txt/_script/long_line_10k_characters.py"
+   ]
+  },
+  "text/txt/encoding_shift_jis.txt": {
+   "category": "text",
+   "description": "encoding shift jis (txt)",
+   "expect": "valid",
+   "tags": [],
+   "size": 47,
+   "sha256": "c1db5fb4019af92e3e03220e4e117c35b099e8921b7635af16e761f64d1d3a57",
+   "mime": "text/plain",
+   "format": "Non-ISO extended-ASCII text",
+   "extension": "txt",
+   "generator": [
+    "text/txt/_script/100x100_x.py",
+    "text/txt/_script/encodings_line_endings.py",
+    "text/txt/_script/encodings_more.py",
+    "text/txt/_script/long_line_10k_characters.py"
+   ]
+  },
+  "text/txt/encoding_tis-620.txt": {
+   "category": "text",
+   "description": "encoding tis-620 (txt)",
+   "expect": "valid",
+   "tags": [],
+   "size": 28,
+   "sha256": "3aa9158487a3122f9de230fc4296a24b71fd6bf4284ce003fc5f68b6c1dedd0d",
+   "mime": "text/plain",
+   "format": "ISO-8859 text",
+   "extension": "txt",
+   "generator": [
+    "text/txt/_script/100x100_x.py",
+    "text/txt/_script/encodings_line_endings.py",
+    "text/txt/_script/encodings_more.py",
+    "text/txt/_script/long_line_10k_characters.py"
    ]
   },
   "text/txt/encoding_utf-16be_bom.txt": {
@@ -15438,6 +15831,74 @@
     "text/txt/_script/encodings_line_endings.py"
    ]
   },
+  "text/txt/encoding_utf-16le_no_bom.txt": {
+   "category": "text",
+   "description": "encoding utf-16le no bom (txt)",
+   "expect": "valid",
+   "tags": [],
+   "size": 78,
+   "sha256": "134b97258cfb1cccd6ad869d073209e23d8724fda389899d26437a29199351cc",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "txt",
+   "generator": [
+    "text/txt/_script/100x100_x.py",
+    "text/txt/_script/encodings_line_endings.py",
+    "text/txt/_script/encodings_more.py",
+    "text/txt/_script/long_line_10k_characters.py"
+   ]
+  },
+  "text/txt/encoding_utf-32be_bom.txt": {
+   "category": "text",
+   "description": "encoding utf-32be bom (txt)",
+   "expect": "valid",
+   "tags": [],
+   "size": 124,
+   "sha256": "01a4f629caa61c522aad5160e7abb09e91b7ccc0d1df84aaf61cb81b5315e248",
+   "mime": "text/plain",
+   "format": "Unicode text, UTF-32, big-endian",
+   "extension": "txt",
+   "generator": [
+    "text/txt/_script/100x100_x.py",
+    "text/txt/_script/encodings_line_endings.py",
+    "text/txt/_script/encodings_more.py",
+    "text/txt/_script/long_line_10k_characters.py"
+   ]
+  },
+  "text/txt/encoding_utf-32le_bom.txt": {
+   "category": "text",
+   "description": "encoding utf-32le bom (txt)",
+   "expect": "valid",
+   "tags": [],
+   "size": 124,
+   "sha256": "28be39a900ec2e6a5d805a019b1d0869642b08e2fb1b9f23cef5bb87b778547c",
+   "mime": "text/plain",
+   "format": "Unicode text, UTF-32, little-endian",
+   "extension": "txt",
+   "generator": [
+    "text/txt/_script/100x100_x.py",
+    "text/txt/_script/encodings_line_endings.py",
+    "text/txt/_script/encodings_more.py",
+    "text/txt/_script/long_line_10k_characters.py"
+   ]
+  },
+  "text/txt/encoding_utf-7.txt": {
+   "category": "text",
+   "description": "encoding utf-7 (txt)",
+   "expect": "valid",
+   "tags": [],
+   "size": 51,
+   "sha256": "e6a855cc6ffa46c3c8786bed551224eb828a284da793870543333113dc54cf42",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "txt",
+   "generator": [
+    "text/txt/_script/100x100_x.py",
+    "text/txt/_script/encodings_line_endings.py",
+    "text/txt/_script/encodings_more.py",
+    "text/txt/_script/long_line_10k_characters.py"
+   ]
+  },
   "text/txt/encoding_utf-8.txt": {
    "category": "text",
    "description": "encoding utf-8 (txt)",
@@ -15464,6 +15925,74 @@
    "extension": "txt",
    "generator": [
     "text/txt/_script/encodings_line_endings.py"
+   ]
+  },
+  "text/txt/encoding_windows-1251.txt": {
+   "category": "text",
+   "description": "encoding windows-1251 (txt)",
+   "expect": "valid",
+   "tags": [],
+   "size": 28,
+   "sha256": "66d686158e4a0d525d8a8f75356d1fb23787e2d2cc58b0bdb080989085975ee8",
+   "mime": "text/plain",
+   "format": "ISO-8859 text",
+   "extension": "txt",
+   "generator": [
+    "text/txt/_script/100x100_x.py",
+    "text/txt/_script/encodings_line_endings.py",
+    "text/txt/_script/encodings_more.py",
+    "text/txt/_script/long_line_10k_characters.py"
+   ]
+  },
+  "text/txt/encoding_windows-1252.txt": {
+   "category": "text",
+   "description": "encoding windows-1252 (txt)",
+   "expect": "valid",
+   "tags": [],
+   "size": 48,
+   "sha256": "aa463662c7792e0d53329aa21e07418c01eb323473f326e746a6e323aa267ba1",
+   "mime": "text/plain",
+   "format": "Non-ISO extended-ASCII text, with LF, NEL line terminators",
+   "extension": "txt",
+   "generator": [
+    "text/txt/_script/100x100_x.py",
+    "text/txt/_script/encodings_line_endings.py",
+    "text/txt/_script/encodings_more.py",
+    "text/txt/_script/long_line_10k_characters.py"
+   ]
+  },
+  "text/txt/encoding_windows-1255.txt": {
+   "category": "text",
+   "description": "encoding windows-1255 (txt)",
+   "expect": "valid",
+   "tags": [],
+   "size": 24,
+   "sha256": "4c1e7c3063701dcae68a91eae23fc9455d5f186069805ff19fc4a7d41e0bf7ee",
+   "mime": "text/plain",
+   "format": "ISO-8859 text",
+   "extension": "txt",
+   "generator": [
+    "text/txt/_script/100x100_x.py",
+    "text/txt/_script/encodings_line_endings.py",
+    "text/txt/_script/encodings_more.py",
+    "text/txt/_script/long_line_10k_characters.py"
+   ]
+  },
+  "text/txt/encoding_windows-1256.txt": {
+   "category": "text",
+   "description": "encoding windows-1256 (txt)",
+   "expect": "valid",
+   "tags": [],
+   "size": 24,
+   "sha256": "99d7c6c6c79717b4fe5b47d8dbafd4246adcedcef7e874866de0d5db60e6fd67",
+   "mime": "text/plain",
+   "format": "ISO-8859 text",
+   "extension": "txt",
+   "generator": [
+    "text/txt/_script/100x100_x.py",
+    "text/txt/_script/encodings_line_endings.py",
+    "text/txt/_script/encodings_more.py",
+    "text/txt/_script/long_line_10k_characters.py"
    ]
   },
   "text/txt/line_endings_cr.txt": {
@@ -15549,6 +16078,7 @@
    "generator": [
     "text/txt/_script/100x100_x.py",
     "text/txt/_script/encodings_line_endings.py",
+    "text/txt/_script/encodings_more.py",
     "text/txt/_script/long_line_10k_characters.py"
    ]
   },
@@ -15579,6 +16109,7 @@
    "generator": [
     "text/txt/_script/100x100_x.py",
     "text/txt/_script/encodings_line_endings.py",
+    "text/txt/_script/encodings_more.py",
     "text/txt/_script/long_line_10k_characters.py"
    ]
   },

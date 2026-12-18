@@ -1,0 +1,3 @@
+original: Blåbærsyltetøy, café, naïve, “quotes”, €
+once:     BlÃ¥bÃ¦rsyltetÃ¸y, cafÃ©, naÃ¯ve, â€œquotesâ€�, â‚¬
+twice:    BlÃƒÂ¥bÃƒÂ¦rsyltetÃƒÂ¸y, cafÃƒÂ©, naÃƒÂ¯ve, Ã¢â‚¬Å“quotesÃ¢â‚¬ï¿½, Ã¢â€šÂ¬

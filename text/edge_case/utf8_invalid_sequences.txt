@@ -1,0 +1,9 @@
+lone continuation byte: €
+truncated 2-byte sequence: Ã
+truncated 4-byte sequence: ğŸ˜
+overlong slash (/ as 2 bytes): À¯
+overlong NUL (Java modified UTF-8): À€
+UTF-16 surrogate encoded (U+D800): í €
+above U+10FFFF: ô€€
+invalid bytes FE FF: şÿ
+Latin-1 byte in UTF-8 text: café

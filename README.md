@@ -146,11 +146,12 @@ Folders starting with `_` hold metadata used to generate the files next to them:
   - `doc/` - DOCX, DOC (Word 97, via textutil), ODT, PPTX, ODP, RTF, HTML, Markdown, PostScript, EPS, XPS, VSDX (minimal, untested in Visio)
   - `edge_case/`
     - PDF: JavaScript on open, Launch action, link text differs from URI, embedded file, AcroForm fields, hidden white text (prompt injection), incremental update that changes the amount, content changed after a PAdES signature, broken xref, no `%%EOF`, 1000 pages
+    - text: invalid UTF-8 (overlong, surrogates, truncated), CESU-8, mojibake (once and twice), NFC/NFD/NFKC/NFKD, Zalgo, 10k-character word, `naughty_strings.txt` (reserved words, numbers, whitespace, Unicode, control characters, injection)
     - macros (harmless MsgBox/alert): `.docm` (AutoOpen, Document_Open) and `.xlsm` (Workbook_Open, Auto_Open) with a hand-built `vbaProject.bin` (olevba-verified, untested in Office), ODT with LibreOffice Basic on open, SYLK Excel 4.0 `Auto_Open`, `.iqy` web query
     - external content (targets `example.invalid`): DOCX remote template injection, DDEAUTO field (`cmd /k echo`), INCLUDEPICTURE external image, XLSX external workbook link
   - `pdf/` - PDF/A-2b and tagged PDF/UA-1 (embedded font, not veraPDF-validated), PDF 2.0, dynamic XFA form, linearized, owner password `p4ssw0rd` only (no print/copy), PAdES signature (signer cert from `crypto/certificate/chain` intermediate), scanned page without text layer (OCR)
   - `read/` - PDF (plain and AES-256 `p4ssw0rd`), EPUB, MOBI, FB2, CBZ comic with `ComicInfo.xml`
-  - `txt/` - long lines, lorem ipsum, Unicode (emoji, ZWJ, RTL), line endings, encodings (UTF-8/16, BOM, Latin-1)
+  - `txt/` - long lines, lorem ipsum, Unicode (emoji, ZWJ, RTL), line endings, encodings with matching text: UTF-8/16/32 (BOM, no BOM), UTF-7, Latin-1, ISO-8859-7/15, Windows-1251/1252/1255/1256, KOI8-R, Shift_JIS, EUC-JP, ISO-2022-JP, GB18030, GBK, Big5, EUC-KR, TIS-620, Mac Roman, CP437, EBCDIC (`file` calls it an OpenPGP key)
 - `video/`
   - `edge_case/` - moov at end, fragmented MP4, 90 degree display matrix, HEVC 10-bit HDR10 (BT.2020, PQ), VP9 with alpha, interlaced, 321x241, 60 fps, variable frame rate, two audio tracks (eng, nor), video only, audio only, single frame, truncated
   - `streaming/` - HLS (`index.m3u8` + TS) and DASH (`manifest.mpd` + fMP4), 1 s segments
