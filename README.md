@@ -112,6 +112,12 @@ Folders starting with `_` hold metadata used to generate the files next to them:
   - `mailbox/` - mbox, mboxrd (`>From ` quoting), Maildir (`new/`, `cur/` with flags), Apple Mail `.emlx`
   - `calendar_contact/` - iCalendar (time zone, RRULE, EXDATE, alarm, all-day, VTODO, invitation), vCard 3.0 (with photo) and 4.0
 - `font/` - tiny font "Test Files" (blocky `TESFIL`, digits as boxes): TTF, OTF (CFF), WOFF, WOFF2, TTC collection
+  - `variable/` - `wght` 100-900 (stroke 40-180), 3 named instances: TTF, WOFF2
+  - `color/` - COLRv0, COLRv1 (linear, radial, sweep gradients, rotate, composite; 2 palettes), sbix, CBDT, OpenType-SVG
+  - `bitmap/` - 12x14 BDF and PCF
+  - `type1/` - PFA, PFB
+  - `eot/` - EOT 2.1, plain and XOR 0x50 obfuscated
+  - `edge_case/` - truncated, bad checksums, `numTables` 65535, table/loca past EOF, cmap glyph id past `numGlyphs`, `numberOfHMetrics` too large, zero glyphs, name offset out of range, broken WOFF/WOFF2; hostile: self-referencing composite glyph, recursive CFF subroutine
 - `geo/` - capitals from `data/countryinfo` and an Oslo walk: GeoJSON, GeoJSON lines, KML, KMZ, GPX (waypoints, track), WKT, CSV, Shapefile (`.shp`, `.shx`, `.dbf`, `.prj`, `.cpg`), GeoPackage (EPSG:4326 and EPSG:25833 layers), FlatGeobuf, GeoParquet, TopoJSON (shared arc), GeoJSON with a 2008 `crs` member (EPSG:25833), OSM XML and PBF, NMEA 0183, TCX, FIT
   - `raster/` - GeoTIFF and COG, Float32 elevation with nodata, EPSG:25833
   - `pointcloud/` - LAS 1.4 point format 6 and LAZ, ground and building classes, EPSG:25833

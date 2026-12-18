@@ -42,6 +42,12 @@
   "disk_image": "Filesystem, partitioned disk and VM disk images",
   "email": "Email, mailboxes, calendar and contacts",
   "font": "Fonts",
+  "font/bitmap": "BDF and PCF bitmap fonts",
+  "font/color": "Colour fonts: COLRv0, COLRv1, sbix, CBDT, OpenType-SVG",
+  "font/edge_case": "Broken tables and recursion loops",
+  "font/eot": "Embedded OpenType, plain and XOR-obfuscated",
+  "font/type1": "PostScript Type 1 (PFA, PFB)",
+  "font/variable": "Variable font, wght axis",
   "geo": "Geospatial formats",
   "geo/pointcloud": "LAS 1.4 and LAZ point clouds (EPSG:25833)",
   "geo/raster": "GeoTIFF and Cloud Optimized GeoTIFF elevation (EPSG:25833)",
@@ -9502,6 +9508,321 @@
     "email/_script/variants.py"
    ]
   },
+  "font/bitmap/test_files_12x14.bdf": {
+   "category": "font/bitmap",
+   "description": "test files 12x14",
+   "expect": "valid",
+   "tags": [],
+   "size": 3065,
+   "sha256": "3da4059f20438c2f4f11c1243cbf046f488a0a2d7c6be95ab62486ee3d268708",
+   "mime": "text/plain",
+   "format": "X11 BDF font text, ASCII text",
+   "extension": "bdf",
+   "generator": [
+    "font/_script/more.py"
+   ]
+  },
+  "font/bitmap/test_files_12x14.pcf": {
+   "category": "font/bitmap",
+   "description": "test files 12x14",
+   "expect": "valid",
+   "tags": [],
+   "size": 2324,
+   "sha256": "b5112845abb7c6c154a70bf4c3e9c8cc65d90522344858fd92c33ac6d91b7b31",
+   "mime": "application/octet-stream",
+   "format": "X11 Portable Compiled Font data, bit: MSB, byte: MSB first",
+   "extension": "pcf",
+   "generator": [
+    "font/_script/more.py"
+   ]
+  },
+  "font/color/test_files_cbdt.ttf": {
+   "category": "font/color",
+   "description": "test files cbdt",
+   "expect": "valid",
+   "tags": [],
+   "size": 3384,
+   "sha256": "0a685c2b3cda8ae375e6282c0d46c5b24c918e7ffd4aba2553b6c748ed2c5260",
+   "mime": "font/sfnt",
+   "format": "TrueType Font data, 12 tables, 1st \"CBDT\", 14 names, Macintosh, Public domain (Unlicense)Test Files CBDTRegulartest_files:RegularTest Files CBDT RegularVersion",
+   "extension": "ttf",
+   "generator": [
+    "font/_script/more.py"
+   ]
+  },
+  "font/color/test_files_colrv0.ttf": {
+   "category": "font/color",
+   "description": "test files colrv0",
+   "expect": "valid",
+   "tags": [],
+   "size": 2512,
+   "sha256": "a8f13537d458bb336f032459d7de3082d51c7663cae70544dbe844447d22a30c",
+   "mime": "font/sfnt",
+   "format": "TrueType Font data, 12 tables, 1st \"COLR\", 14 names, Macintosh, Public domain (Unlicense)Test Files COLRv0Regulartest_files:RegularTest Files COLRv0 RegularVers",
+   "extension": "ttf",
+   "generator": [
+    "font/_script/more.py"
+   ]
+  },
+  "font/color/test_files_colrv1.ttf": {
+   "category": "font/color",
+   "description": "test files colrv1",
+   "expect": "valid",
+   "tags": [],
+   "size": 2684,
+   "sha256": "07d0b3917dd5e0959c76188dd989fb3266378e76926aeca5c44e7e5ba43c35ca",
+   "mime": "font/sfnt",
+   "format": "TrueType Font data, 12 tables, 1st \"COLR\", 14 names, Macintosh, Public domain (Unlicense)Test Files COLRv1Regulartest_files:RegularTest Files COLRv1 RegularVers",
+   "extension": "ttf",
+   "generator": [
+    "font/_script/more.py"
+   ]
+  },
+  "font/color/test_files_sbix.ttf": {
+   "category": "font/color",
+   "description": "test files sbix",
+   "expect": "valid",
+   "tags": [],
+   "size": 4192,
+   "sha256": "0494e6c85f4e1e7eef97c1406709e90d84eb674539798d64ed01eae77e044625",
+   "mime": "font/sfnt",
+   "format": "TrueType Font data, 11 tables, 1st \"OS/2\", 14 names, Macintosh, Public domain (Unlicense)Test Files sbixRegulartest_files:RegularTest Files sbix RegularVersion",
+   "extension": "ttf",
+   "generator": [
+    "font/_script/more.py"
+   ]
+  },
+  "font/color/test_files_svg.ttf": {
+   "category": "font/color",
+   "description": "test files svg",
+   "expect": "valid",
+   "tags": [],
+   "size": 5096,
+   "sha256": "1e3ce7dbb1606eb8207c565e4fe57c4fdb2fdd815d54aa361a7a29c13fa5bee1",
+   "mime": "font/sfnt",
+   "format": "TrueType Font data, 11 tables, 1st \"OS/2\", 14 names, Macintosh, Public domain (Unlicense)Test Files SVGRegulartest_files:RegularTest Files SVG RegularVersion 1.",
+   "extension": "ttf",
+   "generator": [
+    "font/_script/more.py"
+   ]
+  },
+  "font/edge_case/broken_cmap_glyph_id_past_num_glyphs.ttf": {
+   "category": "font/edge_case",
+   "description": "broken cmap glyph id past num glyphs",
+   "expect": "broken",
+   "tags": [],
+   "size": 2236,
+   "sha256": "52128894509f8964aa924892b88c97edbd7fd72ed1c194082055419b789654aa",
+   "mime": "font/sfnt",
+   "format": "TrueType Font data, 10 tables, 1st \"OS/2\", 14 names, Macintosh, Public domain (Unlicense)Test FilesRegulartest_files:RegularTest Files RegularVersion 1.000TestF",
+   "extension": "ttf",
+   "generator": [
+    "font/_script/more.py"
+   ]
+  },
+  "font/edge_case/broken_hhea_number_of_hmetrics_too_large.ttf": {
+   "category": "font/edge_case",
+   "description": "broken hhea number of hmetrics too large",
+   "expect": "broken",
+   "tags": [],
+   "size": 2236,
+   "sha256": "2f63e24d8e081903f5e10146e4844fa41109758ac85fea34e6bf2f1820f255e6",
+   "mime": "font/sfnt",
+   "format": "TrueType Font data, 10 tables, 1st \"OS/2\", 14 names, Macintosh, Public domain (Unlicense)Test FilesRegulartest_files:RegularTest Files RegularVersion 1.000TestF",
+   "extension": "ttf",
+   "generator": [
+    "font/_script/more.py"
+   ]
+  },
+  "font/edge_case/broken_loca_past_glyf.ttf": {
+   "category": "font/edge_case",
+   "description": "broken loca past glyf",
+   "expect": "broken",
+   "tags": [],
+   "size": 2236,
+   "sha256": "6a92b06c2e2c14189ff0a7e68626afafc293cf3aeaccd1c9aeabae465f20e138",
+   "mime": "font/sfnt",
+   "format": "TrueType Font data, 10 tables, 1st \"OS/2\", 14 names, Macintosh, Public domain (Unlicense)Test FilesRegulartest_files:RegularTest Files RegularVersion 1.000TestF",
+   "extension": "ttf",
+   "generator": [
+    "font/_script/more.py"
+   ]
+  },
+  "font/edge_case/broken_maxp_zero_glyphs.ttf": {
+   "category": "font/edge_case",
+   "description": "broken maxp zero glyphs",
+   "expect": "broken",
+   "tags": [],
+   "size": 2236,
+   "sha256": "8c0063a9fa1e3e05abd913f4730418156939e30f7e004e33015faa4e24224010",
+   "mime": "font/sfnt",
+   "format": "TrueType Font data, 10 tables, 1st \"OS/2\", 14 names, Macintosh, Public domain (Unlicense)Test FilesRegulartest_files:RegularTest Files RegularVersion 1.000TestF",
+   "extension": "ttf",
+   "generator": [
+    "font/_script/more.py"
+   ]
+  },
+  "font/edge_case/broken_name_string_offset_out_of_range.ttf": {
+   "category": "font/edge_case",
+   "description": "broken name string offset out of range",
+   "expect": "broken",
+   "tags": [],
+   "size": 2236,
+   "sha256": "8625d81384a1fac7baae1a1a46ad347f2eec28f5cd5d2d8f2b9bfb9433868a7e",
+   "mime": "font/sfnt",
+   "format": "TrueType Font data, 10 tables, 1st \"OS/2\", 14 names, Macintosh",
+   "extension": "ttf",
+   "generator": [
+    "font/_script/more.py"
+   ]
+  },
+  "font/edge_case/broken_num_tables_65535.ttf": {
+   "category": "font/edge_case",
+   "description": "broken num tables 65535",
+   "expect": "broken",
+   "tags": [],
+   "size": 2236,
+   "sha256": "c1eaf2b75a3ee9776c53cbe3d735295fcfa64de8d75a0e40c7e2a61d20a1ca8c",
+   "mime": "application/octet-stream",
+   "format": ", 14 names, Macintosh, Public domain (Unlicense)Test FilesRegulartest_files:RegularTest Files RegularVersion 1.000TestF",
+   "extension": "ttf",
+   "generator": [
+    "font/_script/more.py"
+   ]
+  },
+  "font/edge_case/broken_table_checksums.ttf": {
+   "category": "font/edge_case",
+   "description": "broken table checksums",
+   "expect": "broken",
+   "tags": [],
+   "size": 2236,
+   "sha256": "076efb525f640b93cdc91b5f2bf3b905a4ecc128314556f63acecce536a9acd8",
+   "mime": "font/sfnt",
+   "format": "TrueType Font data, 10 tables, 1st \"OS/2\", 14 names, Macintosh, Public domain (Unlicense)Test FilesRegulartest_files:RegularTest Files RegularVersion 1.000TestF",
+   "extension": "ttf",
+   "generator": [
+    "font/_script/more.py"
+   ]
+  },
+  "font/edge_case/broken_table_offset_past_eof.ttf": {
+   "category": "font/edge_case",
+   "description": "broken table offset past eof",
+   "expect": "broken",
+   "tags": [],
+   "size": 2236,
+   "sha256": "52aca62f13107e1c31565c538388e2f0df76b981b2d641b8fdc14be1b431b4c8",
+   "mime": "font/sfnt",
+   "format": "TrueType Font data, 10 tables, 1st \"OS/2\", 14 names, Macintosh, Public domain (Unlicense)Test FilesRegulartest_files:RegularTest Files RegularVersion 1.000TestF",
+   "extension": "ttf",
+   "generator": [
+    "font/_script/more.py"
+   ]
+  },
+  "font/edge_case/broken_truncated.ttf": {
+   "category": "font/edge_case",
+   "description": "broken truncated",
+   "expect": "broken",
+   "tags": [
+    "truncated"
+   ],
+   "size": 1118,
+   "sha256": "a66f33bd41c73c96c9a8b0211f5aa82e648c7cc613d5a166e28f154f143016e3",
+   "mime": "font/sfnt",
+   "format": "TrueType Font data, 10 tables, 1st \"OS/2\"",
+   "extension": "ttf",
+   "generator": [
+    "font/_script/more.py"
+   ]
+  },
+  "font/edge_case/broken_woff2_corrupt_brotli.woff2": {
+   "category": "font/edge_case",
+   "description": "broken woff2 corrupt brotli",
+   "expect": "broken",
+   "tags": [],
+   "size": 684,
+   "sha256": "1eeed27a12b54f2022f46de416852427ec569f2c0f1c4619df0d8f69c805c495",
+   "mime": "application/octet-stream",
+   "format": "Web Open Font Format (Version 2), TrueType, length 684, version 1.0",
+   "extension": "woff2",
+   "generator": [
+    "font/_script/more.py"
+   ]
+  },
+  "font/edge_case/broken_woff_length_mismatch.woff": {
+   "category": "font/edge_case",
+   "description": "broken woff length mismatch",
+   "expect": "broken",
+   "tags": [],
+   "size": 1108,
+   "sha256": "aefe84cb729786fe11d8971df2261fd9fee323f83020622f1b00100e3cead405",
+   "mime": "application/octet-stream",
+   "format": "Web Open Font Format, TrueType, length 2108, version 1.0",
+   "extension": "woff",
+   "generator": [
+    "font/_script/more.py"
+   ]
+  },
+  "font/edge_case/cff_subroutine_recursion_loop.otf": {
+   "category": "font/edge_case",
+   "description": "cff subroutine recursion loop",
+   "expect": "hostile",
+   "tags": [
+    "resource_exhaustion"
+   ],
+   "size": 1864,
+   "sha256": "ff27a07f69270a8c02dcc2da5b1e85983a1125a351740edb6823c9558c98c65f",
+   "mime": "application/vnd.ms-opentype",
+   "format": "OpenType font data",
+   "extension": "otf",
+   "generator": [
+    "font/_script/more.py"
+   ]
+  },
+  "font/edge_case/glyf_composite_self_reference_loop.ttf": {
+   "category": "font/edge_case",
+   "description": "glyf composite self reference loop",
+   "expect": "hostile",
+   "tags": [
+    "resource_exhaustion"
+   ],
+   "size": 2228,
+   "sha256": "794537fd617215450019ccedd683180cdd28487ca31e45a5b2f8be77cfafadcf",
+   "mime": "font/sfnt",
+   "format": "TrueType Font data, 10 tables, 1st \"OS/2\", 14 names, Macintosh, Public domain (Unlicense)Test FilesRegulartest_files:RegularTest Files RegularVersion 1.000TestF",
+   "extension": "ttf",
+   "generator": [
+    "font/_script/more.py"
+   ]
+  },
+  "font/eot/test_files.eot": {
+   "category": "font/eot",
+   "description": "test files",
+   "expect": "valid",
+   "tags": [],
+   "size": 2488,
+   "sha256": "bd6370cc09ceebfdc5b620d5e4db0ea82f50a34cd5a98aac7880cdb8e4e10e90",
+   "mime": "application/vnd.ms-fontobject",
+   "format": "Embedded OpenType (EOT), Test Files family",
+   "extension": "eot",
+   "generator": [
+    "font/_script/font.py",
+    "font/_script/more.py"
+   ]
+  },
+  "font/eot/test_files_xor_obfuscated.eot": {
+   "category": "font/eot",
+   "description": "test files xor obfuscated",
+   "expect": "valid",
+   "tags": [],
+   "size": 2488,
+   "sha256": "49326e96d2c6977b77b8423029bde701dcb54efb5159d506f23a03f0a50074d3",
+   "mime": "application/vnd.ms-fontobject",
+   "format": "Embedded OpenType (EOT), Test Files family",
+   "extension": "eot",
+   "generator": [
+    "font/_script/more.py"
+   ]
+  },
   "font/test_files.otf": {
    "category": "font",
    "description": "test files",
@@ -9513,7 +9834,8 @@
    "format": "OpenType font data",
    "extension": "otf",
    "generator": [
-    "font/_script/font.py"
+    "font/_script/font.py",
+    "font/_script/more.py"
    ]
   },
   "font/test_files.ttc": {
@@ -9527,7 +9849,8 @@
    "format": "TrueType font collection data, 1.0, 2 fonts, at 0x14 TrueType Font data, 10 tables, 1st \"OS/2\"",
    "extension": "ttc",
    "generator": [
-    "font/_script/font.py"
+    "font/_script/font.py",
+    "font/_script/more.py"
    ]
   },
   "font/test_files.ttf": {
@@ -9541,7 +9864,8 @@
    "format": "TrueType Font data, 10 tables, 1st \"OS/2\", 14 names, Macintosh, Public domain (Unlicense)Test FilesRegulartest_files:RegularTest Files RegularVersion 1.000TestF",
    "extension": "ttf",
    "generator": [
-    "font/_script/font.py"
+    "font/_script/font.py",
+    "font/_script/more.py"
    ]
   },
   "font/test_files.woff": {
@@ -9555,7 +9879,8 @@
    "format": "Web Open Font Format, TrueType, length 1108, version 1.0",
    "extension": "woff",
    "generator": [
-    "font/_script/font.py"
+    "font/_script/font.py",
+    "font/_script/more.py"
    ]
   },
   "font/test_files.woff2": {
@@ -9569,7 +9894,66 @@
    "format": "Web Open Font Format (Version 2), TrueType, length 684, version 1.0",
    "extension": "woff2",
    "generator": [
-    "font/_script/font.py"
+    "font/_script/font.py",
+    "font/_script/more.py"
+   ]
+  },
+  "font/type1/test_files.pfa": {
+   "category": "font/type1",
+   "description": "test files",
+   "expect": "valid",
+   "tags": [],
+   "size": 5317,
+   "sha256": "7ad43edc05b08aab5bab9d01070da4a9f32cda7c791090d2eb4a2948f54eb3fb",
+   "mime": "text/plain",
+   "format": "PostScript Type 1 font text (TestFiles-Regular 001.000)",
+   "extension": "pfa",
+   "generator": [
+    "font/_script/font.py",
+    "font/_script/more.py"
+   ]
+  },
+  "font/type1/test_files.pfb": {
+   "category": "font/type1",
+   "description": "test files",
+   "expect": "valid",
+   "tags": [],
+   "size": 3432,
+   "sha256": "6d0a7fbdee67aa9ea1081608c5ae675bbe326415d043c765ade5f2bd4e39cc91",
+   "mime": "application/octet-stream",
+   "format": "PostScript Type 1 font program data (TestFiles-Regular 001.000)",
+   "extension": "pfb",
+   "generator": [
+    "font/_script/font.py",
+    "font/_script/more.py"
+   ]
+  },
+  "font/variable/test_files_variable_wght.ttf": {
+   "category": "font/variable",
+   "description": "test files variable wght",
+   "expect": "valid",
+   "tags": [],
+   "size": 3592,
+   "sha256": "05873ef3d4ba026c7d3974dbda04e87f976a4f521e49d9dbbbb985d1bd337dfd",
+   "mime": "font/sfnt",
+   "format": "TrueType Font data, 14 tables, 1st \"HVAR\", 20 names, Macintosh, Public domain (Unlicense)Test Files VariableRegulartest_files:RegularTest Files Variable Regular",
+   "extension": "ttf",
+   "generator": [
+    "font/_script/more.py"
+   ]
+  },
+  "font/variable/test_files_variable_wght.woff2": {
+   "category": "font/variable",
+   "description": "test files variable wght",
+   "expect": "valid",
+   "tags": [],
+   "size": 984,
+   "sha256": "84e9a9d0c71e7449f65fb8fb35561bc0b93f5a306300b30ef0778bbb6c11a07c",
+   "mime": "application/octet-stream",
+   "format": "Web Open Font Format (Version 2), TrueType, length 984, version 1.0",
+   "extension": "woff2",
+   "generator": [
+    "font/_script/more.py"
    ]
   },
   "geo/countryinfo_capitals.csv": {
