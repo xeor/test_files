@@ -11828,8 +11828,8 @@
    "description": "expected",
    "expect": "valid",
    "tags": [],
-   "size": 91736,
-   "sha256": "af691b8be8ba6a15f636ef331ad67335a99fb89940d478add7bd5132c5e692c0",
+   "size": 106197,
+   "sha256": "5205f97c0a209cb6236ce441c33ff2a4854a00254029df9157257c2de2d37690",
    "mime": "application/json",
    "format": "JSON data",
    "extension": "json",
@@ -12622,6 +12622,314 @@
     "image/barcode/_script/barcode.py"
    ]
   },
+  "image/barcode/qr/auth/bankid_animated.gif": {
+   "category": "image/barcode",
+   "description": "bankid animated (qr/auth)",
+   "expect": "valid",
+   "tags": [
+    "authentication"
+   ],
+   "size": 17693,
+   "sha256": "f33c788e882d773687472d43697c4a0d22500b3f0ed1be3e867d64603eb5e412",
+   "mime": "image/gif",
+   "format": "GIF image data, version 89a, 424 x 424",
+   "extension": "gif",
+   "generator": [
+    "image/barcode/_script/auth_pairing.py",
+    "image/barcode/_script/barcode.py"
+   ]
+  },
+  "image/barcode/qr/auth/bankid_animated_t0.png": {
+   "category": "image/barcode",
+   "description": "bankid animated t0 (qr/auth)",
+   "expect": "valid",
+   "tags": [
+    "authentication"
+   ],
+   "size": 2665,
+   "sha256": "e9afb0488fe1be89f8441559c60e8f11b6821c685160af06e5a35310ec10cd8a",
+   "mime": "image/png",
+   "format": "PNG image data, 424 x 424, 8-bit/color RGB, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/barcode/_script/auth_pairing.py",
+    "image/barcode/_script/barcode.py"
+   ]
+  },
+  "image/barcode/qr/auth/bankid_animated_t1.png": {
+   "category": "image/barcode",
+   "description": "bankid animated t1 (qr/auth)",
+   "expect": "valid",
+   "tags": [
+    "authentication"
+   ],
+   "size": 2683,
+   "sha256": "852caa66b83e7b2a2facb3f125c08da6c35f870c61f3a2d8c198d444c49b0c14",
+   "mime": "image/png",
+   "format": "PNG image data, 424 x 424, 8-bit/color RGB, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/barcode/_script/auth_pairing.py"
+   ]
+  },
+  "image/barcode/qr/auth/bankid_animated_t2.png": {
+   "category": "image/barcode",
+   "description": "bankid animated t2 (qr/auth)",
+   "expect": "valid",
+   "tags": [
+    "authentication"
+   ],
+   "size": 2657,
+   "sha256": "8bb2ede66e6b8670085764a3a8d1fa8f15e973051f535f53ecdf5e89261492fe",
+   "mime": "image/png",
+   "format": "PNG image data, 424 x 424, 8-bit/color RGB, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/barcode/_script/auth_pairing.py"
+   ]
+  },
+  "image/barcode/qr/auth/broken_otpauth_digits_0.png": {
+   "category": "image/barcode",
+   "description": "broken otpauth digits 0 (qr/auth)",
+   "expect": "broken",
+   "tags": [
+    "authentication"
+   ],
+   "size": 2720,
+   "sha256": "dc584d28a53340fea3e5bdd08350618a7b533ba6ec0a976459614e92c874f7ab",
+   "mime": "image/png",
+   "format": "PNG image data, 424 x 424, 8-bit/color RGB, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/barcode/_script/auth_pairing.py"
+   ]
+  },
+  "image/barcode/qr/auth/broken_otpauth_invalid_base32.png": {
+   "category": "image/barcode",
+   "description": "broken otpauth invalid base32 (qr/auth)",
+   "expect": "broken",
+   "tags": [
+    "authentication"
+   ],
+   "size": 2403,
+   "sha256": "95e1e7f2d0c2613899f76a701b66acc08b5ab6d0121f5a6fde9fa01411b8d5fa",
+   "mime": "image/png",
+   "format": "PNG image data, 392 x 392, 8-bit/color RGB, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/barcode/_script/auth_pairing.py"
+   ]
+  },
+  "image/barcode/qr/auth/broken_otpauth_missing_secret.png": {
+   "category": "image/barcode",
+   "description": "broken otpauth missing secret (qr/auth)",
+   "expect": "broken",
+   "tags": [
+    "authentication"
+   ],
+   "size": 2058,
+   "sha256": "6a4add2063a577257fc869db7af2f5c3e9decda18fc1da359ebe0e83821c2b53",
+   "mime": "image/png",
+   "format": "PNG image data, 360 x 360, 8-bit/color RGB, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/barcode/_script/auth_pairing.py"
+   ]
+  },
+  "image/barcode/qr/auth/broken_otpauth_unknown_type.png": {
+   "category": "image/barcode",
+   "description": "broken otpauth unknown type (qr/auth)",
+   "expect": "broken",
+   "tags": [
+    "authentication"
+   ],
+   "size": 2400,
+   "sha256": "d11ea5145973b6f4cdf5eb43a76fcacba259f54c152b6c87b8fde51a594c0a8a",
+   "mime": "image/png",
+   "format": "PNG image data, 392 x 392, 8-bit/color RGB, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/barcode/_script/auth_pairing.py"
+   ]
+  },
+  "image/barcode/qr/auth/duo_activation.png": {
+   "category": "image/barcode",
+   "description": "duo activation (qr/auth)",
+   "expect": "valid",
+   "tags": [
+    "authentication"
+   ],
+   "size": 2052,
+   "sha256": "6c08b567e82daa3a078d801bbc98f002e75ebfc91a1b786ec08c40e81ad1adb1",
+   "mime": "image/png",
+   "format": "PNG image data, 360 x 360, 8-bit/color RGB, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/barcode/_script/auth_pairing.py"
+   ]
+  },
+  "image/barcode/qr/auth/mdl_device_engagement.png": {
+   "category": "image/barcode",
+   "description": "mdl device engagement (qr/auth)",
+   "expect": "valid",
+   "tags": [
+    "authentication"
+   ],
+   "size": 3457,
+   "sha256": "f6288971e4d3abc560c6d0f07bef8d6bba08f33a98b8dbd889fc047f999e7633",
+   "mime": "image/png",
+   "format": "PNG image data, 488 x 488, 8-bit/color RGB, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/barcode/_script/auth_pairing.py"
+   ]
+  },
+  "image/barcode/qr/auth/microsoft_authenticator_activation.png": {
+   "category": "image/barcode",
+   "description": "microsoft authenticator activation (qr/auth)",
+   "expect": "valid",
+   "tags": [
+    "authentication"
+   ],
+   "size": 2408,
+   "sha256": "79d83e5a96d8909879e51ce0d76e9f129c994848b1032a365023dfb76ef2e75b",
+   "mime": "image/png",
+   "format": "PNG image data, 392 x 392, 8-bit/color RGB, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/barcode/_script/auth_pairing.py"
+   ]
+  },
+  "image/barcode/qr/auth/openid4vci_credential_offer.png": {
+   "category": "image/barcode",
+   "description": "openid4vci credential offer (qr/auth)",
+   "expect": "valid",
+   "tags": [
+    "authentication"
+   ],
+   "size": 6815,
+   "sha256": "0541e1d4e4e2728c9256f88fcee1cc0d3de35d4fd8f977479148246fa92c239d",
+   "mime": "image/png",
+   "format": "PNG image data, 712 x 712, 8-bit/color RGB, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/barcode/_script/auth_pairing.py"
+   ]
+  },
+  "image/barcode/qr/auth/openid4vp_request_uri.png": {
+   "category": "image/barcode",
+   "description": "openid4vp request uri (qr/auth)",
+   "expect": "valid",
+   "tags": [
+    "authentication"
+   ],
+   "size": 3063,
+   "sha256": "2256de0a8b3386ee90129befc16935a45bbb3ac73808e13f87147cda7eced5b4",
+   "mime": "image/png",
+   "format": "PNG image data, 456 x 456, 8-bit/color RGB, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/barcode/_script/auth_pairing.py"
+   ]
+  },
+  "image/barcode/qr/auth/openid4vp_request_uri_ssrf.png": {
+   "category": "image/barcode",
+   "description": "openid4vp request uri ssrf (qr/auth)",
+   "expect": "hostile",
+   "tags": [
+    "authentication",
+    "ssrf"
+   ],
+   "size": 3050,
+   "sha256": "3fabcac65ed4e90be8f1ce91dfecc4825822e4044bdf39d3899d901ae5a5fae9",
+   "mime": "image/png",
+   "format": "PNG image data, 456 x 456, 8-bit/color RGB, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/barcode/_script/auth_pairing.py"
+   ]
+  },
+  "image/barcode/qr/auth/otpauth_hotp_counter.png": {
+   "category": "image/barcode",
+   "description": "otpauth hotp counter (qr/auth)",
+   "expect": "valid",
+   "tags": [
+    "authentication"
+   ],
+   "size": 2700,
+   "sha256": "efe7f7f7b237ddcdc687d7fd26eaeb632346996849aeba03a8ca7c0e1ed1fe98",
+   "mime": "image/png",
+   "format": "PNG image data, 424 x 424, 8-bit/color RGB, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/barcode/_script/auth_pairing.py"
+   ]
+  },
+  "image/barcode/qr/auth/otpauth_image_parameter.png": {
+   "category": "image/barcode",
+   "description": "otpauth image parameter (qr/auth)",
+   "expect": "valid",
+   "tags": [
+    "authentication"
+   ],
+   "size": 3105,
+   "sha256": "1200c5331f2a9a7532d94b1655eb31e3f6ab37a2e48bacafc359295f1bec04a7",
+   "mime": "image/png",
+   "format": "PNG image data, 456 x 456, 8-bit/color RGB, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/barcode/_script/auth_pairing.py"
+   ]
+  },
+  "image/barcode/qr/auth/otpauth_issuer_mismatch.png": {
+   "category": "image/barcode",
+   "description": "otpauth issuer mismatch (qr/auth)",
+   "expect": "hostile",
+   "tags": [
+    "authentication",
+    "deceptive"
+   ],
+   "size": 2397,
+   "sha256": "5f30249996755f989e663eb6ff505f08bd7878693b9e4b901c30365928eb6fcd",
+   "mime": "image/png",
+   "format": "PNG image data, 392 x 392, 8-bit/color RGB, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/barcode/_script/auth_pairing.py"
+   ]
+  },
+  "image/barcode/qr/auth/otpauth_totp_sha256_8_digits_60s.png": {
+   "category": "image/barcode",
+   "description": "otpauth totp sha256 8 digits 60s (qr/auth)",
+   "expect": "valid",
+   "tags": [
+    "authentication"
+   ],
+   "size": 3064,
+   "sha256": "a741e064d756e207e639a48e3123737cf7c78c00a9c47e39b62fbb676247abc1",
+   "mime": "image/png",
+   "format": "PNG image data, 456 x 456, 8-bit/color RGB, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/barcode/_script/auth_pairing.py"
+   ]
+  },
+  "image/barcode/qr/auth/otpauth_totp_sha512.png": {
+   "category": "image/barcode",
+   "description": "otpauth totp sha512 (qr/auth)",
+   "expect": "valid",
+   "tags": [
+    "authentication"
+   ],
+   "size": 2705,
+   "sha256": "fc1462358e5dba1f00ec35a18f6cda0d7e04e603387ffb30ccd556f6867c911b",
+   "mime": "image/png",
+   "format": "PNG image data, 424 x 424, 8-bit/color RGB, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/barcode/_script/auth_pairing.py"
+   ]
+  },
   "image/barcode/qr/content/alphanumeric.png": {
    "category": "image/barcode",
    "description": "alphanumeric (qr/content)",
@@ -12921,6 +13229,7 @@
    "format": "PNG image data, 264 x 264, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
+    "image/barcode/_script/auth_pairing.py",
     "image/barcode/_script/barcode.py"
    ]
   },
@@ -12949,6 +13258,7 @@
    "format": "PNG image data, 424 x 424, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
+    "image/barcode/_script/auth_pairing.py",
     "image/barcode/_script/barcode.py"
    ]
   },
@@ -13122,6 +13432,7 @@
    "format": "PNG image data, 296 x 296, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
+    "image/barcode/_script/auth_pairing.py",
     "image/barcode/_script/barcode.py"
    ]
   },
@@ -13212,6 +13523,7 @@
    "format": "PNG image data, 328 x 328, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
+    "image/barcode/_script/auth_pairing.py",
     "image/barcode/_script/barcode.py"
    ]
   },
@@ -13290,6 +13602,7 @@
    "format": "PNG image data, 392 x 392, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
+    "image/barcode/_script/auth_pairing.py",
     "image/barcode/_script/barcode.py",
     "image/barcode/_script/passkey.py"
    ]
@@ -13307,6 +13620,7 @@
    "format": "PNG image data, 392 x 392, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
+    "image/barcode/_script/auth_pairing.py",
     "image/barcode/_script/barcode.py",
     "image/barcode/_script/passkey.py"
    ]
@@ -13324,6 +13638,7 @@
    "format": "PNG image data, 392 x 392, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
+    "image/barcode/_script/auth_pairing.py",
     "image/barcode/_script/barcode.py",
     "image/barcode/_script/passkey.py"
    ]
@@ -13405,6 +13720,7 @@
    "format": "PNG image data, 392 x 392, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
+    "image/barcode/_script/auth_pairing.py",
     "image/barcode/_script/barcode.py",
     "image/barcode/_script/passkey.py"
    ]
@@ -13422,6 +13738,7 @@
    "format": "PNG image data, 296 x 296, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
+    "image/barcode/_script/auth_pairing.py",
     "image/barcode/_script/barcode.py",
     "image/barcode/_script/passkey.py"
    ]
@@ -13439,6 +13756,7 @@
    "format": "PNG image data, 392 x 392, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
+    "image/barcode/_script/auth_pairing.py",
     "image/barcode/_script/barcode.py",
     "image/barcode/_script/passkey.py"
    ]
@@ -13456,6 +13774,7 @@
    "format": "PNG image data, 296 x 296, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
+    "image/barcode/_script/auth_pairing.py",
     "image/barcode/_script/barcode.py",
     "image/barcode/_script/passkey.py"
    ]
@@ -13473,6 +13792,7 @@
    "format": "PNG image data, 392 x 392, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
+    "image/barcode/_script/auth_pairing.py",
     "image/barcode/_script/barcode.py",
     "image/barcode/_script/passkey.py"
    ]
@@ -13490,6 +13810,7 @@
    "format": "PNG image data, 296 x 296, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
+    "image/barcode/_script/auth_pairing.py",
     "image/barcode/_script/barcode.py",
     "image/barcode/_script/passkey.py"
    ]
@@ -13571,6 +13892,7 @@
    "format": "PNG image data, 392 x 392, 8-bit grayscale, non-interlaced",
    "extension": "png",
    "generator": [
+    "image/barcode/_script/auth_pairing.py",
     "image/barcode/_script/barcode.py",
     "image/barcode/_script/passkey.py"
    ]
@@ -13588,6 +13910,7 @@
    "format": "PNG image data, 296 x 296, 8-bit grayscale, non-interlaced",
    "extension": "png",
    "generator": [
+    "image/barcode/_script/auth_pairing.py",
     "image/barcode/_script/barcode.py",
     "image/barcode/_script/passkey.py"
    ]
@@ -13605,6 +13928,7 @@
    "format": "PNG image data, 392 x 392, 8-bit grayscale, non-interlaced",
    "extension": "png",
    "generator": [
+    "image/barcode/_script/auth_pairing.py",
     "image/barcode/_script/barcode.py",
     "image/barcode/_script/passkey.py"
    ]
@@ -13622,6 +13946,7 @@
    "format": "PNG image data, 296 x 296, 8-bit grayscale, non-interlaced",
    "extension": "png",
    "generator": [
+    "image/barcode/_script/auth_pairing.py",
     "image/barcode/_script/barcode.py",
     "image/barcode/_script/passkey.py"
    ]
@@ -13639,6 +13964,7 @@
    "format": "PNG image data, 392 x 392, 8-bit grayscale, non-interlaced",
    "extension": "png",
    "generator": [
+    "image/barcode/_script/auth_pairing.py",
     "image/barcode/_script/barcode.py",
     "image/barcode/_script/passkey.py"
    ]
@@ -13656,6 +13982,7 @@
    "format": "PNG image data, 296 x 296, 8-bit grayscale, non-interlaced",
    "extension": "png",
    "generator": [
+    "image/barcode/_script/auth_pairing.py",
     "image/barcode/_script/barcode.py",
     "image/barcode/_script/passkey.py"
    ]
@@ -13673,6 +14000,7 @@
    "format": "PNG image data, 392 x 392, 8-bit grayscale, non-interlaced",
    "extension": "png",
    "generator": [
+    "image/barcode/_script/auth_pairing.py",
     "image/barcode/_script/barcode.py",
     "image/barcode/_script/passkey.py"
    ]
@@ -13690,6 +14018,7 @@
    "format": "PNG image data, 296 x 296, 8-bit grayscale, non-interlaced",
    "extension": "png",
    "generator": [
+    "image/barcode/_script/auth_pairing.py",
     "image/barcode/_script/barcode.py",
     "image/barcode/_script/passkey.py"
    ]
@@ -13707,6 +14036,7 @@
    "format": "PNG image data, 392 x 392, 8-bit grayscale, non-interlaced",
    "extension": "png",
    "generator": [
+    "image/barcode/_script/auth_pairing.py",
     "image/barcode/_script/barcode.py",
     "image/barcode/_script/passkey.py"
    ]
@@ -13724,6 +14054,7 @@
    "format": "PNG image data, 296 x 296, 8-bit grayscale, non-interlaced",
    "extension": "png",
    "generator": [
+    "image/barcode/_script/auth_pairing.py",
     "image/barcode/_script/barcode.py",
     "image/barcode/_script/passkey.py"
    ]
@@ -13741,6 +14072,7 @@
    "format": "PNG image data, 392 x 392, 8-bit grayscale, non-interlaced",
    "extension": "png",
    "generator": [
+    "image/barcode/_script/auth_pairing.py",
     "image/barcode/_script/barcode.py",
     "image/barcode/_script/passkey.py"
    ]
@@ -13758,6 +14090,7 @@
    "format": "PNG image data, 296 x 296, 8-bit grayscale, non-interlaced",
    "extension": "png",
    "generator": [
+    "image/barcode/_script/auth_pairing.py",
     "image/barcode/_script/barcode.py",
     "image/barcode/_script/passkey.py"
    ]
@@ -13775,6 +14108,7 @@
    "format": "PNG image data, 392 x 392, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
+    "image/barcode/_script/auth_pairing.py",
     "image/barcode/_script/barcode.py",
     "image/barcode/_script/passkey.py"
    ]
@@ -13792,6 +14126,7 @@
    "format": "PNG image data, 296 x 296, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
+    "image/barcode/_script/auth_pairing.py",
     "image/barcode/_script/barcode.py",
     "image/barcode/_script/passkey.py"
    ]
@@ -13809,6 +14144,7 @@
    "format": "PNG image data, 392 x 392, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
+    "image/barcode/_script/auth_pairing.py",
     "image/barcode/_script/barcode.py",
     "image/barcode/_script/passkey.py"
    ]
@@ -13826,6 +14162,7 @@
    "format": "PNG image data, 296 x 296, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
+    "image/barcode/_script/auth_pairing.py",
     "image/barcode/_script/barcode.py",
     "image/barcode/_script/passkey.py"
    ]
@@ -13843,6 +14180,7 @@
    "format": "PNG image data, 392 x 392, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
+    "image/barcode/_script/auth_pairing.py",
     "image/barcode/_script/barcode.py",
     "image/barcode/_script/passkey.py"
    ]
@@ -13860,6 +14198,7 @@
    "format": "PNG image data, 296 x 296, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
+    "image/barcode/_script/auth_pairing.py",
     "image/barcode/_script/barcode.py",
     "image/barcode/_script/passkey.py"
    ]
@@ -13942,6 +14281,7 @@
    "format": "PNG image data, 392 x 392, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
+    "image/barcode/_script/auth_pairing.py",
     "image/barcode/_script/barcode.py",
     "image/barcode/_script/passkey.py"
    ]
@@ -13989,6 +14329,7 @@
    "format": "ASCII text, with escape sequences",
    "extension": "ans",
    "generator": [
+    "image/barcode/_script/auth_pairing.py",
     "image/barcode/_script/barcode.py",
     "image/barcode/_script/passkey.py"
    ]
@@ -14004,6 +14345,7 @@
    "format": "PostScript document text conforming DSC level 3.0, type EPS",
    "extension": "eps",
    "generator": [
+    "image/barcode/_script/auth_pairing.py",
     "image/barcode/_script/barcode.py",
     "image/barcode/_script/passkey.py"
    ]
@@ -14019,6 +14361,7 @@
    "format": "Netpbm PAM image file, size = 164 x 164",
    "extension": "pam",
    "generator": [
+    "image/barcode/_script/auth_pairing.py",
     "image/barcode/_script/barcode.py",
     "image/barcode/_script/passkey.py"
    ]
@@ -14034,6 +14377,7 @@
    "format": "Netpbm image data, size = 164 x 164, rawbits, bitmap",
    "extension": "pbm",
    "generator": [
+    "image/barcode/_script/auth_pairing.py",
     "image/barcode/_script/barcode.py",
     "image/barcode/_script/passkey.py"
    ]
@@ -14049,6 +14393,7 @@
    "format": "PDF document, version 1.4, 1 pages",
    "extension": "pdf",
    "generator": [
+    "image/barcode/_script/auth_pairing.py",
     "image/barcode/_script/barcode.py",
     "image/barcode/_script/passkey.py"
    ]
@@ -14064,6 +14409,7 @@
    "format": "Netpbm image data, size = 164 x 164, rawbits, pixmap",
    "extension": "ppm",
    "generator": [
+    "image/barcode/_script/auth_pairing.py",
     "image/barcode/_script/barcode.py",
     "image/barcode/_script/passkey.py"
    ]
@@ -14079,6 +14425,7 @@
    "format": "SVG Scalable Vector Graphics image",
    "extension": "svg",
    "generator": [
+    "image/barcode/_script/auth_pairing.py",
     "image/barcode/_script/barcode.py",
     "image/barcode/_script/passkey.py"
    ]
@@ -14094,6 +14441,7 @@
    "format": "LaTeX document text, ASCII text",
    "extension": "tex",
    "generator": [
+    "image/barcode/_script/auth_pairing.py",
     "image/barcode/_script/barcode.py",
     "image/barcode/_script/passkey.py"
    ]
@@ -14109,6 +14457,7 @@
    "format": "ASCII text",
    "extension": "txt",
    "generator": [
+    "image/barcode/_script/auth_pairing.py",
     "image/barcode/_script/barcode.py",
     "image/barcode/_script/passkey.py"
    ]
@@ -14124,6 +14473,7 @@
    "format": "xbm image (164x164), ASCII text",
    "extension": "xbm",
    "generator": [
+    "image/barcode/_script/auth_pairing.py",
     "image/barcode/_script/barcode.py",
     "image/barcode/_script/passkey.py"
    ]
@@ -14139,6 +14489,7 @@
    "format": "X pixmap image text, ASCII text",
    "extension": "xpm",
    "generator": [
+    "image/barcode/_script/auth_pairing.py",
     "image/barcode/_script/barcode.py",
     "image/barcode/_script/passkey.py"
    ]
@@ -14197,6 +14548,182 @@
    "extension": "svg",
    "generator": [
     "image/barcode/_script/barcode.py"
+   ]
+  },
+  "image/barcode/qr/pairing/broken_esim_activation_code.png": {
+   "category": "image/barcode",
+   "description": "broken esim activation code (qr/pairing)",
+   "expect": "broken",
+   "tags": [
+    "pairing"
+   ],
+   "size": 1009,
+   "sha256": "1c88fc5c6248dccba22706254c9336aadd61e98c59369259b756439e7da2f29c",
+   "mime": "image/png",
+   "format": "PNG image data, 232 x 232, 8-bit/color RGB, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/barcode/_script/auth_pairing.py"
+   ]
+  },
+  "image/barcode/qr/pairing/broken_matter_bad_base38.png": {
+   "category": "image/barcode",
+   "description": "broken matter bad base38 (qr/pairing)",
+   "expect": "broken",
+   "tags": [
+    "pairing"
+   ],
+   "size": 1171,
+   "sha256": "77b52af131026ebcbd535e904415cb9f68b4ce122dd816dbeaf67091a628ea22",
+   "mime": "image/png",
+   "format": "PNG image data, 264 x 264, 8-bit/color RGB, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/barcode/_script/auth_pairing.py"
+   ]
+  },
+  "image/barcode/qr/pairing/broken_wifi_easy_connect_dpp_bad_key.png": {
+   "category": "image/barcode",
+   "description": "broken wifi easy connect dpp bad key (qr/pairing)",
+   "expect": "broken",
+   "tags": [
+    "pairing"
+   ],
+   "size": 2410,
+   "sha256": "614b1008fbc73b48dd8c952259f1ab1677ed460aab35ba45f97b3fddf2adb851",
+   "mime": "image/png",
+   "format": "PNG image data, 392 x 392, 8-bit/color RGB, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/barcode/_script/auth_pairing.py"
+   ]
+  },
+  "image/barcode/qr/pairing/esim_activation_code.png": {
+   "category": "image/barcode",
+   "description": "esim activation code (qr/pairing)",
+   "expect": "valid",
+   "tags": [
+    "pairing"
+   ],
+   "size": 1736,
+   "sha256": "87e78812420b494a2903aae28d4a537b7161123090884bf89469a140a2f1ff0d",
+   "mime": "image/png",
+   "format": "PNG image data, 328 x 328, 8-bit/color RGB, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/barcode/_script/auth_pairing.py"
+   ]
+  },
+  "image/barcode/qr/pairing/esim_activation_code_confirmation.png": {
+   "category": "image/barcode",
+   "description": "esim activation code confirmation (qr/pairing)",
+   "expect": "valid",
+   "tags": [
+    "pairing"
+   ],
+   "size": 1758,
+   "sha256": "326fc452200056ab878d176317a06dbc0cb9e56945dbe7f8606ec6ce1bc7838b",
+   "mime": "image/png",
+   "format": "PNG image data, 328 x 328, 8-bit/color RGB, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/barcode/_script/auth_pairing.py"
+   ]
+  },
+  "image/barcode/qr/pairing/homekit_setup.png": {
+   "category": "image/barcode",
+   "description": "homekit setup (qr/pairing)",
+   "expect": "valid",
+   "tags": [
+    "pairing"
+   ],
+   "size": 1028,
+   "sha256": "e82bc11c5d899974e88766b598b43c5daf54f59486796c0f9f6503e359530160",
+   "mime": "image/png",
+   "format": "PNG image data, 232 x 232, 8-bit/color RGB, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/barcode/_script/auth_pairing.py"
+   ]
+  },
+  "image/barcode/qr/pairing/matter_onboarding_ble.png": {
+   "category": "image/barcode",
+   "description": "matter onboarding ble (qr/pairing)",
+   "expect": "valid",
+   "tags": [
+    "pairing"
+   ],
+   "size": 1190,
+   "sha256": "d448ff394b4a71a104324499fa5e81a821705a559d708fec12be549a3c6cb48c",
+   "mime": "image/png",
+   "format": "PNG image data, 264 x 264, 8-bit/color RGB, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/barcode/_script/auth_pairing.py"
+   ]
+  },
+  "image/barcode/qr/pairing/matter_onboarding_disallowed_passcode.png": {
+   "category": "image/barcode",
+   "description": "matter onboarding disallowed passcode (qr/pairing)",
+   "expect": "broken",
+   "tags": [
+    "pairing"
+   ],
+   "size": 1181,
+   "sha256": "ae44edd15cc9ade654a7385bbf3d9142f746472b56792f187784ef8f310bf2ef",
+   "mime": "image/png",
+   "format": "PNG image data, 264 x 264, 8-bit/color RGB, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/barcode/_script/auth_pairing.py"
+   ]
+  },
+  "image/barcode/qr/pairing/matter_onboarding_on_network.png": {
+   "category": "image/barcode",
+   "description": "matter onboarding on network (qr/pairing)",
+   "expect": "valid",
+   "tags": [
+    "pairing"
+   ],
+   "size": 1156,
+   "sha256": "f4686ce177462ff91d3007333a6fe634e7af5a33356f28b9b629e04900cc9594",
+   "mime": "image/png",
+   "format": "PNG image data, 264 x 264, 8-bit/color RGB, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/barcode/_script/auth_pairing.py"
+   ]
+  },
+  "image/barcode/qr/pairing/walletconnect_v2.png": {
+   "category": "image/barcode",
+   "description": "walletconnect v2 (qr/pairing)",
+   "expect": "valid",
+   "tags": [
+    "pairing"
+   ],
+   "size": 3747,
+   "sha256": "deca487baa0925e1ee54ff61d049ac9bbb6a086a074a51d55612e375a9a36b6f",
+   "mime": "image/png",
+   "format": "PNG image data, 520 x 520, 8-bit/color RGB, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/barcode/_script/auth_pairing.py"
+   ]
+  },
+  "image/barcode/qr/pairing/wifi_easy_connect_dpp.png": {
+   "category": "image/barcode",
+   "description": "wifi easy connect dpp (qr/pairing)",
+   "expect": "valid",
+   "tags": [
+    "pairing"
+   ],
+   "size": 3061,
+   "sha256": "dffdfd7a66abad417360196e5e86a85563880492c2d441c2faa09ab0507cb706",
+   "mime": "image/png",
+   "format": "PNG image data, 456 x 456, 8-bit/color RGB, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/barcode/_script/auth_pairing.py"
    ]
   },
   "image/barcode/qr/passkey/broken_fido_chunk_overflow.png": {
@@ -14702,6 +15229,7 @@
    "format": "PNG image data, 392 x 392, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
+    "image/barcode/_script/auth_pairing.py",
     "image/barcode/_script/barcode.py",
     "image/barcode/_script/passkey.py"
    ]
@@ -14717,6 +15245,7 @@
    "format": "PNG image data, 296 x 296, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
+    "image/barcode/_script/auth_pairing.py",
     "image/barcode/_script/barcode.py",
     "image/barcode/_script/passkey.py"
    ]
@@ -14732,6 +15261,7 @@
    "format": "PNG image data, 328 x 328, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
+    "image/barcode/_script/auth_pairing.py",
     "image/barcode/_script/barcode.py",
     "image/barcode/_script/passkey.py"
    ]
@@ -14747,6 +15277,7 @@
    "format": "PNG image data, 360 x 360, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
+    "image/barcode/_script/auth_pairing.py",
     "image/barcode/_script/barcode.py",
     "image/barcode/_script/passkey.py"
    ]
@@ -14804,6 +15335,7 @@
    "format": "PNG image data, 328 x 328, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
+    "image/barcode/_script/auth_pairing.py",
     "image/barcode/_script/barcode.py",
     "image/barcode/_script/passkey.py"
    ]
@@ -14819,6 +15351,7 @@
    "format": "PNG image data, 328 x 328, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
+    "image/barcode/_script/auth_pairing.py",
     "image/barcode/_script/barcode.py",
     "image/barcode/_script/passkey.py"
    ]
@@ -14834,6 +15367,7 @@
    "format": "PNG image data, 328 x 328, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
+    "image/barcode/_script/auth_pairing.py",
     "image/barcode/_script/barcode.py",
     "image/barcode/_script/passkey.py"
    ]
@@ -14849,6 +15383,7 @@
    "format": "PNG image data, 328 x 328, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
+    "image/barcode/_script/auth_pairing.py",
     "image/barcode/_script/barcode.py",
     "image/barcode/_script/passkey.py"
    ]
@@ -14864,6 +15399,7 @@
    "format": "PNG image data, 328 x 328, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
+    "image/barcode/_script/auth_pairing.py",
     "image/barcode/_script/barcode.py",
     "image/barcode/_script/passkey.py"
    ]
@@ -14879,6 +15415,7 @@
    "format": "PNG image data, 328 x 328, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
+    "image/barcode/_script/auth_pairing.py",
     "image/barcode/_script/barcode.py",
     "image/barcode/_script/passkey.py"
    ]
@@ -14894,6 +15431,7 @@
    "format": "PNG image data, 328 x 328, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
+    "image/barcode/_script/auth_pairing.py",
     "image/barcode/_script/barcode.py",
     "image/barcode/_script/passkey.py"
    ]
@@ -14909,6 +15447,7 @@
    "format": "PNG image data, 328 x 328, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
+    "image/barcode/_script/auth_pairing.py",
     "image/barcode/_script/barcode.py",
     "image/barcode/_script/passkey.py"
    ]
@@ -14924,6 +15463,7 @@
    "format": "PNG image data, 120 x 120, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
+    "image/barcode/_script/auth_pairing.py",
     "image/barcode/_script/barcode.py",
     "image/barcode/_script/passkey.py"
    ]
@@ -14939,6 +15479,7 @@
    "format": "PNG image data, 136 x 136, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
+    "image/barcode/_script/auth_pairing.py",
     "image/barcode/_script/barcode.py",
     "image/barcode/_script/passkey.py"
    ]
@@ -14954,6 +15495,7 @@
    "format": "PNG image data, 152 x 152, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
+    "image/barcode/_script/auth_pairing.py",
     "image/barcode/_script/barcode.py",
     "image/barcode/_script/passkey.py"
    ]
@@ -14969,6 +15511,7 @@
    "format": "PNG image data, 168 x 168, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
+    "image/barcode/_script/auth_pairing.py",
     "image/barcode/_script/barcode.py",
     "image/barcode/_script/passkey.py"
    ]
@@ -15180,6 +15723,7 @@
    "format": "PNG image data, 456 x 456, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
+    "image/barcode/_script/auth_pairing.py",
     "image/barcode/_script/barcode.py",
     "image/barcode/_script/passkey.py"
    ]
@@ -15195,6 +15739,7 @@
    "format": "PNG image data, 456 x 456, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
+    "image/barcode/_script/auth_pairing.py",
     "image/barcode/_script/barcode.py",
     "image/barcode/_script/passkey.py"
    ]
@@ -15210,6 +15755,7 @@
    "format": "PNG image data, 456 x 456, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
+    "image/barcode/_script/auth_pairing.py",
     "image/barcode/_script/barcode.py",
     "image/barcode/_script/passkey.py"
    ]

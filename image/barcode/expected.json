@@ -484,6 +484,239 @@
     "content": "ultracode test_files",
     "zxing_cpp": []
   },
+  "qr/auth/bankid_animated.gif": {
+    "format": "QR Code",
+    "content": "bankid.67df3917-fa0d-44e5-b327-edcc928297f8.0.dc69358e712458a66a7525beef148ae8526b1c71610eff2c16cdffb4cdac9bf8",
+    "expect": "valid",
+    "note": "frames t0, t1, t2, 1 s each; content is frame 0",
+    "frames": [
+      "bankid.67df3917-fa0d-44e5-b327-edcc928297f8.0.dc69358e712458a66a7525beef148ae8526b1c71610eff2c16cdffb4cdac9bf8",
+      "bankid.67df3917-fa0d-44e5-b327-edcc928297f8.1.949d559bf23403952a94d103e67743126381eda00f0b3cbddbf7c96b1adcbce2",
+      "bankid.67df3917-fa0d-44e5-b327-edcc928297f8.2.a9e5ec59cb4eee4ef4117150abc58fad7a85439a6a96ccbecc3668b41795b3f3"
+    ],
+    "zxing_cpp": [
+      {
+        "format": "QR Code",
+        "text": "bankid.67df3917-fa0d-44e5-b327-edcc928297f8.0.dc69358e712458a66a7525beef148ae8526b1c71610eff2c16cdffb4cdac9bf8"
+      }
+    ]
+  },
+  "qr/auth/bankid_animated_t0.png": {
+    "format": "QR Code",
+    "content": "bankid.67df3917-fa0d-44e5-b327-edcc928297f8.0.dc69358e712458a66a7525beef148ae8526b1c71610eff2c16cdffb4cdac9bf8",
+    "expect": "valid",
+    "note": "BankID animated QR, second 0",
+    "zxing_cpp": [
+      {
+        "format": "QR Code",
+        "text": "bankid.67df3917-fa0d-44e5-b327-edcc928297f8.0.dc69358e712458a66a7525beef148ae8526b1c71610eff2c16cdffb4cdac9bf8"
+      }
+    ]
+  },
+  "qr/auth/bankid_animated_t1.png": {
+    "format": "QR Code",
+    "content": "bankid.67df3917-fa0d-44e5-b327-edcc928297f8.1.949d559bf23403952a94d103e67743126381eda00f0b3cbddbf7c96b1adcbce2",
+    "expect": "valid",
+    "note": "BankID animated QR, second 1",
+    "zxing_cpp": [
+      {
+        "format": "QR Code",
+        "text": "bankid.67df3917-fa0d-44e5-b327-edcc928297f8.1.949d559bf23403952a94d103e67743126381eda00f0b3cbddbf7c96b1adcbce2"
+      }
+    ]
+  },
+  "qr/auth/bankid_animated_t2.png": {
+    "format": "QR Code",
+    "content": "bankid.67df3917-fa0d-44e5-b327-edcc928297f8.2.a9e5ec59cb4eee4ef4117150abc58fad7a85439a6a96ccbecc3668b41795b3f3",
+    "expect": "valid",
+    "note": "BankID animated QR, second 2",
+    "zxing_cpp": [
+      {
+        "format": "QR Code",
+        "text": "bankid.67df3917-fa0d-44e5-b327-edcc928297f8.2.a9e5ec59cb4eee4ef4117150abc58fad7a85439a6a96ccbecc3668b41795b3f3"
+      }
+    ]
+  },
+  "qr/auth/broken_otpauth_digits_0.png": {
+    "format": "QR Code",
+    "content": "otpauth://totp/Test%20Files:jane.doe%40test-files.example?secret=JBSWY3DPEHPK3PXP&issuer=Test%20Files&digits=0",
+    "expect": "broken",
+    "note": "digits=0",
+    "zxing_cpp": [
+      {
+        "format": "QR Code",
+        "text": "otpauth://totp/Test%20Files:jane.doe%40test-files.example?secret=JBSWY3DPEHPK3PXP&issuer=Test%20Files&digits=0"
+      }
+    ]
+  },
+  "qr/auth/broken_otpauth_invalid_base32.png": {
+    "format": "QR Code",
+    "content": "otpauth://totp/Test%20Files:jane.doe%40test-files.example?secret=JBSWY3DPEHPK3PX1&issuer=Test%20Files",
+    "expect": "broken",
+    "note": "secret contains 1, not base32",
+    "zxing_cpp": [
+      {
+        "format": "QR Code",
+        "text": "otpauth://totp/Test%20Files:jane.doe%40test-files.example?secret=JBSWY3DPEHPK3PX1&issuer=Test%20Files"
+      }
+    ]
+  },
+  "qr/auth/broken_otpauth_missing_secret.png": {
+    "format": "QR Code",
+    "content": "otpauth://totp/Test%20Files:jane.doe%40test-files.example?issuer=Test%20Files",
+    "expect": "broken",
+    "note": "no secret",
+    "zxing_cpp": [
+      {
+        "format": "QR Code",
+        "text": "otpauth://totp/Test%20Files:jane.doe%40test-files.example?issuer=Test%20Files"
+      }
+    ]
+  },
+  "qr/auth/broken_otpauth_unknown_type.png": {
+    "format": "QR Code",
+    "content": "otpauth://xotp/Test%20Files:jane.doe%40test-files.example?secret=JBSWY3DPEHPK3PXP&issuer=Test%20Files",
+    "expect": "broken",
+    "note": "type xotp",
+    "zxing_cpp": [
+      {
+        "format": "QR Code",
+        "text": "otpauth://xotp/Test%20Files:jane.doe%40test-files.example?secret=JBSWY3DPEHPK3PXP&issuer=Test%20Files"
+      }
+    ]
+  },
+  "qr/auth/duo_activation.png": {
+    "format": "QR Code",
+    "content": "duo://AbCdEfGhIjKlMnOpQrSt-YXBpLXRlc3QudGVzdC1maWxlcy5leGFtcGxl",
+    "expect": "valid",
+    "note": "Duo Mobile activation code-base64(API host)",
+    "zxing_cpp": [
+      {
+        "format": "QR Code",
+        "text": "duo://AbCdEfGhIjKlMnOpQrSt-YXBpLXRlc3QudGVzdC1maWxlcy5leGFtcGxl"
+      }
+    ]
+  },
+  "qr/auth/mdl_device_engagement.png": {
+    "format": "QR Code",
+    "content": "mdoc:g2MxLjCCAdgYWEukAQIgASFYIJlfmEyckoh1K8wchwK1SLQz7k3CuejAHwzteqpVtRzKIlgg7Ut3bhaRWJDCGIpVIKci0sT2W05BXyhYGKZV0oZxCjmBgwIBowD0AfULUI4VuPfwekhOUlEP_IkEzSo",
+    "expect": "valid",
+    "note": "ISO 18013-5 mDL device engagement: P-256 eDeviceKey, BLE central client mode",
+    "zxing_cpp": [
+      {
+        "format": "QR Code",
+        "text": "mdoc:g2MxLjCCAdgYWEukAQIgASFYIJlfmEyckoh1K8wchwK1SLQz7k3CuejAHwzteqpVtRzKIlgg7Ut3bhaRWJDCGIpVIKci0sT2W05BXyhYGKZV0oZxCjmBgwIBowD0AfULUI4VuPfwekhOUlEP_IkEzSo"
+      }
+    ]
+  },
+  "qr/auth/microsoft_authenticator_activation.png": {
+    "format": "QR Code",
+    "content": "phonefactor://activate_account?code=123456789&url=https%3A%2F%2Fmfa.test-files.example%2Factivate%2Fabc",
+    "expect": "valid",
+    "note": "Microsoft Authenticator work or school account activation, fake host",
+    "zxing_cpp": [
+      {
+        "format": "QR Code",
+        "text": "phonefactor://activate_account?code=123456789&url=https%3A%2F%2Fmfa.test-files.example%2Factivate%2Fabc"
+      }
+    ]
+  },
+  "qr/auth/openid4vci_credential_offer.png": {
+    "format": "QR Code",
+    "content": "openid-credential-offer://?credential_offer=%7B%22credential_issuer%22%3A%22https%3A%2F%2Fissuer.test-files.example%22%2C%22credential_configuration_ids%22%3A%5B%22eu.europa.ec.eudi.pid_mdoc%22%5D%2C%22grants%22%3A%7B%22urn%3Aietf%3Aparams%3Aoauth%3Agrant-type%3Apre-authorized_code%22%3A%7B%22pre-authorized_code%22%3A%22SplxlOBeZQQYbYS6WxSbIA%22%2C%22tx_code%22%3A%7B%22input_mode%22%3A%22numeric%22%2C%22length%22%3A6%7D%7D%7D%7D",
+    "expect": "valid",
+    "note": "OpenID4VCI: pre-authorized credential offer with transaction code",
+    "zxing_cpp": [
+      {
+        "format": "QR Code",
+        "text": "openid-credential-offer://?credential_offer=%7B%22credential_issuer%22%3A%22https%3A%2F%2Fissuer.test-files.example%22%2C%22credential_configuration_ids%22%3A%5B%22eu.europa.ec.eudi.pid_mdoc%22%5D%2C%22grants%22%3A%7B%22urn%3Aietf%3Aparams%3Aoauth%3Agrant-type%3Apre-authorized_code%22%3A%7B%22pre-authorized_code%22%3A%22SplxlOBeZQQYbYS6WxSbIA%22%2C%22tx_code%22%3A%7B%22input_mode%22%3A%22numeric%22%2C%22length%22%3A6%7D%7D%7D%7D"
+      }
+    ]
+  },
+  "qr/auth/openid4vp_request_uri.png": {
+    "format": "QR Code",
+    "content": "openid4vp://?client_id=x509_san_dns%3Averifier.test-files.example&request_uri=https%3A%2F%2Fverifier.test-files.example%2Frequest%2F7f3a",
+    "expect": "valid",
+    "note": "OpenID4VP: present a credential from a wallet (EUDI)",
+    "zxing_cpp": [
+      {
+        "format": "QR Code",
+        "text": "openid4vp://?client_id=x509_san_dns%3Averifier.test-files.example&request_uri=https%3A%2F%2Fverifier.test-files.example%2Frequest%2F7f3a"
+      }
+    ]
+  },
+  "qr/auth/openid4vp_request_uri_ssrf.png": {
+    "format": "QR Code",
+    "content": "openid4vp://?client_id=x509_san_dns%3Averifier.test-files.example&request_uri=http%3A%2F%2F169.254.169.254%2Flatest%2Fmeta-data%2F",
+    "expect": "hostile",
+    "note": "request_uri points at a link-local metadata address",
+    "zxing_cpp": [
+      {
+        "format": "QR Code",
+        "text": "openid4vp://?client_id=x509_san_dns%3Averifier.test-files.example&request_uri=http%3A%2F%2F169.254.169.254%2Flatest%2Fmeta-data%2F"
+      }
+    ]
+  },
+  "qr/auth/otpauth_hotp_counter.png": {
+    "format": "QR Code",
+    "content": "otpauth://hotp/Test%20Files:jane.doe%40test-files.example?secret=JBSWY3DPEHPK3PXP&issuer=Test%20Files&counter=42",
+    "expect": "valid",
+    "note": "HOTP, counter 42",
+    "zxing_cpp": [
+      {
+        "format": "QR Code",
+        "text": "otpauth://hotp/Test%20Files:jane.doe%40test-files.example?secret=JBSWY3DPEHPK3PXP&issuer=Test%20Files&counter=42"
+      }
+    ]
+  },
+  "qr/auth/otpauth_image_parameter.png": {
+    "format": "QR Code",
+    "content": "otpauth://totp/Test%20Files:jane.doe%40test-files.example?secret=JBSWY3DPEHPK3PXP&issuer=Test%20Files&image=https%3A%2F%2Ftest-files.example%2Flogo.png",
+    "expect": "valid",
+    "note": "image= parameter (FreeOTP), app fetches a URL",
+    "zxing_cpp": [
+      {
+        "format": "QR Code",
+        "text": "otpauth://totp/Test%20Files:jane.doe%40test-files.example?secret=JBSWY3DPEHPK3PXP&issuer=Test%20Files&image=https%3A%2F%2Ftest-files.example%2Flogo.png"
+      }
+    ]
+  },
+  "qr/auth/otpauth_issuer_mismatch.png": {
+    "format": "QR Code",
+    "content": "otpauth://totp/Test%20Files:jane.doe%40test-files.example?secret=JBSWY3DPEHPK3PXP&issuer=Other%20Bank",
+    "expect": "hostile",
+    "note": "label issuer \"Test Files\", issuer parameter \"Other Bank\": which one does the app show",
+    "zxing_cpp": [
+      {
+        "format": "QR Code",
+        "text": "otpauth://totp/Test%20Files:jane.doe%40test-files.example?secret=JBSWY3DPEHPK3PXP&issuer=Other%20Bank"
+      }
+    ]
+  },
+  "qr/auth/otpauth_totp_sha256_8_digits_60s.png": {
+    "format": "QR Code",
+    "content": "otpauth://totp/Test%20Files:jane.doe%40test-files.example?secret=JBSWY3DPEHPK3PXP&issuer=Test%20Files&algorithm=SHA256&digits=8&period=60",
+    "expect": "valid",
+    "note": "TOTP, SHA-256, 8 digits, 60 s",
+    "zxing_cpp": [
+      {
+        "format": "QR Code",
+        "text": "otpauth://totp/Test%20Files:jane.doe%40test-files.example?secret=JBSWY3DPEHPK3PXP&issuer=Test%20Files&algorithm=SHA256&digits=8&period=60"
+      }
+    ]
+  },
+  "qr/auth/otpauth_totp_sha512.png": {
+    "format": "QR Code",
+    "content": "otpauth://totp/Test%20Files:jane.doe%40test-files.example?secret=JBSWY3DPEHPK3PXP&issuer=Test%20Files&algorithm=SHA512",
+    "expect": "valid",
+    "note": "TOTP, SHA-512",
+    "zxing_cpp": [
+      {
+        "format": "QR Code",
+        "text": "otpauth://totp/Test%20Files:jane.doe%40test-files.example?secret=JBSWY3DPEHPK3PXP&issuer=Test%20Files&algorithm=SHA512"
+      }
+    ]
+  },
   "qr/content/alphanumeric.png": {
     "format": "QR Code",
     "content": "HTTPS://EXAMPLE.COM/TEST-FILES",
@@ -1318,6 +1551,138 @@
     "format": "QR Code",
     "content": "https://example.com/test_files/image/barcode/qr",
     "zxing_cpp": null
+  },
+  "qr/pairing/broken_esim_activation_code.png": {
+    "format": "QR Code",
+    "content": "LPA:2$$",
+    "expect": "broken",
+    "note": "unknown format 2, no SM-DP+ address",
+    "zxing_cpp": [
+      {
+        "format": "QR Code",
+        "text": "LPA:2$$"
+      }
+    ]
+  },
+  "qr/pairing/broken_matter_bad_base38.png": {
+    "format": "QR Code",
+    "content": "MT:-24J0AFN00KA0648G0!",
+    "expect": "broken",
+    "note": "\"!\" is not base38",
+    "zxing_cpp": [
+      {
+        "format": "QR Code",
+        "text": "MT:-24J0AFN00KA0648G0!"
+      }
+    ]
+  },
+  "qr/pairing/broken_wifi_easy_connect_dpp_bad_key.png": {
+    "format": "QR Code",
+    "content": "DPP:V:2;C:81/1;K:MDkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDIgADuSZ1CT/qz9hGIvclWyfguWZzSQApPify8QKA;;",
+    "expect": "broken",
+    "note": "K truncated: not a valid key",
+    "zxing_cpp": [
+      {
+        "format": "QR Code",
+        "text": "DPP:V:2;C:81/1;K:MDkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDIgADuSZ1CT/qz9hGIvclWyfguWZzSQApPify8QKA;;"
+      }
+    ]
+  },
+  "qr/pairing/esim_activation_code.png": {
+    "format": "QR Code",
+    "content": "LPA:1$smdp.test-files.example$TEST-MATCHING-ID-0001",
+    "expect": "valid",
+    "note": "eSIM activation code (GSMA SGP.22)",
+    "zxing_cpp": [
+      {
+        "format": "QR Code",
+        "text": "LPA:1$smdp.test-files.example$TEST-MATCHING-ID-0001"
+      }
+    ]
+  },
+  "qr/pairing/esim_activation_code_confirmation.png": {
+    "format": "QR Code",
+    "content": "LPA:1$smdp.test-files.example$TEST-MATCHING-ID-0002$$1",
+    "expect": "valid",
+    "note": "eSIM, confirmation code required",
+    "zxing_cpp": [
+      {
+        "format": "QR Code",
+        "text": "LPA:1$smdp.test-files.example$TEST-MATCHING-ID-0002$$1"
+      }
+    ]
+  },
+  "qr/pairing/homekit_setup.png": {
+    "format": "QR Code",
+    "content": "X-HM://00527813XTFQR",
+    "expect": "valid",
+    "note": "HomeKit lightbulb (category 5), IP, setup code 111-22-333, setup ID TFQR",
+    "zxing_cpp": [
+      {
+        "format": "QR Code",
+        "text": "X-HM://00527813XTFQR"
+      }
+    ]
+  },
+  "qr/pairing/matter_onboarding_ble.png": {
+    "format": "QR Code",
+    "content": "MT:-24J042C00KA0648G00",
+    "expect": "valid",
+    "note": "same, commissioning over BLE",
+    "zxing_cpp": [
+      {
+        "format": "QR Code",
+        "text": "MT:-24J042C00KA0648G00"
+      }
+    ]
+  },
+  "qr/pairing/matter_onboarding_disallowed_passcode.png": {
+    "format": "QR Code",
+    "content": "MT:-24J042C004QG46Y900",
+    "expect": "broken",
+    "note": "passcode 12345678 is on the disallowed list",
+    "zxing_cpp": [
+      {
+        "format": "QR Code",
+        "text": "MT:-24J042C004QG46Y900"
+      }
+    ]
+  },
+  "qr/pairing/matter_onboarding_on_network.png": {
+    "format": "QR Code",
+    "content": "MT:-24J0AFN00KA0648G00",
+    "expect": "valid",
+    "note": "Matter SDK test vector MT:-24J0AFN00KA0648G00: vendor 0xFFF1, product 0x8001, on-network, discriminator 3840, passcode 20202021",
+    "zxing_cpp": [
+      {
+        "format": "QR Code",
+        "text": "MT:-24J0AFN00KA0648G00"
+      }
+    ]
+  },
+  "qr/pairing/walletconnect_v2.png": {
+    "format": "QR Code",
+    "content": "wc:339f6c6dd3af39d16923654b78ba2fab220cf1c598f5bf9c42ebf13f13efb101@2?relay-protocol=irn&symKey=9031f3fff0219a11a8748a2c1eaa7854dcd1942b7542b76e71205a0a9267c95f&expiryTimestamp=1797595500",
+    "expect": "valid",
+    "note": "WalletConnect v2 pairing URI",
+    "zxing_cpp": [
+      {
+        "format": "QR Code",
+        "text": "wc:339f6c6dd3af39d16923654b78ba2fab220cf1c598f5bf9c42ebf13f13efb101@2?relay-protocol=irn&symKey=9031f3fff0219a11a8748a2c1eaa7854dcd1942b7542b76e71205a0a9267c95f&expiryTimestamp=1797595500"
+      }
+    ]
+  },
+  "qr/pairing/wifi_easy_connect_dpp.png": {
+    "format": "QR Code",
+    "content": "DPP:V:2;C:81/1,115/36;M:02005e100001;I:test_files;K:MDkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDIgADuSZ1CT/qz9hGIvclWyfguWZzSQApPify8QKAsjAQBPc=;;",
+    "expect": "valid",
+    "note": "DPP bootstrapping URI, P-256 key",
+    "zxing_cpp": [
+      {
+        "format": "QR Code",
+        "text": "DPP:V:2;C:81/1,115/36;M:02005e100001;I:test_files;K:MDkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDIgADuSZ1CT/qz9hGIvclWyfguWZzSQApPify8QKAsjAQBPc=;;"
+      }
+    ]
   },
   "qr/passkey/broken_fido_chunk_overflow.png": {
     "format": "QR Code",

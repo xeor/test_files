@@ -17,6 +17,7 @@ import zint
 import zxingcpp
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
+import auth_pairing
 import passkey
 
 barcode = Path(__file__).resolve().parent.parent
@@ -194,6 +195,18 @@ save_qr('qr/content/kanji_mode.png', '点茗漢字', mode='kanji')
 binary = bytes(range(256))
 image = render(matrix(qr(binary, mode='byte')))
 save(image, 'qr/content/binary_all_bytes.png', 'hex:' + binary.hex())
+
+# Authenticator enrollment and sign-in, wallets, device pairing (see auth_pairing.py); BankID frames also as an animated GIF
+for folder, payloads in (('auth', auth_pairing.AUTH), ('pairing', auth_pairing.PAIRING)):
+    for name, (text, expect, note) in payloads.items():
+        save_qr(f'qr/{folder}/{name}.png', text, error='m')
+        expected[f'qr/{folder}/{name}.png'].update({'expect': expect, 'note': note})
+frames = [Image.open(barcode / f'qr/auth/bankid_animated_t{t}.png').convert('L') for t in range(3)]
+gif = target('qr/auth/bankid_animated.gif')
+frames[0].save(gif, save_all=True, append_images=frames[1:], duration=1000, loop=0)
+record(gif, auth_pairing.AUTH['bankid_animated_t0'][0])
+expected['qr/auth/bankid_animated.gif'].update({'expect': 'valid', 'note': 'frames t0, t1, t2, 1 s each; content is frame 0',
+                                               'frames': [auth_pairing.bankid(t) for t in range(3)]})
 
 # Swiss QR-bill: QR-IBAN example from SIX, Swiss cross overlay (46 mm symbol, 7 mm cross)
 swiss = '\n'.join([
