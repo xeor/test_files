@@ -496,7 +496,9 @@
    "generator": [
     "archive_compressed/_script/compressed.py",
     "archive_compressed/_script/edge_case.py",
-    "archive_compressed/_script/more.py"
+    "archive_compressed/_script/formats_container.sh",
+    "archive_compressed/_script/more.py",
+    "archive_compressed/_script/streams.py"
    ]
   },
   "archive_compressed/archive/2_files_lorem.cab": {
@@ -512,7 +514,9 @@
    "generator": [
     "archive_compressed/_script/compressed.py",
     "archive_compressed/_script/edge_case.py",
-    "archive_compressed/_script/more.py"
+    "archive_compressed/_script/formats_container.sh",
+    "archive_compressed/_script/more.py",
+    "archive_compressed/_script/streams.py"
    ]
   },
   "archive_compressed/archive/2_files_lorem.cpio": {
@@ -528,7 +532,9 @@
    "generator": [
     "archive_compressed/_script/compressed.py",
     "archive_compressed/_script/edge_case.py",
-    "archive_compressed/_script/more.py"
+    "archive_compressed/_script/formats_container.sh",
+    "archive_compressed/_script/more.py",
+    "archive_compressed/_script/streams.py"
    ]
   },
   "archive_compressed/archive/2_files_lorem.iso": {
@@ -544,7 +550,9 @@
    "generator": [
     "archive_compressed/_script/compressed.py",
     "archive_compressed/_script/edge_case.py",
-    "archive_compressed/_script/more.py"
+    "archive_compressed/_script/formats_container.sh",
+    "archive_compressed/_script/more.py",
+    "archive_compressed/_script/streams.py"
    ]
   },
   "archive_compressed/archive/2_files_lorem.lzh": {
@@ -560,7 +568,9 @@
    "generator": [
     "archive_compressed/_script/compressed.py",
     "archive_compressed/_script/edge_case.py",
-    "archive_compressed/_script/more.py"
+    "archive_compressed/_script/formats_container.sh",
+    "archive_compressed/_script/more.py",
+    "archive_compressed/_script/streams.py"
    ]
   },
   "archive_compressed/archive/2_files_lorem.pax": {
@@ -576,7 +586,9 @@
    "generator": [
     "archive_compressed/_script/compressed.py",
     "archive_compressed/_script/edge_case.py",
-    "archive_compressed/_script/more.py"
+    "archive_compressed/_script/formats_container.sh",
+    "archive_compressed/_script/more.py",
+    "archive_compressed/_script/streams.py"
    ]
   },
   "archive_compressed/archive/2_files_lorem.shar": {
@@ -592,7 +604,9 @@
    "generator": [
     "archive_compressed/_script/compressed.py",
     "archive_compressed/_script/edge_case.py",
-    "archive_compressed/_script/more.py"
+    "archive_compressed/_script/formats_container.sh",
+    "archive_compressed/_script/more.py",
+    "archive_compressed/_script/streams.py"
    ]
   },
   "archive_compressed/archive/2_files_lorem.tar": {
@@ -608,7 +622,9 @@
    "generator": [
     "archive_compressed/_script/compressed.py",
     "archive_compressed/_script/edge_case.py",
-    "archive_compressed/_script/more.py"
+    "archive_compressed/_script/formats_container.sh",
+    "archive_compressed/_script/more.py",
+    "archive_compressed/_script/streams.py"
    ]
   },
   "archive_compressed/archive/2_files_lorem.wim": {
@@ -624,7 +640,9 @@
    "generator": [
     "archive_compressed/_script/compressed.py",
     "archive_compressed/_script/edge_case.py",
-    "archive_compressed/_script/more.py"
+    "archive_compressed/_script/formats_container.sh",
+    "archive_compressed/_script/more.py",
+    "archive_compressed/_script/streams.py"
    ]
   },
   "archive_compressed/archive/2_files_lorem.xar": {
@@ -640,7 +658,9 @@
    "generator": [
     "archive_compressed/_script/compressed.py",
     "archive_compressed/_script/edge_case.py",
-    "archive_compressed/_script/more.py"
+    "archive_compressed/_script/formats_container.sh",
+    "archive_compressed/_script/more.py",
+    "archive_compressed/_script/streams.py"
    ]
   },
   "archive_compressed/archive/2_files_lorem_gnu.tar": {
@@ -699,6 +719,20 @@
     "archive_compressed/_script/more.py"
    ]
   },
+  "archive_compressed/archive/2_files_lorem_sfx_pe_x86_64.exe": {
+   "category": "archive_compressed/archive",
+   "description": "2 files lorem sfx pe x86 64",
+   "expect": "valid",
+   "tags": [],
+   "size": 59119,
+   "sha256": "0e16c0662ea84a507abf314d63a7c7cae2d4045e9ab454e87a00075c936b6007",
+   "mime": "application/zip",
+   "format": "Zip archive data, made by v2.0 UNIX, extract using at least v2.0, last modified Fri Jul 15 18:27:12 2005, uncompressed size 447, method=deflate",
+   "extension": "exe",
+   "generator": [
+    "archive_compressed/_script/streams.py"
+   ]
+  },
   "archive_compressed/archive/2_files_lorem_uncompressed.7z": {
    "category": "archive_compressed/archive",
    "description": "2 files lorem uncompressed",
@@ -710,9 +744,12 @@
    "format": "7-zip archive data, version 0.3",
    "extension": "7z",
    "generator": [
+    "archive_compressed/_script/Containerfile",
     "archive_compressed/_script/compressed.py",
     "archive_compressed/_script/edge_case.py",
-    "archive_compressed/_script/more.py"
+    "archive_compressed/_script/formats_container.sh",
+    "archive_compressed/_script/more.py",
+    "archive_compressed/_script/streams.py"
    ]
   },
   "archive_compressed/archive/2_files_lorem_uncompressed.zip": {
@@ -726,9 +763,12 @@
    "format": "Zip archive data, at least v1.0 to extract, compression method=store",
    "extension": "zip",
    "generator": [
+    "archive_compressed/_script/Containerfile",
     "archive_compressed/_script/compressed.py",
     "archive_compressed/_script/edge_case.py",
-    "archive_compressed/_script/more.py"
+    "archive_compressed/_script/formats_container.sh",
+    "archive_compressed/_script/more.py",
+    "archive_compressed/_script/streams.py"
    ]
   },
   "archive_compressed/archive/2_files_lorem_ustar.tar": {
@@ -815,6 +855,20 @@
     "archive_compressed/_script/compressed.py"
    ]
   },
+  "archive_compressed/archive/tar_gnu_long_name_and_long_link.tar": {
+   "category": "archive_compressed/archive",
+   "description": "tar gnu long name and long link",
+   "expect": "valid",
+   "tags": [],
+   "size": 10240,
+   "sha256": "98804181730da2f5b11dae885b2ebad53233cfbdb91badd248d01417ba395e21",
+   "mime": "application/x-tar",
+   "format": "POSIX tar archive (GNU)",
+   "extension": "tar",
+   "generator": [
+    "archive_compressed/_script/streams.py"
+   ]
+  },
   "archive_compressed/compressed/1_file_lorem.txt.Z": {
    "category": "archive_compressed/compressed",
    "description": "1 file lorem",
@@ -827,7 +881,9 @@
    "extension": "z",
    "generator": [
     "archive_compressed/_script/compressed.py",
-    "archive_compressed/_script/more.py"
+    "archive_compressed/_script/formats_container.sh",
+    "archive_compressed/_script/more.py",
+    "archive_compressed/_script/streams.py"
    ]
   },
   "archive_compressed/compressed/1_file_lorem.txt.br": {
@@ -842,7 +898,9 @@
    "extension": "br",
    "generator": [
     "archive_compressed/_script/compressed.py",
-    "archive_compressed/_script/more.py"
+    "archive_compressed/_script/formats_container.sh",
+    "archive_compressed/_script/more.py",
+    "archive_compressed/_script/streams.py"
    ]
   },
   "archive_compressed/compressed/1_file_lorem.txt.bz2": {
@@ -857,7 +915,9 @@
    "extension": "bz2",
    "generator": [
     "archive_compressed/_script/compressed.py",
-    "archive_compressed/_script/more.py"
+    "archive_compressed/_script/formats_container.sh",
+    "archive_compressed/_script/more.py",
+    "archive_compressed/_script/streams.py"
    ]
   },
   "archive_compressed/compressed/1_file_lorem.txt.dict.zst": {
@@ -872,7 +932,9 @@
    "extension": "zst",
    "generator": [
     "archive_compressed/_script/compressed.py",
-    "archive_compressed/_script/more.py"
+    "archive_compressed/_script/formats_container.sh",
+    "archive_compressed/_script/more.py",
+    "archive_compressed/_script/streams.py"
    ]
   },
   "archive_compressed/compressed/1_file_lorem.txt.gz": {
@@ -887,7 +949,9 @@
    "extension": "gz",
    "generator": [
     "archive_compressed/_script/compressed.py",
-    "archive_compressed/_script/more.py"
+    "archive_compressed/_script/formats_container.sh",
+    "archive_compressed/_script/more.py",
+    "archive_compressed/_script/streams.py"
    ]
   },
   "archive_compressed/compressed/1_file_lorem.txt.lz4": {
@@ -902,7 +966,26 @@
    "extension": "lz4",
    "generator": [
     "archive_compressed/_script/compressed.py",
-    "archive_compressed/_script/more.py"
+    "archive_compressed/_script/formats_container.sh",
+    "archive_compressed/_script/more.py",
+    "archive_compressed/_script/streams.py"
+   ]
+  },
+  "archive_compressed/compressed/1_file_lorem.txt.lz4_legacy": {
+   "category": "archive_compressed/compressed",
+   "description": "1 file lorem.txt.lz4 legacy",
+   "expect": "valid",
+   "tags": [],
+   "size": 429,
+   "sha256": "6b3b80ff4413fd35d59233a8952d65d64e6f84bdde5c4294559d34e51b458c38",
+   "mime": "application/x-lz4",
+   "format": "LZ4 compressed data (v0.1-v0.9)",
+   "extension": "lz4_legacy",
+   "generator": [
+    "archive_compressed/_script/compressed.py",
+    "archive_compressed/_script/formats_container.sh",
+    "archive_compressed/_script/more.py",
+    "archive_compressed/_script/streams.py"
    ]
   },
   "archive_compressed/compressed/1_file_lorem.txt.lzma": {
@@ -917,7 +1000,43 @@
    "extension": "lzma",
    "generator": [
     "archive_compressed/_script/compressed.py",
-    "archive_compressed/_script/more.py"
+    "archive_compressed/_script/formats_container.sh",
+    "archive_compressed/_script/more.py",
+    "archive_compressed/_script/streams.py"
+   ]
+  },
+  "archive_compressed/compressed/1_file_lorem.txt.snappy_raw": {
+   "category": "archive_compressed/compressed",
+   "description": "1 file lorem.txt.snappy raw",
+   "expect": "valid",
+   "tags": [],
+   "size": 434,
+   "sha256": "abc8d24cf7d853acb0d79a40160375ac140493b951444d3be8178f6722bfd7c3",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "snappy_raw",
+   "generator": [
+    "archive_compressed/_script/compressed.py",
+    "archive_compressed/_script/formats_container.sh",
+    "archive_compressed/_script/more.py",
+    "archive_compressed/_script/streams.py"
+   ]
+  },
+  "archive_compressed/compressed/1_file_lorem.txt.sz": {
+   "category": "archive_compressed/compressed",
+   "description": "1 file lorem",
+   "expect": "valid",
+   "tags": [],
+   "size": 465,
+   "sha256": "0a25b048f9e093ffe62495503df6aef7d5e8cc0f419f88bc9252236fc0b23030",
+   "mime": "application/x-snappy-framed",
+   "format": "snappy framed data",
+   "extension": "sz",
+   "generator": [
+    "archive_compressed/_script/compressed.py",
+    "archive_compressed/_script/formats_container.sh",
+    "archive_compressed/_script/more.py",
+    "archive_compressed/_script/streams.py"
    ]
   },
   "archive_compressed/compressed/1_file_lorem.txt.xz": {
@@ -932,7 +1051,9 @@
    "extension": "xz",
    "generator": [
     "archive_compressed/_script/compressed.py",
-    "archive_compressed/_script/more.py"
+    "archive_compressed/_script/formats_container.sh",
+    "archive_compressed/_script/more.py",
+    "archive_compressed/_script/streams.py"
    ]
   },
   "archive_compressed/compressed/1_file_lorem.txt.zlib": {
@@ -947,7 +1068,9 @@
    "extension": "zlib",
    "generator": [
     "archive_compressed/_script/compressed.py",
-    "archive_compressed/_script/more.py"
+    "archive_compressed/_script/formats_container.sh",
+    "archive_compressed/_script/more.py",
+    "archive_compressed/_script/streams.py"
    ]
   },
   "archive_compressed/compressed/1_file_lorem.txt.zst": {
@@ -962,7 +1085,9 @@
    "extension": "zst",
    "generator": [
     "archive_compressed/_script/compressed.py",
-    "archive_compressed/_script/more.py"
+    "archive_compressed/_script/formats_container.sh",
+    "archive_compressed/_script/more.py",
+    "archive_compressed/_script/streams.py"
    ]
   },
   "archive_compressed/compressed/2_files_lorem.7z": {
@@ -978,7 +1103,27 @@
    "generator": [
     "archive_compressed/_script/compressed.py",
     "archive_compressed/_script/edge_case.py",
-    "archive_compressed/_script/more.py"
+    "archive_compressed/_script/formats_container.sh",
+    "archive_compressed/_script/more.py",
+    "archive_compressed/_script/streams.py"
+   ]
+  },
+  "archive_compressed/compressed/2_files_lorem.tar.br": {
+   "category": "archive_compressed/compressed",
+   "description": "2 files lorem",
+   "expect": "valid",
+   "tags": [],
+   "size": 381,
+   "sha256": "7b545f8af3e7e8d2deb0dd57f0c6366a764b30342f67aeea58daddb0baf4c35f",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "br",
+   "generator": [
+    "archive_compressed/_script/compressed.py",
+    "archive_compressed/_script/edge_case.py",
+    "archive_compressed/_script/formats_container.sh",
+    "archive_compressed/_script/more.py",
+    "archive_compressed/_script/streams.py"
    ]
   },
   "archive_compressed/compressed/2_files_lorem.tar.bz2": {
@@ -994,7 +1139,9 @@
    "generator": [
     "archive_compressed/_script/compressed.py",
     "archive_compressed/_script/edge_case.py",
-    "archive_compressed/_script/more.py"
+    "archive_compressed/_script/formats_container.sh",
+    "archive_compressed/_script/more.py",
+    "archive_compressed/_script/streams.py"
    ]
   },
   "archive_compressed/compressed/2_files_lorem.tar.gz": {
@@ -1010,7 +1157,27 @@
    "generator": [
     "archive_compressed/_script/compressed.py",
     "archive_compressed/_script/edge_case.py",
-    "archive_compressed/_script/more.py"
+    "archive_compressed/_script/formats_container.sh",
+    "archive_compressed/_script/more.py",
+    "archive_compressed/_script/streams.py"
+   ]
+  },
+  "archive_compressed/compressed/2_files_lorem.tar.lz4": {
+   "category": "archive_compressed/compressed",
+   "description": "2 files lorem",
+   "expect": "valid",
+   "tags": [],
+   "size": 619,
+   "sha256": "a444eccbf16984203e0b0afa77fa2aef6bf0f76f74a49a32979ebe727ef1a569",
+   "mime": "application/x-lz4",
+   "format": "LZ4 compressed data (v1.4+)",
+   "extension": "lz4",
+   "generator": [
+    "archive_compressed/_script/compressed.py",
+    "archive_compressed/_script/edge_case.py",
+    "archive_compressed/_script/formats_container.sh",
+    "archive_compressed/_script/more.py",
+    "archive_compressed/_script/streams.py"
    ]
   },
   "archive_compressed/compressed/2_files_lorem.tar.xz": {
@@ -1026,7 +1193,9 @@
    "generator": [
     "archive_compressed/_script/compressed.py",
     "archive_compressed/_script/edge_case.py",
-    "archive_compressed/_script/more.py"
+    "archive_compressed/_script/formats_container.sh",
+    "archive_compressed/_script/more.py",
+    "archive_compressed/_script/streams.py"
    ]
   },
   "archive_compressed/compressed/2_files_lorem.tar.zst": {
@@ -1042,7 +1211,9 @@
    "generator": [
     "archive_compressed/_script/compressed.py",
     "archive_compressed/_script/edge_case.py",
-    "archive_compressed/_script/more.py"
+    "archive_compressed/_script/formats_container.sh",
+    "archive_compressed/_script/more.py",
+    "archive_compressed/_script/streams.py"
    ]
   },
   "archive_compressed/compressed/2_files_lorem.tgz": {
@@ -1058,7 +1229,9 @@
    "generator": [
     "archive_compressed/_script/compressed.py",
     "archive_compressed/_script/edge_case.py",
-    "archive_compressed/_script/more.py"
+    "archive_compressed/_script/formats_container.sh",
+    "archive_compressed/_script/more.py",
+    "archive_compressed/_script/streams.py"
    ]
   },
   "archive_compressed/compressed/2_files_lorem.zip": {
@@ -1074,7 +1247,9 @@
    "generator": [
     "archive_compressed/_script/compressed.py",
     "archive_compressed/_script/edge_case.py",
-    "archive_compressed/_script/more.py"
+    "archive_compressed/_script/formats_container.sh",
+    "archive_compressed/_script/more.py",
+    "archive_compressed/_script/streams.py"
    ]
   },
   "archive_compressed/compressed/2_files_lorem_aes256_p4ssw0rd.zip": {
@@ -1092,6 +1267,81 @@
    "password": "p4ssw0rd",
    "generator": [
     "archive_compressed/_script/compressed.py"
+   ]
+  },
+  "archive_compressed/compressed/2_files_lorem_encrypted_headers_p4ssw0rd.7z": {
+   "category": "archive_compressed/compressed",
+   "description": "2 files lorem encrypted headers p4ssw0rd",
+   "expect": "valid",
+   "tags": [
+    "password"
+   ],
+   "size": 587,
+   "sha256": "6053aa3a44e9a016ac1d5e0a18f8742d544db463abea1d0c83abe78acb912868",
+   "mime": "application/x-7z-compressed",
+   "format": "7-zip archive data, version 0.4",
+   "extension": "7z",
+   "password": "p4ssw0rd",
+   "generator": [
+    "archive_compressed/_script/formats_container.sh",
+    "archive_compressed/_script/streams.py"
+   ]
+  },
+  "archive_compressed/compressed/2_files_lorem_method_bzip2.zip": {
+   "category": "archive_compressed/compressed",
+   "description": "2 files lorem method bzip2",
+   "expect": "valid",
+   "tags": [],
+   "size": 829,
+   "sha256": "0ff5c945809f0814e60fc4041619b5f0a8189f365c278bb2aa446ed864509090",
+   "mime": "application/zip",
+   "format": "Zip archive data, at least v4.6 to extract, compression method=bzip2",
+   "extension": "zip",
+   "generator": [
+    "archive_compressed/_script/Containerfile",
+    "archive_compressed/_script/compressed.py",
+    "archive_compressed/_script/edge_case.py",
+    "archive_compressed/_script/formats_container.sh",
+    "archive_compressed/_script/more.py",
+    "archive_compressed/_script/streams.py"
+   ]
+  },
+  "archive_compressed/compressed/2_files_lorem_method_lzma.zip": {
+   "category": "archive_compressed/compressed",
+   "description": "2 files lorem method lzma",
+   "expect": "valid",
+   "tags": [],
+   "size": 885,
+   "sha256": "87775a5eb026ce96c529667929419004ef136c3d5060ad0cc8c0fa6299910c0b",
+   "mime": "application/zip",
+   "format": "Zip archive data, at least v6.3 to extract, compression method=lzma",
+   "extension": "zip",
+   "generator": [
+    "archive_compressed/_script/Containerfile",
+    "archive_compressed/_script/compressed.py",
+    "archive_compressed/_script/edge_case.py",
+    "archive_compressed/_script/formats_container.sh",
+    "archive_compressed/_script/more.py",
+    "archive_compressed/_script/streams.py"
+   ]
+  },
+  "archive_compressed/compressed/2_files_lorem_method_zstd.zip": {
+   "category": "archive_compressed/compressed",
+   "description": "2 files lorem method zstd",
+   "expect": "valid",
+   "tags": [],
+   "size": 779,
+   "sha256": "0832ed8ca8b3470a7b3b719260cb29da3c8df2ca5068c6674638208cb7c0293b",
+   "mime": "application/zip",
+   "format": "Zip archive data, at least v6.3 to extract, compression method=Zstd",
+   "extension": "zip",
+   "generator": [
+    "archive_compressed/_script/Containerfile",
+    "archive_compressed/_script/compressed.py",
+    "archive_compressed/_script/edge_case.py",
+    "archive_compressed/_script/formats_container.sh",
+    "archive_compressed/_script/more.py",
+    "archive_compressed/_script/streams.py"
    ]
   },
   "archive_compressed/compressed/2_files_lorem_zipcrypto_p4ssw0rd.zip": {
@@ -1125,6 +1375,23 @@
     "archive_compressed/_script/more.py"
    ]
   },
+  "archive_compressed/edge_case/7z_bomb_1GiB_zeros.7z": {
+   "category": "archive_compressed/edge_case",
+   "description": "7z bomb 1GiB zeros",
+   "expect": "hostile",
+   "tags": [
+    "bomb",
+    "resource_exhaustion"
+   ],
+   "size": 156398,
+   "sha256": "fac2137c9e0a22e77cfbb7cd195fcb157aadfbd456559c932dccb17ea5013f5b",
+   "mime": "application/x-7z-compressed",
+   "format": "7-zip archive data, version 0.4",
+   "extension": "7z",
+   "generator": [
+    "archive_compressed/_script/streams.py"
+   ]
+  },
   "archive_compressed/edge_case/awkward_filenames.tar": {
    "category": "archive_compressed/edge_case",
    "description": "awkward filenames",
@@ -1155,6 +1422,42 @@
    "extension": "zip",
    "generator": [
     "archive_compressed/_script/edge_case.py"
+   ]
+  },
+  "archive_compressed/edge_case/br_bomb_1GiB_zeros.br": {
+   "category": "archive_compressed/edge_case",
+   "description": "br bomb 1GiB zeros",
+   "expect": "hostile",
+   "tags": [
+    "bomb",
+    "resource_exhaustion"
+   ],
+   "size": 1681,
+   "sha256": "ec42a454f2d48d9cc448c5cab4674ceef3507852c582b68916ecc67fe181673c",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "br",
+   "generator": [
+    "archive_compressed/_script/Containerfile",
+    "archive_compressed/_script/compressed.py",
+    "archive_compressed/_script/edge_case.py",
+    "archive_compressed/_script/formats_container.sh",
+    "archive_compressed/_script/more.py",
+    "archive_compressed/_script/streams.py"
+   ]
+  },
+  "archive_compressed/edge_case/bzip2_multiple_blocks_and_streams.bz2": {
+   "category": "archive_compressed/edge_case",
+   "description": "bzip2 multiple blocks and streams",
+   "expect": "valid",
+   "tags": [],
+   "size": 2880,
+   "sha256": "eaa3b7f8e6721f8fd5ae000ff45e6f46342721f495f7d28cb9882d990872b775",
+   "mime": "application/x-bzip2",
+   "format": "bzip2 compressed data, block size = 100k",
+   "extension": "bz2",
+   "generator": [
+    "archive_compressed/_script/streams.py"
    ]
   },
   "archive_compressed/edge_case/empty.tar": {
@@ -1219,6 +1522,76 @@
    "extension": "gz",
    "generator": [
     "archive_compressed/_script/edge_case.py"
+   ]
+  },
+  "archive_compressed/edge_case/gzip_concatenated_members.gz": {
+   "category": "archive_compressed/edge_case",
+   "description": "gzip concatenated members",
+   "expect": "valid",
+   "tags": [],
+   "size": 332,
+   "sha256": "21e8d7045013a37eff2c56265fd34b84c9f9c470938536b4de360f58c51563bc",
+   "mime": "application/gzip",
+   "format": "gzip compressed data, last modified: Mon Jun 24 00:00:00 2013, from Unix, original size modulo 2^32 224",
+   "extension": "gz",
+   "generator": [
+    "archive_compressed/_script/streams.py"
+   ]
+  },
+  "archive_compressed/edge_case/gzip_header_fextra_fname_fcomment_fhcrc.gz": {
+   "category": "archive_compressed/edge_case",
+   "description": "gzip header fextra fname fcomment fhcrc",
+   "expect": "valid",
+   "tags": [],
+   "size": 326,
+   "sha256": "36a491a804d71b784387265db8ddcbc9784653c7dc6b808b0f27e15257c12010",
+   "mime": "application/gzip",
+   "format": "gzip compressed data, has CRC, extra field, has comment, last modified: Mon Jun 24 00:00:00 2013, from Unix, original size modulo 2^32 447",
+   "extension": "gz",
+   "generator": [
+    "archive_compressed/_script/streams.py"
+   ]
+  },
+  "archive_compressed/edge_case/gzip_trailing_garbage.gz": {
+   "category": "archive_compressed/edge_case",
+   "description": "gzip trailing garbage",
+   "expect": "broken",
+   "tags": [],
+   "size": 818,
+   "sha256": "7c9a55b4810b968187d0cc4ac2a0985a34a8870ff13097a836a4f21a992033c4",
+   "mime": "application/gzip",
+   "format": "gzip compressed data, last modified: Mon Jun 24 00:00:00 2013, from Unix, original size modulo 2^32 173163842",
+   "extension": "gz",
+   "generator": [
+    "archive_compressed/_script/streams.py"
+   ]
+  },
+  "archive_compressed/edge_case/gzip_wrong_crc_broken.gz": {
+   "category": "archive_compressed/edge_case",
+   "description": "gzip wrong crc broken",
+   "expect": "broken",
+   "tags": [],
+   "size": 285,
+   "sha256": "b55a169953bbaece2e6d229de55ddd59214f72340165ec4584b127e8a3278bae",
+   "mime": "application/gzip",
+   "format": "gzip compressed data, last modified: Mon Jun 24 00:00:00 2013, from Unix, original size modulo 2^32 447",
+   "extension": "gz",
+   "generator": [
+    "archive_compressed/_script/streams.py"
+   ]
+  },
+  "archive_compressed/edge_case/gzip_wrong_isize_broken.gz": {
+   "category": "archive_compressed/edge_case",
+   "description": "gzip wrong isize broken",
+   "expect": "broken",
+   "tags": [],
+   "size": 285,
+   "sha256": "cae13e4b5b13c5b03bdf451402b1ca5acabd239d9a5042e9de23967b15fd1218",
+   "mime": "application/gzip",
+   "format": "gzip compressed data, last modified: Mon Jun 24 00:00:00 2013, from Unix, original size modulo 2^32 448",
+   "extension": "gz",
+   "generator": [
+    "archive_compressed/_script/streams.py"
    ]
   },
   "archive_compressed/edge_case/nested_zip_in.tar.gz": {
@@ -1293,6 +1666,34 @@
    "extension": "tar",
    "generator": [
     "archive_compressed/_script/edge_case.py"
+   ]
+  },
+  "archive_compressed/edge_case/tar_pax_path_differs_from_header_name.tar": {
+   "category": "archive_compressed/edge_case",
+   "description": "tar pax path differs from header name",
+   "expect": "hostile",
+   "tags": [],
+   "size": 10240,
+   "sha256": "74511f22f32ab2ae91380a4f03c6a5b52f9f9a33126a029faa1f92b21db9c787",
+   "mime": "application/x-tar",
+   "format": "POSIX tar archive",
+   "extension": "tar",
+   "generator": [
+    "archive_compressed/_script/streams.py"
+   ]
+  },
+  "archive_compressed/edge_case/tar_pax_size_overrides_header_size.tar": {
+   "category": "archive_compressed/edge_case",
+   "description": "tar pax size overrides header size",
+   "expect": "hostile",
+   "tags": [],
+   "size": 10240,
+   "sha256": "ed20eff4482399e0d46a3173620ce98c741917f7211ac2ee60aa0b5a92e830bf",
+   "mime": "application/x-tar",
+   "format": "POSIX tar archive",
+   "extension": "tar",
+   "generator": [
+    "archive_compressed/_script/streams.py"
    ]
   },
   "archive_compressed/edge_case/tar_pax_xattrs_acl.tar": {
@@ -1415,6 +1816,42 @@
     "archive_compressed/_script/edge_case.py"
    ]
   },
+  "archive_compressed/edge_case/xz_bomb_1GiB_zeros.xz": {
+   "category": "archive_compressed/edge_case",
+   "description": "xz bomb 1GiB zeros",
+   "expect": "hostile",
+   "tags": [
+    "bomb",
+    "resource_exhaustion"
+   ],
+   "size": 156316,
+   "sha256": "5fdaa047a8405a7aaf28b37f619e874fd1604cb728d7013a022abe9a94149f57",
+   "mime": "application/x-xz",
+   "format": "XZ compressed data, checksum CRC64",
+   "extension": "xz",
+   "generator": [
+    "archive_compressed/_script/Containerfile",
+    "archive_compressed/_script/compressed.py",
+    "archive_compressed/_script/edge_case.py",
+    "archive_compressed/_script/formats_container.sh",
+    "archive_compressed/_script/more.py",
+    "archive_compressed/_script/streams.py"
+   ]
+  },
+  "archive_compressed/edge_case/xz_multi_stream_with_padding.xz": {
+   "category": "archive_compressed/edge_case",
+   "description": "xz multi stream with padding",
+   "expect": "valid",
+   "tags": [],
+   "size": 524,
+   "sha256": "b39ba994b7fec3771320989bd3fc7fe79d74ef756c3f32f2f17e05bcb44be227",
+   "mime": "application/x-xz",
+   "format": "XZ compressed data, checksum CRC64",
+   "extension": "xz",
+   "generator": [
+    "archive_compressed/_script/streams.py"
+   ]
+  },
   "archive_compressed/edge_case/zip_absolute_path.zip": {
    "category": "archive_compressed/edge_case",
    "description": "zip absolute path",
@@ -1446,6 +1883,23 @@
    "extension": "zip",
    "generator": [
     "archive_compressed/_script/edge_case.py"
+   ]
+  },
+  "archive_compressed/edge_case/zip_bomb_overlapping_entries_20GB.zip": {
+   "category": "archive_compressed/edge_case",
+   "description": "zip bomb overlapping entries 20GB",
+   "expect": "hostile",
+   "tags": [
+    "bomb",
+    "resource_exhaustion"
+   ],
+   "size": 109785,
+   "sha256": "39d6a50f78eaece4dcbccbc122778463fd9f5c101a21ab2162d23771e2ddcc5a",
+   "mime": "application/zip",
+   "format": "Zip archive data, at least v2.0 to extract, compression method=deflate",
+   "extension": "zip",
+   "generator": [
+    "archive_compressed/_script/streams.py"
    ]
   },
   "archive_compressed/edge_case/zip_crc_mismatch.zip": {
@@ -1583,6 +2037,20 @@
     "archive_compressed/_script/edge_case.py"
    ]
   },
+  "archive_compressed/edge_case/zip_two_archives_stream_vs_central_directory.zip": {
+   "category": "archive_compressed/edge_case",
+   "description": "zip two archives stream vs central directory",
+   "expect": "hostile",
+   "tags": [],
+   "size": 408,
+   "sha256": "50475ac4f0786412f1eb4ee1b2cfbbd773e4793a3ca389f326776d9a1d9fc7c1",
+   "mime": "application/zip",
+   "format": "Zip archive data, at least v2.0 to extract, compression method=store",
+   "extension": "zip",
+   "generator": [
+    "archive_compressed/_script/streams.py"
+   ]
+  },
   "archive_compressed/edge_case/zip_unix_extra_fields_mode_uid_symlink.zip": {
    "category": "archive_compressed/edge_case",
    "description": "zip unix extra fields mode uid symlink",
@@ -1609,6 +2077,42 @@
    "extension": "zip",
    "generator": [
     "archive_compressed/_script/edge_case.py"
+   ]
+  },
+  "archive_compressed/edge_case/zst_bomb_1GiB_zeros.zst": {
+   "category": "archive_compressed/edge_case",
+   "description": "zst bomb 1GiB zeros",
+   "expect": "hostile",
+   "tags": [
+    "bomb",
+    "resource_exhaustion"
+   ],
+   "size": 32785,
+   "sha256": "9d0e606fa362365c6588c3fcc40db18107a061e26174b29601459cdccf51ac6d",
+   "mime": "application/zstd",
+   "format": "Zstandard compressed data (v0.8+), Dictionary ID: None",
+   "extension": "zst",
+   "generator": [
+    "archive_compressed/_script/Containerfile",
+    "archive_compressed/_script/compressed.py",
+    "archive_compressed/_script/edge_case.py",
+    "archive_compressed/_script/formats_container.sh",
+    "archive_compressed/_script/more.py",
+    "archive_compressed/_script/streams.py"
+   ]
+  },
+  "archive_compressed/edge_case/zstd_skippable_frames.zst": {
+   "category": "archive_compressed/edge_case",
+   "description": "zstd skippable frames",
+   "expect": "valid",
+   "tags": [],
+   "size": 366,
+   "sha256": "8e64465a1b8f1f2bed54a8114764de34fd631ce90b192ae24710636567dbdcd8",
+   "mime": "application/zstd",
+   "format": "Zstandard compressed data (v0.8+), Dictionary ID: None",
+   "extension": "zst",
+   "generator": [
+    "archive_compressed/_script/streams.py"
    ]
   },
   "binary/bytecode/Hello_java25.class": {

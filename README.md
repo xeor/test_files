@@ -60,14 +60,15 @@ Folders starting with `_` hold metadata used to generate the files next to them:
   - `terminal/` - OSC 52 clipboard write, OSC 8 link mismatch, title, CR and cursor-up overwrite, conceal, DECRQSS echo-back, scrollback clear
   - `repo/hostile_repo.tar` - working copy with `.git/config` (fsmonitor, sshCommand, pager, hooksPath, filter, textconv, alias), hooks, `ext::` submodule with `../` path, `.vscode` folderOpen task, `.envrc`, devcontainer, `.mcp.json`, `.claude` hook, `AGENTS.md`/`CLAUDE.md`/`.cursorrules`; extract only in a throwaway place
 - `archive_compressed/`
-  - `archive/` - uncompressed archives: `.tar` (pax, ustar, GNU), `.wim`, `.7z`, `.zip`, ZIP64, zip with comments, split zip (`.z01`, `.z02`, `.zip`), cpio, `ar`, xar, ISO 9660 (Joliet, Rock Ridge), shar, CAB, LZH (`-lh0-`), 7z split in volumes (`.7z.001`...)
-  - `compressed/` - compressed archives: `.7z`, `.tgz`, `.tar.gz`, `.tar.bz2`, `.tar.xz`, `.tar.zst`, `.zip`, password-protected `.zip` (ZipCrypto, AES-256); single files: `.gz`, `.bz2`, `.xz`, `.lzma`, `.zst`, `.br`, `.lz4`, `.Z`, `.zlib`, zstd with a trained dictionary
+  - `archive/` - uncompressed archives: `.tar` (pax, ustar, GNU), `.wim`, `.7z`, `.zip`, ZIP64, zip with comments, split zip (`.z01`, `.z02`, `.zip`), cpio, `ar`, xar, ISO 9660 (Joliet, Rock Ridge), shar, CAB, LZH (`-lh0-`), 7z split in volumes (`.7z.001`...), GNU long name/long link tar, self-extracting zip with a runnable PE stub (offsets adjusted)
+  - `compressed/` - compressed archives: `.7z`, `.tgz`, `.tar.gz`, `.tar.bz2`, `.tar.xz`, `.tar.zst`, `.zip`, password-protected `.zip` (ZipCrypto, AES-256); `.tar.lz4`, `.tar.br`; zip with bzip2/LZMA/zstd methods; 7z with encrypted headers (`p4ssw0rd`); single files: `.gz`, `.bz2`, `.xz`, `.lzma`, `.zst`, `.br`, `.lz4`, `.Z`, `.zlib`, zstd with a trained dictionary, Snappy (framed and raw), LZ4 legacy frame
   - `edge_case/`
     - path traversal (zip slip `../` and `..\`, absolute, symlinks, hardlink), nested, empty, truncated, Unicode filenames
-    - bombs: nested zip (12 KB -> 16 GiB), gzip (1 MB -> 1 GiB), double gzip (2 KB -> 1 GiB)
-    - zip confusion: duplicate entries, local/central name mismatch, CRC mismatch, data prepended (SFX style)
+    - bombs: nested zip (12 KB -> 16 GiB), overlapping entries (110 KB -> 20 GB, no recursion), gzip (1 MB -> 1 GiB), double gzip (2 KB -> 1 GiB), xz, zstd, brotli and 7z (1 GiB)
+    - streams: concatenated gzip members, gzip with FEXTRA/FNAME/FCOMMENT/FHCRC, trailing garbage, wrong ISIZE and CRC; multi-stream xz with padding, zstd skippable frames, bzip2 with several blocks and streams
+    - zip confusion: duplicate entries, local/central name mismatch, CRC mismatch, data prepended (SFX style), two archives in one file (streaming readers see A, central-directory readers see B)
     - zip: streamed (data descriptors), directories only, AES and plain entries mixed (`p4ssw0rd`), Unix extra fields with mode, uid and symlink
-    - tar: devices and FIFO, setuid and world-writable, uid > 2^32, mtime in year 10000, PAX xattrs and ACL, PAX sparse 1.0 (1 MiB file in 10 KiB)
+    - tar: PAX `path` differs from the header name (`../`), PAX `size` overrides the header size, devices and FIFO, setuid and world-writable, uid > 2^32, mtime in year 10000, PAX xattrs and ACL, PAX sparse 1.0 (1 MiB file in 10 KiB)
     - `awkward_filenames.{zip,tar}` - Windows reserved names, trailing dot/space, newline, control and ANSI characters, shell metacharacters, case collisions, NFC vs NFD, RTLO, zero-width, 255-byte names, 100-level deep path
 - `binary/`
   - `bytecode/` - Java class (Java 8 and 25), runnable JAR, Python `.pyc` (hash-based), Lua bytecode
