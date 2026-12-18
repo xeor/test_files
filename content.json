@@ -12854,6 +12854,25 @@
     "forensic/_script/forensic.py"
    ]
   },
+  "forensic/linux/core_c_hello_world_aarch64": {
+   "category": "forensic/linux",
+   "description": "core c hello world aarch64",
+   "expect": "valid",
+   "tags": [
+    "forensic",
+    "incident"
+   ],
+   "size": 2131312,
+   "sha256": "064e9e46e60eaa55f0167e482707fab3f02762d083aec53d1f7653abcad4de4f",
+   "mime": "application/x-coredump",
+   "format": "ELF 64-bit LSB core file, ARM aarch64, version 1 (SYSV), SVR4-style, from '/tmp/tmp.wiCzSCiivG/hello'",
+   "extension": "",
+   "generator": [
+    "forensic/_script/Containerfile",
+    "forensic/_script/forensic.py",
+    "forensic/_script/linux_container.sh"
+   ]
+  },
   "forensic/linux/cron.d_persistence": {
    "category": "forensic/linux",
    "description": "cron.d persistence",
@@ -12907,6 +12926,25 @@
     "forensic/_script/forensic.py"
    ]
   },
+  "forensic/linux/system.journal": {
+   "category": "forensic/linux",
+   "description": "system.journal",
+   "expect": "valid",
+   "tags": [
+    "forensic",
+    "incident"
+   ],
+   "size": 8388608,
+   "sha256": "7d6cea4594c79b6b151b282251df9fb24861aec32e1754918a9e54b61ac56a83",
+   "mime": "application/octet-stream",
+   "format": "Journal file, offline",
+   "extension": "journal",
+   "generator": [
+    "forensic/_script/Containerfile",
+    "forensic/_script/forensic.py",
+    "forensic/_script/linux_container.sh"
+   ]
+  },
   "forensic/linux/utmp": {
    "category": "forensic/linux",
    "description": "utmp",
@@ -12921,8 +12959,7 @@
    "format": "data",
    "extension": "",
    "generator": [
-    "forensic/_script/forensic.py",
-    "forensic/_script/linux_container.sh"
+    "forensic/_script/forensic.py"
    ]
   },
   "forensic/linux/wtmp": {
@@ -12939,8 +12976,7 @@
    "format": "data",
    "extension": "",
    "generator": [
-    "forensic/_script/forensic.py",
-    "forensic/_script/linux_container.sh"
+    "forensic/_script/forensic.py"
    ]
   },
   "forensic/linux/wtmp.db": {
@@ -12957,8 +12993,7 @@
    "format": "SQLite 3.x database, last written using SQLite version 3055000, file counter 2, database pages 2, cookie 0x1, schema 4, UTF-8, version-valid-for 2",
    "extension": "db",
    "generator": [
-    "forensic/_script/forensic.py",
-    "forensic/_script/linux_container.sh"
+    "forensic/_script/forensic.py"
    ]
   },
   "forensic/macos/.DS_Store": {

@@ -33,4 +33,3 @@ arch=$(uname -m)
 gcc -g -O0 -o "$tmp/hello" ../binary/executable/_source/c_hello_world.c
 gdb -batch -ex 'break main' -ex run -ex "gcore $tmp/core" -ex kill "$tmp/hello"
 cp "$tmp/core" "linux/core_c_hello_world_$arch"
-utmpdump linux/wtmp | head -3
