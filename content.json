@@ -6900,7 +6900,8 @@
    "format": "data",
    "extension": "arrow",
    "generator": [
-    "data/_script/countryinfo.py"
+    "data/_script/countryinfo.py",
+    "data/_script/spreadsheet.py"
    ]
   },
   "data/countryinfo.arrows": {
@@ -6914,7 +6915,8 @@
    "format": "data",
    "extension": "arrows",
    "generator": [
-    "data/_script/countryinfo.py"
+    "data/_script/countryinfo.py",
+    "data/_script/spreadsheet.py"
    ]
   },
   "data/countryinfo.avro": {
@@ -6928,7 +6930,8 @@
    "format": "Apache Avro version 1",
    "extension": "avro",
    "generator": [
-    "data/_script/countryinfo.py"
+    "data/_script/countryinfo.py",
+    "data/_script/spreadsheet.py"
    ]
   },
   "data/countryinfo.avsc": {
@@ -6942,7 +6945,8 @@
    "format": "JSON data",
    "extension": "avsc",
    "generator": [
-    "data/_script/countryinfo.py"
+    "data/_script/countryinfo.py",
+    "data/_script/spreadsheet.py"
    ]
   },
   "data/countryinfo.bson": {
@@ -6956,7 +6960,8 @@
    "format": "QDOS object ''",
    "extension": "bson",
    "generator": [
-    "data/_script/countryinfo.py"
+    "data/_script/countryinfo.py",
+    "data/_script/spreadsheet.py"
    ]
   },
   "data/countryinfo.cbor": {
@@ -6970,7 +6975,8 @@
    "format": "data",
    "extension": "cbor",
    "generator": [
-    "data/_script/countryinfo.py"
+    "data/_script/countryinfo.py",
+    "data/_script/spreadsheet.py"
    ]
   },
   "data/countryinfo.csv": {
@@ -6984,7 +6990,8 @@
    "format": "CSV text",
    "extension": "csv",
    "generator": [
-    "data/_script/countryinfo.py"
+    "data/_script/countryinfo.py",
+    "data/_script/spreadsheet.py"
    ]
   },
   "data/countryinfo.edn": {
@@ -6998,7 +7005,8 @@
    "format": "ASCII text",
    "extension": "edn",
    "generator": [
-    "data/_script/countryinfo.py"
+    "data/_script/countryinfo.py",
+    "data/_script/spreadsheet.py"
    ]
   },
   "data/countryinfo.feather": {
@@ -7012,7 +7020,8 @@
    "format": "data",
    "extension": "feather",
    "generator": [
-    "data/_script/countryinfo.py"
+    "data/_script/countryinfo.py",
+    "data/_script/spreadsheet.py"
    ]
   },
   "data/countryinfo.h5": {
@@ -7026,7 +7035,8 @@
    "format": "Hierarchical Data Format (version 5) data",
    "extension": "h5",
    "generator": [
-    "data/_script/countryinfo.py"
+    "data/_script/countryinfo.py",
+    "data/_script/spreadsheet.py"
    ]
   },
   "data/countryinfo.hcl": {
@@ -7040,7 +7050,8 @@
    "format": "ASCII text",
    "extension": "hcl",
    "generator": [
-    "data/_script/countryinfo.py"
+    "data/_script/countryinfo.py",
+    "data/_script/spreadsheet.py"
    ]
   },
   "data/countryinfo.ini": {
@@ -7054,7 +7065,8 @@
    "format": "ASCII text",
    "extension": "ini",
    "generator": [
-    "data/_script/countryinfo.py"
+    "data/_script/countryinfo.py",
+    "data/_script/spreadsheet.py"
    ]
   },
   "data/countryinfo.json": {
@@ -7068,7 +7080,8 @@
    "format": "JSON data",
    "extension": "json",
    "generator": [
-    "data/_script/countryinfo.py"
+    "data/_script/countryinfo.py",
+    "data/_script/spreadsheet.py"
    ]
   },
   "data/countryinfo.json5": {
@@ -7082,7 +7095,8 @@
    "format": "ASCII text",
    "extension": "json5",
    "generator": [
-    "data/_script/countryinfo.py"
+    "data/_script/countryinfo.py",
+    "data/_script/spreadsheet.py"
    ]
   },
   "data/countryinfo.jsonc": {
@@ -7096,7 +7110,8 @@
    "format": "ASCII text",
    "extension": "jsonc",
    "generator": [
-    "data/_script/countryinfo.py"
+    "data/_script/countryinfo.py",
+    "data/_script/spreadsheet.py"
    ]
   },
   "data/countryinfo.msgpack": {
@@ -7110,7 +7125,8 @@
    "format": "data",
    "extension": "msgpack",
    "generator": [
-    "data/_script/countryinfo.py"
+    "data/_script/countryinfo.py",
+    "data/_script/spreadsheet.py"
    ]
   },
   "data/countryinfo.ndjson": {
@@ -7124,7 +7140,23 @@
    "format": "JSON data",
    "extension": "ndjson",
    "generator": [
-    "data/_script/countryinfo.py"
+    "data/_script/countryinfo.py",
+    "data/_script/spreadsheet.py"
+   ]
+  },
+  "data/countryinfo.numbers": {
+   "category": "data",
+   "description": "countryinfo.numbers",
+   "expect": "valid",
+   "tags": [],
+   "size": 93312,
+   "sha256": "8ac135d0f3916bec0787aa6be779993a853dc02d200b464359f12849b39f4e51",
+   "mime": "application/zip",
+   "format": "Zip archive data, at least v2.0 to extract, compression method=store",
+   "extension": "numbers",
+   "generator": [
+    "data/_script/countryinfo.py",
+    "data/_script/spreadsheet.py"
    ]
   },
   "data/countryinfo.ods": {
@@ -7138,7 +7170,8 @@
    "format": "OpenDocument Spreadsheet",
    "extension": "ods",
    "generator": [
-    "data/_script/countryinfo.py"
+    "data/_script/countryinfo.py",
+    "data/_script/spreadsheet.py"
    ]
   },
   "data/countryinfo.orc": {
@@ -7152,7 +7185,8 @@
    "format": "Apache ORC",
    "extension": "orc",
    "generator": [
-    "data/_script/countryinfo.py"
+    "data/_script/countryinfo.py",
+    "data/_script/spreadsheet.py"
    ]
   },
   "data/countryinfo.parquet": {
@@ -7166,7 +7200,8 @@
    "format": "Apache Parquet",
    "extension": "parquet",
    "generator": [
-    "data/_script/countryinfo.py"
+    "data/_script/countryinfo.py",
+    "data/_script/spreadsheet.py"
    ]
   },
   "data/countryinfo.pb": {
@@ -7180,7 +7215,8 @@
    "format": "data",
    "extension": "pb",
    "generator": [
-    "data/_script/countryinfo.py"
+    "data/_script/countryinfo.py",
+    "data/_script/spreadsheet.py"
    ]
   },
   "data/countryinfo.plist": {
@@ -7194,7 +7230,8 @@
    "format": "XML 1.0 document text, ASCII text",
    "extension": "plist",
    "generator": [
-    "data/_script/countryinfo.py"
+    "data/_script/countryinfo.py",
+    "data/_script/spreadsheet.py"
    ]
   },
   "data/countryinfo.properties": {
@@ -7208,7 +7245,8 @@
    "format": "ASCII text",
    "extension": "properties",
    "generator": [
-    "data/_script/countryinfo.py"
+    "data/_script/countryinfo.py",
+    "data/_script/spreadsheet.py"
    ]
   },
   "data/countryinfo.python_pickle": {
@@ -7222,7 +7260,8 @@
    "format": "data",
    "extension": "python_pickle",
    "generator": [
-    "data/_script/countryinfo.py"
+    "data/_script/countryinfo.py",
+    "data/_script/spreadsheet.py"
    ]
   },
   "data/countryinfo.sqlite": {
@@ -7236,7 +7275,8 @@
    "format": "SQLite 3.x database, last written using SQLite version 3054001, file counter 3, database pages 4, cookie 0x2, schema 4, UTF-8, version-valid-for 3",
    "extension": "sqlite",
    "generator": [
-    "data/_script/countryinfo.py"
+    "data/_script/countryinfo.py",
+    "data/_script/spreadsheet.py"
    ]
   },
   "data/countryinfo.toml": {
@@ -7250,7 +7290,23 @@
    "format": "ASCII text",
    "extension": "toml",
    "generator": [
-    "data/_script/countryinfo.py"
+    "data/_script/countryinfo.py",
+    "data/_script/spreadsheet.py"
+   ]
+  },
+  "data/countryinfo.xls": {
+   "category": "data",
+   "description": "countryinfo",
+   "expect": "valid",
+   "tags": [],
+   "size": 5632,
+   "sha256": "76a674502ec57c5bc265d32bc64149bfdb1cc16b063ae12769659ad2ca4aadc7",
+   "mime": "application/vnd.ms-excel",
+   "format": "CDFV2 Microsoft Excel",
+   "extension": "xls",
+   "generator": [
+    "data/_script/countryinfo.py",
+    "data/_script/spreadsheet.py"
    ]
   },
   "data/countryinfo.xlsx": {
@@ -7264,7 +7320,8 @@
    "format": "Microsoft Excel 2007+",
    "extension": "xlsx",
    "generator": [
-    "data/_script/countryinfo.py"
+    "data/_script/countryinfo.py",
+    "data/_script/spreadsheet.py"
    ]
   },
   "data/countryinfo.xml": {
@@ -7278,7 +7335,8 @@
    "format": "XML 1.0 document text, ASCII text",
    "extension": "xml",
    "generator": [
-    "data/_script/countryinfo.py"
+    "data/_script/countryinfo.py",
+    "data/_script/spreadsheet.py"
    ]
   },
   "data/countryinfo.yaml": {
@@ -7292,7 +7350,8 @@
    "format": "ASCII text",
    "extension": "yaml",
    "generator": [
-    "data/_script/countryinfo.py"
+    "data/_script/countryinfo.py",
+    "data/_script/spreadsheet.py"
    ]
   },
   "data/countryinfo_binary.plist": {
@@ -7581,6 +7640,62 @@
    "extension": "tsv",
    "generator": [
     "data/_script/countryinfo.py"
+   ]
+  },
+  "data/edge_case/xlsx_date_system_1904.xlsx": {
+   "category": "data/edge_case",
+   "description": "xlsx date system 1904",
+   "expect": "valid",
+   "tags": [],
+   "size": 4961,
+   "sha256": "187e75cc80b195bf5a481c18f34cb8d91776a7ad11caa0c0900f502b8d987601",
+   "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+   "format": "Microsoft Excel 2007+",
+   "extension": "xlsx",
+   "generator": [
+    "data/_script/spreadsheet.py"
+   ]
+  },
+  "data/edge_case/xlsx_dates_1900_leap_year_bug.xlsx": {
+   "category": "data/edge_case",
+   "description": "xlsx dates 1900 leap year bug",
+   "expect": "valid",
+   "tags": [],
+   "size": 5119,
+   "sha256": "0944214695331d38065f32599e23ebdce362d2611bb06effbb81d7bc719d3aeb",
+   "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+   "format": "Microsoft Excel 2007+",
+   "extension": "xlsx",
+   "generator": [
+    "data/_script/spreadsheet.py"
+   ]
+  },
+  "data/edge_case/xlsx_formulas_names_merged_hidden_sheets.xlsx": {
+   "category": "data/edge_case",
+   "description": "xlsx formulas names merged hidden sheets",
+   "expect": "valid",
+   "tags": [],
+   "size": 8523,
+   "sha256": "38877a2fd4b198963fafb79a3aa58b1d0238e77b0a95945f7fdcb114c8474da5",
+   "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+   "format": "Microsoft Excel 2007+",
+   "extension": "xlsx",
+   "generator": [
+    "data/_script/spreadsheet.py"
+   ]
+  },
+  "data/edge_case/xlsx_last_cell_xfd1048576.xlsx": {
+   "category": "data/edge_case",
+   "description": "xlsx last cell xfd1048576",
+   "expect": "valid",
+   "tags": [],
+   "size": 4863,
+   "sha256": "2e4dd7f63f94eb6626fde2b0290d65619e52010be0b9a85f4990a6fe0d776f23",
+   "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+   "format": "Microsoft Excel 2007+",
+   "extension": "xlsx",
+   "generator": [
+    "data/_script/spreadsheet.py"
    ]
   },
   "data/edge_case/xml_billion_laughs.xml": {
@@ -13922,6 +14037,7 @@
     "text/_script/documents.py",
     "text/_script/edge_case.py",
     "text/_script/formats.py",
+    "text/_script/office_external.py",
     "text/_script/pdf_variants.py",
     "text/_script/vba.py"
    ]
@@ -13940,6 +14056,7 @@
     "text/_script/documents.py",
     "text/_script/edge_case.py",
     "text/_script/formats.py",
+    "text/_script/office_external.py",
     "text/_script/pdf_variants.py",
     "text/_script/vba.py"
    ]
@@ -13958,6 +14075,7 @@
     "text/_script/documents.py",
     "text/_script/edge_case.py",
     "text/_script/formats.py",
+    "text/_script/office_external.py",
     "text/_script/pdf_variants.py",
     "text/_script/vba.py"
    ]
@@ -13976,6 +14094,7 @@
     "text/_script/documents.py",
     "text/_script/edge_case.py",
     "text/_script/formats.py",
+    "text/_script/office_external.py",
     "text/_script/pdf_variants.py",
     "text/_script/vba.py"
    ]
@@ -13994,6 +14113,7 @@
     "text/_script/documents.py",
     "text/_script/edge_case.py",
     "text/_script/formats.py",
+    "text/_script/office_external.py",
     "text/_script/pdf_variants.py",
     "text/_script/vba.py"
    ]
@@ -14012,6 +14132,7 @@
     "text/_script/documents.py",
     "text/_script/edge_case.py",
     "text/_script/formats.py",
+    "text/_script/office_external.py",
     "text/_script/pdf_variants.py",
     "text/_script/vba.py"
    ]
@@ -14030,6 +14151,7 @@
     "text/_script/documents.py",
     "text/_script/edge_case.py",
     "text/_script/formats.py",
+    "text/_script/office_external.py",
     "text/_script/pdf_variants.py",
     "text/_script/vba.py"
    ]
@@ -14048,6 +14170,7 @@
     "text/_script/documents.py",
     "text/_script/edge_case.py",
     "text/_script/formats.py",
+    "text/_script/office_external.py",
     "text/_script/pdf_variants.py",
     "text/_script/vba.py"
    ]
@@ -14066,6 +14189,7 @@
     "text/_script/documents.py",
     "text/_script/edge_case.py",
     "text/_script/formats.py",
+    "text/_script/office_external.py",
     "text/_script/pdf_variants.py",
     "text/_script/vba.py"
    ]
@@ -14084,6 +14208,7 @@
     "text/_script/documents.py",
     "text/_script/edge_case.py",
     "text/_script/formats.py",
+    "text/_script/office_external.py",
     "text/_script/pdf_variants.py",
     "text/_script/vba.py"
    ]
@@ -14102,6 +14227,7 @@
     "text/_script/documents.py",
     "text/_script/edge_case.py",
     "text/_script/formats.py",
+    "text/_script/office_external.py",
     "text/_script/pdf_variants.py",
     "text/_script/vba.py"
    ]
@@ -14120,6 +14246,7 @@
     "text/_script/documents.py",
     "text/_script/edge_case.py",
     "text/_script/formats.py",
+    "text/_script/office_external.py",
     "text/_script/pdf_variants.py",
     "text/_script/vba.py"
    ]
@@ -14506,6 +14633,7 @@
     "text/_script/documents.py",
     "text/_script/edge_case.py",
     "text/_script/formats.py",
+    "text/_script/office_external.py",
     "text/_script/pdf_variants.py",
     "text/_script/vba.py"
    ]
@@ -14524,6 +14652,7 @@
     "text/_script/documents.py",
     "text/_script/edge_case.py",
     "text/_script/formats.py",
+    "text/_script/office_external.py",
     "text/_script/pdf_variants.py",
     "text/_script/vba.py"
    ]
@@ -14542,6 +14671,7 @@
     "text/_script/documents.py",
     "text/_script/edge_case.py",
     "text/_script/formats.py",
+    "text/_script/office_external.py",
     "text/_script/pdf_variants.py",
     "text/_script/vba.py"
    ]
@@ -14560,6 +14690,7 @@
     "text/_script/documents.py",
     "text/_script/edge_case.py",
     "text/_script/formats.py",
+    "text/_script/office_external.py",
     "text/_script/pdf_variants.py",
     "text/_script/vba.py"
    ]
