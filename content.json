@@ -7910,7 +7910,8 @@
    "format": "HTML document text, ASCII text",
    "extension": "mbox",
    "generator": [
-    "email/_script/messages.py"
+    "email/_script/messages.py",
+    "email/_script/variants.py"
    ]
   },
   "email/mailbox/plain_text.emlx": {
@@ -8012,7 +8013,8 @@
    "format": "PEM RSA private key",
    "extension": "pem",
    "generator": [
-    "email/_script/messages.py"
+    "email/_script/messages.py",
+    "email/_script/variants.py"
    ]
   },
   "email/message/dkim_signed.eml": {
@@ -8103,6 +8105,20 @@
     "email/_script/messages.py"
    ]
   },
+  "email/message/outlook_attachment.msg": {
+   "category": "email",
+   "description": "outlook attachment (message)",
+   "expect": "valid",
+   "tags": [],
+   "size": 9216,
+   "sha256": "16c201804e875cdc1ed59a9e7daafddd2acf446457a86ef49d6b3f07c5a7a1b9",
+   "mime": "application/vnd.ms-outlook",
+   "format": "CDFV2 Microsoft Outlook Message",
+   "extension": "msg",
+   "generator": [
+    "email/_script/outlook.py"
+   ]
+  },
   "email/message/phishing_display_name_spoof_link_mismatch.eml": {
    "category": "email",
    "description": "phishing display name spoof link mismatch (message)",
@@ -8175,6 +8191,20 @@
     "email/_script/messages.py"
    ]
   },
+  "email/message/tnef_winmail_dat_attachment.eml": {
+   "category": "email",
+   "description": "tnef winmail dat attachment (message)",
+   "expect": "valid",
+   "tags": [],
+   "size": 2241,
+   "sha256": "6d4e3f927a2dea2dd0ebd8a2b660f617d26a238be1f1cfccad82a2b5f218bc22",
+   "mime": "message/rfc822",
+   "format": "news or mail text, ASCII text, with CRLF line terminators",
+   "extension": "eml",
+   "generator": [
+    "email/_script/outlook.py"
+   ]
+  },
   "email/message/unicode_headers_encoded_words.eml": {
    "category": "email",
    "description": "unicode headers encoded words (message)",
@@ -8187,6 +8217,20 @@
    "extension": "eml",
    "generator": [
     "email/_script/messages.py"
+   ]
+  },
+  "email/message/winmail.dat": {
+   "category": "email",
+   "description": "winmail (message)",
+   "expect": "valid",
+   "tags": [],
+   "size": 1106,
+   "sha256": "d8876b94b2caf302403d8663195f5d53a39841469c8d17499e5ff63a769a548b",
+   "mime": "application/vnd.ms-tnef",
+   "format": "Transport Neutral Encapsulation Format",
+   "extension": "dat",
+   "generator": [
+    "email/_script/outlook.py"
    ]
   },
   "font/test_files.otf": {

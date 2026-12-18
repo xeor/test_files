@@ -103,7 +103,7 @@ Folders starting with `_` hold metadata used to generate the files next to them:
     - XLSX: formulas without cached values (circular, `#DIV/0!`, defined name), merged cells, hidden and veryHidden sheets, validation, comments; 1904 date system; 1900 leap year bug (serial 60); last cell XFD1048576
     - CSV: formula injection, quoted newlines, `;` and decimal comma, ragged rows, null spellings, BOM, CRLF, no/duplicate header, leading zeros, TSV
 - `email/`
-  - `message/` - `.eml`: plain, HTML alternative, attachments, inline CID image, RFC 2047 Unicode headers, forwarded `message/rfc822`, bounce (DSN), calendar invitation, 100-level nested multipart, dangerous attachment names, phishing (display-name spoof, link mismatch, failed SPF/DMARC), DKIM signed and body modified (key and DNS record included), S/MIME signed (detached, opaque) and encrypted with `crypto/certificate/chain`
+  - `message/` - `.eml`: plain, HTML alternative, attachments, inline CID image, RFC 2047 Unicode headers, forwarded `message/rfc822`, bounce (DSN), calendar invitation, 100-level nested multipart, dangerous attachment names, phishing (display-name spoof, link mismatch, failed SPF/DMARC), DKIM signed and body modified (key and DNS record included), S/MIME signed (detached, opaque) and encrypted with `crypto/certificate/chain`; Outlook `.msg` with attachment, TNEF `winmail.dat` (alone and in an `.eml`)
   - `mailbox/` - mbox, Apple Mail `.emlx`
   - `calendar_contact/` - iCalendar (time zone, RRULE, EXDATE, alarm, all-day, VTODO, invitation), vCard 3.0 (with photo) and 4.0
 - `font/` - tiny font "Test Files" (blocky `TESFIL`, digits as boxes): TTF, OTF (CFF), WOFF, WOFF2, TTC collection

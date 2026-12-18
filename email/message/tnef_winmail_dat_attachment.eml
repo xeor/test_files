@@ -1,0 +1,42 @@
+From: Jane Doe <jane.doe@example.com>
+To: John Doe <john.doe@test-files.example>
+Subject: Rich text message from Outlook (TNEF winmail.dat)
+Date: Mon, 24 Jun 2013 12:00:00 +0000
+Message-ID: <tnef.1@test-files.example>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============8255592693407069460=="
+
+--===============8255592693407069460==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+The attachment lorem.txt is inside winmail.dat.
+
+--===============8255592693407069460==
+Content-Type: application/ms-tnef
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="winmail.dat"
+MIME-Version: 1.0
+
+eJ8+IgEAAQaQCAAEAAAAAAABAAEAAQeQBgAIAAAA5AQAAAAAAADoAAEIgAcAGAAAAElQTS5NaWNy
+b3NvZnQgTWFpbC5Ob3RlADEIAQSAAQAgAAAAT3V0bG9vayBtZXNzYWdlIHdpdGggYXR0YWNobWVu
+dAAXDAEFgAMADgAAAN0HBgAYAAwAAAAAAAEADwEBDIACAMABAABMb3JlbSBpcHN1bSBkb2xvciBz
+aXQgYW1ldCwgY29uc2VjdGV0dXIgYWRpcGlzaWNpbmcgZWxpdCwgc2VkIGRvIGVpdXNtb2QgdGVt
+cG9yIGluY2lkaWR1bnQgdXQgbGFib3JlIGV0IGRvbG9yZSBtYWduYSBhbGlxdWEuIFV0IGVuaW0g
+YWQgbWluaW0gdmVuaWFtLCBxdWlzIG5vc3RydWQgZXhlcmNpdGF0aW9uIHVsbGFtY28gbGFib3Jp
+cyBuaXNpIHV0IGFsaXF1aXAgZXggZWEgY29tbW9kbyBjb25zZXF1YXQuIER1aXMgYXV0ZSBpcnVy
+ZSBkb2xvciBpbiByZXByZWhlbmRlcml0IGluIHZvbHVwdGF0ZSB2ZWxpdCBlc3NlIGNpbGx1bSBk
+b2xvcmUgZXUgZnVnaWF0IG51bGxhIHBhcmlhdHVyLiBFeGNlcHRldXIgc2ludCBvY2NhZWNhdCBj
+dXBpZGF0YXQgbm9uIHByb2lkZW50LCBzdW50IGluIGN1bHBhIHF1aSBvZmZpY2lhIGRlc2VydW50
+IG1vbGxpdCBhbmltIGlkIGVzdCBsYWJvcnVtLgoAe6UCApAGAA4AAAABAP////8AAAAAAAAAAP0D
+AhCAAQAKAAAAbG9yZW0udHh0AK0DAg+ABgC/AQAATG9yZW0gaXBzdW0gZG9sb3Igc2l0IGFtZXQs
+IGNvbnNlY3RldHVyIGFkaXBpc2ljaW5nIGVsaXQsIHNlZCBkbyBlaXVzbW9kIHRlbXBvciBpbmNp
+ZGlkdW50IHV0IGxhYm9yZSBldCBkb2xvcmUgbWFnbmEgYWxpcXVhLiBVdCBlbmltIGFkIG1pbmlt
+IHZlbmlhbSwgcXVpcyBub3N0cnVkIGV4ZXJjaXRhdGlvbiB1bGxhbWNvIGxhYm9yaXMgbmlzaSB1
+dCBhbGlxdWlwIGV4IGVhIGNvbW1vZG8gY29uc2VxdWF0LiBEdWlzIGF1dGUgaXJ1cmUgZG9sb3Ig
+aW4gcmVwcmVoZW5kZXJpdCBpbiB2b2x1cHRhdGUgdmVsaXQgZXNzZSBjaWxsdW0gZG9sb3JlIGV1
+IGZ1Z2lhdCBudWxsYSBwYXJpYXR1ci4gRXhjZXB0ZXVyIHNpbnQgb2NjYWVjYXQgY3VwaWRhdGF0
+IG5vbiBwcm9pZGVudCwgc3VudCBpbiBjdWxwYSBxdWkgb2ZmaWNpYSBkZXNlcnVudCBtb2xsaXQg
+YW5pbSBpZCBlc3QgbGFib3J1bS4Ke6U=
+
+--===============8255592693407069460==--
