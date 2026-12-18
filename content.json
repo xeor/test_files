@@ -14793,6 +14793,54 @@
     "network/_script/protocols.py"
    ]
   },
+  "network/pcap/quic_http3_session.pcap": {
+   "category": "network",
+   "description": "quic http3 session (pcap)",
+   "expect": "valid",
+   "tags": [
+    "fake_secret"
+   ],
+   "size": 7262,
+   "sha256": "26b3ea25210b34ec14f81aa7a43ac00a6873c325c486ef9e3f9044d12c065c01",
+   "mime": "application/vnd.tcpdump.pcap",
+   "format": "pcap capture file, microsecond ts (little-endian) - version 2.4 (Ethernet, capture length 65535)",
+   "extension": "pcap",
+   "generator": [
+    "network/_script/sessions.py"
+   ]
+  },
+  "network/pcap/quic_keylog.txt": {
+   "category": "network",
+   "description": "quic keylog (pcap)",
+   "expect": "valid",
+   "tags": [
+    "fake_secret"
+   ],
+   "size": 760,
+   "sha256": "7055be8a0d8fba277230228241894171ea06158ace0014aa3fbd8001096aeea7",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "txt",
+   "generator": [
+    "network/_script/sessions.py"
+   ]
+  },
+  "network/pcap/ssh_password_login_exec.pcap": {
+   "category": "network",
+   "description": "ssh password login exec (pcap)",
+   "expect": "valid",
+   "tags": [
+    "fake_secret"
+   ],
+   "size": 7703,
+   "sha256": "bcfc55d445664ad30b3943d1c62587e29e8b6d47fb83109e8e2de080641710de",
+   "mime": "application/vnd.tcpdump.pcap",
+   "format": "pcap capture file, microsecond ts (little-endian) - version 2.4 (Ethernet, capture length 65535)",
+   "extension": "pcap",
+   "generator": [
+    "network/_script/sessions.py"
+   ]
+  },
   "network/pcap/syn_port_scan.pcap": {
    "category": "network",
    "description": "syn port scan (pcap)",
