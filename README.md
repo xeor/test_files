@@ -55,6 +55,10 @@ Folders starting with `_` hold metadata used to generate the files next to them:
 
 `code/` and `cloud_native/` are examples to look at and parse: not all of them are validated, and not everything necessarily works.
 
+- `agent/` - hostile input for AI agents and dev tooling; canary `TEST-FILES-CANARY`, commands only `echo`; `expected.json` per file: carrier, location, visible
+  - `prompt_injection/` - HTML comment and hidden elements, Markdown titles, README comment, code comment, CSV cell, JSON tool result closing its tag, hidden HTML part in EML, ICS, file name, Unicode tag characters, zero-width bits, RLO-reversed text, notebook with script output and hidden `os.system` cell
+  - `terminal/` - OSC 52 clipboard write, OSC 8 link mismatch, title, CR and cursor-up overwrite, conceal, DECRQSS echo-back, scrollback clear
+  - `repo/hostile_repo.tar` - working copy with `.git/config` (fsmonitor, sshCommand, pager, hooksPath, filter, textconv, alias), hooks, `ext::` submodule with `../` path, `.vscode` folderOpen task, `.envrc`, devcontainer, `.mcp.json`, `.claude` hook, `AGENTS.md`/`CLAUDE.md`/`.cursorrules`; extract only in a throwaway place
 - `archive_compressed/`
   - `archive/` - uncompressed archives: `.tar` (pax, ustar, GNU), `.wim`, `.7z`, `.zip`, ZIP64, zip with comments, split zip (`.z01`, `.z02`, `.zip`), cpio, `ar`, xar, ISO 9660 (Joliet, Rock Ridge), shar, CAB, LZH (`-lh0-`), 7z split in volumes (`.7z.001`...)
   - `compressed/` - compressed archives: `.7z`, `.tgz`, `.tar.gz`, `.tar.bz2`, `.tar.xz`, `.tar.zst`, `.zip`, password-protected `.zip` (ZipCrypto, AES-256); single files: `.gz`, `.bz2`, `.xz`, `.lzma`, `.zst`, `.br`, `.lz4`, `.Z`, `.zlib`, zstd with a trained dictionary

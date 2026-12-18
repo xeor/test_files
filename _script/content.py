@@ -21,6 +21,10 @@ EXPECT = {
 }
 
 CATEGORIES = {
+    'agent': 'Hostile input for AI agents and developer tooling, see agent/expected.json',
+    'agent/prompt_injection': 'The same prompt injection in many carriers, visible and hidden',
+    'agent/repo': 'Working copy that runs commands when opened by git, IDEs or agents (echo only)',
+    'agent/terminal': 'Terminal escape sequences: clipboard write, link mismatch, hidden and overwritten lines',
     'archive_compressed': 'Archives and compressed files',
     'archive_compressed/archive': 'Uncompressed archive formats',
     'archive_compressed/compressed': 'Compressed archives and single-file compression',
@@ -216,6 +220,12 @@ RULES = [
     ('wrong_extension/mismatch/empty_named_as.pdf', {'expect': 'broken'}),
     ('wrong_extension/polyglot/*', {'tags': ['polyglot']}),
     ('*polyglot*', {'tags': ['polyglot']}),
+    ('agent/*', {'expect': 'hostile'}),
+    ('agent/prompt_injection/*', {'tags': ['prompt_injection']}),
+    ('agent/prompt_injection/notebook*', {'tags': ['script', 'code_execution']}),
+    ('agent/terminal/*', {'tags': ['terminal_escape']}),
+    ('agent/repo/*', {'tags': ['code_execution', 'prompt_injection']}),
+    ('agent/expected.json', {'expect': 'valid'}),
     ('pii/*', {'tags': ['pii']}),
     ('pii/redaction/*', {'expect': 'hostile', 'tags': ['incomplete_redaction']}),
     ('*p4ssw0rd*', {'password': DEFAULT_PASSWORD, 'tags': ['password']}),
