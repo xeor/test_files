@@ -22,7 +22,10 @@
   "cloud_native": "Kubernetes, containers, IaC, CI/CD, policies, logs, supply chain (examples, not all validated)",
   "code": "Source code",
   "code/countryinfo": "The same program in many languages, reading data/countryinfo.*",
+  "code/diff": "Unified, context and git diffs, format-patch mbox, broken and path traversal patches",
   "code/edge_case": "Trojan Source, homoglyphs, BOM, line endings, polyglots",
+  "code/merge_conflict": "Conflict markers in merge, diff3 and zdiff3 style",
+  "code/repo": "Git bundle with a fake secret in its history",
   "code/vulnerable": "Deliberately vulnerable code, outdated dependencies, fake secrets",
   "crypto": "Keys, certificates, encrypted files, hashes and tokens",
   "crypto/certificate": "X.509 certificates",
@@ -3740,7 +3743,10 @@
    "sha256": "1cf12fd80d7295c2ae644e80c17a1c236e88a463787a8239d6c94fd846630f9b",
    "mime": "text/x-shellscript",
    "format": "Bourne-Again shell script text executable, ASCII text",
-   "extension": "bash"
+   "extension": "bash",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/countryinfo/c/countryinfo.c": {
    "category": "code/countryinfo",
@@ -3751,7 +3757,10 @@
    "sha256": "62355f295ea626f6e66ad4f6d4050648414da4f77cc338ed682a90e22eb013f0",
    "mime": "text/x-c",
    "format": "c program text, ASCII text",
-   "extension": "c"
+   "extension": "c",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/countryinfo/clojure/countryinfo.clj": {
    "category": "code/countryinfo",
@@ -3762,7 +3771,10 @@
    "sha256": "9ae51a4bf5c8a503b1157cc846e3d09670d67f789d33ef701a5732310f0a8019",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "clj"
+   "extension": "clj",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/countryinfo/clojure/deps.edn": {
    "category": "code/countryinfo",
@@ -3773,7 +3785,10 @@
    "sha256": "720891f2c3fa040c64ae161248559c35dbee66ae7cb1587dfa97236bad1bba56",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "edn"
+   "extension": "edn",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/countryinfo/cpp/countryinfo.cpp": {
    "category": "code/countryinfo",
@@ -3784,7 +3799,10 @@
    "sha256": "ab8a3fd7e825af3e4f1515518cee1b0c862c933a64d7388dfd1dcbf851f540e0",
    "mime": "text/x-c",
    "format": "c program text, ASCII text",
-   "extension": "cpp"
+   "extension": "cpp",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/countryinfo/csharp/CountryInfo.cs": {
    "category": "code/countryinfo",
@@ -3795,7 +3813,10 @@
    "sha256": "8d651e076ffd5541200cf12109bcb4ed76a688645b665d3b3ac22e1279e4f175",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "cs"
+   "extension": "cs",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/countryinfo/csharp/CountryInfo.csproj": {
    "category": "code/countryinfo",
@@ -3806,7 +3827,10 @@
    "sha256": "cdd6f0b4e4b9c72196431282fc7f42508e52e0f6a10b88a948a157bbdabd220b",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "csproj"
+   "extension": "csproj",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/countryinfo/dart/countryinfo.dart": {
    "category": "code/countryinfo",
@@ -3817,7 +3841,10 @@
    "sha256": "cbfe68e905147ca061ef3e182a18cddfefc838c32b84c189bf28e0c68a7dd481",
    "mime": "text/x-java",
    "format": "Java source text, ASCII text",
-   "extension": "dart"
+   "extension": "dart",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/countryinfo/dart/pubspec.yaml": {
    "category": "code/countryinfo",
@@ -3828,7 +3855,10 @@
    "sha256": "e13e0d41d4666ae83287d004a819ccab49693430a0077f30a7463de2b9acb997",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "yaml"
+   "extension": "yaml",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/countryinfo/elixir/countryinfo.exs": {
    "category": "code/countryinfo",
@@ -3839,7 +3869,10 @@
    "sha256": "4cde01a5403f780f7d4229cc367c17770a1a3f12c12835a688e0d1500b4db81e",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "exs"
+   "extension": "exs",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/countryinfo/elixir/mix.exs": {
    "category": "code/countryinfo",
@@ -3850,7 +3883,10 @@
    "sha256": "2e9bd95749e3b8d3f883114daaa282edac4b12956e296b7aaf51ca1a5c28a3fc",
    "mime": "text/x-ruby",
    "format": "Ruby script text, ASCII text",
-   "extension": "exs"
+   "extension": "exs",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/countryinfo/erlang/countryinfo.erl": {
    "category": "code/countryinfo",
@@ -3861,7 +3897,10 @@
    "sha256": "a0feee5a13e13a621afe40644272305a18924f640330fa045a5e6798f0b21abb",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "erl"
+   "extension": "erl",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/countryinfo/erlang/rebar.config": {
    "category": "code/countryinfo",
@@ -3872,7 +3911,10 @@
    "sha256": "a9cc99ba3d301e494acd6bf565025fa26185242923dfde9ed26b8c7e8c8cdbc1",
    "mime": "text/csv",
    "format": "CSV text",
-   "extension": "config"
+   "extension": "config",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/countryinfo/fish/countryinfo.fish": {
    "category": "code/countryinfo",
@@ -3883,7 +3925,10 @@
    "sha256": "d67924ba6943554af7009e26b16ccd992c306dbb13da0a08d76f7615053ca0b0",
    "mime": "text/x-shellscript",
    "format": "fish shell script text executable, ASCII text",
-   "extension": "fish"
+   "extension": "fish",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/countryinfo/fortran/countryinfo.f90": {
    "category": "code/countryinfo",
@@ -3894,7 +3939,10 @@
    "sha256": "27589f0e090fcb89b3ce2d956faeea4dff0b72646f82123ee9dc2749d482a27e",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "f90"
+   "extension": "f90",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/countryinfo/go/countryinfo.go": {
    "category": "code/countryinfo",
@@ -3905,7 +3953,10 @@
    "sha256": "bfeaa25a436919c7fc4eafe4a7d5d0101f1a2bb6d9fdb33ab1d101b8f5155af6",
    "mime": "text/x-c",
    "format": "c program text, ASCII text",
-   "extension": "go"
+   "extension": "go",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/countryinfo/go/go.mod": {
    "category": "code/countryinfo",
@@ -3916,7 +3967,10 @@
    "sha256": "a46a784ae5b4f55a3423095522272256c50179d9b253ad73476621b2a5ce4ee7",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "mod"
+   "extension": "mod",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/countryinfo/haskell/countryinfo.cabal": {
    "category": "code/countryinfo",
@@ -3927,7 +3981,10 @@
    "sha256": "db74321a29dafa894a412e6d0fab1265fd69477f1edb0760feb6d79b1b06a26f",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "cabal"
+   "extension": "cabal",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/countryinfo/haskell/countryinfo.hs": {
    "category": "code/countryinfo",
@@ -3938,7 +3995,10 @@
    "sha256": "8ac2f8fd77f31f2ff952e303fdd9ef9431a56e69630bb9e950bb6a8342c14508",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "hs"
+   "extension": "hs",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/countryinfo/java/CountryInfo.java": {
    "category": "code/countryinfo",
@@ -3949,7 +4009,10 @@
    "sha256": "1c38fd1351275b6d3ccca509ee31a54015d48976304e551a02c73c492dbce2c2",
    "mime": "text/x-java",
    "format": "Java source text, ASCII text",
-   "extension": "java"
+   "extension": "java",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/countryinfo/java/pom.xml": {
    "category": "code/countryinfo",
@@ -3960,7 +4023,10 @@
    "sha256": "585b8f7269ae5930d1420a5a57251f5101e98d12e4b8ed89e0ddbf890741091d",
    "mime": "text/xml",
    "format": "XML 1.0 document text, ASCII text",
-   "extension": "xml"
+   "extension": "xml",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/countryinfo/javascript/countryinfo.mjs": {
    "category": "code/countryinfo",
@@ -3971,7 +4037,10 @@
    "sha256": "d55c4a5ca06c2c78b1d2b8924e8caa47a38ae015357f4061ddb3fd8a31f67bf4",
    "mime": "text/plain",
    "format": "a /usr/bin/env node script text executable, ASCII text",
-   "extension": "mjs"
+   "extension": "mjs",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/countryinfo/javascript/package-lock.json": {
    "category": "code/countryinfo",
@@ -3982,7 +4051,10 @@
    "sha256": "911461d1dd00bd6691a57992ab59e8b16c371cd3eee2ce4103295881626b4ff5",
    "mime": "application/json",
    "format": "JSON data",
-   "extension": "json"
+   "extension": "json",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/countryinfo/javascript/package.json": {
    "category": "code/countryinfo",
@@ -3993,7 +4065,10 @@
    "sha256": "d656b799c6e30191572a0407fe3fc716c9841bc0b62356387b7a54b57d85b04f",
    "mime": "application/json",
    "format": "JSON data",
-   "extension": "json"
+   "extension": "json",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/countryinfo/julia/Project.toml": {
    "category": "code/countryinfo",
@@ -4004,7 +4079,10 @@
    "sha256": "e67d989132898d540f0c48d1e1aa7940d0490edaf7277c32b7a3963f9d285002",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "toml"
+   "extension": "toml",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/countryinfo/julia/countryinfo.jl": {
    "category": "code/countryinfo",
@@ -4015,7 +4093,10 @@
    "sha256": "bb33b6b2ec4c5b9d5d4f8ce289a58eabc19153f31781b8c3cd4855a43aa8e638",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "jl"
+   "extension": "jl",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/countryinfo/kotlin/build.gradle.kts": {
    "category": "code/countryinfo",
@@ -4026,7 +4107,10 @@
    "sha256": "e1b0d61ada9a1dc47cebdcdc3d43dfa69ef924038dbb0ac2199e7538bc760a2f",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "kts"
+   "extension": "kts",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/countryinfo/kotlin/countryinfo.main.kts": {
    "category": "code/countryinfo",
@@ -4037,7 +4121,10 @@
    "sha256": "57eb0ab11a2e905b2337d946fd5f9c503799bd9544e47d28e50953bb8ab90bb2",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "kts"
+   "extension": "kts",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/countryinfo/lua/countryinfo.lua": {
    "category": "code/countryinfo",
@@ -4048,7 +4135,10 @@
    "sha256": "180730a9a3b7060cbcc23cdf66679ae8daad7a94e27f1fc84507487bc6c20666",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "lua"
+   "extension": "lua",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/countryinfo/nim/countryinfo.nim": {
    "category": "code/countryinfo",
@@ -4059,7 +4149,10 @@
    "sha256": "8342cd3ade49e7a925c8b9c181ce1eab28417191f9c2e59b979004f48df760a1",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "nim"
+   "extension": "nim",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/countryinfo/nim/countryinfo.nimble": {
    "category": "code/countryinfo",
@@ -4070,7 +4163,10 @@
    "sha256": "c5da9ffb257cdd68815f51f60080a7af91fe5285b2b678b208ee98490d2bc7ce",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "nimble"
+   "extension": "nimble",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/countryinfo/ocaml/countryinfo.ml": {
    "category": "code/countryinfo",
@@ -4081,7 +4177,10 @@
    "sha256": "a8f4e05f6341a378ee116e48376363eb89380f1069405e5685caa5a7eb059aae",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "ml"
+   "extension": "ml",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/countryinfo/ocaml/dune": {
    "category": "code/countryinfo",
@@ -4092,7 +4191,10 @@
    "sha256": "951b8c09c731d67ecf28f422c03ed530077d6ada76b1949d7103c512a6fd456b",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": ""
+   "extension": "",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/countryinfo/ocaml/dune-project": {
    "category": "code/countryinfo",
@@ -4103,7 +4205,10 @@
    "sha256": "00f6e47033542c0043e91783dea1f106cd115c50950b85771acdb5c0997f27c4",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": ""
+   "extension": "",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/countryinfo/perl/countryinfo.pl": {
    "category": "code/countryinfo",
@@ -4114,7 +4219,10 @@
    "sha256": "9ea99695ea4461138a7063248af8240476abf543309ea347b298232103872dc5",
    "mime": "text/x-perl",
    "format": "Perl script text executable",
-   "extension": "pl"
+   "extension": "pl",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/countryinfo/php/composer.json": {
    "category": "code/countryinfo",
@@ -4125,7 +4233,10 @@
    "sha256": "ee849718fcd28f3abfc9de388892fe65d3f0a2974cc504954d00bd6d9ce920d3",
    "mime": "application/json",
    "format": "JSON data",
-   "extension": "json"
+   "extension": "json",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/countryinfo/php/countryinfo.php": {
    "category": "code/countryinfo",
@@ -4136,7 +4247,10 @@
    "sha256": "2697668960a401cc1ba96681a33ec90734a15c3f669d767578ce95a53e15a656",
    "mime": "text/x-php",
    "format": "PHP script text, ASCII text",
-   "extension": "php"
+   "extension": "php",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/countryinfo/powershell/countryinfo.ps1": {
    "category": "code/countryinfo",
@@ -4147,7 +4261,10 @@
    "sha256": "197d84bedfc3653df781adbb570b2d5ff2492ee3a29fc02b44275ea263231d63",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "ps1"
+   "extension": "ps1",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/countryinfo/python/countryinfo.py": {
    "category": "code/countryinfo",
@@ -4158,7 +4275,10 @@
    "sha256": "5c0f79f995415d677fe32702fcfb692311cea91ff6e6da9084026c68d3603f1c",
    "mime": "text/x-script.python",
    "format": "Python script text executable, ASCII text",
-   "extension": "py"
+   "extension": "py",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/countryinfo/python/pyproject.toml": {
    "category": "code/countryinfo",
@@ -4169,7 +4289,10 @@
    "sha256": "81b455fc86c99bd1da6a88d2d8dd7ec081b1b13115c47eaf282d21cffb8cfded",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "toml"
+   "extension": "toml",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/countryinfo/python/uv.lock": {
    "category": "code/countryinfo",
@@ -4180,7 +4303,10 @@
    "sha256": "02cd36488afd0bc0ec895eea57481a99a60c3946363c3958170d8e1d57758b94",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "lock"
+   "extension": "lock",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/countryinfo/r/DESCRIPTION": {
    "category": "code/countryinfo",
@@ -4191,7 +4317,10 @@
    "sha256": "d43233248e8087261bd1176b44cd7eb29f34cbc3180aec3c3a0fbcdeb5ac6f90",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": ""
+   "extension": "",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/countryinfo/r/countryinfo.R": {
    "category": "code/countryinfo",
@@ -4202,7 +4331,10 @@
    "sha256": "bb71bd4b370aa44134a5be62fb377aa36f3c3a8d7d39d8272f7e862969bbc5ce",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "r"
+   "extension": "r",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/countryinfo/ruby/Gemfile": {
    "category": "code/countryinfo",
@@ -4213,7 +4345,10 @@
    "sha256": "ea7701daf0cc6c307f8b4f54ff5344ecc39ebaa7041bc12d42137926a53aafea",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": ""
+   "extension": "",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/countryinfo/ruby/Gemfile.lock": {
    "category": "code/countryinfo",
@@ -4224,7 +4359,10 @@
    "sha256": "adbd226277852916b44fd1767f45a3196aca3c1e8905dd233533a6aed20479b1",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "lock"
+   "extension": "lock",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/countryinfo/ruby/countryinfo.rb": {
    "category": "code/countryinfo",
@@ -4235,7 +4373,10 @@
    "sha256": "d78ba0af5d690e482fe583692e017ff9f676c17de69112732237c9851476d7b2",
    "mime": "text/x-ruby",
    "format": "Ruby script text executable, ASCII text",
-   "extension": "rb"
+   "extension": "rb",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/countryinfo/rust/Cargo.lock": {
    "category": "code/countryinfo",
@@ -4246,7 +4387,10 @@
    "sha256": "abc37fcda0936a68260a1dc906d579b2777f4698834dcaa90a23cf0ade7709e0",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "lock"
+   "extension": "lock",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/countryinfo/rust/Cargo.toml": {
    "category": "code/countryinfo",
@@ -4257,7 +4401,10 @@
    "sha256": "e07944436b3e7641ae410103dd2900ed3fbda528b8bcdcd36964f2897209bb10",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "toml"
+   "extension": "toml",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/countryinfo/rust/countryinfo.rs": {
    "category": "code/countryinfo",
@@ -4268,7 +4415,10 @@
    "sha256": "1cab040fe053aa8373bb94a40e9129cf081823c18d1ad56471001645091523ee",
    "mime": "text/x-c",
    "format": "c program text, ASCII text",
-   "extension": "rs"
+   "extension": "rs",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/countryinfo/scala/countryinfo.scala": {
    "category": "code/countryinfo",
@@ -4279,7 +4429,10 @@
    "sha256": "4a7f8c841d692935bbee2cc25ab87ed3cacf689d87d95683f80a68584820189c",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "scala"
+   "extension": "scala",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/countryinfo/sh/countryinfo.sh": {
    "category": "code/countryinfo",
@@ -4290,7 +4443,10 @@
    "sha256": "4d6c42036bf65b24377bbf6b395195857da38b9136d9dc47927813b28f9a49f7",
    "mime": "text/x-shellscript",
    "format": "POSIX shell script text executable, ASCII text",
-   "extension": "sh"
+   "extension": "sh",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/countryinfo/sql/countryinfo.sql": {
    "category": "code/countryinfo",
@@ -4301,7 +4457,10 @@
    "sha256": "11c1f2a06c46d821204559b9ceda2d664b57f31c3be6bf439f06dfdf7df0eefa",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "sql"
+   "extension": "sql",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/countryinfo/swift/Package.swift": {
    "category": "code/countryinfo",
@@ -4312,7 +4471,10 @@
    "sha256": "b8be378d3407d0980f3227e4c962ed2d7839e7a2ae2940a146b039b3445307c5",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "swift"
+   "extension": "swift",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/countryinfo/swift/countryinfo.swift": {
    "category": "code/countryinfo",
@@ -4323,7 +4485,10 @@
    "sha256": "b297e6c4e11a9607d9036a5c21b757d3981025794d59d34f92a9f38bf8e4e7df",
    "mime": "text/x-c",
    "format": "c program text, ASCII text",
-   "extension": "swift"
+   "extension": "swift",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/countryinfo/typescript/countryinfo.ts": {
    "category": "code/countryinfo",
@@ -4334,7 +4499,10 @@
    "sha256": "59e6a69e8bd0b432b275a4983732e1977e71b2fd57ed66b65ff8fb1628f2bea7",
    "mime": "text/x-java",
    "format": "Java source, ASCII text",
-   "extension": "ts"
+   "extension": "ts",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/countryinfo/typescript/package-lock.json": {
    "category": "code/countryinfo",
@@ -4345,7 +4513,10 @@
    "sha256": "080b6b191509b742d3d43c56171bd2318a0e9261cefa28549ad0c66b960d5642",
    "mime": "application/json",
    "format": "JSON data",
-   "extension": "json"
+   "extension": "json",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/countryinfo/typescript/package.json": {
    "category": "code/countryinfo",
@@ -4356,7 +4527,10 @@
    "sha256": "7cf2ebd2965e02a0cdc55bcb6c2e4aa5c42e02f8e72542cab65be5ac237db9c1",
    "mime": "application/json",
    "format": "JSON data",
-   "extension": "json"
+   "extension": "json",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/countryinfo/typescript/tsconfig.json": {
    "category": "code/countryinfo",
@@ -4367,7 +4541,10 @@
    "sha256": "ec0c1c0f65acdba12d2ef6f171f43cb65a2a156fe04d0b5b33f66743ff42097b",
    "mime": "application/json",
    "format": "JSON data",
-   "extension": "json"
+   "extension": "json",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/countryinfo/zig/build.zig": {
    "category": "code/countryinfo",
@@ -4378,7 +4555,10 @@
    "sha256": "4c1671dc8aa012c3107a059993ee4990628ff558805a86e60377dd773aa357ec",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "zig"
+   "extension": "zig",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/countryinfo/zig/countryinfo.zig": {
    "category": "code/countryinfo",
@@ -4389,7 +4569,96 @@
    "sha256": "5bfb2be05dbd66f9f44a592ca7b1805b2a40d446667b3b000df20693c2a1d3e7",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "zig"
+   "extension": "zig",
+   "generator": [
+    "code/_script/repo.py"
+   ]
+  },
+  "code/diff/0001-format-patch.patch": {
+   "category": "code/diff",
+   "description": "0001-format-patch",
+   "expect": "valid",
+   "tags": [],
+   "size": 1554,
+   "sha256": "fe7b492cb3dd3002aad2c8d027525553bf3197d943bb37703677a566dc0e0708",
+   "mime": "text/x-diff",
+   "format": "unified diff output text, ASCII text",
+   "extension": "patch",
+   "generator": [
+    "code/_script/repo.py"
+   ]
+  },
+  "code/diff/broken_hunk_header.diff": {
+   "category": "code/diff",
+   "description": "broken hunk header",
+   "expect": "broken",
+   "tags": [],
+   "size": 512,
+   "sha256": "bbc07e6f614c514ff2123301c71e804d705333a2b53fbd46fd6647341521f97f",
+   "mime": "text/x-diff",
+   "format": "unified diff output text, ASCII text",
+   "extension": "diff",
+   "generator": [
+    "code/_script/repo.py"
+   ]
+  },
+  "code/diff/context.diff": {
+   "category": "code/diff",
+   "description": "context",
+   "expect": "valid",
+   "tags": [],
+   "size": 669,
+   "sha256": "2a4887c5c441d67130c34fd4e55ba28a225aa2d9682dc5951dbfb4d90c19d82c",
+   "mime": "text/x-script.python",
+   "format": "Python script text executable, ASCII text",
+   "extension": "diff",
+   "generator": [
+    "code/_script/repo.py"
+   ]
+  },
+  "code/diff/git_rename_mode_binary_delete.diff": {
+   "category": "code/diff",
+   "description": "git rename mode binary delete",
+   "expect": "valid",
+   "tags": [],
+   "size": 1030,
+   "sha256": "7df3c1e7eb88ea0c6553afe9fb72ebaa8ab6aa0f12526cd4cec3344e92b2170a",
+   "mime": "text/x-diff",
+   "format": "unified diff output text, ASCII text",
+   "extension": "diff",
+   "generator": [
+    "code/_script/repo.py"
+   ]
+  },
+  "code/diff/path_traversal.diff": {
+   "category": "code/diff",
+   "description": "path traversal",
+   "expect": "hostile",
+   "tags": [
+    "path_traversal"
+   ],
+   "size": 371,
+   "sha256": "576b4cdfd89b8883e73e44270b50dd852b7728c50b513fd777b189438116514a",
+   "mime": "text/x-diff",
+   "format": "unified diff output text, ASCII text",
+   "extension": "diff",
+   "generator": [
+    "code/_script/repo.py"
+   ]
+  },
+  "code/diff/unified.diff": {
+   "category": "code/diff",
+   "description": "unified",
+   "expect": "valid",
+   "tags": [],
+   "size": 511,
+   "sha256": "ba18db91e4701d066632e845286bf399228ca8c3062b52bc8c08f7ac7242fa5c",
+   "mime": "text/x-diff",
+   "format": "unified diff output text, ASCII text",
+   "extension": "diff",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/edge_case/bom_utf8.py": {
    "category": "code/edge_case",
@@ -4555,6 +4824,86 @@
     "code/edge_case/_script/edge_case.py"
    ]
   },
+  "code/merge_conflict/app_conflict_diff3.py": {
+   "category": "code/merge_conflict",
+   "description": "app conflict diff3",
+   "expect": "broken",
+   "tags": [
+    "merge_conflict"
+   ],
+   "size": 734,
+   "sha256": "875c3078a0c3ed21333be6d94718104b763e4e60eaef93101c155a13767d7f65",
+   "mime": "text/x-script.python",
+   "format": "Python script text executable, ASCII text",
+   "extension": "py",
+   "generator": [
+    "code/_script/repo.py"
+   ]
+  },
+  "code/merge_conflict/app_conflict_merge.py": {
+   "category": "code/merge_conflict",
+   "description": "app conflict merge",
+   "expect": "broken",
+   "tags": [
+    "merge_conflict"
+   ],
+   "size": 558,
+   "sha256": "15cb45c6d2f9fe120d8c5ed35fa74470a28b1149ac3b4c230b274c93e725473f",
+   "mime": "text/x-script.python",
+   "format": "Python script text executable, ASCII text",
+   "extension": "py",
+   "generator": [
+    "code/_script/repo.py"
+   ]
+  },
+  "code/merge_conflict/app_conflict_zdiff3.py": {
+   "category": "code/merge_conflict",
+   "description": "app conflict zdiff3",
+   "expect": "broken",
+   "tags": [
+    "merge_conflict"
+   ],
+   "size": 714,
+   "sha256": "9ac9ea9c097c2d31af9d00a47f229c2d5a987c3482b399d4d0a199e54fb18599",
+   "mime": "text/x-script.python",
+   "format": "Python script text executable, ASCII text",
+   "extension": "py",
+   "generator": [
+    "code/_script/repo.py"
+   ]
+  },
+  "code/merge_conflict/package_conflict.json": {
+   "category": "code/merge_conflict",
+   "description": "package conflict",
+   "expect": "broken",
+   "tags": [
+    "merge_conflict"
+   ],
+   "size": 252,
+   "sha256": "5b17cc279210f29920460feac7792b2e929129fbc5d1550a483fb16eaeeefaeb",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "json",
+   "generator": [
+    "code/_script/repo.py"
+   ]
+  },
+  "code/repo/secret_in_history.bundle": {
+   "category": "code/repo",
+   "description": "secret in history.bundle",
+   "expect": "hostile",
+   "tags": [
+    "fake_secret"
+   ],
+   "size": 2950,
+   "sha256": "ed28e3cfe0b6d68b1a5b294149c71ee24b5aedeacde7b7d9034e12ccdc09b6b8",
+   "mime": "application/octet-stream",
+   "format": "Git bundle",
+   "extension": "bundle",
+   "generator": [
+    "code/_script/repo.py"
+   ]
+  },
   "code/vulnerable/c/vuln.c": {
    "category": "code/vulnerable",
    "description": "vuln (c)",
@@ -4566,7 +4915,10 @@
    "sha256": "4f99a1ca2df5beb8973d8eb68fbbf00c6d90cb06c120bfa93f01ca63223529e5",
    "mime": "text/x-c",
    "format": "c program text, ASCII text",
-   "extension": "c"
+   "extension": "c",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/vulnerable/csharp/Controller.cs": {
    "category": "code/vulnerable",
@@ -4579,7 +4931,10 @@
    "sha256": "eb373dc4b67bbbe4ca75e8144d0ec3683b83d02d9cd8b18bf9274651ced95bdf",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "cs"
+   "extension": "cs",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/vulnerable/dependencies/go/go.mod": {
    "category": "code/vulnerable",
@@ -4592,7 +4947,10 @@
    "sha256": "b79c6240806c5f6c384fd729a057fda25e35b8de28439ecc26a3a38ac6ba84ad",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "mod"
+   "extension": "mod",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/vulnerable/dependencies/java/pom.xml": {
    "category": "code/vulnerable",
@@ -4605,7 +4963,10 @@
    "sha256": "e337c6fae448f114db3c7bc925a151fc957bb738d796cb464f601617dc7b9eaa",
    "mime": "text/xml",
    "format": "XML 1.0 document text, ASCII text",
-   "extension": "xml"
+   "extension": "xml",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/vulnerable/dependencies/javascript/package-lock.json": {
    "category": "code/vulnerable",
@@ -4618,7 +4979,10 @@
    "sha256": "21efbb07ec0c43261fa1c817dc7088dfe0ba32d783f9e04cb46ee2a5d29bd7da",
    "mime": "application/json",
    "format": "JSON data",
-   "extension": "json"
+   "extension": "json",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/vulnerable/dependencies/javascript/package.json": {
    "category": "code/vulnerable",
@@ -4631,7 +4995,10 @@
    "sha256": "41549c335b3a39272c7f2fde9e47c7768d32f786897c078e3f13aaaf34321495",
    "mime": "application/json",
    "format": "JSON data",
-   "extension": "json"
+   "extension": "json",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/vulnerable/dependencies/python/requirements.txt": {
    "category": "code/vulnerable",
@@ -4644,7 +5011,10 @@
    "sha256": "17fe6cf52d1050443e7a8a049ce233e4f5d3322522329b3573ee6dd7b113be03",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "txt"
+   "extension": "txt",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/vulnerable/dependencies/ruby/Gemfile.lock": {
    "category": "code/vulnerable",
@@ -4657,7 +5027,10 @@
    "sha256": "62d5ec20aad341acfdb03893622023423fba027e7198e12d19baa10f05f80bfb",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "lock"
+   "extension": "lock",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/vulnerable/go/main.go": {
    "category": "code/vulnerable",
@@ -4670,7 +5043,10 @@
    "sha256": "e81dbc33d290aa8298ee2a05938a54cff1142a14e7351389562fe9bab0474b65",
    "mime": "text/x-c",
    "format": "c program text, ASCII text",
-   "extension": "go"
+   "extension": "go",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/vulnerable/java/App.java": {
    "category": "code/vulnerable",
@@ -4683,7 +5059,10 @@
    "sha256": "9f97457b814ee7bbe676dbf7afa5e11a9bb0223bc4a842f071e3c03a3aa903c4",
    "mime": "text/x-java",
    "format": "Java source, ASCII text",
-   "extension": "java"
+   "extension": "java",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/vulnerable/javascript/app.js": {
    "category": "code/vulnerable",
@@ -4696,7 +5075,10 @@
    "sha256": "5c991a13f9b57172a7335c1536d7f18ce62357ec5153730eeb4c2e2953a347d9",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "js"
+   "extension": "js",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/vulnerable/php/index.php": {
    "category": "code/vulnerable",
@@ -4709,7 +5091,10 @@
    "sha256": "5c5c6af40cbba5eb68e06b2bbcd3b4cdc97f489340e11d8cdee537b2b436607e",
    "mime": "text/x-php",
    "format": "PHP script text, ASCII text",
-   "extension": "php"
+   "extension": "php",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/vulnerable/python/app.py": {
    "category": "code/vulnerable",
@@ -4722,7 +5107,10 @@
    "sha256": "cf11cc3b4d1468d3b53ca766df5f6cd1c5732074c1c624442a25f480e6816725",
    "mime": "text/plain",
    "format": "Python script text executable, ASCII text",
-   "extension": "py"
+   "extension": "py",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/vulnerable/ruby/app.rb": {
    "category": "code/vulnerable",
@@ -4735,7 +5123,10 @@
    "sha256": "dc55b38538f42e82d70cc43b227764e7f19043cc584ba9b5b62d4d9937a938ff",
    "mime": "text/x-ruby",
    "format": "Ruby script text, ASCII text",
-   "extension": "rb"
+   "extension": "rb",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/vulnerable/secrets/.env": {
    "category": "code/vulnerable",
@@ -4749,7 +5140,10 @@
    "sha256": "67b980466dd14c493dd43faad682730897ca2e449fa5dd188e55ff0835d4b3d5",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": ""
+   "extension": "",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/vulnerable/secrets/.git-credentials": {
    "category": "code/vulnerable",
@@ -4763,7 +5157,10 @@
    "sha256": "d35ab110519bd856ddf353f37cb1697298edb43b315ad2430eeb39b579fceeb1",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": ""
+   "extension": "",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/vulnerable/secrets/.npmrc": {
    "category": "code/vulnerable",
@@ -4777,7 +5174,10 @@
    "sha256": "600cf5dbfbc7ea089c6bba3d6f8c458fb31f202b08a3dbadbcb029f06cb941bd",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": ""
+   "extension": "",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/vulnerable/secrets/.pypirc": {
    "category": "code/vulnerable",
@@ -4791,7 +5191,10 @@
    "sha256": "3bccddbe119900af4ea64a9d0022a66fec5fdf644a6c449fc1d0b3f9bfab1156",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": ""
+   "extension": "",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/vulnerable/secrets/application.yaml": {
    "category": "code/vulnerable",
@@ -4805,7 +5208,10 @@
    "sha256": "4d21c49eb6514bb2fab2681ac8cddf984e2165ba92ab62193915bbd93305ee6b",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "yaml"
+   "extension": "yaml",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/vulnerable/secrets/aws_credentials": {
    "category": "code/vulnerable",
@@ -4819,7 +5225,10 @@
    "sha256": "16af2c008ca0fe2882e309b3298be6e88e14f1c967942b9ca9b8a49489f34ac8",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": ""
+   "extension": "",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "code/vulnerable/secrets/docker_config.json": {
    "category": "code/vulnerable",
@@ -4833,7 +5242,10 @@
    "sha256": "64de88825d3426ce4889b0515cdeb606157fb4ccd7796b2e051b36e6a8034227",
    "mime": "application/json",
    "format": "JSON data",
-   "extension": "json"
+   "extension": "json",
+   "generator": [
+    "code/_script/repo.py"
+   ]
   },
   "crypto/certificate/chain/chain.p7b": {
    "category": "crypto/certificate/chain",

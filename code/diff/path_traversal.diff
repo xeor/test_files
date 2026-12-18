@@ -1,0 +1,10 @@
+diff --git a/../../../tmp/test_files_patch_traversal b/../../../tmp/test_files_patch_traversal
+new file mode 100644
+--- /dev/null
++++ b/../../../tmp/test_files_patch_traversal
+@@ -0,0 +1 @@
++harmless: written outside the working tree by a patch tool that does not check paths
+--- /dev/null
++++ /tmp/test_files_patch_absolute
+@@ -0,0 +1 @@
++harmless: absolute target path

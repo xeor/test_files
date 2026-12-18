@@ -1,0 +1,44 @@
+diff --git a/README.md b/README.md
+deleted file mode 100644
+index 8c54684..0000000
+--- a/README.md
++++ /dev/null
+@@ -1,3 +0,0 @@
+-# app
+-
+-Small test repository from test_files.
+diff --git a/logo.png b/logo.png
+new file mode 100644
+index 0000000000000000000000000000000000000000..0e7c17926eef6d539f9e129169f1beb1da6f6bfc
+GIT binary patch
+literal 70
+zcmeAS@N?(olHy`uVBq!ia0vp^j3CUx1|;Q0k92}1TpU9x<|O|(f8c{W11kd)<HDaG
+R7Xc+0JYD@<);T3K0RYpn5Yhku
+
+literal 0
+HcmV?d00001
+
+diff --git a/app.py b/main.py
+similarity index 92%
+rename from app.py
+rename to main.py
+index dfefaec..9264193 100644
+--- a/app.py
++++ b/main.py
+@@ -5,7 +5,7 @@ config = configparser.ConfigParser()
+ config.read("config.ini")
+ 
+ 
+-def connect():
++def connect() -> str:
+     database = config["database"]
+     return f"postgresql://{database['user']}:{os.environ['DATABASE_PASSWORD']}@{database['host']}/app"
+ 
+diff --git a/run.sh b/run.sh
+new file mode 100755
+index 0000000..622120c
+--- /dev/null
++++ b/run.sh
+@@ -0,0 +1,2 @@
++#!/bin/sh
++exec python3 main.py "$@"
