@@ -13287,7 +13287,8 @@
    "format": "ISO Media, AVIF Image",
    "extension": "avif",
    "generator": [
-    "image/type/_script/formats.py"
+    "image/type/_script/formats.py",
+    "image/type/_script/more.py"
    ]
   },
   "image/type/blue_200x200.bmp": {
@@ -13301,7 +13302,8 @@
    "format": "PC bitmap, Windows 3.x format, 200 x 200 x 24, image size 120000, resolution 3780 x 3780 px/m, cbSize 120054, bits offset 54",
    "extension": "bmp",
    "generator": [
-    "image/type/_script/formats.py"
+    "image/type/_script/formats.py",
+    "image/type/_script/more.py"
    ]
   },
   "image/type/blue_200x200.dds": {
@@ -13315,7 +13317,8 @@
    "format": "Microsoft DirectDraw Surface (DDS): 200 x 200, 32-bit color, ARGB8888",
    "extension": "dds",
    "generator": [
-    "image/type/_script/formats.py"
+    "image/type/_script/formats.py",
+    "image/type/_script/more.py"
    ]
   },
   "image/type/blue_200x200.exr": {
@@ -13329,7 +13332,8 @@
    "format": "PNG image data, 200 x 200, 1-bit colormap, non-interlaced",
    "extension": "exr",
    "generator": [
-    "image/type/_script/formats.py"
+    "image/type/_script/formats.py",
+    "image/type/_script/more.py"
    ]
   },
   "image/type/blue_200x200.gif": {
@@ -13343,7 +13347,8 @@
    "format": "GIF image data, version 87a, 200 x 200",
    "extension": "gif",
    "generator": [
-    "image/type/_script/formats.py"
+    "image/type/_script/formats.py",
+    "image/type/_script/more.py"
    ]
   },
   "image/type/blue_200x200.hdr": {
@@ -13357,7 +13362,8 @@
    "format": "Radiance HDR image data",
    "extension": "hdr",
    "generator": [
-    "image/type/_script/formats.py"
+    "image/type/_script/formats.py",
+    "image/type/_script/more.py"
    ]
   },
   "image/type/blue_200x200.heic": {
@@ -13371,7 +13377,8 @@
    "format": "ISO Media, HEIF Image HEVC Main or Main Still Picture Profile",
    "extension": "heic",
    "generator": [
-    "image/type/_script/formats.py"
+    "image/type/_script/formats.py",
+    "image/type/_script/more.py"
    ]
   },
   "image/type/blue_200x200.jp2": {
@@ -13385,7 +13392,8 @@
    "format": "JPEG 2000 Part 1 (JP2)",
    "extension": "jp2",
    "generator": [
-    "image/type/_script/formats.py"
+    "image/type/_script/formats.py",
+    "image/type/_script/more.py"
    ]
   },
   "image/type/blue_200x200.jxl": {
@@ -13399,7 +13407,8 @@
    "format": "JPEG XL codestream",
    "extension": "jxl",
    "generator": [
-    "image/type/_script/formats.py"
+    "image/type/_script/formats.py",
+    "image/type/_script/more.py"
    ]
   },
   "image/type/blue_200x200.pbm": {
@@ -13413,7 +13422,8 @@
    "format": "Netpbm image data, size = 200 x 200, rawbits, bitmap",
    "extension": "pbm",
    "generator": [
-    "image/type/_script/formats.py"
+    "image/type/_script/formats.py",
+    "image/type/_script/more.py"
    ]
   },
   "image/type/blue_200x200.pcx": {
@@ -13427,7 +13437,8 @@
    "format": "PCX ver. 3.0 image data bounding box [0, 0] - [199, 199], 3 planes each of 8-bit colour, 100 x 100 dpi, RLE compressed",
    "extension": "pcx",
    "generator": [
-    "image/type/_script/formats.py"
+    "image/type/_script/formats.py",
+    "image/type/_script/more.py"
    ]
   },
   "image/type/blue_200x200.pgm": {
@@ -13441,7 +13452,8 @@
    "format": "Netpbm image data, size = 200 x 200, rawbits, greymap",
    "extension": "pgm",
    "generator": [
-    "image/type/_script/formats.py"
+    "image/type/_script/formats.py",
+    "image/type/_script/more.py"
    ]
   },
   "image/type/blue_200x200.png": {
@@ -13455,7 +13467,8 @@
    "format": "PNG image data, 200 x 200, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
-    "image/type/_script/formats.py"
+    "image/type/_script/formats.py",
+    "image/type/_script/more.py"
    ]
   },
   "image/type/blue_200x200.ppm": {
@@ -13469,7 +13482,8 @@
    "format": "Netpbm image data, size = 200 x 200, rawbits, pixmap",
    "extension": "ppm",
    "generator": [
-    "image/type/_script/formats.py"
+    "image/type/_script/formats.py",
+    "image/type/_script/more.py"
    ]
   },
   "image/type/blue_200x200.psd": {
@@ -13483,7 +13497,8 @@
    "format": "Adobe Photoshop Image, 200 x 200, RGB, 3x 8-bit channels",
    "extension": "psd",
    "generator": [
-    "image/type/_script/formats.py"
+    "image/type/_script/formats.py",
+    "image/type/_script/more.py"
    ]
   },
   "image/type/blue_200x200.qoi": {
@@ -13497,7 +13512,8 @@
    "format": "data",
    "extension": "qoi",
    "generator": [
-    "image/type/_script/formats.py"
+    "image/type/_script/formats.py",
+    "image/type/_script/more.py"
    ]
   },
   "image/type/blue_200x200.sgi": {
@@ -13511,7 +13527,8 @@
    "format": "SGI image data, 3-D, 200 x 200, 3 channels",
    "extension": "sgi",
    "generator": [
-    "image/type/_script/formats.py"
+    "image/type/_script/formats.py",
+    "image/type/_script/more.py"
    ]
   },
   "image/type/blue_200x200.tga": {
@@ -13525,7 +13542,8 @@
    "format": "Targa image data - RGB 200 x 200 x 24",
    "extension": "tga",
    "generator": [
-    "image/type/_script/formats.py"
+    "image/type/_script/formats.py",
+    "image/type/_script/more.py"
    ]
   },
   "image/type/blue_200x200.tiff": {
@@ -13539,7 +13557,8 @@
    "format": "TIFF image data, little-endian, direntries=10, height=200, bps=134, compression=none, PhotometricIntepretation=RGB, width=200",
    "extension": "tiff",
    "generator": [
-    "image/type/_script/formats.py"
+    "image/type/_script/formats.py",
+    "image/type/_script/more.py"
    ]
   },
   "image/type/blue_200x200.webp": {
@@ -13553,7 +13572,8 @@
    "format": "RIFF (little-endian) data, Web/P image",
    "extension": "webp",
    "generator": [
-    "image/type/_script/formats.py"
+    "image/type/_script/formats.py",
+    "image/type/_script/more.py"
    ]
   },
   "image/type/blue_200x200.xbm": {
@@ -13567,7 +13587,36 @@
    "format": "xbm image (200x200), ASCII text",
    "extension": "xbm",
    "generator": [
-    "image/type/_script/formats.py"
+    "image/type/_script/formats.py",
+    "image/type/_script/more.py"
+   ]
+  },
+  "image/type/blue_200x200_apple_cgbi.png": {
+   "category": "image/type",
+   "description": "blue 200x200 apple cgbi",
+   "expect": "valid",
+   "tags": [],
+   "size": 481,
+   "sha256": "3dc8469b76b3614d915ba23b83d54269ff5aa51234d1179ddd0b4fc873c74d4d",
+   "mime": "image/png",
+   "format": "PNG image data (CgBI), 200 x 200, 8-bit/color RGBA, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/type/_script/more.py"
+   ]
+  },
+  "image/type/blue_200x200_bigtiff.tif": {
+   "category": "image/type",
+   "description": "blue 200x200 bigtiff",
+   "expect": "valid",
+   "tags": [],
+   "size": 525,
+   "sha256": "83ad99d6ff41bd091dff7726440ac21a40c1dc1ba2d939cf89d50635d14fe3f0",
+   "mime": "image/tiff",
+   "format": "Big TIFF image data, little-endian",
+   "extension": "tif",
+   "generator": [
+    "image/type/_script/more.py"
    ]
   },
   "image/type/blue_200x200_cmyk.jpg": {
@@ -13682,6 +13731,34 @@
     "image/type/_script/formats.py"
    ]
   },
+  "image/type/blue_32x32_hotspot_16_16.cur": {
+   "category": "image/type",
+   "description": "blue 32x32 hotspot 16 16",
+   "expect": "valid",
+   "tags": [],
+   "size": 4158,
+   "sha256": "9bcd99d850038a3a8ed3558cd4572f0bf15950fac887d6d40da83742a0cc550e",
+   "mime": "image/x-win-bitmap",
+   "format": "MS Windows cursor resource - 1 icon, 32x32, hotspot @16x16",
+   "extension": "cur",
+   "generator": [
+    "image/type/_script/more.py"
+   ]
+  },
+  "image/type/blue_red_square_64x64_rggb.dng": {
+   "category": "image/type",
+   "description": "blue red square 64x64 rggb",
+   "expect": "valid",
+   "tags": [],
+   "size": 6616,
+   "sha256": "60c26283142bfbea91d0937e7755b3b7fe0acd4dae217a285fa8bf17370ced07",
+   "mime": "image/tiff",
+   "format": "TIFF image data, little-endian, direntries=27, height=64, bps=12, compression=none, PhotometricIntepretation=(unknown=0xffff8023), manufacturer=Test Files, model=Synthetic Bayer, orientation=upper-left, width=64",
+   "extension": "dng",
+   "generator": [
+    "image/type/_script/more.py"
+   ]
+  },
   "image/type/blue_square.svg": {
    "category": "image/type",
    "description": "blue square",
@@ -13693,7 +13770,21 @@
    "format": "SVG Scalable Vector Graphics image",
    "extension": "svg",
    "generator": [
-    "image/type/_script/formats.py"
+    "image/type/_script/more.py"
+   ]
+  },
+  "image/type/blue_square.wmf": {
+   "category": "image/type",
+   "description": "blue square",
+   "expect": "valid",
+   "tags": [],
+   "size": 102,
+   "sha256": "1b9fe8bbc17e67ed612d8b1afbb8fd211ab699ef5d29cc8d9c2b0bce3260f774",
+   "mime": "image/wmf",
+   "format": "Windows metafile",
+   "extension": "wmf",
+   "generator": [
+    "image/type/_script/more.py"
    ]
   },
   "image/type/brown_wood_gavel_with_block_on_black_bkgnd_1024x723.jpg": {
@@ -13707,7 +13798,8 @@
    "format": "JPEG image data, JFIF standard 1.01, aspect ratio, density 1x1, segment length 16, baseline, precision 8, 1024x823, components 3",
    "extension": "jpg",
    "generator": [
-    "image/type/_script/formats.py"
+    "image/type/_script/formats.py",
+    "image/type/_script/more.py"
    ]
   },
   "image/type/brown_wood_gavel_with_block_on_transparent_bkgnd_1024x823.png": {
@@ -13721,7 +13813,8 @@
    "format": "PNG image data, 1024 x 823, 8-bit/color RGBA, non-interlaced",
    "extension": "png",
    "generator": [
-    "image/type/_script/formats.py"
+    "image/type/_script/formats.py",
+    "image/type/_script/more.py"
    ]
   },
   "image/type/exif_orientation_6_red_bar_on_top_100x200.jpg": {
@@ -13763,7 +13856,8 @@
    "format": "SVG Scalable Vector Graphics image",
    "extension": "svg",
    "generator": [
-    "image/type/_script/formats.py"
+    "image/type/_script/formats.py",
+    "image/type/_script/more.py"
    ]
   },
   "image/type/red_green_blue_3_pages.tiff": {
@@ -13836,6 +13930,20 @@
     "image/type/_script/formats.py"
    ]
   },
+  "image/type/red_green_blue_animated_32x32.ani": {
+   "category": "image/type",
+   "description": "red green blue animated 32x32",
+   "expect": "valid",
+   "tags": [],
+   "size": 12566,
+   "sha256": "85701b3b8223c20f4de1542eca6c4426389bf8f5832e5fe41be943dcad66a291",
+   "mime": "application/x-navi-animation",
+   "format": "RIFF (little-endian) data, animated cursor",
+   "extension": "ani",
+   "generator": [
+    "image/type/_script/more.py"
+   ]
+  },
   "image/type/red_square.svg": {
    "category": "image/type",
    "description": "red square",
@@ -13847,7 +13955,7 @@
    "format": "SVG Scalable Vector Graphics image",
    "extension": "svg",
    "generator": [
-    "image/type/_script/formats.py"
+    "image/type/_script/more.py"
    ]
   },
   "image/type/transparent_1x1.gif": {
