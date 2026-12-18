@@ -160,10 +160,11 @@ Folders starting with `_` hold metadata used to generate the files next to them:
   - `read/` - PDF (plain and AES-256 `p4ssw0rd`), EPUB, MOBI, FB2, CBZ comic with `ComicInfo.xml`
   - `txt/` - long lines, lorem ipsum, Unicode (emoji, ZWJ, RTL), line endings, encodings with matching text: UTF-8/16/32 (BOM, no BOM), UTF-7, Latin-1, ISO-8859-7/15, Windows-1251/1252/1255/1256, KOI8-R, Shift_JIS, EUC-JP, ISO-2022-JP, GB18030, GBK, Big5, EUC-KR, TIS-620, Mac Roman, CP437, EBCDIC (`file` calls it an OpenPGP key)
 - `video/`
-  - `edge_case/` - moov at end, fragmented MP4, 90 degree display matrix, HEVC 10-bit HDR10 (BT.2020, PQ), VP9 with alpha, interlaced, 321x241, 60 fps, variable frame rate, two audio tracks (eng, nor), video only, audio only, single frame, truncated
+  - `edge_case/` - moov at end, fragmented MP4, 90 degree display matrix, HEVC 10-bit HDR10 (BT.2020, PQ), VP9 with alpha, interlaced, 321x241, 60 fps, variable frame rate, two audio tracks (eng, nor), video only, audio only, single frame, truncated; A/V sync (flash + 1 kHz beep every second, and the beep 200 ms late), vertical 9:16, 4K HEVC, HLG, Dolby Vision profile 8.1 (RPU from `dovi_tool`, `dvvC`)
+  - `metadata/` - chapters (MP4, MKV), cover art (MP4 `attached_pic`, MKV attachment), CEA-608 captions in H.264 SEI (`ffmpeg -f lavfi -i 'movie=cea608_closed_captions_h264.mp4[out0+subcc]' -map 0:s -f srt -`), 360 equirectangular (Spherical V1 uuid XMP, V2 `sv3d`), timecode (MOV `tmcd` 01:00:00;00 drop frame, MXF OP1a 10:00:00:00)
   - `streaming/` - HLS (`index.m3u8` + TS) and DASH (`manifest.mpd` + fMP4), 1 s segments
   - `subtitle/` - SRT, WebVTT, ASS, TTML, SBV; embedded SRT + ASS in MKV, `mov_text` in MP4, burned in
-  - `type/` - 2 s 320x240 test pattern with 440 Hz tone: H.264, HEVC, AV1, VP8, VP9, ProRes 422 HQ, MPEG-1/2, FLV1, MJPEG, WMV2, Theora, FFV1, H.263, DV; containers MP4, WebM, MKV, MOV, TS, MPG, FLV, AVI, WMV, OGV, 3GP, DV
+  - `type/` - 2 s 320x240 test pattern with 440 Hz tone: H.264, HEVC, AV1, VP8, VP9, ProRes 422 HQ, MPEG-1/2, FLV1, MJPEG, WMV2, Theora, FFV1, H.263, DV, VVC/H.266; containers MP4, WebM, MKV, MOV, TS, MPG, FLV, AVI, WMV, OGV, 3GP, DV
 - `wrong_extension/`
   - `mismatch/` - extension does not match the content: PNG/JPG swapped, ZIP as DOCX and back, EXE as JPG, ELF as TXT, PDF as TXT, HTML and SVG with script as PNG, text as EXE, empty PDF
   - `deceptive_name/` - `invoice.pdf.exe`, padded double extension, RTLO (`invoice_<U+202E>fdp.exe` shows as `invoice_exe.pdf`), no extension, uppercase/mixed-case extension, hidden file

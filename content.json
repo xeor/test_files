@@ -17864,6 +17864,34 @@
     "video/_script/video.sh"
    ]
   },
+  "video/edge_case/av_sync_audio_200ms_late.mp4": {
+   "category": "video",
+   "description": "av sync audio 200ms late (edge_case)",
+   "expect": "valid",
+   "tags": [],
+   "size": 13212,
+   "sha256": "d9c0a86f7f26cdf80a8e315d5ff64d444d155be0b9604102503b0373e1c7a21e",
+   "mime": "video/mp4",
+   "format": "ISO Media, MP4 Base Media v1 [ISO 14496-12:2003]",
+   "extension": "mp4",
+   "generator": [
+    "video/_script/more.py"
+   ]
+  },
+  "video/edge_case/av_sync_flash_and_beep_every_second.mp4": {
+   "category": "video",
+   "description": "av sync flash and beep every second (edge_case)",
+   "expect": "valid",
+   "tags": [],
+   "size": 12642,
+   "sha256": "7ef31618c16fb86d1c7fa433bc8add7b11e48acda5951dbec93180ce62f2aab5",
+   "mime": "video/mp4",
+   "format": "ISO Media, MP4 Base Media v1 [ISO 14496-12:2003]",
+   "extension": "mp4",
+   "generator": [
+    "video/_script/more.py"
+   ]
+  },
   "video/edge_case/fragmented_fmp4.mp4": {
    "category": "video",
    "description": "fragmented fmp4 (edge_case)",
@@ -17920,6 +17948,20 @@
     "video/_script/video.sh"
    ]
   },
+  "video/edge_case/h264_vertical_9x16_360x640.mp4": {
+   "category": "video",
+   "description": "h264 vertical 9x16 360x640 (edge_case)",
+   "expect": "valid",
+   "tags": [],
+   "size": 38269,
+   "sha256": "8aef9ccfe6d21f971fe4cd85ec7c22a13408d7bdb5f5770610ef34f503e670e0",
+   "mime": "video/mp4",
+   "format": "ISO Media, MP4 Base Media v1 [ISO 14496-12:2003]",
+   "extension": "mp4",
+   "generator": [
+    "video/_script/more.py"
+   ]
+  },
   "video/edge_case/hevc_10bit_hdr10_bt2020_pq.mp4": {
    "category": "video",
    "description": "hevc 10bit hdr10 bt2020 pq (edge_case)",
@@ -17932,6 +17974,48 @@
    "extension": "mp4",
    "generator": [
     "video/_script/video.sh"
+   ]
+  },
+  "video/edge_case/hevc_10bit_hlg_bt2020.mp4": {
+   "category": "video",
+   "description": "hevc 10bit hlg bt2020 (edge_case)",
+   "expect": "valid",
+   "tags": [],
+   "size": 12902,
+   "sha256": "228cb2dca5a98e456b524b366c9eacca57717db26ee6e26b7a98ac7171deed08",
+   "mime": "video/mp4",
+   "format": "ISO Media, MP4 Base Media v1 [ISO 14496-12:2003]",
+   "extension": "mp4",
+   "generator": [
+    "video/_script/more.py"
+   ]
+  },
+  "video/edge_case/hevc_4k_3840x2160_smpte_bars.mp4": {
+   "category": "video",
+   "description": "hevc 4k 3840x2160 smpte bars (edge_case)",
+   "expect": "valid",
+   "tags": [],
+   "size": 7680,
+   "sha256": "57af0664739ddcc75fc562b06b799385a560460c5853037992bb546d808f4563",
+   "mime": "video/mp4",
+   "format": "ISO Media, MP4 Base Media v1 [ISO 14496-12:2003]",
+   "extension": "mp4",
+   "generator": [
+    "video/_script/more.py"
+   ]
+  },
+  "video/edge_case/hevc_dolby_vision_profile_8.1_hdr10_compatible.mp4": {
+   "category": "video",
+   "description": "hevc dolby vision profile 8.1 hdr10 compatible (edge_case)",
+   "expect": "valid",
+   "tags": [],
+   "size": 18906,
+   "sha256": "a5a96d6a80068b8af88822690064a91d9bf2c20de28deb1ca5b94e8bad8e10e6",
+   "mime": "video/mp4",
+   "format": "ISO Media, MP4 Base Media v1 [ISO 14496-12:2003]",
+   "extension": "mp4",
+   "generator": [
+    "video/_script/more.py"
    ]
   },
   "video/edge_case/moov_atom_at_end_not_faststart.mp4": {
@@ -18048,6 +18132,132 @@
     "video/_script/video.sh"
    ]
   },
+  "video/metadata/cea608_closed_captions_h264.mp4": {
+   "category": "video",
+   "description": "cea608 closed captions h264 (metadata)",
+   "expect": "valid",
+   "tags": [],
+   "size": 44909,
+   "sha256": "7a0aaa539a3a4398dd3746e2691f51bf7f4048f801ecdd84fc55cdd958605678",
+   "mime": "video/mp4",
+   "format": "ISO Media, MP4 Base Media v1 [ISO 14496-12:2003]",
+   "extension": "mp4",
+   "generator": [
+    "video/_script/more.py"
+   ]
+  },
+  "video/metadata/chapters.mkv": {
+   "category": "video",
+   "description": "chapters (metadata)",
+   "expect": "valid",
+   "tags": [],
+   "size": 44836,
+   "sha256": "853b07fb87e716f409dcb7b70919694e8b0dddf4e873bc09ad40f920406356d2",
+   "mime": "video/x-matroska",
+   "format": "Matroska data",
+   "extension": "mkv",
+   "generator": [
+    "video/_script/more.py"
+   ]
+  },
+  "video/metadata/chapters.mp4": {
+   "category": "video",
+   "description": "chapters (metadata)",
+   "expect": "valid",
+   "tags": [],
+   "size": 46628,
+   "sha256": "d434afb4785d1b0794c4983a3eb910562a684a8b3907ee436f57b2dec7548f27",
+   "mime": "video/mp4",
+   "format": "ISO Media, MP4 Base Media v1 [ISO 14496-12:2003]",
+   "extension": "mp4",
+   "generator": [
+    "video/_script/more.py"
+   ]
+  },
+  "video/metadata/cover_art_attached_pic.mp4": {
+   "category": "video",
+   "description": "cover art attached pic (metadata)",
+   "expect": "valid",
+   "tags": [],
+   "size": 25642,
+   "sha256": "652dfebc1b09e3da97308ce31338e718f5140608f5f802d76b783896a06946a3",
+   "mime": "video/mp4",
+   "format": "ISO Media, MP4 Base Media v1 [ISO 14496-12:2003]",
+   "extension": "mp4",
+   "generator": [
+    "video/_script/more.py"
+   ]
+  },
+  "video/metadata/cover_art_attachment.mkv": {
+   "category": "video",
+   "description": "cover art attachment (metadata)",
+   "expect": "valid",
+   "tags": [],
+   "size": 25376,
+   "sha256": "7bff5afc1a1706df97b1addd74b3a62897d5f25bac06085a51cc2678238d7897",
+   "mime": "video/x-matroska",
+   "format": "Matroska data",
+   "extension": "mkv",
+   "generator": [
+    "video/_script/more.py"
+   ]
+  },
+  "video/metadata/spherical_360_equirectangular_v1_uuid.mp4": {
+   "category": "video",
+   "description": "spherical 360 equirectangular v1 uuid (metadata)",
+   "expect": "valid",
+   "tags": [],
+   "size": 23571,
+   "sha256": "0d3c6b882cef1edc0725597530202184e0b2caa83eaa32b4e89aa20c354c007f",
+   "mime": "video/mp4",
+   "format": "ISO Media, MP4 Base Media v1 [ISO 14496-12:2003]",
+   "extension": "mp4",
+   "generator": [
+    "video/_script/more.py"
+   ]
+  },
+  "video/metadata/spherical_360_equirectangular_v2_sv3d.mp4": {
+   "category": "video",
+   "description": "spherical 360 equirectangular v2 sv3d (metadata)",
+   "expect": "valid",
+   "tags": [],
+   "size": 23247,
+   "sha256": "714f5d6a41e58a46c175aeb340eb913a75bf0114a3c31074689c10a1ac86a44e",
+   "mime": "video/mp4",
+   "format": "ISO Media, MP4 Base Media v1 [ISO 14496-12:2003]",
+   "extension": "mp4",
+   "generator": [
+    "video/_script/more.py"
+   ]
+  },
+  "video/metadata/timecode_01h_drop_frame_29.97fps.mov": {
+   "category": "video",
+   "description": "timecode 01h drop frame 29 (metadata)",
+   "expect": "valid",
+   "tags": [],
+   "size": 26559,
+   "sha256": "01baeb2593a41ce5883da24899e9a4c9dc01edf4616aa2b897274e6f40fd529a",
+   "mime": "video/quicktime",
+   "format": "ISO Media, Apple QuickTime movie, Apple QuickTime (.MOV/QT)",
+   "extension": "mov",
+   "generator": [
+    "video/_script/more.py"
+   ]
+  },
+  "video/metadata/timecode_10h_mpeg2_op1a.mxf": {
+   "category": "video",
+   "description": "timecode 10h mpeg2 op1a (metadata)",
+   "expect": "valid",
+   "tags": [],
+   "size": 62521,
+   "sha256": "879e3f6269d04e7f890495b8cbdd4e3ec78071c78c674cfb9da68ef40ca8890e",
+   "mime": "application/mxf",
+   "format": "Material exchange container format",
+   "extension": "mxf",
+   "generator": [
+    "video/_script/more.py"
+   ]
+  },
   "video/streaming/dash/chunk-stream0-00001.m4s": {
    "category": "video",
    "description": "chunk-stream0-00001 (streaming/dash)",
@@ -18059,6 +18269,7 @@
    "format": "data",
    "extension": "m4s",
    "generator": [
+    "video/_script/more.py",
     "video/_script/video.sh"
    ]
   },
@@ -18073,6 +18284,7 @@
    "format": "data",
    "extension": "m4s",
    "generator": [
+    "video/_script/more.py",
     "video/_script/video.sh"
    ]
   },
@@ -18087,6 +18299,7 @@
    "format": "data",
    "extension": "m4s",
    "generator": [
+    "video/_script/more.py",
     "video/_script/video.sh"
    ]
   },
@@ -18101,6 +18314,7 @@
    "format": "data",
    "extension": "m4s",
    "generator": [
+    "video/_script/more.py",
     "video/_script/video.sh"
    ]
   },
@@ -18115,6 +18329,7 @@
    "format": "data",
    "extension": "m4s",
    "generator": [
+    "video/_script/more.py",
     "video/_script/video.sh"
    ]
   },
@@ -18129,6 +18344,7 @@
    "format": "ISO Media, MP4 Base Media v5",
    "extension": "m4s",
    "generator": [
+    "video/_script/more.py",
     "video/_script/video.sh"
    ]
   },
@@ -18143,6 +18359,7 @@
    "format": "ISO Media, MP4 Base Media v5",
    "extension": "m4s",
    "generator": [
+    "video/_script/more.py",
     "video/_script/video.sh"
    ]
   },
@@ -18171,6 +18388,7 @@
    "format": "M3U playlist text, ASCII text",
    "extension": "m3u8",
    "generator": [
+    "video/_script/more.py",
     "video/_script/video.sh"
    ]
   },
@@ -18185,6 +18403,7 @@
    "format": "data",
    "extension": "ts",
    "generator": [
+    "video/_script/more.py",
     "video/_script/video.sh"
    ]
   },
@@ -18199,6 +18418,7 @@
    "format": "data",
    "extension": "ts",
    "generator": [
+    "video/_script/more.py",
     "video/_script/video.sh"
    ]
   },
@@ -18255,6 +18475,7 @@
    "format": "Unicode text, UTF-8 text",
    "extension": "ass",
    "generator": [
+    "video/_script/more.py",
     "video/_script/video.sh"
    ]
   },
@@ -18269,6 +18490,7 @@
    "format": "Unicode text, UTF-8 text",
    "extension": "sbv",
    "generator": [
+    "video/_script/more.py",
     "video/_script/video.sh"
    ]
   },
@@ -18283,6 +18505,7 @@
    "format": "Unicode text, UTF-8 text",
    "extension": "srt",
    "generator": [
+    "video/_script/more.py",
     "video/_script/video.sh"
    ]
   },
@@ -18297,6 +18520,7 @@
    "format": "XML 1.0 document text, Unicode text, UTF-8 text",
    "extension": "ttml",
    "generator": [
+    "video/_script/more.py",
     "video/_script/video.sh"
    ]
   },
@@ -18311,6 +18535,7 @@
    "format": "Unicode text, UTF-8 text",
    "extension": "vtt",
    "generator": [
+    "video/_script/more.py",
     "video/_script/video.sh"
    ]
   },
@@ -18522,6 +18747,20 @@
    "extension": "webm",
    "generator": [
     "video/_script/video.sh"
+   ]
+  },
+  "video/type/testsrc_320x240_2s_vvc_aac.mp4": {
+   "category": "video",
+   "description": "testsrc 320x240 2s vvc aac (type)",
+   "expect": "valid",
+   "tags": [],
+   "size": 52568,
+   "sha256": "4475e5e766bfc364ebbd61a28760f2914d22989a7254f72dd76d1dc3aaf581de",
+   "mime": "video/mp4",
+   "format": "ISO Media, MP4 Base Media v1 [ISO 14496-12:2003]",
+   "extension": "mp4",
+   "generator": [
+    "video/_script/more.py"
    ]
   },
   "video/type/testsrc_320x240_2s_wmv2_wma.wmv": {
