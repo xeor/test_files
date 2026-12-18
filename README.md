@@ -112,7 +112,10 @@ Folders starting with `_` hold metadata used to generate the files next to them:
   - `mailbox/` - mbox, mboxrd (`>From ` quoting), Maildir (`new/`, `cur/` with flags), Apple Mail `.emlx`
   - `calendar_contact/` - iCalendar (time zone, RRULE, EXDATE, alarm, all-day, VTODO, invitation), vCard 3.0 (with photo) and 4.0
 - `font/` - tiny font "Test Files" (blocky `TESFIL`, digits as boxes): TTF, OTF (CFF), WOFF, WOFF2, TTC collection
-- `geo/` - capitals from `data/countryinfo` and an Oslo walk: GeoJSON, GeoJSON lines, KML, KMZ, GPX (waypoints, track), WKT, CSV, Shapefile (`.shp`, `.shx`, `.dbf`, `.prj`, `.cpg`)
+- `geo/` - capitals from `data/countryinfo` and an Oslo walk: GeoJSON, GeoJSON lines, KML, KMZ, GPX (waypoints, track), WKT, CSV, Shapefile (`.shp`, `.shx`, `.dbf`, `.prj`, `.cpg`), GeoPackage (EPSG:4326 and EPSG:25833 layers), FlatGeobuf, GeoParquet, TopoJSON (shared arc), GeoJSON with a 2008 `crs` member (EPSG:25833), OSM XML and PBF, NMEA 0183, TCX, FIT
+  - `raster/` - GeoTIFF and COG, Float32 elevation with nodata, EPSG:25833
+  - `pointcloud/` - LAS 1.4 point format 6 and LAZ, ground and building classes, EPSG:25833
+  - `tiles/` - capitals as gzipped MVT, zoom 0-2: MBTiles (TMS rows) and PMTiles v3
   - `edge_case/` - antimeridian crossing, self-intersecting, clockwise exterior ring, unclosed ring, lat/lon swapped, out of range, north pole cap, Null Island and empty geometry, 17 decimals and elevation
 - `image/`
   - `barcode/` - `expected.json`: content per file and what zxing-cpp decodes (`[]` = nothing)

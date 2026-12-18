@@ -43,6 +43,9 @@
   "email": "Email, mailboxes, calendar and contacts",
   "font": "Fonts",
   "geo": "Geospatial formats",
+  "geo/pointcloud": "LAS 1.4 and LAZ point clouds (EPSG:25833)",
+  "geo/raster": "GeoTIFF and Cloud Optimized GeoTIFF elevation (EPSG:25833)",
+  "geo/tiles": "Vector tiles (MVT) as MBTiles and PMTiles",
   "image": "Images",
   "image/barcode": "Barcodes and QR codes, see image/barcode/expected.json",
   "image/color": "Solid colours and test charts (SMPTE bars, ramps, gamma, ColorChecker)",
@@ -9580,7 +9583,23 @@
    "format": "CSV text",
    "extension": "csv",
    "generator": [
-    "geo/_script/geo.py"
+    "geo/_script/geo.py",
+    "geo/_script/more.py"
+   ]
+  },
+  "geo/countryinfo_capitals.fgb": {
+   "category": "geo",
+   "description": "countryinfo capitals",
+   "expect": "valid",
+   "tags": [],
+   "size": 1888,
+   "sha256": "db4a3f6615137c376c894eb369e6c376103940d1dee34f3f173e5b243ca0e524",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "fgb",
+   "generator": [
+    "geo/_script/geo.py",
+    "geo/_script/more.py"
    ]
   },
   "geo/countryinfo_capitals.geojson": {
@@ -9594,7 +9613,8 @@
    "format": "JSON data",
    "extension": "geojson",
    "generator": [
-    "geo/_script/geo.py"
+    "geo/_script/geo.py",
+    "geo/_script/more.py"
    ]
   },
   "geo/countryinfo_capitals.kml": {
@@ -9608,7 +9628,8 @@
    "format": "XML 1.0 document text, Unicode text, UTF-8 text",
    "extension": "kml",
    "generator": [
-    "geo/_script/geo.py"
+    "geo/_script/geo.py",
+    "geo/_script/more.py"
    ]
   },
   "geo/countryinfo_capitals.kmz": {
@@ -9622,7 +9643,8 @@
    "format": "Zip archive data, at least v2.0 to extract, compression method=store",
    "extension": "kmz",
    "generator": [
-    "geo/_script/geo.py"
+    "geo/_script/geo.py",
+    "geo/_script/more.py"
    ]
   },
   "geo/countryinfo_capitals.ndgeojson": {
@@ -9636,7 +9658,37 @@
    "format": "JSON data",
    "extension": "ndgeojson",
    "generator": [
-    "geo/_script/geo.py"
+    "geo/_script/geo.py",
+    "geo/_script/more.py"
+   ]
+  },
+  "geo/countryinfo_capitals.parquet": {
+   "category": "geo",
+   "description": "countryinfo capitals.parquet",
+   "expect": "valid",
+   "tags": [],
+   "size": 10158,
+   "sha256": "d7846dc5e5306818c7c2b604356a0ac72bed6abbbe032dbf6497a04b862cfd08",
+   "mime": "application/octet-stream",
+   "format": "Apache Parquet",
+   "extension": "parquet",
+   "generator": [
+    "geo/_script/geo.py",
+    "geo/_script/more.py"
+   ]
+  },
+  "geo/countryinfo_capitals_and_oslo.gpkg": {
+   "category": "geo",
+   "description": "countryinfo capitals and oslo",
+   "expect": "valid",
+   "tags": [],
+   "size": 139264,
+   "sha256": "d6823ab730af9fa31380aa924bce07dd50fd4b19d6a075dca440be8a88bd1d32",
+   "mime": "application/vnd.sqlite3",
+   "format": "SQLite 3.x database (OGC GeoPackage file), user version 10400, last written using SQLite version 3053001, file counter 23, database pages 34, cookie 0x3b, schema 4, UTF-8, version-valid-for 23",
+   "extension": "gpkg",
+   "generator": [
+    "geo/_script/more.py"
    ]
   },
   "geo/edge_case/antimeridian_crossing_polygon.geojson": {
@@ -9776,7 +9828,37 @@
    "format": "ASCII text",
    "extension": "wkt",
    "generator": [
-    "geo/_script/geo.py"
+    "geo/_script/geo.py",
+    "geo/_script/more.py"
+   ]
+  },
+  "geo/oslo_area_halves.topojson": {
+   "category": "geo",
+   "description": "oslo area halves.topojson",
+   "expect": "valid",
+   "tags": [],
+   "size": 401,
+   "sha256": "50257efb330fe16f5e8abe7408f308bb080f0a071019a369fbf872351ec90511",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "topojson",
+   "generator": [
+    "geo/_script/more.py"
+   ]
+  },
+  "geo/oslo_walk.fit": {
+   "category": "geo",
+   "description": "oslo walk",
+   "expect": "valid",
+   "tags": [],
+   "size": 663,
+   "sha256": "52ef5bbb346aac8274d6c83c4f255cef2ff53e9bab286ac67c6332b3e1cfd8fe",
+   "mime": "application/octet-stream",
+   "format": "FIT Map data, unit id 327424, serial 1359020032, Sun Aug 21 08:12:07 1977, manufacturer 11306, product 65, type 0",
+   "extension": "fit",
+   "generator": [
+    "geo/_script/geo.py",
+    "geo/_script/more.py"
    ]
   },
   "geo/oslo_walk.gpx": {
@@ -9790,7 +9872,138 @@
    "format": "XML 1.0 document text, Unicode text, UTF-8 text",
    "extension": "gpx",
    "generator": [
-    "geo/_script/geo.py"
+    "geo/_script/geo.py",
+    "geo/_script/more.py"
+   ]
+  },
+  "geo/oslo_walk.nmea": {
+   "category": "geo",
+   "description": "oslo walk",
+   "expect": "valid",
+   "tags": [],
+   "size": 3102,
+   "sha256": "83dcfc510d1e0b7e3e352023686ace233b925e1162c063e6e013ff4b6a5419a0",
+   "mime": "text/plain",
+   "format": "ASCII text, with CRLF line terminators",
+   "extension": "nmea",
+   "generator": [
+    "geo/_script/geo.py",
+    "geo/_script/more.py"
+   ]
+  },
+  "geo/oslo_walk.osm": {
+   "category": "geo",
+   "description": "oslo walk",
+   "expect": "valid",
+   "tags": [],
+   "size": 971,
+   "sha256": "0d1e43146484d6a066b99de4151c9d673e438011d66f63cf1b67b2cdd9158a45",
+   "mime": "text/xml",
+   "format": "OpenStreetMap XML data",
+   "extension": "osm",
+   "generator": [
+    "geo/_script/geo.py",
+    "geo/_script/more.py"
+   ]
+  },
+  "geo/oslo_walk.osm.pbf": {
+   "category": "geo",
+   "description": "oslo walk",
+   "expect": "valid",
+   "tags": [],
+   "size": 353,
+   "sha256": "b0608eae440304f1d74615f8da5ce24eeb812d018c13f6295af917618efc38f5",
+   "mime": "application/octet-stream",
+   "format": "OpenStreetMap Protocolbuffer Binary Format",
+   "extension": "pbf",
+   "generator": [
+    "geo/_script/geo.py",
+    "geo/_script/more.py"
+   ]
+  },
+  "geo/oslo_walk.tcx": {
+   "category": "geo",
+   "description": "oslo walk",
+   "expect": "valid",
+   "tags": [],
+   "size": 7427,
+   "sha256": "cd84e8e39bd51fca792253d2134bd45740b1f4c2a28857f8ad0c5d44ecdd66a2",
+   "mime": "text/xml",
+   "format": "XML 1.0 document text, ASCII text",
+   "extension": "tcx",
+   "generator": [
+    "geo/_script/geo.py",
+    "geo/_script/more.py"
+   ]
+  },
+  "geo/oslo_walk_epsg25833_crs_member.geojson": {
+   "category": "geo",
+   "description": "oslo walk epsg25833 crs member.geojson",
+   "expect": "valid",
+   "tags": [],
+   "size": 703,
+   "sha256": "a9b272327e6fe8a6317249a71ef7c87568d19797a48b479bb719bcd53e270d5e",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "geojson",
+   "generator": [
+    "geo/_script/more.py"
+   ]
+  },
+  "geo/pointcloud/oslo_epsg25833.las": {
+   "category": "geo/pointcloud",
+   "description": "oslo epsg25833",
+   "expect": "valid",
+   "tags": [],
+   "size": 17434,
+   "sha256": "667df8f9b9b5fd37a307e47f90cde4c9d30539dce94380c8e398cdb49105d96d",
+   "mime": "application/octet-stream",
+   "format": "LIDAR point data records, version 1.4, SYSID test_files, Generating Software test_files",
+   "extension": "las",
+   "generator": [
+    "geo/_script/more.py"
+   ]
+  },
+  "geo/pointcloud/oslo_epsg25833.laz": {
+   "category": "geo/pointcloud",
+   "description": "oslo epsg25833",
+   "expect": "valid",
+   "tags": [],
+   "size": 9746,
+   "sha256": "7923c319bbe824d36c39ffa64d01f4611d868e192df9d14cdecb0fa3f51bcc4a",
+   "mime": "application/octet-stream",
+   "format": "LIDAR point data records, version 1.4, SYSID test_files, Generating Software test_files",
+   "extension": "laz",
+   "generator": [
+    "geo/_script/more.py"
+   ]
+  },
+  "geo/raster/oslo_elevation_epsg25833.tif": {
+   "category": "geo/raster",
+   "description": "oslo elevation epsg25833",
+   "expect": "valid",
+   "tags": [],
+   "size": 8067,
+   "sha256": "3e9699e6731e1dc2f6873cc2a9952be462c53ffcff55c7ac8313423c4d6a6258",
+   "mime": "image/tiff",
+   "format": "TIFF image data, little-endian, direntries=19, height=64, bps=32, compression=deflate, PhotometricIntepretation=BlackIsZero, width=64",
+   "extension": "tif",
+   "generator": [
+    "geo/_script/more.py"
+   ]
+  },
+  "geo/raster/oslo_elevation_epsg25833_cog.tif": {
+   "category": "geo/raster",
+   "description": "oslo elevation epsg25833 cog",
+   "expect": "valid",
+   "tags": [],
+   "size": 11547,
+   "sha256": "e5a87c8b17bab5c55074c80c9d339310239521513a2bb850301a9937a1c02eb6",
+   "mime": "image/tiff",
+   "format": "TIFF image data, little-endian, direntries=18, height=64, bps=32, compression=deflate, PhotometricIntepretation=BlackIsZero, width=64",
+   "extension": "tif",
+   "generator": [
+    "geo/_script/more.py"
    ]
   },
   "geo/shapefile/countryinfo_capitals.cpg": {
@@ -9804,7 +10017,8 @@
    "format": "ASCII text, with no line terminators",
    "extension": "cpg",
    "generator": [
-    "geo/_script/geo.py"
+    "geo/_script/geo.py",
+    "geo/_script/more.py"
    ]
   },
   "geo/shapefile/countryinfo_capitals.dbf": {
@@ -9818,7 +10032,8 @@
    "format": "FoxBase+/dBase III DBF, 5 records * 61, update-date 126-12-17, at offset 97 1st record \"china               Beijing                                  india               New Delhi                                usa  \"",
    "extension": "dbf",
    "generator": [
-    "geo/_script/geo.py"
+    "geo/_script/geo.py",
+    "geo/_script/more.py"
    ]
   },
   "geo/shapefile/countryinfo_capitals.prj": {
@@ -9832,7 +10047,8 @@
    "format": "ASCII text, with no line terminators",
    "extension": "prj",
    "generator": [
-    "geo/_script/geo.py"
+    "geo/_script/geo.py",
+    "geo/_script/more.py"
    ]
   },
   "geo/shapefile/countryinfo_capitals.shp": {
@@ -9846,7 +10062,8 @@
    "format": "ESRI Shapefile version 1000 length 120 type Point",
    "extension": "shp",
    "generator": [
-    "geo/_script/geo.py"
+    "geo/_script/geo.py",
+    "geo/_script/more.py"
    ]
   },
   "geo/shapefile/countryinfo_capitals.shx": {
@@ -9860,7 +10077,38 @@
    "format": "ESRI Shapefile version 1000 length 70 type Point",
    "extension": "shx",
    "generator": [
-    "geo/_script/geo.py"
+    "geo/_script/geo.py",
+    "geo/_script/more.py"
+   ]
+  },
+  "geo/tiles/countryinfo_capitals.mbtiles": {
+   "category": "geo/tiles",
+   "description": "countryinfo capitals.mbtiles",
+   "expect": "valid",
+   "tags": [],
+   "size": 16384,
+   "sha256": "31efd3dfe0818a9902bb1326d9fd7225140d2b0fd298f509813bae6d4fbbc336",
+   "mime": "application/vnd.sqlite3",
+   "format": "SQLite 3.x database, last written using SQLite version 3054001, file counter 4, database pages 4, cookie 0x3, schema 4, UTF-8, version-valid-for 4",
+   "extension": "mbtiles",
+   "generator": [
+    "geo/_script/geo.py",
+    "geo/_script/more.py"
+   ]
+  },
+  "geo/tiles/countryinfo_capitals.pmtiles": {
+   "category": "geo/tiles",
+   "description": "countryinfo capitals.pmtiles",
+   "expect": "valid",
+   "tags": [],
+   "size": 1354,
+   "sha256": "5fde9fcc0540b221541f6334e8627fe2eaacc07298e413206ead93ef605be30f",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "pmtiles",
+   "generator": [
+    "geo/_script/geo.py",
+    "geo/_script/more.py"
    ]
   },
   "image/barcode/expected.json": {

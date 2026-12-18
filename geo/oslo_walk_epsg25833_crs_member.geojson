@@ -1,0 +1,42 @@
+{
+  "type": "FeatureCollection",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::25833"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Oslo walk"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            262560.48,
+            6649443.58
+          ],
+          [
+            262203.36,
+            6649209.7
+          ],
+          [
+            262565.01,
+            6648728.59
+          ],
+          [
+            263114.07,
+            6648894.36
+          ],
+          [
+            262560.48,
+            6649443.58
+          ]
+        ]
+      }
+    }
+  ]
+}
