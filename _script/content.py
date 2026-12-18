@@ -256,6 +256,7 @@ RULES = [
     ('forensic/linux/cr*', {'tags': ['persistence']}),
     ('forensic/linux/authorized_keys*', {'tags': ['persistence']}),
     ('forensic/browser/*', {'tags': ['fake_secret']}),
+    ('disk_image/*aes256*', {'tags': ['encrypted']}),
     ('disk_image/edge_case/*', {'expect': 'broken'}),
     ('disk_image/edge_case/gpt_hybrid_mbr*', {'expect': 'valid'}),
     ('disk_image/edge_case/fat12_deleted*', {'expect': 'valid', 'tags': ['forensic']}),

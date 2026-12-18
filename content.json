@@ -11384,6 +11384,52 @@
     "data/_script/statistics_ml.py"
    ]
   },
+  "disk_image/apfs_aes256_p4ssw0rd.dmg": {
+   "category": "disk_image",
+   "description": "apfs aes256 p4ssw0rd",
+   "expect": "valid",
+   "tags": [
+    "encrypted",
+    "password"
+   ],
+   "size": 140288,
+   "sha256": "b2ae5ed160f928b3e19be893b4f96c03f97c9040edb921184100aa3bdbde0060",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "dmg",
+   "password": "p4ssw0rd",
+   "generator": [
+    "disk_image/_script/dmg_macos.sh"
+   ]
+  },
+  "disk_image/apfs_udro_uncompressed.dmg": {
+   "category": "disk_image",
+   "description": "apfs udro uncompressed",
+   "expect": "valid",
+   "tags": [],
+   "size": 269669,
+   "sha256": "05f1831de9e8be33d1d6b9323d2fda2a8dba01770a0a4182b3f24b35c5e7d8f5",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "dmg",
+   "generator": [
+    "disk_image/_script/dmg_macos.sh"
+   ]
+  },
+  "disk_image/apfs_ulfo.dmg": {
+   "category": "disk_image",
+   "description": "apfs ulfo",
+   "expect": "valid",
+   "tags": [],
+   "size": 13077,
+   "sha256": "e45bad506ae0e04aaa51a1013914bca3e105d38aeff2cead0d6314ea3ee42fc5",
+   "mime": "application/octet-stream",
+   "format": "lzfse compressed, compressed tables",
+   "extension": "dmg",
+   "generator": [
+    "disk_image/_script/dmg_macos.sh"
+   ]
+  },
   "disk_image/edge_case/fat12_deleted_file_recoverable.img": {
    "category": "disk_image/edge_case",
    "description": "fat12 deleted file recoverable",
@@ -11669,6 +11715,20 @@
    "extension": "vmdk",
    "generator": [
     "disk_image/_script/more.py"
+   ]
+  },
+  "disk_image/hfsplus_udzo.dmg": {
+   "category": "disk_image",
+   "description": "hfsplus udzo",
+   "expect": "valid",
+   "tags": [],
+   "size": 20415,
+   "sha256": "446f87c8289a0e17ec7947491cbfbb7bf7de2903677262fe3aa37477480381a4",
+   "mime": "application/zlib",
+   "format": "zlib compressed data",
+   "extension": "dmg",
+   "generator": [
+    "disk_image/_script/dmg_macos.sh"
    ]
   },
   "disk_image/iso9660_eltorito_no_emulation_boot.iso": {
