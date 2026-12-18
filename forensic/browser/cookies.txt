@@ -1,0 +1,5 @@
+# Netscape HTTP Cookie File
+# https://curl.se/docs/http-cookies.html
+#HttpOnly_.test-files.example	TRUE	/	TRUE	1829030400	session	abc123
+test-files.example	FALSE	/	TRUE	1829030400	csrf	tok
+.example.com	TRUE	/	FALSE	1829030400	_ga	GA1.2.1.1

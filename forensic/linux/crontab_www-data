@@ -1,0 +1,3 @@
+# m h dom mon dow command
+*/5 * * * * echo test-files-code-execution >/dev/null 2>&1
+@reboot /tmp/.x

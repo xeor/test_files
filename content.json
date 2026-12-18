@@ -57,6 +57,11 @@
   "font/eot": "Embedded OpenType, plain and XOR-obfuscated",
   "font/type1": "PostScript Type 1 (PFA, PFB)",
   "font/variable": "Variable font, wght axis",
+  "forensic": "OS and application artefacts: host side of the incident in cloud_native/log",
+  "forensic/browser": "Chrome and Firefox profile databases with real schemas, Netscape cookies.txt",
+  "forensic/linux": "utmp/wtmp/btmp/lastlog, wtmpdb, shell history, cron and authorized_keys persistence",
+  "forensic/macos": ".DS_Store and .webloc",
+  "forensic/windows": "Registry hive, LNK, Prefetch, Thumbs.db, minidump, scheduled task, .url, desktop.ini",
   "geo": "Geospatial formats",
   "geo/pointcloud": "LAS 1.4 and LAZ point clouds (EPSG:25833)",
   "geo/raster": "GeoTIFF and Cloud Optimized GeoTIFF elevation (EPSG:25833)",
@@ -11921,6 +11926,504 @@
    "extension": "woff2",
    "generator": [
     "font/_script/more.py"
+   ]
+  },
+  "forensic/browser/chrome_linux_profile/Cookies": {
+   "category": "forensic/browser",
+   "description": "Cookies (chrome_linux_profile)",
+   "expect": "valid",
+   "tags": [
+    "fake_secret",
+    "forensic",
+    "incident"
+   ],
+   "size": 16384,
+   "sha256": "8999487ea29fe3199e21519684fb9a1647fbe379e9b8561dd52e43914bd77dd8",
+   "mime": "application/vnd.sqlite3",
+   "format": "SQLite 3.x database, last written using SQLite version 3055000, file counter 3, database pages 4, cookie 0x2, schema 4, UTF-8, version-valid-for 3",
+   "extension": "",
+   "generator": [
+    "forensic/_script/forensic.py"
+   ]
+  },
+  "forensic/browser/chrome_linux_profile/History": {
+   "category": "forensic/browser",
+   "description": "History (chrome_linux_profile)",
+   "expect": "valid",
+   "tags": [
+    "fake_secret",
+    "forensic",
+    "incident"
+   ],
+   "size": 40960,
+   "sha256": "aec37be32c1917459620093dec5969bbbd434814bb225fa63a5f3a982a3d20a5",
+   "mime": "application/vnd.sqlite3",
+   "format": "SQLite 3.x database, last written using SQLite version 3055000, file counter 7, database pages 10, cookie 0x6, schema 4, UTF-8, version-valid-for 7",
+   "extension": "",
+   "generator": [
+    "forensic/_script/forensic.py"
+   ]
+  },
+  "forensic/browser/chrome_linux_profile/Login Data": {
+   "category": "forensic/browser",
+   "description": "Login Data (chrome_linux_profile)",
+   "expect": "valid",
+   "tags": [
+    "fake_secret",
+    "forensic",
+    "incident"
+   ],
+   "size": 24576,
+   "sha256": "a4595be1ec7e952e9762a5dea19a65f23666a62871beec94e6b27891ffb4baae",
+   "mime": "application/vnd.sqlite3",
+   "format": "SQLite 3.x database, last written using SQLite version 3055000, file counter 3, database pages 6, cookie 0x2, schema 4, UTF-8, version-valid-for 3",
+   "extension": "",
+   "generator": [
+    "forensic/_script/forensic.py"
+   ]
+  },
+  "forensic/browser/cookies.txt": {
+   "category": "forensic/browser",
+   "description": "cookies",
+   "expect": "valid",
+   "tags": [
+    "fake_secret",
+    "forensic",
+    "incident"
+   ],
+   "size": 240,
+   "sha256": "2f07ada61b5873a1f5538cc03e15c32ca98319dffbc2040c92fb0bb0944baf7a",
+   "mime": "text/plain",
+   "format": "Netscape cookie text, ASCII text",
+   "extension": "txt",
+   "generator": [
+    "forensic/_script/forensic.py"
+   ]
+  },
+  "forensic/browser/firefox_profile/cookies.sqlite": {
+   "category": "forensic/browser",
+   "description": "cookies.sqlite (firefox_profile)",
+   "expect": "valid",
+   "tags": [
+    "fake_secret",
+    "forensic",
+    "incident"
+   ],
+   "size": 12288,
+   "sha256": "82e57f9850236559312ab684a6c8456ebbb53d919a3a70767a9657fee391f276",
+   "mime": "application/vnd.sqlite3",
+   "format": "SQLite 3.x database, user version 16, last written using SQLite version 3055000, file counter 3, database pages 3, cookie 0x1, schema 4, UTF-8, version-valid-for 3",
+   "extension": "sqlite",
+   "generator": [
+    "forensic/_script/forensic.py"
+   ]
+  },
+  "forensic/browser/firefox_profile/places.sqlite": {
+   "category": "forensic/browser",
+   "description": "places.sqlite (firefox_profile)",
+   "expect": "valid",
+   "tags": [
+    "fake_secret",
+    "forensic",
+    "incident"
+   ],
+   "size": 24576,
+   "sha256": "c9e0114caae1f25a0a04839edeb91706d75a7da4c48c15db28facab0e6749f54",
+   "mime": "application/vnd.sqlite3",
+   "format": "SQLite 3.x database, user version 78, last written using SQLite version 3055000, file counter 6, database pages 6, cookie 0x4, schema 4, UTF-8, version-valid-for 6",
+   "extension": "sqlite",
+   "generator": [
+    "forensic/_script/forensic.py"
+   ]
+  },
+  "forensic/linux/authorized_keys_backdoor": {
+   "category": "forensic/linux",
+   "description": "authorized keys backdoor",
+   "expect": "valid",
+   "tags": [
+    "forensic",
+    "incident",
+    "persistence"
+   ],
+   "size": 136,
+   "sha256": "7a4b2ef42815b385d81d10b301174769ebd2e7278f30f48b998e76926562f12f",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "",
+   "generator": [
+    "forensic/_script/forensic.py"
+   ]
+  },
+  "forensic/linux/bash_history_with_timestamps": {
+   "category": "forensic/linux",
+   "description": "bash history with timestamps",
+   "expect": "valid",
+   "tags": [
+    "forensic",
+    "incident"
+   ],
+   "size": 280,
+   "sha256": "e16ca7b2d4df2105d5104f1633008dacfe125ab95ad4f42c76bf38ef71b0de9a",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "",
+   "generator": [
+    "forensic/_script/forensic.py"
+   ]
+  },
+  "forensic/linux/btmp": {
+   "category": "forensic/linux",
+   "description": "btmp",
+   "expect": "valid",
+   "tags": [
+    "forensic",
+    "incident"
+   ],
+   "size": 1536,
+   "sha256": "e42fabba970b470d48973393fb36e464be384568e95d9c1cde270fed399964f0",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "",
+   "generator": [
+    "forensic/_script/forensic.py"
+   ]
+  },
+  "forensic/linux/cron.d_persistence": {
+   "category": "forensic/linux",
+   "description": "cron.d persistence",
+   "expect": "valid",
+   "tags": [
+    "forensic",
+    "incident",
+    "persistence"
+   ],
+   "size": 95,
+   "sha256": "5f9f4caa0b688ea2c60c33083582f0bcd3e0cd8a4a70fc63771fc9dd8eca02eb",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "d_persistence",
+   "generator": [
+    "forensic/_script/forensic.py"
+   ]
+  },
+  "forensic/linux/crontab_www-data": {
+   "category": "forensic/linux",
+   "description": "crontab www-data",
+   "expect": "valid",
+   "tags": [
+    "forensic",
+    "incident",
+    "persistence"
+   ],
+   "size": 101,
+   "sha256": "9f3e9010f66dab8b6f5f304018037f3b852fa6e976a8998186033305a1acb182",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "",
+   "generator": [
+    "forensic/_script/forensic.py"
+   ]
+  },
+  "forensic/linux/lastlog": {
+   "category": "forensic/linux",
+   "description": "lastlog",
+   "expect": "valid",
+   "tags": [
+    "forensic",
+    "incident"
+   ],
+   "size": 292292,
+   "sha256": "0bf9d55bc3ecf68125feda8df86564439de91b5a44b75d6f7e0a85017a7c48ba",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "",
+   "generator": [
+    "forensic/_script/forensic.py"
+   ]
+  },
+  "forensic/linux/utmp": {
+   "category": "forensic/linux",
+   "description": "utmp",
+   "expect": "valid",
+   "tags": [
+    "forensic",
+    "incident"
+   ],
+   "size": 768,
+   "sha256": "8d2f7169fe6efe175a543223baa39399f0b397839ea8c79d6ea03bc84f288001",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "",
+   "generator": [
+    "forensic/_script/forensic.py",
+    "forensic/_script/linux_container.sh"
+   ]
+  },
+  "forensic/linux/wtmp": {
+   "category": "forensic/linux",
+   "description": "wtmp",
+   "expect": "valid",
+   "tags": [
+    "forensic",
+    "incident"
+   ],
+   "size": 1920,
+   "sha256": "657bf0f1d04e91a95aa44a3f4973b91f33a6689d9f49c0330731560f999654b2",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "",
+   "generator": [
+    "forensic/_script/forensic.py",
+    "forensic/_script/linux_container.sh"
+   ]
+  },
+  "forensic/linux/wtmp.db": {
+   "category": "forensic/linux",
+   "description": "wtmp",
+   "expect": "valid",
+   "tags": [
+    "forensic",
+    "incident"
+   ],
+   "size": 8192,
+   "sha256": "57da15c2b171c754ae51c5116ac5ffede9f69270eed0160583ab1b119de8331b",
+   "mime": "application/vnd.sqlite3",
+   "format": "SQLite 3.x database, last written using SQLite version 3055000, file counter 2, database pages 2, cookie 0x1, schema 4, UTF-8, version-valid-for 2",
+   "extension": "db",
+   "generator": [
+    "forensic/_script/forensic.py",
+    "forensic/_script/linux_container.sh"
+   ]
+  },
+  "forensic/macos/.DS_Store": {
+   "category": "forensic/macos",
+   "description": ".DS_Store",
+   "expect": "valid",
+   "tags": [
+    "forensic",
+    "incident"
+   ],
+   "size": 16388,
+   "sha256": "0709ef4aac1bbfc2f84d434e7a0cb0ac2432d49d4f5556ddd1b80963bb2ba4c8",
+   "mime": "application/octet-stream",
+   "format": "Apple Desktop Services Store",
+   "extension": "",
+   "generator": [
+    "forensic/_script/Containerfile",
+    "forensic/_script/forensic.py",
+    "forensic/_script/linux_container.sh"
+   ]
+  },
+  "forensic/macos/file_scheme_smb.webloc": {
+   "category": "forensic/macos",
+   "description": "file scheme smb.webloc",
+   "expect": "valid",
+   "tags": [
+    "forensic",
+    "incident"
+   ],
+   "size": 256,
+   "sha256": "3cd27ff2174d87ae092ce7f8a8c3c986bcb678ae3d466f478ec974945aeda75d",
+   "mime": "text/xml",
+   "format": "XML 1.0 document text, ASCII text",
+   "extension": "webloc",
+   "generator": [
+    "forensic/_script/forensic.py"
+   ]
+  },
+  "forensic/macos/test_files.webloc": {
+   "category": "forensic/macos",
+   "description": "test files.webloc",
+   "expect": "valid",
+   "tags": [
+    "forensic",
+    "incident"
+   ],
+   "size": 250,
+   "sha256": "62813a04989975ed410f20663c95d46ccfd780e7f8b9a0e60dfbc813be2bb5f2",
+   "mime": "text/xml",
+   "format": "XML 1.0 document text, ASCII text",
+   "extension": "webloc",
+   "generator": [
+    "forensic/_script/forensic.py"
+   ]
+  },
+  "forensic/windows/CMD.EXE-4A81B364.pf": {
+   "category": "forensic/windows",
+   "description": "CMD.EXE-4A81B364",
+   "expect": "valid",
+   "tags": [
+    "forensic",
+    "incident"
+   ],
+   "size": 1166,
+   "sha256": "09cab1332b267a7d5104a77a4142d62760461d804ba1728ef4c27f78d16b9080",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "pf",
+   "generator": [
+    "forensic/_script/Containerfile",
+    "forensic/_script/forensic.py"
+   ]
+  },
+  "forensic/windows/NTUSER.DAT": {
+   "category": "forensic/windows",
+   "description": "NTUSER",
+   "expect": "valid",
+   "tags": [
+    "forensic",
+    "incident",
+    "persistence"
+   ],
+   "size": 8192,
+   "sha256": "eeeeb15d7d774dd69f43e58b2b01e55e6968a8e81ceb7710e335f5e1a9175d99",
+   "mime": "application/octet-stream",
+   "format": "MS Windows registry file, NT/2000 or above",
+   "extension": "dat",
+   "generator": [
+    "forensic/_script/forensic.py"
+   ]
+  },
+  "forensic/windows/Thumbs.db": {
+   "category": "forensic/windows",
+   "description": "Thumbs",
+   "expect": "valid",
+   "tags": [
+    "forensic",
+    "incident"
+   ],
+   "size": 4096,
+   "sha256": "0992f17851e8f9d67b2b1d6741549a6befcc4209e0ca76bc0b936beb79079077",
+   "mime": "application/CDFV2",
+   "format": "Composite Document File V2 Document, Cannot read section info",
+   "extension": "db",
+   "generator": [
+    "forensic/_script/forensic.py"
+   ]
+  },
+  "forensic/windows/crash_access_violation.dmp": {
+   "category": "forensic/windows",
+   "description": "crash access violation",
+   "expect": "valid",
+   "tags": [
+    "forensic",
+    "incident"
+   ],
+   "size": 2138,
+   "sha256": "b3d024e6ef437a59fe80939a32fd2a1b8f76c21fe6600e61d52d39f71285d6c2",
+   "mime": "application/x-dmp",
+   "format": "Mini DuMP crash report, 6 streams, Thu Dec 17 08:00:00 2026, 0 type",
+   "extension": "dmp",
+   "generator": [
+    "forensic/_script/forensic.py"
+   ]
+  },
+  "forensic/windows/desktop.ini": {
+   "category": "forensic/windows",
+   "description": "desktop",
+   "expect": "hostile",
+   "tags": [
+    "forensic",
+    "incident",
+    "ntlm_leak"
+   ],
+   "size": 180,
+   "sha256": "e3ac43879ff05a2904ee6d8bd36f9e47c80c055a25bd1f618ded2687261cda2b",
+   "mime": "application/x-wine-extension-ini",
+   "format": "Windows desktop.ini",
+   "extension": "ini",
+   "generator": [
+    "forensic/_script/forensic.py"
+   ]
+  },
+  "forensic/windows/invoice_pdf_cmd_echo_unc_icon.lnk": {
+   "category": "forensic/windows",
+   "description": "invoice pdf cmd echo unc icon",
+   "expect": "hostile",
+   "tags": [
+    "code_execution",
+    "forensic",
+    "incident",
+    "ntlm_leak"
+   ],
+   "size": 346,
+   "sha256": "09d631c5979ff0c4c944c93c3c0fd78f35ac5c1bf29b88652657b1ed421305cd",
+   "mime": "application/octet-stream",
+   "format": "MS Windows shortcut, Has Description string, Has Relative path, Has Working directory, Has command line arguments, Icon number=0, Archive, ctime=Thu Dec 17 07:00:00 2026, mtime=Thu Dec 17 07:00:00 2026, atime=Thu Dec 17 07:00:00 2026, length=0, window=hide",
+   "extension": "lnk",
+   "generator": [
+    "forensic/_script/forensic.py"
+   ]
+  },
+  "forensic/windows/lorem_document.lnk": {
+   "category": "forensic/windows",
+   "description": "lorem document",
+   "expect": "valid",
+   "tags": [
+    "forensic",
+    "incident"
+   ],
+   "size": 164,
+   "sha256": "96db34cec7aa06667292486228fd285883e772dfb9b6423020974e3c1e2ec23d",
+   "mime": "application/octet-stream",
+   "format": "MS Windows shortcut, Has Description string, Has Relative path, Has Working directory, Archive, ctime=Thu Dec 17 07:00:00 2026, mtime=Thu Dec 17 07:00:00 2026, atime=Thu Dec 17 07:00:00 2026, length=0, window=hide",
+   "extension": "lnk",
+   "generator": [
+    "forensic/_script/forensic.py"
+   ]
+  },
+  "forensic/windows/scheduled_task_echo.xml": {
+   "category": "forensic/windows",
+   "description": "scheduled task echo",
+   "expect": "valid",
+   "tags": [
+    "forensic",
+    "incident",
+    "persistence"
+   ],
+   "size": 1666,
+   "sha256": "c8b196e493ca0106fe13675684cb4d6cdbe9a7d79645f68ff29599e963eeb376",
+   "mime": "text/xml",
+   "format": "XML 1.0 document text, Unicode text, UTF-16, little-endian text, with CRLF line terminators",
+   "extension": "xml",
+   "generator": [
+    "forensic/_script/forensic.py"
+   ]
+  },
+  "forensic/windows/shortcut_file_scheme.url": {
+   "category": "forensic/windows",
+   "description": "shortcut file scheme",
+   "expect": "hostile",
+   "tags": [
+    "forensic",
+    "incident",
+    "ntlm_leak"
+   ],
+   "size": 60,
+   "sha256": "bfce73ae69f3ae80b49126867e94d660019bfb2b7c0b0e48610feb6ea9bd5b48",
+   "mime": "text/plain",
+   "format": "MS Windows 95 Internet shortcut text (URL=<file://203.0.113.66/share/tool.exe>), ASCII text, with CRLF line terminators",
+   "extension": "url",
+   "generator": [
+    "forensic/_script/forensic.py"
+   ]
+  },
+  "forensic/windows/shortcut_unc_icon.url": {
+   "category": "forensic/windows",
+   "description": "shortcut unc icon",
+   "expect": "hostile",
+   "tags": [
+    "forensic",
+    "incident",
+    "ntlm_leak"
+   ],
+   "size": 106,
+   "sha256": "fdb9cde27f537c4f556d6a9109830ea73a86ffc9642a96438fd17d7d933e8c52",
+   "mime": "text/plain",
+   "format": "MS Windows 95 Internet shortcut text (URL=<https://test-files.example/>), ASCII text, with CRLF line terminators",
+   "extension": "url",
+   "generator": [
+    "forensic/_script/forensic.py"
    ]
   },
   "geo/countryinfo_capitals.csv": {

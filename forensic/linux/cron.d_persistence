@@ -1,0 +1,3 @@
+SHELL=/bin/sh
+PATH=/usr/sbin:/usr/bin:/sbin:/bin
+* * * * * root echo test-files-code-execution

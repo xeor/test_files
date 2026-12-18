@@ -1,0 +1,1 @@
+command="echo test-files-code-execution",no-pty ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIDummyDummyDummyDummyDummyDummyDummyDummyD attacker
