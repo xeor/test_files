@@ -1,0 +1,13 @@
+[package]
+name = "hello_rust_auditable"
+version = "1.0.0"
+edition = "2021"
+
+[dependencies]
+smallvec = "=1.6.0"
+
+[profile.release]
+strip = true
+opt-level = "z"
+lto = true
+panic = "abort"

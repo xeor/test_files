@@ -1274,6 +1274,20 @@
     "binary/executable/_script/authenticode.py"
    ]
   },
+  "binary/executable/bpf_xdp_pass.o": {
+   "category": "binary/executable",
+   "description": "bpf xdp pass",
+   "expect": "valid",
+   "tags": [],
+   "size": 944,
+   "sha256": "99f9701c23c1cb851f000224446df06417b82244fadb87008591856080863f6f",
+   "mime": "application/x-object",
+   "format": "ELF 64-bit LSB relocatable, eBPF, version 1 (SYSV), not stripped",
+   "extension": "o",
+   "generator": [
+    "binary/executable/_script/more.sh"
+   ]
+  },
   "binary/executable/c_hello_world_linux_elf_aarch64": {
    "category": "binary/executable",
    "description": "c hello world linux elf aarch64",
@@ -1373,6 +1387,20 @@
     "binary/executable/_script/build.sh"
    ]
   },
+  "binary/executable/c_hello_world_linux_elf_x86_64_static_pie": {
+   "category": "binary/executable",
+   "description": "c hello world linux elf x86 64 static pie",
+   "expect": "valid",
+   "tags": [],
+   "size": 8288,
+   "sha256": "57e546b3356fc6a8f5b50b9b9c7d2aa77d2fbfe0c801a86768ee534e2946e964",
+   "mime": "application/x-pie-executable",
+   "format": "ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), static-pie linked, stripped",
+   "extension": "",
+   "generator": [
+    "binary/executable/_script/more.sh"
+   ]
+  },
   "binary/executable/c_hello_world_osx_mach-o_arm64": {
    "category": "binary/executable",
    "description": "c hello world osx mach-o arm64",
@@ -1385,6 +1413,20 @@
    "extension": "",
    "generator": [
     "binary/executable/_script/build.sh",
+    "binary/executable/_script/more.sh"
+   ]
+  },
+  "binary/executable/c_hello_world_osx_mach-o_arm64_unsigned": {
+   "category": "binary/executable",
+   "description": "c hello world osx mach-o arm64 unsigned",
+   "expect": "valid",
+   "tags": [],
+   "size": 49504,
+   "sha256": "143dcd87c33015c610e98639a24461f3110be4fe8bc61243ed89c0c124ff5fa7",
+   "mime": "application/x-mach-binary",
+   "format": "Mach-O 64-bit executable arm64",
+   "extension": "",
+   "generator": [
     "binary/executable/_script/more.sh"
    ]
   },
@@ -1504,6 +1546,34 @@
    "extension": "exe",
    "generator": [
     "binary/executable/_script/authenticode.py"
+   ]
+  },
+  "binary/executable/go_hello_linux_x86_64_buildinfo": {
+   "category": "binary/executable",
+   "description": "go hello linux x86 64 buildinfo",
+   "expect": "valid",
+   "tags": [],
+   "size": 1716348,
+   "sha256": "20208bc2bf71a4d200fdc2ce2b4bbb175f1eff5e315aab7beca12fb07062c928",
+   "mime": "application/x-executable",
+   "format": "ELF 64-bit LSB executable, x86-64, version 1 (SYSV), statically linked, stripped",
+   "extension": "",
+   "generator": [
+    "binary/executable/_script/more.sh"
+   ]
+  },
+  "binary/executable/rust_hello_macos_arm64_cargo_auditable": {
+   "category": "binary/executable",
+   "description": "rust hello macos arm64 cargo auditable",
+   "expect": "valid",
+   "tags": [],
+   "size": 285968,
+   "sha256": "6b34bfc037bf058240519d618f076767b6b0f71a064bc2ef758df31f09fbfbd5",
+   "mime": "application/x-mach-binary",
+   "format": "Mach-O 64-bit executable arm64",
+   "extension": "",
+   "generator": [
+    "binary/executable/_script/more.sh"
    ]
   },
   "binary/library/hello_linux_x86_64.o": {
