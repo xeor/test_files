@@ -19,6 +19,8 @@
   "binary": "Compiled binaries and packages",
   "binary/bytecode": "Java, Python and Lua bytecode",
   "binary/executable": "Hello world executables: ELF, Mach-O, PE, WASI",
+  "binary/executable/edge_case": "Truncated and malformed ELF, PE and Mach-O",
+  "binary/executable/script": "Hello world as script types blocked by mail and endpoint filters",
   "binary/firmware": "Firmware image formats",
   "binary/library": "Shared and static libraries, object files",
   "binary/noise": "Noise data and control characters",
@@ -2547,6 +2549,62 @@
     "binary/executable/_script/build.sh"
    ]
   },
+  "binary/executable/c_hello_world_linux_elf_loongarch64": {
+   "category": "binary/executable",
+   "description": "c hello world linux elf loongarch64",
+   "expect": "valid",
+   "tags": [],
+   "size": 7744,
+   "sha256": "44b41ac7dc56f4ff1bd53cd959d13ce815ff7d2adf8971829c47d3421f9ed57b",
+   "mime": "application/x-executable",
+   "format": "ELF 64-bit LSB executable, LoongArch, version 1 (SYSV), statically linked, stripped",
+   "extension": "",
+   "generator": [
+    "binary/executable/_script/extra.sh"
+   ]
+  },
+  "binary/executable/c_hello_world_linux_elf_mips": {
+   "category": "binary/executable",
+   "description": "c hello world linux elf mips",
+   "expect": "valid",
+   "tags": [],
+   "size": 25576,
+   "sha256": "a3f3cdd174d2ddf604fbb25d71e1415e4b77710b04b8cdeba9b8f8d8bc104b5b",
+   "mime": "application/x-executable",
+   "format": "ELF 32-bit MSB executable, MIPS, MIPS32 rel2 version 1 (SYSV), statically linked, stripped",
+   "extension": "",
+   "generator": [
+    "binary/executable/_script/extra.sh"
+   ]
+  },
+  "binary/executable/c_hello_world_linux_elf_mipsel": {
+   "category": "binary/executable",
+   "description": "c hello world linux elf mipsel",
+   "expect": "valid",
+   "tags": [],
+   "size": 25560,
+   "sha256": "36885b1e82bf2775abb1af141043f1775029494e8fd72239065b49c0afa4b4c9",
+   "mime": "application/x-executable",
+   "format": "ELF 32-bit LSB executable, MIPS, MIPS32 rel2 version 1 (SYSV), statically linked, stripped",
+   "extension": "",
+   "generator": [
+    "binary/executable/_script/extra.sh"
+   ]
+  },
+  "binary/executable/c_hello_world_linux_elf_powerpc64le": {
+   "category": "binary/executable",
+   "description": "c hello world linux elf powerpc64le",
+   "expect": "valid",
+   "tags": [],
+   "size": 9472,
+   "sha256": "5d9d3a6247ebc1dc0b6255ffa5d29e9bb89989c2bf544d5bd5ac3a6461a47443",
+   "mime": "application/x-executable",
+   "format": "ELF 64-bit LSB executable, 64-bit PowerPC or cisco 7500, OpenPOWER ELF V2 ABI, version 1 (SYSV), statically linked, stripped",
+   "extension": "",
+   "generator": [
+    "binary/executable/_script/extra.sh"
+   ]
+  },
   "binary/executable/c_hello_world_linux_elf_riscv64": {
    "category": "binary/executable",
    "description": "c hello world linux elf riscv64",
@@ -2561,6 +2619,20 @@
     "binary/executable/_script/build.sh"
    ]
   },
+  "binary/executable/c_hello_world_linux_elf_s390x": {
+   "category": "binary/executable",
+   "description": "c hello world linux elf s390x",
+   "expect": "valid",
+   "tags": [],
+   "size": 7200,
+   "sha256": "522dd914bb4dcd5bb351f05e0d0afb8e7a8d3395f273cb78189aec99c914f9a4",
+   "mime": "application/x-executable",
+   "format": "ELF 64-bit MSB executable, IBM S/390, version 1 (SYSV), statically linked, stripped",
+   "extension": "",
+   "generator": [
+    "binary/executable/_script/extra.sh"
+   ]
+  },
   "binary/executable/c_hello_world_linux_elf_x86_64": {
    "category": "binary/executable",
    "description": "c hello world linux elf x86 64",
@@ -2573,6 +2645,7 @@
    "extension": "",
    "generator": [
     "binary/executable/_script/build.sh",
+    "binary/executable/_script/edge_case.py",
     "binary/executable/_script/more.sh"
    ]
   },
@@ -2630,7 +2703,65 @@
    "extension": "",
    "generator": [
     "binary/executable/_script/build.sh",
+    "binary/executable/_script/edge_case.py",
+    "binary/executable/_script/extra.sh",
     "binary/executable/_script/more.sh"
+   ]
+  },
+  "binary/executable/c_hello_world_osx_mach-o_arm64_dsym": {
+   "category": "binary/executable",
+   "description": "c hello world osx mach-o arm64 dsym",
+   "expect": "valid",
+   "tags": [],
+   "size": 50096,
+   "sha256": "112ecdcbdd7898304f57cdd7a81cbe8b7a7491338159de347be50e245b75ea0f",
+   "mime": "application/x-mach-binary",
+   "format": "Mach-O 64-bit executable arm64",
+   "extension": "",
+   "generator": [
+    "binary/executable/_script/extra.sh"
+   ]
+  },
+  "binary/executable/c_hello_world_osx_mach-o_arm64_dsym.dSYM/Contents/Info.plist": {
+   "category": "binary/executable",
+   "description": "Info (c_hello_world_osx_mach-o_arm64_dsym.dSYM/Contents)",
+   "expect": "valid",
+   "tags": [],
+   "size": 664,
+   "sha256": "d7e9acad7386223d5ccd8c4984e9a33f59ac6af9e54cad38e27a57fae5d29797",
+   "mime": "text/xml",
+   "format": "XML 1.0 document text, ASCII text",
+   "extension": "plist",
+   "generator": [
+    "binary/executable/_script/authenticode.py"
+   ]
+  },
+  "binary/executable/c_hello_world_osx_mach-o_arm64_dsym.dSYM/Contents/Resources/DWARF/c_hello_world_osx_mach-o_arm64_dsym": {
+   "category": "binary/executable",
+   "description": "c hello world osx mach-o arm64 dsym (c_hello_world_osx_mach-o_arm64_dsym.dSYM/Contents/Resources/DWARF)",
+   "expect": "valid",
+   "tags": [],
+   "size": 13071,
+   "sha256": "13df301a202b83e63e0c0ea3a7ccc8c2af94bc07f5eb9b09a2fb581a2b6c2b70",
+   "mime": "application/x-mach-binary",
+   "format": "Mach-O 64-bit dSYM companion file arm64",
+   "extension": "",
+   "generator": [
+    "binary/executable/_script/extra.sh"
+   ]
+  },
+  "binary/executable/c_hello_world_osx_mach-o_arm64_dsym.dSYM/Contents/Resources/Relocations/aarch64/c_hello_world_osx_mach-o_arm64_dsym.yml": {
+   "category": "binary/executable",
+   "description": "c hello world osx mach-o arm64 dsym (c_hello_world_osx_mach-o_arm64_dsym.dSYM/Contents/Resources/Relocations/aarch64)",
+   "expect": "valid",
+   "tags": [],
+   "size": 348,
+   "sha256": "ae47318bdd11aab78265499b89e330e034c3d74bb2e3dc8bc5b867b34d767732",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "yml",
+   "generator": [
+    "binary/executable/_script/extra.sh"
    ]
   },
   "binary/executable/c_hello_world_osx_mach-o_arm64_unsigned": {
@@ -2658,7 +2789,8 @@
    "format": "Mach-O universal binary with 2 architectures: [x86_64:Mach-O 64-bit executable x86_64] [arm64:Mach-O 64-bit executable arm64]",
    "extension": "",
    "generator": [
-    "binary/executable/_script/build.sh"
+    "binary/executable/_script/build.sh",
+    "binary/executable/_script/edge_case.py"
    ]
   },
   "binary/executable/c_hello_world_osx_mach-o_x86_64": {
@@ -2729,7 +2861,9 @@
    "extension": "exe",
    "generator": [
     "binary/executable/_script/authenticode.py",
-    "binary/executable/_script/build.sh"
+    "binary/executable/_script/build.sh",
+    "binary/executable/_script/edge_case.py",
+    "binary/executable/_script/extra.sh"
    ]
   },
   "binary/executable/c_hello_world_windows_pe_x86_64_authenticode_signed.exe": {
@@ -2765,6 +2899,301 @@
     "binary/executable/_script/authenticode.py"
    ]
   },
+  "binary/executable/c_hello_world_windows_pe_x86_64_high_entropy_section.exe": {
+   "category": "binary/executable",
+   "description": "c hello world windows pe x86 64 high entropy section",
+   "expect": "valid",
+   "tags": [
+    "packed"
+   ],
+   "size": 74752,
+   "sha256": "60740afd1daf57184ec05c9850b3f8c6c0d4f2d3958e35e22847c8338ab39757",
+   "mime": "application/x-dosexec",
+   "format": "PE32+ executable (console) x86-64, for MS Windows",
+   "extension": "exe",
+   "generator": [
+    "binary/executable/_script/edge_case.py"
+   ]
+  },
+  "binary/executable/c_hello_world_windows_pe_x86_64_overlay.exe": {
+   "category": "binary/executable",
+   "description": "c hello world windows pe x86 64 overlay",
+   "expect": "valid",
+   "tags": [],
+   "size": 59411,
+   "sha256": "c7170d8d59218ba47cd1e3ad840ab4d3f5331668ee36b1fd16ca3ec226e1ca67",
+   "mime": "application/x-dosexec",
+   "format": "PE32+ executable (console) x86-64, for MS Windows",
+   "extension": "exe",
+   "generator": [
+    "binary/executable/_script/edge_case.py"
+   ]
+  },
+  "binary/executable/c_hello_world_windows_pe_x86_64_pdb.exe": {
+   "category": "binary/executable",
+   "description": "c hello world windows pe x86 64 pdb",
+   "expect": "valid",
+   "tags": [],
+   "size": 826880,
+   "sha256": "baf7dc1d587585388e0e7f408cabd1abf020ab1cf0e255dc8d250756a496d153",
+   "mime": "application/x-dosexec",
+   "format": "PE32+ executable (console) x86-64, for MS Windows",
+   "extension": "exe",
+   "generator": [
+    "binary/executable/_script/extra.sh"
+   ]
+  },
+  "binary/executable/c_hello_world_windows_pe_x86_64_pdb.pdb": {
+   "category": "binary/executable",
+   "description": "c hello world windows pe x86 64 pdb",
+   "expect": "valid",
+   "tags": [],
+   "size": 2891776,
+   "sha256": "4f843f4ca651f4e032bb896dee8957b568a6fdcac0290460d07e45ef0af88c7d",
+   "mime": "application/x-ms-pdb",
+   "format": "MSVC program database ver 7.00, 4096*706 bytes",
+   "extension": "pdb",
+   "generator": [
+    "binary/executable/_script/extra.sh"
+   ]
+  },
+  "binary/executable/c_hello_world_windows_pe_x86_64_version_info.exe": {
+   "category": "binary/executable",
+   "description": "c hello world windows pe x86 64 version info",
+   "expect": "valid",
+   "tags": [],
+   "size": 59904,
+   "sha256": "b4e98a9cbb181aa993de2b3bbe9f24c044e34efb17b3594c3748c30643e94b58",
+   "mime": "application/x-dosexec",
+   "format": "PE32+ executable (console) x86-64, for MS Windows",
+   "extension": "exe",
+   "generator": [
+    "binary/executable/_script/extra.sh"
+   ]
+  },
+  "binary/executable/dos_hello_world.com": {
+   "category": "binary/executable",
+   "description": "dos hello world",
+   "expect": "valid",
+   "tags": [],
+   "size": 22,
+   "sha256": "cf6eeca2943ea000ea1477c6addaf3a37776105ab1761183eba2ec55a8c6f8dc",
+   "mime": "application/x-dosexec",
+   "format": "COM executable for DOS",
+   "extension": "com",
+   "generator": [
+    "binary/executable/_script/edge_case.py"
+   ]
+  },
+  "binary/executable/dos_hello_world_mz.exe": {
+   "category": "binary/executable",
+   "description": "dos hello world mz",
+   "expect": "valid",
+   "tags": [],
+   "size": 60,
+   "sha256": "46216b832cf0c7c69387eeb934efdd1e426e656815f7ebbdb6505d2e8d10661b",
+   "mime": "application/x-dosexec",
+   "format": "MS-DOS executable",
+   "extension": "exe",
+   "generator": [
+    "binary/executable/_script/edge_case.py"
+   ]
+  },
+  "binary/executable/edge_case/elf_e_shnum_huge.elf": {
+   "category": "binary/executable/edge_case",
+   "description": "elf e shnum huge",
+   "expect": "broken",
+   "tags": [
+    "malformed"
+   ],
+   "size": 6408,
+   "sha256": "2e26a9cbc42010f3bb02319971ca28d496e88989a438fcb7fbe7ee2239cbe923",
+   "mime": "application/x-executable",
+   "format": "ELF 64-bit LSB executable, x86-64, version 1 (SYSV), too many section (65535)",
+   "extension": "elf",
+   "generator": [
+    "binary/executable/_script/edge_case.py"
+   ]
+  },
+  "binary/executable/edge_case/elf_e_shoff_past_end.elf": {
+   "category": "binary/executable/edge_case",
+   "description": "elf e shoff past end",
+   "expect": "broken",
+   "tags": [
+    "malformed"
+   ],
+   "size": 6408,
+   "sha256": "d0cebbe31f083e16ba22924c4d632acf32c0f80ceed812d122e193c420460a69",
+   "mime": "application/x-executable",
+   "format": "ELF 64-bit LSB executable, x86-64, version 1 (SYSV), statically linked, missing section headers at 9223372036854710784",
+   "extension": "elf",
+   "generator": [
+    "binary/executable/_script/edge_case.py"
+   ]
+  },
+  "binary/executable/edge_case/elf_overlapping_load_segments.elf": {
+   "category": "binary/executable/edge_case",
+   "description": "elf overlapping load segments",
+   "expect": "broken",
+   "tags": [
+    "malformed"
+   ],
+   "size": 6408,
+   "sha256": "93093270f3028e79e8877beb3d723592bb12864ee69a2ec0eefe99b743f59a94",
+   "mime": "application/x-executable",
+   "format": "ELF 64-bit LSB executable, x86-64, version 1 (SYSV), statically linked, stripped",
+   "extension": "elf",
+   "generator": [
+    "binary/executable/_script/edge_case.py"
+   ]
+  },
+  "binary/executable/edge_case/elf_section_name_past_string_table.elf": {
+   "category": "binary/executable/edge_case",
+   "description": "elf section name past string table",
+   "expect": "broken",
+   "tags": [
+    "malformed"
+   ],
+   "size": 6408,
+   "sha256": "5dd8f156d4fcb8f31e9c4e12eb15ce0d01e8357b796ec11109ddfc14c35ac19c",
+   "mime": "application/x-executable",
+   "format": "ELF 64-bit LSB executable, x86-64, version 1 (SYSV), statically linked, stripped",
+   "extension": "elf",
+   "generator": [
+    "binary/executable/_script/edge_case.py"
+   ]
+  },
+  "binary/executable/edge_case/elf_truncated.elf": {
+   "category": "binary/executable/edge_case",
+   "description": "elf truncated",
+   "expect": "broken",
+   "tags": [
+    "malformed",
+    "truncated"
+   ],
+   "size": 3204,
+   "sha256": "3186078bf038cadf7b07472da58510b85318bb96f4de286a3c04c27a1c550dfa",
+   "mime": "application/x-executable",
+   "format": "ELF 64-bit LSB executable, x86-64, version 1 (SYSV), statically linked, missing section headers at 6344",
+   "extension": "elf",
+   "generator": [
+    "binary/executable/_script/edge_case.py"
+   ]
+  },
+  "binary/executable/edge_case/macho_fat_overlapping_slices": {
+   "category": "binary/executable/edge_case",
+   "description": "macho fat overlapping slices",
+   "expect": "broken",
+   "tags": [
+    "malformed"
+   ],
+   "size": 66160,
+   "sha256": "6a024d3ec1e87d3a50bb86bb541c970882f67478708e48381c8fcb02fb42e373",
+   "mime": "application/x-mach-binary",
+   "format": "Mach-O universal binary with 2 architectures: [x86_64:Mach-O 64-bit executable x86_64] [arm64]",
+   "extension": "",
+   "generator": [
+    "binary/executable/_script/edge_case.py"
+   ]
+  },
+  "binary/executable/edge_case/macho_ncmds_huge": {
+   "category": "binary/executable/edge_case",
+   "description": "macho ncmds huge",
+   "expect": "broken",
+   "tags": [
+    "malformed"
+   ],
+   "size": 49776,
+   "sha256": "ad3d429e0a7472a12871caec31819dbe09838c5f5ca4f6884e63da16974cd64f",
+   "mime": "application/x-mach-binary",
+   "format": "Mach-O 64-bit executable arm64",
+   "extension": "",
+   "generator": [
+    "binary/executable/_script/edge_case.py"
+   ]
+  },
+  "binary/executable/edge_case/macho_truncated": {
+   "category": "binary/executable/edge_case",
+   "description": "macho truncated",
+   "expect": "broken",
+   "tags": [
+    "malformed",
+    "truncated"
+   ],
+   "size": 24888,
+   "sha256": "3d7ee0d1b09e03933b858a99d068f3ff0f183461c5dc27251ed4b5f1d3d06e4d",
+   "mime": "application/x-mach-binary",
+   "format": "Mach-O 64-bit executable arm64",
+   "extension": "",
+   "generator": [
+    "binary/executable/_script/edge_case.py"
+   ]
+  },
+  "binary/executable/edge_case/pe_e_lfanew_past_end.exe": {
+   "category": "binary/executable/edge_case",
+   "description": "pe e lfanew past end",
+   "expect": "broken",
+   "tags": [
+    "malformed"
+   ],
+   "size": 58368,
+   "sha256": "3812494fbef726d2e7bff69f212e1841880a56d179417fa36395534e0620efb1",
+   "mime": "application/x-dosexec",
+   "format": "MS-DOS executable",
+   "extension": "exe",
+   "generator": [
+    "binary/executable/_script/edge_case.py"
+   ]
+  },
+  "binary/executable/edge_case/pe_section_raw_data_past_end.exe": {
+   "category": "binary/executable/edge_case",
+   "description": "pe section raw data past end",
+   "expect": "broken",
+   "tags": [
+    "malformed"
+   ],
+   "size": 58368,
+   "sha256": "385ba94f534746b3df29e46f1c6aa96f934b47c2c52132f1132d7e411a10c520",
+   "mime": "application/x-dosexec",
+   "format": "PE32+ executable (console) x86-64, for MS Windows",
+   "extension": "exe",
+   "generator": [
+    "binary/executable/_script/edge_case.py"
+   ]
+  },
+  "binary/executable/edge_case/pe_truncated.exe": {
+   "category": "binary/executable/edge_case",
+   "description": "pe truncated",
+   "expect": "broken",
+   "tags": [
+    "malformed",
+    "truncated"
+   ],
+   "size": 29184,
+   "sha256": "7e2115ace0e4614e335d3f92ed462e51b78cdaa285c74205a2ffb35b37b11582",
+   "mime": "application/x-dosexec",
+   "format": "PE32+ executable (console) x86-64, for MS Windows",
+   "extension": "exe",
+   "generator": [
+    "binary/executable/_script/edge_case.py"
+   ]
+  },
+  "binary/executable/edge_case/pe_zero_sections.exe": {
+   "category": "binary/executable/edge_case",
+   "description": "pe zero sections",
+   "expect": "broken",
+   "tags": [
+    "malformed"
+   ],
+   "size": 58368,
+   "sha256": "ecea0e858f88d878c7feacb12ee94ae457c635da7502fa9bfacb68de5b6b4f06",
+   "mime": "application/x-dosexec",
+   "format": "PE32+ executable (console) x86-64, for MS Windows",
+   "extension": "exe",
+   "generator": [
+    "binary/executable/_script/edge_case.py"
+   ]
+  },
   "binary/executable/go_hello_linux_x86_64_buildinfo": {
    "category": "binary/executable",
    "description": "go hello linux x86 64 buildinfo",
@@ -2791,6 +3220,228 @@
    "extension": "",
    "generator": [
     "binary/executable/_script/more.sh"
+   ]
+  },
+  "binary/executable/script/hello.bat": {
+   "category": "binary/executable/script",
+   "description": "hello",
+   "expect": "valid",
+   "tags": [],
+   "size": 29,
+   "sha256": "e358f286b65c6f1fe386ff9ceb89ea2e413c2fcaec0c4bdc2cdde1dad65d237f",
+   "mime": "text/x-msdos-batch",
+   "format": "DOS batch file text, ASCII text, with CRLF line terminators",
+   "extension": "bat",
+   "generator": [
+    "binary/executable/_script/authenticode.py",
+    "binary/executable/_script/build.sh",
+    "binary/executable/_script/edge_case.py",
+    "binary/executable/_script/extra.sh",
+    "binary/executable/_script/more.sh"
+   ]
+  },
+  "binary/executable/script/hello.cmd": {
+   "category": "binary/executable/script",
+   "description": "hello",
+   "expect": "valid",
+   "tags": [],
+   "size": 29,
+   "sha256": "e358f286b65c6f1fe386ff9ceb89ea2e413c2fcaec0c4bdc2cdde1dad65d237f",
+   "mime": "text/x-msdos-batch",
+   "format": "DOS batch file text, ASCII text, with CRLF line terminators",
+   "extension": "cmd",
+   "generator": [
+    "binary/executable/_script/authenticode.py",
+    "binary/executable/_script/build.sh",
+    "binary/executable/_script/edge_case.py",
+    "binary/executable/_script/extra.sh",
+    "binary/executable/_script/more.sh"
+   ]
+  },
+  "binary/executable/script/hello.hta": {
+   "category": "binary/executable/script",
+   "description": "hello",
+   "expect": "valid",
+   "tags": [],
+   "size": 192,
+   "sha256": "473ec1dab143d5a2eb4034a4e6062ad88b8b482b131899f0aa774783bdacd40f",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text, with CRLF line terminators",
+   "extension": "hta",
+   "generator": [
+    "binary/executable/_script/authenticode.py",
+    "binary/executable/_script/build.sh",
+    "binary/executable/_script/edge_case.py",
+    "binary/executable/_script/extra.sh",
+    "binary/executable/_script/more.sh"
+   ]
+  },
+  "binary/executable/script/hello.js": {
+   "category": "binary/executable/script",
+   "description": "hello",
+   "expect": "valid",
+   "tags": [],
+   "size": 30,
+   "sha256": "188a1adecf1c6dbed1c4474446538d45cd4ae302e7bb9718d527159975362e67",
+   "mime": "text/plain",
+   "format": "ASCII text, with CRLF line terminators",
+   "extension": "js",
+   "generator": [
+    "binary/executable/_script/authenticode.py",
+    "binary/executable/_script/build.sh",
+    "binary/executable/_script/edge_case.py",
+    "binary/executable/_script/extra.sh",
+    "binary/executable/_script/more.sh"
+   ]
+  },
+  "binary/executable/script/hello.ps1": {
+   "category": "binary/executable/script",
+   "description": "hello",
+   "expect": "valid",
+   "tags": [],
+   "size": 28,
+   "sha256": "c31bcd8fad4f2c442fe9c26ce135f484e179bafdf5fcb416d1187bd3c3bcbbd0",
+   "mime": "text/plain",
+   "format": "ASCII text, with CRLF line terminators",
+   "extension": "ps1",
+   "generator": [
+    "binary/executable/_script/authenticode.py",
+    "binary/executable/_script/build.sh",
+    "binary/executable/_script/edge_case.py",
+    "binary/executable/_script/extra.sh",
+    "binary/executable/_script/more.sh"
+   ]
+  },
+  "binary/executable/script/hello.sh": {
+   "category": "binary/executable/script",
+   "description": "hello",
+   "expect": "valid",
+   "tags": [],
+   "size": 29,
+   "sha256": "eaf2957543077e93015b0b2e06ebe320ed568ef853245c7ebedf33c4e45cf40d",
+   "mime": "text/x-shellscript",
+   "format": "POSIX shell script text executable, ASCII text",
+   "extension": "sh",
+   "generator": [
+    "binary/executable/_script/authenticode.py",
+    "binary/executable/_script/build.sh",
+    "binary/executable/_script/edge_case.py",
+    "binary/executable/_script/extra.sh",
+    "binary/executable/_script/more.sh"
+   ]
+  },
+  "binary/executable/script/hello.vbs": {
+   "category": "binary/executable/script",
+   "description": "hello",
+   "expect": "valid",
+   "tags": [],
+   "size": 28,
+   "sha256": "d366577fafa4fd5ed8047c2fe2f41ea67ff3c37c0431ff203285ca55c5e7aff7",
+   "mime": "text/plain",
+   "format": "ASCII text, with CRLF line terminators",
+   "extension": "vbs",
+   "generator": [
+    "binary/executable/_script/authenticode.py",
+    "binary/executable/_script/build.sh",
+    "binary/executable/_script/edge_case.py",
+    "binary/executable/_script/extra.sh",
+    "binary/executable/_script/more.sh"
+   ]
+  },
+  "binary/executable/script/hello.wsf": {
+   "category": "binary/executable/script",
+   "description": "hello",
+   "expect": "valid",
+   "tags": [],
+   "size": 94,
+   "sha256": "c924e754e167df6193b8548fc4e68bae29cecfb0db097b0323dbde45eb03a165",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text, with CRLF line terminators",
+   "extension": "wsf",
+   "generator": [
+    "binary/executable/_script/authenticode.py",
+    "binary/executable/_script/build.sh",
+    "binary/executable/_script/edge_case.py",
+    "binary/executable/_script/extra.sh",
+    "binary/executable/_script/more.sh"
+   ]
+  },
+  "binary/executable/script/hello_pe_x86_64.scr": {
+   "category": "binary/executable/script",
+   "description": "hello pe x86 64",
+   "expect": "valid",
+   "tags": [],
+   "size": 58368,
+   "sha256": "b18cd3a3b25669dfd3d763962fcc8ba67dd98fba345f61c0f48f436c9c79e4cc",
+   "mime": "application/x-dosexec",
+   "format": "PE32+ executable (console) x86-64, for MS Windows",
+   "extension": "scr",
+   "generator": [
+    "binary/executable/_script/authenticode.py",
+    "binary/executable/_script/build.sh",
+    "binary/executable/_script/edge_case.py",
+    "binary/executable/_script/extra.sh",
+    "binary/executable/_script/more.sh"
+   ]
+  },
+  "binary/executable/script/hello_python_no_extension": {
+   "category": "binary/executable/script",
+   "description": "hello python no extension",
+   "expect": "valid",
+   "tags": [],
+   "size": 44,
+   "sha256": "360f5315d9bfa1c6fbc63bf5c419ac84157a1391f1b12be700b61269140fb48e",
+   "mime": "text/x-script.python",
+   "format": "Python script text executable, ASCII text",
+   "extension": "",
+   "generator": [
+    "binary/executable/_script/authenticode.py",
+    "binary/executable/_script/build.sh",
+    "binary/executable/_script/edge_case.py",
+    "binary/executable/_script/extra.sh",
+    "binary/executable/_script/more.sh"
+   ]
+  },
+  "binary/executable/uefi_hello_x86_64.efi": {
+   "category": "binary/executable",
+   "description": "uefi hello x86 64",
+   "expect": "valid",
+   "tags": [],
+   "size": 2560,
+   "sha256": "5dcb8bba8763e126322573aa098a6563adaf7f6861676621fde917424d54fdda",
+   "mime": "application/x-dosexec",
+   "format": "PE32+ executable (EFI application) x86-64, for MS Windows",
+   "extension": "efi",
+   "generator": [
+    "binary/executable/_script/extra.sh"
+   ]
+  },
+  "binary/executable/wasm_component_add.wasm": {
+   "category": "binary/executable",
+   "description": "wasm component add",
+   "expect": "valid",
+   "tags": [],
+   "size": 144,
+   "sha256": "82744fd2a3042588976eaaeb7218f92ec4c93ee3b20b0645dfd8437c2084993d",
+   "mime": "application/octet-stream",
+   "format": "WebAssembly (wasm) binary module version 0x1000d",
+   "extension": "wasm",
+   "generator": [
+    "binary/executable/_script/extra.sh"
+   ]
+  },
+  "binary/executable/wat_hello_wasi.wasm": {
+   "category": "binary/executable",
+   "description": "wat hello wasi",
+   "expect": "valid",
+   "tags": [],
+   "size": 160,
+   "sha256": "891d53c64fcc4a230ff3aa1992de41249b85b00ed7024006592fc2a73d6aca76",
+   "mime": "application/octet-stream",
+   "format": "WebAssembly (wasm) binary module version 0x1 (MVP)",
+   "extension": "wasm",
+   "generator": [
+    "binary/executable/_script/extra.sh"
    ]
   },
   "binary/firmware/android_boot_v0.img": {

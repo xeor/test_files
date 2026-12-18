@@ -1,0 +1,29 @@
+#include <winver.h>
+
+1 VERSIONINFO
+FILEVERSION 1,0,0,0
+PRODUCTVERSION 1,0,0,0
+FILEOS VOS_NT_WINDOWS32
+FILETYPE VFT_APP
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040904B0"
+    BEGIN
+      VALUE "CompanyName", "Test Files"
+      VALUE "FileDescription", "test_files hello world"
+      VALUE "FileVersion", "1.0.0.0"
+      VALUE "InternalName", "hello"
+      VALUE "LegalCopyright", "Unlicense"
+      VALUE "OriginalFilename", "c_hello_world_windows_pe_x86_64_version_info.exe"
+      VALUE "ProductName", "Test Files Hello"
+      VALUE "ProductVersion", "1.0.0"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x409, 1200
+  END
+END
+
+1 24 "manifest.xml"

@@ -1,0 +1,7 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     c_hello_world_osx_mach-o_arm64_dsym
+relocations:
+  - { offset: 0x22, size: 0x8, addend: 0x0, symName: _main, symObjAddr: 0x0, symBinAddr: 0x1000015D8, symSize: 0x34 }
+  - { offset: 0x3D, size: 0x8, addend: 0x0, symName: _main, symObjAddr: 0x0, symBinAddr: 0x1000015D8, symSize: 0x34 }
+...
