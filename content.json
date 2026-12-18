@@ -1581,6 +1581,80 @@
     "binary/noise/_script/utf-8_0-ffff.py"
    ]
   },
+  "binary/package/TestFiles.Hello.1.0.0.nupkg": {
+   "category": "binary/package",
+   "description": "TestFiles",
+   "expect": "valid",
+   "tags": [],
+   "size": 1072,
+   "sha256": "5c16b7f953123bffe8df24d09c19652d22f8cd0059564c393be1a976bc614600",
+   "mime": "application/zip",
+   "format": "Zip archive data, at least v2.0 to extract, compression method=deflate",
+   "extension": "nupkg",
+   "generator": [
+    "binary/package/_script/more.py"
+   ]
+  },
+  "binary/package/TestFilesHello-1.0.0-unsigned.ipa": {
+   "category": "binary/package",
+   "description": "TestFilesHello-1.0.0-unsigned",
+   "expect": "valid",
+   "tags": [],
+   "size": 1804,
+   "sha256": "2f970e3659b686d48876e2da77193572ebdb00cc3647e3bc16a9449e963b7559",
+   "mime": "application/x-ios-app",
+   "format": "iOS App Zip archive data, at least v2.0 to extract, compression method=deflate",
+   "extension": "ipa",
+   "generator": [
+    "binary/package/_script/build.py",
+    "binary/package/_script/more.py"
+   ]
+  },
+  "binary/package/test-files-hello-1.0.0-1.noarch.rpm": {
+   "category": "binary/package",
+   "description": "test-files-hello-1.0.0-1.noarch",
+   "expect": "valid",
+   "tags": [],
+   "size": 1525,
+   "sha256": "db33027191796c995200c7de5e3157631d4b992ba8cec310c83b1ad6a1ff39a2",
+   "mime": "application/x-rpm",
+   "format": "RPM v3.0 bin",
+   "extension": "rpm",
+   "generator": [
+    "binary/package/_script/build.py",
+    "binary/package/_script/more.py"
+   ]
+  },
+  "binary/package/test-files-hello-1.0.0.crate": {
+   "category": "binary/package",
+   "description": "test-files-hello-1",
+   "expect": "valid",
+   "tags": [],
+   "size": 762,
+   "sha256": "926616c7d91a21cde09f900d659758947f895079871912d3f9d20d1ea41e3cde",
+   "mime": "application/gzip",
+   "format": "gzip compressed data, was \"test-files-hello-1.0.0.crate\", max compression, original size modulo 2^32 5632",
+   "extension": "crate",
+   "generator": [
+    "binary/package/_script/build.py",
+    "binary/package/_script/more.py"
+   ]
+  },
+  "binary/package/test-files-hello-1.0.0.gem": {
+   "category": "binary/package",
+   "description": "test-files-hello-1",
+   "expect": "valid",
+   "tags": [],
+   "size": 4096,
+   "sha256": "4f9f6352863a7465c7e2180902f9cd13953c7ec114fa2496fea05a1f4dfa71ce",
+   "mime": "application/x-tar",
+   "format": "POSIX tar archive",
+   "extension": "gem",
+   "generator": [
+    "binary/package/_script/build.py",
+    "binary/package/_script/more.py"
+   ]
+  },
   "binary/package/test-files-hello-1.0.0.tgz": {
    "category": "binary/package",
    "description": "test-files-hello-1",
@@ -1592,7 +1666,8 @@
    "format": "gzip compressed data, original size modulo 2^32 10240",
    "extension": "tgz",
    "generator": [
-    "binary/package/_script/build.py"
+    "binary/package/_script/build.py",
+    "binary/package/_script/more.py"
    ]
   },
   "binary/package/test-files-hello_1.0.0_amd64.deb": {
@@ -1606,7 +1681,8 @@
    "format": "Debian binary package (format 2.0), with control.tar.gz, data compression gz",
    "extension": "deb",
    "generator": [
-    "binary/package/_script/build.py"
+    "binary/package/_script/build.py",
+    "binary/package/_script/more.py"
    ]
   },
   "binary/package/test_files_hello-1.0.0-py3-none-any.whl": {
@@ -1620,7 +1696,8 @@
    "format": "Zip archive data, at least v2.0 to extract, compression method=deflate",
    "extension": "whl",
    "generator": [
-    "binary/package/_script/build.py"
+    "binary/package/_script/build.py",
+    "binary/package/_script/more.py"
    ]
   },
   "binary/package/test_files_hello-1.0.0.tar.gz": {
@@ -1634,7 +1711,8 @@
    "format": "gzip compressed data, original size modulo 2^32 10240",
    "extension": "gz",
    "generator": [
-    "binary/package/_script/build.py"
+    "binary/package/_script/build.py",
+    "binary/package/_script/more.py"
    ]
   },
   "cloud_native/api/asyncapi.yaml": {
@@ -1826,6 +1904,7 @@
    "format": "ASCII text",
    "extension": "",
    "generator": [
+    "cloud_native/container/_script/docker_save.py",
     "cloud_native/container/_script/oci_layout.py"
    ]
   },
@@ -1840,6 +1919,7 @@
    "format": "ASCII text",
    "extension": "dockerignore",
    "generator": [
+    "cloud_native/container/_script/docker_save.py",
     "cloud_native/container/_script/oci_layout.py"
    ]
   },
@@ -1856,6 +1936,7 @@
    "format": "ASCII text",
    "extension": "insecure",
    "generator": [
+    "cloud_native/container/_script/docker_save.py",
     "cloud_native/container/_script/oci_layout.py"
    ]
   },
@@ -1870,6 +1951,7 @@
    "format": "ASCII text",
    "extension": "multistage",
    "generator": [
+    "cloud_native/container/_script/docker_save.py",
     "cloud_native/container/_script/oci_layout.py"
    ]
   },
@@ -1884,6 +1966,7 @@
    "format": "ASCII text",
    "extension": "yaml",
    "generator": [
+    "cloud_native/container/_script/docker_save.py",
     "cloud_native/container/_script/oci_layout.py"
    ]
   },
@@ -1900,6 +1983,7 @@
    "format": "ASCII text",
    "extension": "txt",
    "generator": [
+    "cloud_native/container/_script/docker_save.py",
     "cloud_native/container/_script/oci_layout.py"
    ]
   },
@@ -1914,6 +1998,7 @@
    "format": "ASCII text",
    "extension": "json",
    "generator": [
+    "cloud_native/container/_script/docker_save.py",
     "cloud_native/container/_script/oci_layout.py"
    ]
   },
@@ -1928,6 +2013,7 @@
    "format": "JSON data",
    "extension": "",
    "generator": [
+    "cloud_native/container/_script/docker_save.py",
     "cloud_native/container/_script/oci_layout.py"
    ]
   },
@@ -1942,6 +2028,7 @@
    "format": "JSON data",
    "extension": "",
    "generator": [
+    "cloud_native/container/_script/docker_save.py",
     "cloud_native/container/_script/oci_layout.py"
    ]
   },
@@ -1956,6 +2043,7 @@
    "format": "gzip compressed data, original size modulo 2^32 10240",
    "extension": "",
    "generator": [
+    "cloud_native/container/_script/docker_save.py",
     "cloud_native/container/_script/oci_layout.py"
    ]
   },
@@ -1970,6 +2058,7 @@
    "format": "JSON data",
    "extension": "json",
    "generator": [
+    "cloud_native/container/_script/docker_save.py",
     "cloud_native/container/_script/oci_layout.py"
    ]
   },
@@ -1984,6 +2073,7 @@
    "format": "JSON data",
    "extension": "",
    "generator": [
+    "cloud_native/container/_script/docker_save.py",
     "cloud_native/container/_script/oci_layout.py"
    ]
   },
@@ -2126,7 +2216,10 @@
    "sha256": "09a06fc85cf01866d1bfd32670f9261162382042523523416a28486b1e57ac5b",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "yaml"
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/helm_package.sh"
+   ]
   },
   "cloud_native/kubernetes/config/configmap.yaml": {
    "category": "cloud_native",
@@ -2137,7 +2230,10 @@
    "sha256": "784097a074926ec5e2cd42d06d3e7bcbd680fc614e611384e915390657a681a2",
    "mime": "text/plain",
    "format": "ASCII text, with very long lines (507)",
-   "extension": "yaml"
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/helm_package.sh"
+   ]
   },
   "cloud_native/kubernetes/config/rbac.yaml": {
    "category": "cloud_native",
@@ -2148,7 +2244,10 @@
    "sha256": "cc82f4a5adbb632f819552bd5639ac10934a58157f2626239436251ea1e6119a",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "yaml"
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/helm_package.sh"
+   ]
   },
   "cloud_native/kubernetes/config/resourcequota_limitrange.yaml": {
    "category": "cloud_native",
@@ -2159,7 +2258,10 @@
    "sha256": "e8894fff54e8a639594a9d3d5b679b27b281821c5b4a1d3c2790eb85663b0816",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "yaml"
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/helm_package.sh"
+   ]
   },
   "cloud_native/kubernetes/config/secret.yaml": {
    "category": "cloud_native",
@@ -2172,7 +2274,10 @@
    "sha256": "d7c2f204ce325b3cc9921b16d9fb5d3b2577a40253c5037d6b11880a6ac226d4",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "yaml"
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/helm_package.sh"
+   ]
   },
   "cloud_native/kubernetes/crd/country_india.yaml": {
    "category": "cloud_native",
@@ -2183,7 +2288,10 @@
    "sha256": "b4eea12f98f1c441bf585b0049c09fdbe3f6484a4c5fedc872ac807e0bcb18ba",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "yaml"
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/helm_package.sh"
+   ]
   },
   "cloud_native/kubernetes/crd/crd.yaml": {
    "category": "cloud_native",
@@ -2194,7 +2302,10 @@
    "sha256": "8586001c0284302a626cb4ea83cfe3cb9585879546cbb31df50d327fc195fee5",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "yaml"
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/helm_package.sh"
+   ]
   },
   "cloud_native/kubernetes/helm/countryinfo/.helmignore": {
    "category": "cloud_native",
@@ -2205,7 +2316,10 @@
    "sha256": "1585a01b3ab89848c1f259a7c766a51237963d270e6a227cdf1c012d11eb0ee2",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": ""
+   "extension": "",
+   "generator": [
+    "cloud_native/kubernetes/_script/helm_package.sh"
+   ]
   },
   "cloud_native/kubernetes/helm/countryinfo/Chart.yaml": {
    "category": "cloud_native",
@@ -2216,7 +2330,10 @@
    "sha256": "c1f8bec4929a438475c1e37e4ee1318cc150935f761b41c471184c11fef7b2d3",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "yaml"
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/helm_package.sh"
+   ]
   },
   "cloud_native/kubernetes/helm/countryinfo/templates/NOTES.txt": {
    "category": "cloud_native",
@@ -2227,7 +2344,10 @@
    "sha256": "f8fc2cd5d200cef2d1926d24a161d5787945e40e87e87cf00fa7222809754e50",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "txt"
+   "extension": "txt",
+   "generator": [
+    "cloud_native/kubernetes/_script/helm_package.sh"
+   ]
   },
   "cloud_native/kubernetes/helm/countryinfo/templates/_helpers.tpl": {
    "category": "cloud_native",
@@ -2238,7 +2358,10 @@
    "sha256": "aec037fd1edb613b058c088ab29046845d20cdae0e183b31ca418cdcffcbd741",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "tpl"
+   "extension": "tpl",
+   "generator": [
+    "cloud_native/kubernetes/_script/helm_package.sh"
+   ]
   },
   "cloud_native/kubernetes/helm/countryinfo/templates/deployment.yaml": {
    "category": "cloud_native",
@@ -2249,7 +2372,10 @@
    "sha256": "3f409dabb46edf2dc19849f1f30433292c384b56126468a85134958f83f4b880",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "yaml"
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/helm_package.sh"
+   ]
   },
   "cloud_native/kubernetes/helm/countryinfo/templates/ingress.yaml": {
    "category": "cloud_native",
@@ -2260,7 +2386,10 @@
    "sha256": "402411048191d1bcca5f58c24e08e76b17a2b5f7752456101e8e841dc5d0792d",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "yaml"
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/helm_package.sh"
+   ]
   },
   "cloud_native/kubernetes/helm/countryinfo/templates/service.yaml": {
    "category": "cloud_native",
@@ -2271,7 +2400,10 @@
    "sha256": "8444e9cfa3d817b240d39158f6572da123a80634fb683a8a196f7140e7bdd61c",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "yaml"
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/helm_package.sh"
+   ]
   },
   "cloud_native/kubernetes/helm/countryinfo/values.yaml": {
    "category": "cloud_native",
@@ -2282,7 +2414,10 @@
    "sha256": "369ee9f9e651ef6b928ab557b3398b49a4afd556dd33ca9af574a010c55dee58",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "yaml"
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/helm_package.sh"
+   ]
   },
   "cloud_native/kubernetes/insecure/pod_privileged.yaml": {
    "category": "cloud_native",
@@ -2295,7 +2430,10 @@
    "sha256": "d5a81f19f1d3295f5560666812ea90df80e5864e6929a721e0cf7b1c07e072d3",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "yaml"
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/helm_package.sh"
+   ]
   },
   "cloud_native/kubernetes/insecure/rbac_cluster_admin.yaml": {
    "category": "cloud_native",
@@ -2308,7 +2446,10 @@
    "sha256": "08b40f5176acd63a191ebb7c00d3ccd49428df171b7e01d319f0c20186977131",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "yaml"
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/helm_package.sh"
+   ]
   },
   "cloud_native/kubernetes/insecure/service_exposed.yaml": {
    "category": "cloud_native",
@@ -2321,7 +2462,10 @@
    "sha256": "e97a27fb234c1f1edddf530d70b21b2c687a7a197eacfcb18385913aa7b4c022",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "yaml"
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/helm_package.sh"
+   ]
   },
   "cloud_native/kubernetes/kubeconfig.yaml": {
    "category": "cloud_native",
@@ -2334,7 +2478,10 @@
    "sha256": "da3efd8e12ad2ca3e2b78d12980dabfb5a853efe86f090cf8ecf90be3e10fa3f",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "yaml"
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/helm_package.sh"
+   ]
   },
   "cloud_native/kubernetes/kustomize/base/deployment.yaml": {
    "category": "cloud_native",
@@ -2345,7 +2492,10 @@
    "sha256": "e937d5e8f2f12b1dcbd51d4f813cc7ed564557695968ae86d99443880ba4a63b",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "yaml"
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/helm_package.sh"
+   ]
   },
   "cloud_native/kubernetes/kustomize/base/kustomization.yaml": {
    "category": "cloud_native",
@@ -2356,7 +2506,10 @@
    "sha256": "41c427de1aaf6c74d3b273d31d7e75968b9b79b423b586141aea97cbffabc6b7",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "yaml"
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/helm_package.sh"
+   ]
   },
   "cloud_native/kubernetes/kustomize/base/service.yaml": {
    "category": "cloud_native",
@@ -2367,7 +2520,10 @@
    "sha256": "b2cbd85c7178cdd3b0b08e75f95f67dddd80999a0241f79c1a874696df809282",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "yaml"
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/helm_package.sh"
+   ]
   },
   "cloud_native/kubernetes/kustomize/overlays/production/kustomization.yaml": {
    "category": "cloud_native",
@@ -2378,7 +2534,10 @@
    "sha256": "677e9f8475f268989f2c5265a8189416c744ce244e39c167b8bfa61bf619c818",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "yaml"
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/helm_package.sh"
+   ]
   },
   "cloud_native/kubernetes/namespace.yaml": {
    "category": "cloud_native",
@@ -2389,7 +2548,10 @@
    "sha256": "bf1cd1ac7e03b538944ff8e33ee3708880dfa76e806d7bbd2ea6aeab8c94b515",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "yaml"
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/helm_package.sh"
+   ]
   },
   "cloud_native/kubernetes/networking/gateway_httproute.yaml": {
    "category": "cloud_native",
@@ -2400,7 +2562,10 @@
    "sha256": "7b8c6d95227e2e656d3f4df1adc77de43152dc7b24d7cf488cf6c29bf8a9ca2c",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "yaml"
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/helm_package.sh"
+   ]
   },
   "cloud_native/kubernetes/networking/ingress.yaml": {
    "category": "cloud_native",
@@ -2411,7 +2576,10 @@
    "sha256": "da8a5f2493335204e62318ed6d64c793e0ba13f2b41ba8a5d1af6d2159e3ee57",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "yaml"
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/helm_package.sh"
+   ]
   },
   "cloud_native/kubernetes/secure/deployment.yaml": {
    "category": "cloud_native",
@@ -2422,7 +2590,10 @@
    "sha256": "9a19b4360bec21b3eb737f5f0f70b31133473fa09a47fae9dca619748d5854aa",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "yaml"
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/helm_package.sh"
+   ]
   },
   "cloud_native/kubernetes/secure/hpa.yaml": {
    "category": "cloud_native",
@@ -2433,7 +2604,10 @@
    "sha256": "62518dc5912304fc8f5666c6aa49f1df0a290b9095268732e2fa72930431435c",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "yaml"
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/helm_package.sh"
+   ]
   },
   "cloud_native/kubernetes/secure/networkpolicy.yaml": {
    "category": "cloud_native",
@@ -2444,7 +2618,10 @@
    "sha256": "1d541715f737c403d93d860efa570af4c9c37eb4400d25c06952ea2f68acf3c8",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "yaml"
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/helm_package.sh"
+   ]
   },
   "cloud_native/kubernetes/secure/pdb.yaml": {
    "category": "cloud_native",
@@ -2455,7 +2632,10 @@
    "sha256": "6a77885d8d4d3040c3067af83a28b7d53f800ca544f624d0343bfb111532526a",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "yaml"
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/helm_package.sh"
+   ]
   },
   "cloud_native/kubernetes/secure/service.yaml": {
    "category": "cloud_native",
@@ -2466,7 +2646,10 @@
    "sha256": "3923386d74af17a602a0213aea070745122b147bba9491ff8f1024a9506f46a8",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "yaml"
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/helm_package.sh"
+   ]
   },
   "cloud_native/kubernetes/secure/serviceaccount.yaml": {
    "category": "cloud_native",
@@ -2477,7 +2660,10 @@
    "sha256": "96524088857a0eb2c86e1cbdb13f5d346eee9ed70592e10bf4476d48b1e95189",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "yaml"
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/helm_package.sh"
+   ]
   },
   "cloud_native/kubernetes/workload/cronjob.yaml": {
    "category": "cloud_native",
@@ -2488,7 +2674,10 @@
    "sha256": "a9944458c994830af90bebd16120bec43a6ace02676b8fef55bf03890d11f87d",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "yaml"
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/helm_package.sh"
+   ]
   },
   "cloud_native/kubernetes/workload/daemonset.yaml": {
    "category": "cloud_native",
@@ -2499,7 +2688,10 @@
    "sha256": "031dee5376b196a524614a6bc8f014b0cc94d901237aac8222a2c3339a41d483",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "yaml"
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/helm_package.sh"
+   ]
   },
   "cloud_native/kubernetes/workload/deployment_sidecar_init.yaml": {
    "category": "cloud_native",
@@ -2510,7 +2702,10 @@
    "sha256": "aa36d99ee6d2e967dd6db75e9fb2eccbdb9e3441067f7138f5225aee43014ea1",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "yaml"
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/helm_package.sh"
+   ]
   },
   "cloud_native/kubernetes/workload/job.yaml": {
    "category": "cloud_native",
@@ -2521,7 +2716,10 @@
    "sha256": "b2f92fe776ba6bcf4fee87ff44c4810a85100529b70271ca5d4cd3844098da30",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "yaml"
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/helm_package.sh"
+   ]
   },
   "cloud_native/kubernetes/workload/pod_minimal.yaml": {
    "category": "cloud_native",
@@ -2532,7 +2730,10 @@
    "sha256": "ddbea5c22157145690bb16a13bf87ac5ce1ce74607d009d79de7b491f896f52a",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "yaml"
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/helm_package.sh"
+   ]
   },
   "cloud_native/kubernetes/workload/statefulset.yaml": {
    "category": "cloud_native",
@@ -2543,7 +2744,10 @@
    "sha256": "2eb10a939bcf3cc9bb5691d9d08ebff3e415d1a135ff40d78200de5b89063ab6",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "yaml"
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/helm_package.sh"
+   ]
   },
   "cloud_native/log/app.jsonl": {
    "category": "cloud_native",

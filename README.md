@@ -53,7 +53,7 @@ Folders starting with `_` hold metadata used to generate the files next to them:
   - `bytecode/` - Java class (Java 8 and 25), runnable JAR, Python `.pyc` (hash-based), Lua bytecode
   - `executable/` - hello world as Linux ELF (x86_64, aarch64, i386, armhf, riscv64; static, dynamic glibc, with debug info), Mach-O (x86_64, arm64, universal), Windows PE (x86_64, aarch64, i386), WASI WebAssembly
   - `library/` - shared library (`.so` x86_64/aarch64, `.dylib`, `.dll`), static library (`.a`), object file (`.o`)
-  - `package/` - Python wheel and sdist, Debian `.deb` (with `postinst`), npm tarball (with `postinstall`)
+  - `package/` - Python wheel and sdist, Debian `.deb` (with `postinst`), RPM (noarch, with `%post`, built by hand), npm tarball (with `postinstall`), RubyGem, Rust `.crate`, NuGet `.nupkg`, unsigned iOS `.ipa`
   - `noise/` - noise data and control characters, useful for testing input filters
 - `cloud_native/` - minimal examples, namespace `test-files`, domain `test-files.example`
   - `api/` - OpenAPI 3.1, AsyncAPI 3, protobuf/gRPC, GraphQL, JSON Schema for `data/countryinfo.json`, CloudEvent
