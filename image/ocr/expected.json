@@ -1,0 +1,119 @@
+{
+  "clean_english.png": {
+    "text": "The quick brown fox jumps over the lazy dog.\nInvoice 2013-06-24, total due: 1,234.50 EUR.\nContact: support@example.com, +47 22 33 44 55.",
+    "note": "DejaVu Sans 28 px, black on white",
+    "tesseract": {
+      "version": "tesseract 5.5.5",
+      "command": "tesseract <image> - -l eng --psm 3",
+      "text": "The quick brown fox jumps over the lazy dog.\nInvoice 2013-06-24, total due: 1,234.50 EUR.\nContact: support@example.com, +47 22 33 4455."
+    }
+  },
+  "clean_norwegian.png": {
+    "text": "Blåbærsyltetøy på brødskiva i Ålesund.\nÆrlig talt, Østfold er større enn du tror.\nSøndag kl. 13.45: æ ø å Æ Ø Å.",
+    "note": "æøå; the eng model misreads them, use -l nor",
+    "tesseract": {
+      "version": "tesseract 5.5.5",
+      "command": "tesseract <image> - -l eng --psm 3",
+      "text": "Blabeersyltetay pa bredskiva i Alesund.\nArlig talt, O@stfold er storre enn du tror.\nSondag kl. 13.45: eva A@A."
+    }
+  },
+  "serif_italic_mono.png": {
+    "text": "Serif: The quick brown fox.\nItalic: The quick brown fox.\nMono: The quick brown fox.",
+    "note": "three font styles",
+    "tesseract": {
+      "version": "tesseract 5.5.5",
+      "command": "tesseract <image> - -l eng --psm 3",
+      "text": "Serif: The quick brown fox.\n\nItalic: The quick brown fox.\n\nMono: The quick brown fox."
+    }
+  },
+  "rotated_90.png": {
+    "text": "The quick brown fox jumps over the lazy dog.\nInvoice 2013-06-24, total due: 1,234.50 EUR.\nContact: support@example.com, +47 22 33 44 55.",
+    "note": "rotated 90 degrees counter-clockwise; needs orientation detection (--psm 1 with osd)",
+    "tesseract": {
+      "version": "tesseract 5.5.5",
+      "command": "tesseract <image> - -l eng --psm 3",
+      "text": "\"GS pr EE ZZ Lt ‘wod'ajdwexe®@yoddns :}9ejuo05\nUNA OG'VEZ'T ‘ANP |230} ‘7Z-90-ETOZ S2/0Au|\n“Bop Aze| ay} 4aA0 sduunf xo} UMOJg 4DINb aYL"
+    }
+  },
+  "skewed_3_degrees.png": {
+    "text": "The quick brown fox jumps over the lazy dog.\nInvoice 2013-06-24, total due: 1,234.50 EUR.\nContact: support@example.com, +47 22 33 44 55.",
+    "note": "rotated 3 degrees (deskew)",
+    "tesseract": {
+      "version": "tesseract 5.5.5",
+      "command": "tesseract <image> - -l eng --psm 3",
+      "text": "ps over the lazy dog.\n| due: 1,234.50 EUR.\nle.com, +47 22 33 4455.\n\nThe quick brown fox jum\nInvoice 2013-06-24, tota\nContact: support@examp"
+    }
+  },
+  "low_resolution.png": {
+    "text": "The quick brown fox jumps over the lazy dog.\nInvoice 2013-06-24, total due: 1,234.50 EUR.\nContact: support@example.com, +47 22 33 44 55.",
+    "note": "10 px text, about 72 dpi",
+    "tesseract": {
+      "version": "tesseract 5.5.5",
+      "command": "tesseract <image> - -l eng --psm 3",
+      "text": "‘The quick brown fox jumps over the lazy dog,\nInvoice 2013-06-24, total due: 1,224.50 EUR.\n‘Contact: support@example.com, +47 22 33 44 55."
+    }
+  },
+  "noisy_scan.jpg": {
+    "text": "The quick brown fox jumps over the lazy dog.\nInvoice 2013-06-24, total due: 1,234.50 EUR.\nContact: support@example.com, +47 22 33 44 55.",
+    "note": "JPEG q60, grey background, blur, Gaussian and salt-and-pepper noise, 1.5 degree skew",
+    "tesseract": {
+      "version": "tesseract 5.5.5",
+      "command": "tesseract <image> - -l eng --psm 3",
+      "text": "The quick brown fox jumps over the lazy dag.\nInvoice 2013-06-24, total due: 1,234.50 EUR.\nContact: support@example.com, +47 22.33 44 55."
+    }
+  },
+  "white_on_black.png": {
+    "text": "The quick brown fox jumps over the lazy dog.\nInvoice 2013-06-24, total due: 1,234.50 EUR.\nContact: support@example.com, +47 22 33 44 55.",
+    "note": "inverted",
+    "tesseract": {
+      "version": "tesseract 5.5.5",
+      "command": "tesseract <image> - -l eng --psm 3",
+      "text": "The quick brown fox jumps over the lazy dog.\nInvoice 2013-06-24, total due: 1,234.50 EUR.\nContact: support@example.com, +47 22 33 4455."
+    }
+  },
+  "low_contrast.png": {
+    "text": "The quick brown fox jumps over the lazy dog.\nInvoice 2013-06-24, total due: 1,234.50 EUR.\nContact: support@example.com, +47 22 33 44 55.",
+    "note": "grey 200 on grey 225",
+    "tesseract": {
+      "version": "tesseract 5.5.5",
+      "command": "tesseract <image> - -l eng --psm 3",
+      "text": "The quick brown fox jumps over the lazy dog.\nInvoice 2013-06-24, total due: 1,234.50 EUR.\nContact: support@example.com, +47 22 33 4455."
+    }
+  },
+  "two_columns.png": {
+    "text": "Left column, first line.\nLeft column, second line.\nLeft column, third line.\nRight column, first line.\nRight column, second line.\nRight column, third line.",
+    "note": "two columns; reading order is the left column, then the right",
+    "tesseract": {
+      "version": "tesseract 5.5.5",
+      "command": "tesseract <image> - -l eng --psm 3",
+      "text": "Lef\nLef\nLef\n\nft column, first line.\nft column, second line.\n\nft column, third line.\n\nRight column, first line.\nRight column, second line.\nRight column, third line."
+    }
+  },
+  "table.png": {
+    "text": "Country | Capital | Population\nNorway | Oslo | 5 550 203\nSweden | Stockholm | 10 551 707\nDenmark | Copenhagen | 5 946 984",
+    "note": "ruled table, cells separated by \" | \" in the expected text",
+    "tesseract": {
+      "version": "tesseract 5.5.5",
+      "command": "tesseract <image> - -l eng --psm 3",
+      "text": "Country Capital Population\n\nSweden Stockholm 10 551 707\n\nDenmark Copenhagen 5 946 984"
+    }
+  },
+  "receipt.png": {
+    "text": "TEST FILES KIOSK\nStorgata 1, 0155 Oslo\n2013-06-24 13:45\n--------------------------\nCoffee             42.00\nCinnamon bun       39.50\nWater 0.5 l        29.00\n--------------------------\nTOTAL             110.50\nVAT 15%            14.41\nCard **** 1234",
+    "note": "monospace receipt, fictional shop",
+    "tesseract": {
+      "version": "tesseract 5.5.5",
+      "command": "tesseract <image> - -l eng --psm 3",
+      "text": "TEST FILES KIOSK\nStorgata 1, 0155 Oslo\n2013-06-24 13:45\n\nCoffee 42.00\nCinnamon bun 39.50\nWater 0.5 1 29.00\nTOTAL 110.50\nVAT 15% 14.41\n\nCard **** 1234"
+    }
+  },
+  "confusables.png": {
+    "text": "0O o0 1lI| Il1 5S 8B 2Z rn m vv w\ncl d nn m 6b 9g q rnm.rn 0.O1",
+    "note": "0/O, 1/l/I, 5/S, rn/m, cl/d in a monospace font",
+    "tesseract": {
+      "version": "tesseract 5.5.5",
+      "command": "tesseract <image> - -l eng --psm 3",
+      "text": "00 00 11I| Il1 5S 8B 2Z rn m ww\ncl d nn m 6b 9g q rnm.rn 0.01"
+    }
+  }
+}

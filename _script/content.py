@@ -61,6 +61,7 @@ CATEGORIES = {
     'image/color': 'Solid colour images',
     'image/edge_case': 'Truncated, bombs, SVG attacks (script, XXE, external resources)',
     'image/metadata': 'EXIF, XMP, PNG text chunks, ICC profiles',
+    'image/ocr': 'Text images for OCR, see image/ocr/expected.json',
     'image/object': 'Photos of objects',
     'image/resolution': 'Images with resolution markers',
     'image/type': 'One image per format',

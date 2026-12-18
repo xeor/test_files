@@ -127,6 +127,7 @@ Folders starting with `_` hold metadata used to generate the files next to them:
   - `metadata/` - EXIF GPS (Oslo), camera serial, EXIF thumbnail that differs from the image, XMP and JPEG comment, PNG text chunks (tEXt, iTXt, zTXt, AI generation parameters), ICC Display P3 vs sRGB vs none
     - `exif_orientation/` - orientations 1-8; correct display is an upright F with a red bar on top
   - `object/` - images of objects, e.g. for image recognition
+  - `ocr/` - `expected.json`: true text and what `tesseract -l eng --psm 3` reads; clean English and Norwegian (æøå), serif/italic/mono, rotated 90, skewed 3 degrees, 10 px, noisy JPEG scan, inverted, low contrast, two columns, ruled table, receipt, confusables (0/O, 1/l/I, rn/m)
   - `resolution/` - images in different resolutions, with markers
   - `type/` - JPG, PNG, SVG, GIF, WebP (lossless, lossy), AVIF, HEIC, JPEG XL, JPEG 2000, BMP, ICO, ICNS, TIFF (LZW, multipage), PSD, TGA, PCX, PBM/PGM/PPM, SGI, QOI, XBM, DDS, OpenEXR, Radiance HDR; animated GIF/APNG/WebP/AVIF; JPG with EXIF orientation, progressive and CMYK JPG; 16-bit, grayscale, palette and interlaced PNG; 1x1 and transparent 1x1; DNG (12-bit RGGB Bayer), BigTIFF, WMF, cursor (`.cur` with hotspot, animated `.ani`), Apple CgBI PNG (BGRA, raw deflate; standard decoders reject it)
 - `model_3d/` - unit cube: STL (ASCII, binary, binary with `solid` header), OBJ + MTL, OFF, PLY (ASCII, binary), glTF (`.bin`, embedded), GLB, USDA, 3MF

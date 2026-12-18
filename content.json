@@ -48,6 +48,7 @@
   "image/color": "Solid colour images",
   "image/edge_case": "Truncated, bombs, SVG attacks (script, XXE, external resources)",
   "image/metadata": "EXIF, XMP, PNG text chunks, ICC profiles",
+  "image/ocr": "Text images for OCR, see image/ocr/expected.json",
   "image/object": "Photos of objects",
   "image/resolution": "Images with resolution markers",
   "image/type": "One image per format",
@@ -13318,6 +13319,202 @@
    "mime": "image/jpeg",
    "format": "JPEG image data, JFIF standard 1.02, resolution (DPI), density 254x254, segment length 16, Exif Standard: [TIFF image data, big-endian, direntries=7, orientation=upper-left, xresolution=98, yresolution=106, resolutionunit=2, software=Adobe Photoshop CS2 Macintosh, datetime=2010:06:09 18:18:32], progressive, precision 8, 300x329, components 3",
    "extension": "jpg"
+  },
+  "image/ocr/clean_english.png": {
+   "category": "image/ocr",
+   "description": "clean english",
+   "expect": "valid",
+   "tags": [],
+   "size": 8713,
+   "sha256": "c6a4de8283b07f49d36677edfe34677c2b3e5fc2c95ff9cf7349b2f8732594bc",
+   "mime": "image/png",
+   "format": "PNG image data, 799 x 184, 8-bit grayscale, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/ocr/_script/ocr.py"
+   ]
+  },
+  "image/ocr/clean_norwegian.png": {
+   "category": "image/ocr",
+   "description": "clean norwegian",
+   "expect": "valid",
+   "tags": [],
+   "size": 7379,
+   "sha256": "c1a5e025dfd1e564c108070d0321e462b16a8b579cfe8a47008db99d9bfcda58",
+   "mime": "image/png",
+   "format": "PNG image data, 636 x 184, 8-bit grayscale, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/ocr/_script/ocr.py"
+   ]
+  },
+  "image/ocr/confusables.png": {
+   "category": "image/ocr",
+   "description": "confusables",
+   "expect": "valid",
+   "tags": [],
+   "size": 4567,
+   "sha256": "9be6b8a112ac048c8d079a6d8810820b03d5ad82a8b639ba234f017e31e02f1c",
+   "mime": "image/png",
+   "format": "PNG image data, 641 x 148, 8-bit grayscale, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/ocr/_script/ocr.py"
+   ]
+  },
+  "image/ocr/expected.json": {
+   "category": "image/ocr",
+   "description": "expected",
+   "expect": "valid",
+   "tags": [],
+   "size": 6526,
+   "sha256": "69335dfc906f0493c81df3d526f9d8deb5db0ad463f9c4986d4c9ae9381d3d54",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "image/ocr/_script/ocr.py"
+   ]
+  },
+  "image/ocr/low_contrast.png": {
+   "category": "image/ocr",
+   "description": "low contrast",
+   "expect": "valid",
+   "tags": [],
+   "size": 7175,
+   "sha256": "3a9706046919b41167d77fe7195ae03a4857784cb2d29e1f245a02e41d03ce37",
+   "mime": "image/png",
+   "format": "PNG image data, 799 x 184, 8-bit grayscale, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/ocr/_script/ocr.py"
+   ]
+  },
+  "image/ocr/low_resolution.png": {
+   "category": "image/ocr",
+   "description": "low resolution",
+   "expect": "valid",
+   "tags": [],
+   "size": 2661,
+   "sha256": "9f3e3f198937dffc93455b375c5d047bc6bdd20c9faa120426a5f69f4900251a",
+   "mime": "image/png",
+   "format": "PNG image data, 329 x 118, 8-bit grayscale, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/ocr/_script/ocr.py"
+   ]
+  },
+  "image/ocr/noisy_scan.jpg": {
+   "category": "image/ocr",
+   "description": "noisy scan",
+   "expect": "valid",
+   "tags": [],
+   "size": 37917,
+   "sha256": "b69c2e998e53a8137c476b53a2cfe301fc7f552ea806ca5d555eda30ffc9e024",
+   "mime": "image/jpeg",
+   "format": "JPEG image data, JFIF standard 1.01, aspect ratio, density 1x1, segment length 16, baseline, precision 8, 805x206, components 1",
+   "extension": "jpg",
+   "generator": [
+    "image/ocr/_script/ocr.py"
+   ]
+  },
+  "image/ocr/receipt.png": {
+   "category": "image/ocr",
+   "description": "receipt",
+   "expect": "valid",
+   "tags": [],
+   "size": 8200,
+   "sha256": "21840645a34ce914a62d6eaf7e70c1d8c4741958e34239974617551d37eab937",
+   "mime": "image/png",
+   "format": "PNG image data, 418 x 391, 8-bit grayscale, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/ocr/_script/ocr.py"
+   ]
+  },
+  "image/ocr/rotated_90.png": {
+   "category": "image/ocr",
+   "description": "rotated 90",
+   "expect": "valid",
+   "tags": [],
+   "size": 12248,
+   "sha256": "5324dbe79c233424055196cd0b542f05b4d4089e2636f1ec51a0cea29cd1bc72",
+   "mime": "image/png",
+   "format": "PNG image data, 184 x 799, 8-bit grayscale, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/ocr/_script/ocr.py"
+   ]
+  },
+  "image/ocr/serif_italic_mono.png": {
+   "category": "image/ocr",
+   "description": "serif italic mono",
+   "expect": "valid",
+   "tags": [],
+   "size": 7610,
+   "sha256": "759f4bbd90051065696a4ef47b86bba6c8ba1dedacaf9b5bccc36083c5d59672",
+   "mime": "image/png",
+   "format": "PNG image data, 760 x 300, 8-bit grayscale, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/ocr/_script/ocr.py"
+   ]
+  },
+  "image/ocr/skewed_3_degrees.png": {
+   "category": "image/ocr",
+   "description": "skewed 3 degrees",
+   "expect": "valid",
+   "tags": [],
+   "size": 24276,
+   "sha256": "c177df0a6bc2fef703679100ba883855815bdc564b0990b6d017112bc4c19903",
+   "mime": "image/png",
+   "format": "PNG image data, 809 x 226, 8-bit grayscale, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/ocr/_script/ocr.py"
+   ]
+  },
+  "image/ocr/table.png": {
+   "category": "image/ocr",
+   "description": "table",
+   "expect": "valid",
+   "tags": [],
+   "size": 8399,
+   "sha256": "1fc9482c34dee73a057e3b79fd7d4e1f8a1424df5a8be1356c60d0f2c7b34752",
+   "mime": "image/png",
+   "format": "PNG image data, 700 x 280, 8-bit grayscale, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/ocr/_script/ocr.py"
+   ]
+  },
+  "image/ocr/two_columns.png": {
+   "category": "image/ocr",
+   "description": "two columns",
+   "expect": "valid",
+   "tags": [],
+   "size": 5345,
+   "sha256": "6bee564768b4af9b99bad8e49f7a09a56a1c09ba7a0302c422bb7b0bcbcde98e",
+   "mime": "image/png",
+   "format": "PNG image data, 1000 x 200, 8-bit grayscale, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/ocr/_script/ocr.py"
+   ]
+  },
+  "image/ocr/white_on_black.png": {
+   "category": "image/ocr",
+   "description": "white on black",
+   "expect": "valid",
+   "tags": [],
+   "size": 8344,
+   "sha256": "792b1e03eed53c9e41f5ca31cff23e102c8e9b4c642ac8a1125f9fe77e7a48bd",
+   "mime": "image/png",
+   "format": "PNG image data, 799 x 184, 8-bit grayscale, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/ocr/_script/ocr.py"
+   ]
   },
   "image/resolution/vector_video_standards_2560x2048.png": {
    "category": "image/resolution",
