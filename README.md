@@ -29,6 +29,22 @@ This project is about file types. Related projects with test material:
 python3 _script/content.py                        # rebuild content.json after adding files
 ```
 
+Too large or too odd for git, created on demand (deterministic, not in `content.json`; `generate <kind> -h`):
+
+```sh
+./test_files.py generate file 5GiB -o /tmp/t                 # --fill offsets|zero|random, --sparse
+./test_files.py generate lines 10000000 -o /tmp/t
+./test_files.py generate long-line 100MB -o /tmp/t
+./test_files.py generate csv 1000000 -o /tmp/t
+./test_files.py generate zip64 -o /tmp/t                      # 70000 entries; --large 4.1GiB for one big entry
+./test_files.py generate gzip-bomb 10GiB -o /tmp/t            # about 10 MiB
+./test_files.py generate many-files 100000 -o /tmp/t
+./test_files.py generate deep-path -o /tmp/t                  # path longer than PATH_MAX
+./test_files.py generate fs-edge -o /tmp/t                    # names, symlink loops/escapes, hardlink, FIFO, modes, mtimes, sparse
+```
+
+`offsets` fill: 16-byte records `<15 hex digits of the offset>\n`, so a corrupted or shifted byte shows its position. `fs-edge` reports what the filesystem refused (case or Unicode-normalisation collisions, invalid UTF-8, clamped mtimes).
+
 ## Structure
 
 Folders starting with `_` hold metadata used to generate the files next to them:

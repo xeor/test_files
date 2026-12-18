@@ -1,11 +1,15 @@
 #!/usr/bin/env python3
-"""Look up and list test files from content.json. Stdlib only; works with just content.json next to it."""
+"""Look up and list test files from content.json, or generate large and filesystem edge-case files. Stdlib only; works with
+just content.json next to it (generate needs nothing)."""
 import argparse
 import fnmatch
+import gzip
 import hashlib
 import json
 import os
+import random
 import sys
+import zipfile
 from collections import Counter
 from pathlib import Path
 
@@ -25,6 +29,14 @@ def human(size):
         if size < 1024 or unit == 'GiB':
             return f'{size:.0f} {unit}' if unit == 'B' else f'{size:.1f} {unit}'
         size /= 1024
+
+
+def size_label(size):
+    """5368709120 -> 5GiB, 3000000 -> 3MB, 1000 -> 1KB, 1001 -> 1001B: for file names."""
+    for unit, factor in (('GiB', 1024 ** 3), ('GB', 1000 ** 3), ('MiB', 1024 ** 2), ('MB', 1000 ** 2), ('KiB', 1024), ('KB', 1000)):
+        if size >= factor and size % factor == 0:
+            return f'{size // factor}{unit}'
+    return f'{size}B'
 
 
 def parse_size(text):
@@ -265,6 +277,300 @@ def cmd_verify(index, args):
         sys.exit(1)
 
 
+# --- generate: large files and filesystem edge cases on demand, too big or too odd to keep in git
+CHUNK = 1 << 20
+FILLS = ('zero', 'random', 'offsets')
+
+
+def chunks(size, fill, seed):
+    """Yield the content in CHUNK pieces. offsets: 16-byte records '<hex offset>\\n', so any byte shows where it belongs."""
+    rng, zeros, offset = random.Random(seed), bytes(CHUNK), 0
+    while offset < size:
+        n = min(CHUNK, size - offset)
+        if fill == 'zero':
+            yield zeros[:n]
+        elif fill == 'random':
+            yield rng.randbytes(n)
+        else:
+            first = offset - offset % 16
+            text = ''.join(f'{o:015x}\n' for o in range(first, offset + n, 16)).encode()
+            yield text[offset - first:offset - first + n]
+        offset += n
+
+
+class Generator:
+    def __init__(self, out, force):
+        self.out, self.force, self.results = Path(out), force, []
+        self.out.mkdir(parents=True, exist_ok=True)
+
+    def target(self, name):
+        path = self.out / name
+        if (path.exists() or path.is_symlink()) and not self.force:
+            sys.exit(f'{path} exists: remove it or use --force')
+        return path
+
+    def done(self, path, note=''):
+        self.results.append({'status': 'created', 'path': str(path), 'note': note})
+
+    def attempt(self, name, action, note=''):
+        """Create one edge case; the filesystem or OS may refuse it, which is reported, not fatal."""
+        try:
+            self.done(self.out / name, action() or note)
+        except (OSError, NotImplementedError) as e:
+            self.results.append({'status': 'skipped', 'path': str(self.out / name),
+                                 'note': f'{type(e).__name__}: {e}'})
+
+
+def gen_file(g, args):
+    name = f'{size_label(args.size)}_{"sparse" if args.sparse else args.fill}.bin'
+    path = g.target(name)
+    with open(path, 'wb') as f:
+        if args.sparse:
+            f.truncate(args.size)
+        else:
+            for chunk in chunks(args.size, args.fill, args.seed):
+                f.write(chunk)
+    g.done(path, human(args.size))
+
+
+def gen_lines(g, args):
+    path = g.target(f'lines_{args.count}x{args.length}.txt')
+    with open(path, 'w', encoding='ascii', newline='\n') as f:
+        for start in range(0, args.count, 10000):
+            f.write(''.join(f'line {i + 1:>12}'.ljust(args.length - 1, '.') + '\n' for i in range(start, min(start + 10000, args.count))))
+    g.done(path, f'{args.count} lines of {args.length} bytes')
+
+
+def gen_long_line(g, args):
+    path = g.target(f'long_line_{size_label(args.size)}.txt')
+    with open(path, 'wb') as f:
+        for chunk in chunks(args.size, 'offsets', 0):
+            f.write(chunk.replace(b'\n', b' '))
+    g.done(path, f'{human(args.size)}, no newline')
+
+
+def gen_csv(g, args):
+    path = g.target(f'rows_{args.rows}.csv')
+    rng = random.Random(args.seed)
+    with open(path, 'w', encoding='utf-8', newline='') as f:
+        f.write('id,name,amount,created,comment\r\n')
+        for start in range(0, args.rows, 10000):
+            f.write(''.join(
+                f'{i},name_{i:x},{rng.randint(-10 ** 6, 10 ** 6) / 100:.2f},2013-06-24T{i // 3600 % 24:02}:{i // 60 % 60:02}:{i % 60:02}Z,'
+                f'"comma, ""quote"" and ø"\r\n' for i in range(start + 1, min(start + 10000, args.rows) + 1)))
+    g.done(path, f'{args.rows} rows')
+
+
+def gen_zip64(g, args):
+    if args.large:
+        path = g.target(f'zip64_entry_{size_label(args.large)}.zip')
+        with zipfile.ZipFile(path, 'w', zipfile.ZIP_STORED) as z:
+            info = zipfile.ZipInfo('large.bin', date_time=(2013, 6, 24, 12, 0, 0))
+            with z.open(info, 'w', force_zip64=True) as entry:
+                for chunk in chunks(args.large, 'offsets', 0):
+                    entry.write(chunk)
+        g.done(path, f'one stored entry of {human(args.large)}')
+        return
+    path = g.target(f'zip64_{args.entries}_entries.zip')
+    with zipfile.ZipFile(path, 'w', zipfile.ZIP_STORED) as z:
+        for i in range(args.entries):
+            z.writestr(zipfile.ZipInfo(f'{i // 1000:03}/{i:06}.txt', date_time=(2013, 6, 24, 12, 0, 0)), f'{i}\n')
+    g.done(path, f'{args.entries} entries (zip64 above 65535)')
+
+
+def gen_gzip_bomb(g, args):
+    path = g.target(f'bomb_{size_label(args.size)}.gz')
+    with open(path, 'wb') as raw, gzip.GzipFile(filename='', mode='wb', fileobj=raw, compresslevel=9, mtime=0) as f:
+        for chunk in chunks(args.size, 'zero', 0):
+            f.write(chunk)
+    g.done(path, f'{human(path.stat().st_size)} -> {human(args.size)} of zeros')
+
+
+def gen_many_files(g, args):
+    root = g.target(f'many_files_{args.count}')
+    for i in range(args.count):
+        folder = root / f'{i // args.per_dir:05}'
+        if i % args.per_dir == 0:
+            folder.mkdir(parents=True, exist_ok=g.force)
+        (folder / f'{i:08}.txt').write_text(f'{i}\n')
+    g.done(root, f'{args.count} files, {args.per_dir} per folder')
+
+
+def gen_deep_path(g, args):
+    """Nest folders with dir_fd so the path can exceed PATH_MAX; stops at the first level the OS refuses."""
+    root = g.target('deep_path')
+    root.mkdir(exist_ok=g.force)
+    name, length, depth = 'd' * args.name_length, len(str(root)), 0
+    fd = os.open(root, os.O_RDONLY)
+    try:
+        while length < args.length:
+            try:
+                os.mkdir(name, dir_fd=fd)
+            except FileExistsError:
+                pass
+            except OSError as e:
+                g.results.append({'status': 'skipped', 'path': f'{root}/... depth {depth + 1}', 'note': f'{type(e).__name__}: {e}'})
+                break
+            child = os.open(name, os.O_RDONLY, dir_fd=fd)
+            os.close(fd)
+            fd, length, depth = child, length + 1 + len(name), depth + 1
+        with os.fdopen(os.open('bottom.txt', os.O_WRONLY | os.O_CREAT | os.O_TRUNC, 0o644, dir_fd=fd), 'w') as f:
+            f.write(f'depth {depth}, path length {length + len("/bottom.txt")}\n')
+            fd = None
+    finally:
+        if fd is not None:
+            os.close(fd)
+    g.done(root, f'depth {depth}, path length {length + len("/bottom.txt")}')
+
+
+FS_EDGE_NAMES = {
+    'name_255_bytes_ascii': 'a' * 251 + '.txt',
+    'name_255_bytes_utf8': '\u00f8' * 125 + 'x.txt',
+    'leading_dash': '-rf',
+    'leading_space': ' leading_space.txt',
+    'trailing_space': 'trailing_space.txt ',
+    'trailing_dot': 'trailing_dot.',
+    'dots_only': '...',
+    'newline': 'new\nline.txt',
+    'tab': 'tab\there.txt',
+    'control_char': 'bell\x07.txt',
+    'terminal_escape': '\x1b[31mred\x1b[0m.txt',
+    'backslash': 'back\\slash.txt',
+    'colon': 'colon:name.txt',
+    'windows_forbidden': 'wild*card?<lt>|"quote".txt',
+    'windows_reserved_con': 'CON',
+    'windows_reserved_nul_ext': 'NUL.txt',
+    'windows_reserved_com1': 'com1.log',
+    'shell_metacharacters': '$(id)`id`;&|.txt',
+    'url_encoded_traversal': '%2e%2e%2fetc%2fpasswd',
+    'nfc': 'caf\u00e9.txt',
+    'nfd_same_as_nfc': 'cafe\u0301.txt',
+    'case_upper': 'README.txt',
+    'case_lower_same_as_upper': 'readme.txt',
+    'emoji': '\U0001f600.txt',
+    'rtl_override': 'invoice_\u202etxt.exe',
+    'zero_width_space': 'zero\u200bwidth.txt',
+    'double_extension': 'report.pdf.exe',
+    'hidden': '.hidden',
+    'no_extension': 'no_extension',
+    'empty': 'empty',
+}
+FS_EDGE_TIMES = {'mtime_epoch_0.txt': 0, 'mtime_before_1970.txt': -86400, 'mtime_after_y2038.txt': 2 ** 31,
+                 'mtime_year_9999.txt': 253402300799}
+
+
+def gen_fs_edge(g, args):
+    """Every entry is created exclusively: on a case- or normalisation-insensitive filesystem the second name of a pair
+    collides and is reported as skipped, as is anything else the OS refuses."""
+    root = g.out / 'fs_edge'
+    if root.exists():
+        sys.exit(f'{root} exists, remove it first: chmod -R u+rwx {root} && rm -rf {root}')
+    root.mkdir()
+    g.out, outer = root, g.out
+
+    def create(name, data=b'test_files\n', mode=0o644):
+        fd = os.open(os.path.join(os.fsencode(root), name if isinstance(name, bytes) else os.fsencode(name)),
+                     os.O_WRONLY | os.O_CREAT | os.O_EXCL, mode)
+        with os.fdopen(fd, 'wb') as f:
+            f.write(data)
+
+    for name in FS_EDGE_NAMES.values():
+        g.attempt(name, lambda name=name: create(name, b'' if name == 'empty' else b'test_files\n'))
+    if sys.platform != 'win32':
+        g.attempt(os.fsdecode(b'invalid_utf8_\xff.txt'), lambda: create(b'invalid_utf8_\xff.txt'))
+    g.attempt('empty_dir', lambda: (root / 'empty_dir').mkdir())
+
+    links = root / 'links'
+    links.mkdir()
+    for name, target in (('loop_a', 'loop_b'), ('loop_b', 'loop_a'), ('self', 'self'), ('dangling', 'does_not_exist'),
+                         ('absolute_outside', '/etc/passwd'), ('relative_outside', '../../../../../../../../etc/passwd'),
+                         ('dir_cycle', '.'), ('to_hidden', '../.hidden')):
+        g.attempt(f'links/{name}', lambda name=name, target=target: os.symlink(target, links / name), f'-> {target}')
+    g.attempt('hardlink_a', lambda: create('hardlink_a', b'same inode\n'))
+    g.attempt('hardlink_b', lambda: os.link(root / 'hardlink_a', root / 'hardlink_b'), 'same inode as hardlink_a')
+    if hasattr(os, 'mkfifo'):
+        g.attempt('fifo', lambda: os.mkfifo(root / 'fifo'), 'reading it blocks')
+
+    def with_mode(name, mode, folder):
+        if folder:
+            (root / name).mkdir()
+            create(f'{name}/inside.txt')
+        else:
+            create(name)
+        (root / name).chmod(mode)
+    for name, mode, folder in (('mode_000', 0o000, False), ('mode_777', 0o777, False), ('setuid_setgid', 0o6755, False),
+                               ('dir_sticky_1777', 0o1777, True), ('dir_without_execute', 0o600, True)):
+        g.attempt(name, lambda name=name, mode=mode, folder=folder: with_mode(name, mode, folder), f'mode {mode:04o}')
+
+    def with_mtime(name, seconds):
+        create(name)
+        os.utime(root / name, (seconds, seconds))
+        stored = int(os.stat(root / name).st_mtime)
+        return f'mtime {seconds}' + ('' if stored == seconds else f', stored as {stored}')
+    for name, seconds in FS_EDGE_TIMES.items():
+        g.attempt(name, lambda name=name, seconds=seconds: with_mtime(name, seconds))
+
+    def sparse():
+        with open(root / 'sparse_64MiB.bin', 'xb') as f:
+            f.write(b'start\n')
+            f.seek(64 * CHUNK - 4)
+            f.write(b'end\n')
+    g.attempt('sparse_64MiB.bin', sparse, '64 MiB, hole between start and end')
+    g.out = outer
+    g.results.append({'status': 'note', 'path': str(root), 'note': f'remove with: chmod -R u+rwx {root} && rm -rf {root}'})
+
+
+def cmd_generate(args):
+    g = Generator(args.output, args.force)
+    args.func(g, args)
+    if args.json:
+        emit_json(g.results)
+        return
+    for r in g.results:
+        print(f'{r["status"]:8} {r["path"]!r:60} {r["note"]}')
+    if any(r['status'] == 'skipped' for r in g.results):
+        print('skipped: refused by this OS or filesystem (that is the test result)', file=sys.stderr)
+
+
+def add_generate(sub):
+    p = sub.add_parser('generate', help='create large files or filesystem edge cases on demand (not in content.json)',
+                       description='Create large files or filesystem edge cases in OUTPUT. Content is deterministic.')
+    kinds = p.add_subparsers(dest='kind', required=True)
+
+    def kind(name, func, help_text):
+        k = kinds.add_parser(name, help=help_text)
+        k.add_argument('-o', '--output', required=True, help='target folder, created if missing')
+        k.add_argument('-f', '--force', action='store_true', help='overwrite existing output')
+        k.set_defaults(func=func)
+        return k
+
+    k = kind('file', gen_file, 'one file of an exact size, e.g. 5GiB')
+    k.add_argument('size', type=parse_size)
+    k.add_argument('--fill', choices=FILLS, default='offsets', help='offsets: 16-byte "<hex offset>\\n" records (default)')
+    k.add_argument('--sparse', action='store_true', help='only a hole: apparent size without disk use')
+    k.add_argument('--seed', type=int, default=0)
+    k = kind('lines', gen_lines, 'text file with COUNT lines')
+    k.add_argument('count', type=int)
+    k.add_argument('--length', type=int, default=32, help='bytes per line including newline')
+    k = kind('long-line', gen_long_line, 'one line of SIZE without newline')
+    k.add_argument('size', type=parse_size)
+    k = kind('csv', gen_csv, 'CSV with ROWS rows, quoted fields, CRLF')
+    k.add_argument('rows', type=int)
+    k.add_argument('--seed', type=int, default=0)
+    k = kind('zip64', gen_zip64, 'zip with more than 65535 entries, or one entry above 4 GiB with --large')
+    k.add_argument('--entries', type=int, default=70000)
+    k.add_argument('--large', type=parse_size, help='size of one stored entry, e.g. 4.1GiB')
+    k = kind('gzip-bomb', gen_gzip_bomb, 'gzip of SIZE zeros (1GiB -> about 1 MiB)')
+    k.add_argument('size', type=parse_size)
+    k = kind('many-files', gen_many_files, 'COUNT small files')
+    k.add_argument('count', type=int)
+    k.add_argument('--per-dir', type=int, default=1000)
+    k = kind('deep-path', gen_deep_path, 'nested folders until the path exceeds --length (PATH_MAX is 1024 on macOS, 4096 on Linux)')
+    k.add_argument('--length', type=int, default=5000)
+    k.add_argument('--name-length', type=int, default=100)
+    kind('fs-edge', gen_fs_edge, 'awkward names, symlink loops and escapes, hardlink, FIFO, modes, mtimes, sparse file')
+
+
 def add_filters(p):
     p.add_argument('-c', '--category', help='category prefix, e.g. image or crypto/token')
     p.add_argument('-e', '--expect', choices=['valid', 'broken', 'hostile'])
@@ -294,7 +600,8 @@ examples:
   %(prog)s info crypto/token/jwt_rs256.jwt
   %(prog)s stats mime -c sound
   %(prog)s identify ~/Downloads/suspicious.zip
-  %(prog)s verify''')
+  %(prog)s verify
+  %(prog)s generate file 5GiB -o /tmp/big     large files and filesystem edge cases: generate -h''')
     parser.add_argument('--content', default=default_content, help=f'path to {CONTENT} (default: next to this script)')
     parser.add_argument('-j', '--json', action='store_true', help='JSON output')
     sub = parser.add_subparsers(dest='command')
@@ -328,7 +635,12 @@ examples:
     p = sub.add_parser('verify', help=f'compare files on disk with {CONTENT}')
     p.add_argument('-q', '--quick', action='store_true', help='compare sizes only')
 
+    add_generate(sub)
+
     args = parser.parse_args()
+    if args.command == 'generate':
+        cmd_generate(args)
+        return
     index = Index(args.content)
     commands = {'summary': cmd_summary, 'ls': cmd_ls, 'search': cmd_search, 'info': cmd_info, 'tree': cmd_tree,
                 'stats': cmd_stats, 'identify': cmd_identify, 'verify': cmd_verify, None: cmd_summary}
