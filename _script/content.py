@@ -145,6 +145,8 @@ RULES = [
     ('text/edge_case/pdf_link_text*', {'expect': 'hostile', 'tags': ['phishing']}),
     ('text/edge_case/pdf_hidden*', {'expect': 'hostile', 'tags': ['prompt_injection']}),
     ('text/edge_case/pdf_incremental*', {'expect': 'hostile', 'tags': ['tampering']}),
+    ('text/edge_case/pdf_signed_then*', {'expect': 'hostile', 'tags': ['tampering', 'signature']}),
+    ('text/pdf/signed*', {'tags': ['signature']}),
     ('text/edge_case/pdf_embedded_file*', {'tags': ['embedded_file']}),
     ('text/edge_case/*macro*', {'expect': 'hostile', 'tags': ['macro']}),
     ('text/edge_case/*vba*', {'expect': 'hostile', 'tags': ['macro']}),

@@ -14326,6 +14326,23 @@
     "text/_script/edge_case.py"
    ]
   },
+  "text/edge_case/pdf_signed_then_content_changed.pdf": {
+   "category": "text",
+   "description": "pdf signed then content changed (edge_case)",
+   "expect": "hostile",
+   "tags": [
+    "signature",
+    "tampering"
+   ],
+   "size": 9405,
+   "sha256": "8fa11f05d50154c7310e259b01f4787b2ebe01b2c9badabbd97bc529dfd408e8",
+   "mime": "application/pdf",
+   "format": "PDF document, version 1.3, 1 pages",
+   "extension": "pdf",
+   "generator": [
+    "text/_script/pdf_variants.py"
+   ]
+  },
   "text/edge_case/sylk_excel4_xlm_auto_open.slk": {
    "category": "text",
    "description": "sylk excel4 xlm auto open (edge_case)",
@@ -14358,6 +14375,79 @@
     "text/_script/vba.py"
    ]
   },
+  "text/pdf/linearized_fast_web_view.pdf": {
+   "category": "text/pdf",
+   "description": "linearized fast web view",
+   "expect": "valid",
+   "tags": [],
+   "size": 2085,
+   "sha256": "432034ae2389f0381ddc63641e53d873fdb3301ed86c5e76c116c052cf3e1672",
+   "mime": "application/pdf",
+   "format": "PDF document, version 1.3, 1 pages",
+   "extension": "pdf",
+   "generator": [
+    "text/_script/pdf_variants.py"
+   ]
+  },
+  "text/pdf/pdf_2.0.pdf": {
+   "category": "text/pdf",
+   "description": "pdf 2",
+   "expect": "valid",
+   "tags": [],
+   "size": 26959,
+   "sha256": "7d88155e49e273ef4184bb1189c9ad37f0005b0c3e9dd34db13a524e2352bfab",
+   "mime": "application/pdf",
+   "format": "PDF document, version 2.0, 1 pages",
+   "extension": "pdf",
+   "generator": [
+    "text/_script/pdf_variants.py"
+   ]
+  },
+  "text/pdf/pdf_a_2b.pdf": {
+   "category": "text/pdf",
+   "description": "pdf a 2b",
+   "expect": "valid",
+   "tags": [],
+   "size": 28088,
+   "sha256": "51d44f480135392573347bd820f45faaccfa5a2ddaa8c953e4269803d3d7ef68",
+   "mime": "application/pdf",
+   "format": "PDF document, version 1.7, 1 pages",
+   "extension": "pdf",
+   "generator": [
+    "text/_script/pdf_variants.py"
+   ]
+  },
+  "text/pdf/pdf_ua_1_tagged.pdf": {
+   "category": "text/pdf",
+   "description": "pdf ua 1 tagged",
+   "expect": "valid",
+   "tags": [],
+   "size": 28782,
+   "sha256": "53912c7314db8fdcd9ecee607e9eca191575576203dc3488afd212ccf9dd89a0",
+   "mime": "application/pdf",
+   "format": "PDF document, version 1.7, 1 pages",
+   "extension": "pdf",
+   "generator": [
+    "text/_script/pdf_variants.py"
+   ]
+  },
+  "text/pdf/permissions_no_print_no_copy_owner_p4ssw0rd.pdf": {
+   "category": "text/pdf",
+   "description": "permissions no print no copy owner p4ssw0rd",
+   "expect": "valid",
+   "tags": [
+    "password"
+   ],
+   "size": 2378,
+   "sha256": "f07a3270cba570b37705078c859b2424fca8eccb05e0736854fcc9d23956e0ad",
+   "mime": "application/pdf",
+   "format": "PDF document, version 1.7, 1 pages",
+   "extension": "pdf",
+   "password": "p4ssw0rd",
+   "generator": [
+    "text/_script/pdf_variants.py"
+   ]
+  },
   "text/pdf/scanned_image_only_no_text_layer.pdf": {
    "category": "text/pdf",
    "description": "scanned image only no text layer",
@@ -14370,6 +14460,36 @@
    "extension": "pdf",
    "generator": [
     "text/_script/formats.py"
+   ]
+  },
+  "text/pdf/signed_pades.pdf": {
+   "category": "text/pdf",
+   "description": "signed pades",
+   "expect": "valid",
+   "tags": [
+    "signature"
+   ],
+   "size": 7810,
+   "sha256": "5ad541465a28e8dc169d09642ff592afe2f87613b7c2b9e3573271725eabf4cd",
+   "mime": "application/pdf",
+   "format": "PDF document, version 1.3, 1 pages",
+   "extension": "pdf",
+   "generator": [
+    "text/_script/pdf_variants.py"
+   ]
+  },
+  "text/pdf/xfa_dynamic_form.pdf": {
+   "category": "text/pdf",
+   "description": "xfa dynamic form",
+   "expect": "valid",
+   "tags": [],
+   "size": 1837,
+   "sha256": "7cccd8d1f4d66fb0377d2fd7173baf969da8b108bd3ffb9b66428064569c7e07",
+   "mime": "application/pdf",
+   "format": "PDF document, version 1.7, 1 pages",
+   "extension": "pdf",
+   "generator": [
+    "text/_script/pdf_variants.py"
    ]
   },
   "text/read/lorem.epub": {

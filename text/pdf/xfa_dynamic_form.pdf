@@ -1,0 +1,54 @@
+%PDF-1.7
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R /AcroForm << /Fields [] /XFA 6 0 R >> /NeedsRendering true >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 96 >>
+stream
+BT /F1 14 Tf 60 720 Td (This is a dynamic XFA form. Open it in a reader with XFA support.) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Length 984 >>
+stream
+<?xml version="1.0" encoding="UTF-8"?>
+<xdp:xdp xmlns:xdp="http://ns.adobe.com/xdp/">
+<template xmlns="http://www.xfa.org/schema/xfa-template/3.3/">
+<subform name="form1" layout="tb" locale="en_US">
+<pageSet><pageArea name="Page1"><contentArea x="0.5in" y="0.5in" w="7.5in" h="10in"/><medium stock="letter" short="8.5in" long="11in"/></pageArea></pageSet>
+<subform w="7.5in" layout="tb">
+<draw w="7.5in" h="0.5in"><value><text>Test Files XFA form</text></value><font typeface="Helvetica" size="18pt"/></draw>
+<field name="Name" w="4in" h="0.4in"><ui><textEdit/></ui><caption reserve="1in"><value><text>Name</text></value></caption></field>
+<field name="Amount" w="4in" h="0.4in"><ui><numericEdit/></ui><caption reserve="1in"><value><text>Amount</text></value></caption></field>
+</subform>
+</subform>
+</template>
+<xfa:datasets xmlns:xfa="http://www.xfa.org/schema/xfa-data/1.0/"><xfa:data><form1><Name>Test Files</Name><Amount>100</Amount></form1></xfa:data></xfa:datasets>
+</xdp:xdp>
+
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000015 00000 n 
+0000000123 00000 n 
+0000000180 00000 n 
+0000000306 00000 n 
+0000000376 00000 n 
+0000000522 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R /ID [<129d16c75240bf2d3eae43f0fb5e0b16> <129d16c75240bf2d3eae43f0fb5e0b16>] >>
+startxref
+1557
+%%EOF
