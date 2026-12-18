@@ -1,0 +1,3 @@
+# Internal name resolvable on PyPI too: pip picks the highest version from any index
+--extra-index-url https://pypi.test-files.example/simple
+test-files-internal-auth==1.2.0

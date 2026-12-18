@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>example.testfiles</groupId><artifactId>app</artifactId><version>1.0.0</version>
+  <repositories>
+    <repository><id>internal</id><url>http://maven.test-files.example/releases</url></repository>
+  </repositories>
+  <dependencies>
+    <dependency><groupId>example.testfiles.internal</groupId><artifactId>auth</artifactId><version>[1.0,)</version></dependency>
+  </dependencies>
+</project>

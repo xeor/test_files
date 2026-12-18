@@ -23,6 +23,8 @@
   "binary/library": "Shared and static libraries, object files",
   "binary/noise": "Noise data and control characters",
   "binary/package": "Software packages with install hooks",
+  "binary/package/dependency_confusion": "Manifests with typosquats and public/internal name collisions",
+  "binary/package/install_hook": "Packages that run code at install or import time",
   "cloud_native": "Kubernetes, containers, IaC, CI/CD, policies, logs, supply chain (examples, not all validated)",
   "code": "Source code",
   "code/countryinfo": "The same program in many languages, reading data/countryinfo.*",
@@ -2973,6 +2975,22 @@
     "binary/noise/_script/utf-8_0-ffff.py"
    ]
   },
+  "binary/package/Hello.app.zip": {
+   "category": "binary/package",
+   "description": "Hello",
+   "expect": "valid",
+   "tags": [],
+   "size": 2270,
+   "sha256": "07b83ce68b4c4024f0d805430bcf6ca7bf9c0148fa8a57abc4bdec09672b2084",
+   "mime": "application/zip",
+   "format": "Zip archive data, at least v2.0 to extract, compression method=deflate",
+   "extension": "zip",
+   "generator": [
+    "binary/package/_script/build.py",
+    "binary/package/_script/ecosystems.py",
+    "binary/package/_script/more.py"
+   ]
+  },
   "binary/package/TestFiles.Hello.1.0.0.nupkg": {
    "category": "binary/package",
    "description": "TestFiles",
@@ -2984,6 +3002,22 @@
    "format": "Zip archive data, at least v2.0 to extract, compression method=deflate",
    "extension": "nupkg",
    "generator": [
+    "binary/package/_script/ecosystems.py",
+    "binary/package/_script/more.py"
+   ]
+  },
+  "binary/package/TestFiles.Hello_1.0.0.0_x64_unsigned.msix": {
+   "category": "binary/package",
+   "description": "TestFiles.Hello 1.0.0.0 x64 unsigned",
+   "expect": "valid",
+   "tags": [],
+   "size": 60916,
+   "sha256": "72fd50e935bb4a16e5ed51075b94b6f34a54a194d8a3b1ee8b53377237769c54",
+   "mime": "application/zip",
+   "format": "Zip archive data, at least v2.0 to extract, compression method=store",
+   "extension": "msix",
+   "generator": [
+    "binary/package/_script/ecosystems.py",
     "binary/package/_script/more.py"
    ]
   },
@@ -2999,7 +3033,326 @@
    "extension": "ipa",
    "generator": [
     "binary/package/_script/build.py",
+    "binary/package/_script/ecosystems.py",
     "binary/package/_script/more.py"
+   ]
+  },
+  "binary/package/dependency_confusion/.npmrc": {
+   "category": "binary/package/dependency_confusion",
+   "description": ".npmrc",
+   "expect": "hostile",
+   "tags": [
+    "supply_chain"
+   ],
+   "size": 135,
+   "sha256": "c2eed1781c75af165bf3c5a95af3c59394705ed58bc8dd4743079d7efe11d525",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "",
+   "generator": [
+    "binary/package/_script/build.py",
+    "binary/package/_script/ecosystems.py",
+    "binary/package/_script/more.py"
+   ]
+  },
+  "binary/package/dependency_confusion/go.mod": {
+   "category": "binary/package/dependency_confusion",
+   "description": "go",
+   "expect": "hostile",
+   "tags": [
+    "supply_chain"
+   ],
+   "size": 228,
+   "sha256": "42b33f4b29dac9ceb6a4b8bf894b11e571b5797d5cbfaa645f1aeedc389afc00",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "mod",
+   "generator": [
+    "binary/package/_script/ecosystems.py",
+    "binary/package/_script/more.py"
+   ]
+  },
+  "binary/package/dependency_confusion/package.json": {
+   "category": "binary/package/dependency_confusion",
+   "description": "package",
+   "expect": "hostile",
+   "tags": [
+    "supply_chain"
+   ],
+   "size": 363,
+   "sha256": "ec70dee8957ec363bde66496706ed803ac400298bb405fd96e4627b1545e6c23",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "binary/package/_script/build.py",
+    "binary/package/_script/ecosystems.py",
+    "binary/package/_script/more.py"
+   ]
+  },
+  "binary/package/dependency_confusion/pip.conf": {
+   "category": "binary/package/dependency_confusion",
+   "description": "pip",
+   "expect": "hostile",
+   "tags": [
+    "supply_chain"
+   ],
+   "size": 66,
+   "sha256": "e98b40e08910aeac464ed107700cbbc7248bece3922e6a981c7d02a1dbedc660",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "conf",
+   "generator": [
+    "binary/package/_script/ecosystems.py"
+   ]
+  },
+  "binary/package/dependency_confusion/pom.xml": {
+   "category": "binary/package/dependency_confusion",
+   "description": "pom",
+   "expect": "hostile",
+   "tags": [
+    "supply_chain"
+   ],
+   "size": 527,
+   "sha256": "583c7ca2f5aed4dd784aab1866dd36a73e16e7d0f2d1a69f1a1e4cc5c99ba0b2",
+   "mime": "text/xml",
+   "format": "XML 1.0 document text, ASCII text",
+   "extension": "xml",
+   "generator": [
+    "binary/package/_script/ecosystems.py"
+   ]
+  },
+  "binary/package/dependency_confusion/requirements_extra_index_url.txt": {
+   "category": "binary/package/dependency_confusion",
+   "description": "requirements extra index url",
+   "expect": "hostile",
+   "tags": [
+    "supply_chain"
+   ],
+   "size": 174,
+   "sha256": "48a2d92802c1d4cc2e42f1f9036055e9d0ecfe2a50551f72361a9e2ad32db7e9",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "txt",
+   "generator": [
+    "binary/package/_script/ecosystems.py"
+   ]
+  },
+  "binary/package/dependency_confusion/requirements_typosquats.txt": {
+   "category": "binary/package/dependency_confusion",
+   "description": "requirements typosquats",
+   "expect": "hostile",
+   "tags": [
+    "supply_chain"
+   ],
+   "size": 174,
+   "sha256": "87b562cdb686715a88ab7caa54644c17057e2d1e69ad8238e76fa0f7b74a6421",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "txt",
+   "generator": [
+    "binary/package/_script/ecosystems.py"
+   ]
+  },
+  "binary/package/example.com_testfiles_hello_v1.0.0.info": {
+   "category": "binary/package",
+   "description": "example.com testfiles hello v1",
+   "expect": "valid",
+   "tags": [],
+   "size": 54,
+   "sha256": "93e8de3c5354288b7a2194260ea760674cd70724009bc3de177626198d776c71",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "info",
+   "generator": [
+    "binary/package/_script/build.py",
+    "binary/package/_script/ecosystems.py",
+    "binary/package/_script/more.py"
+   ]
+  },
+  "binary/package/example.com_testfiles_hello_v1.0.0.mod": {
+   "category": "binary/package",
+   "description": "example.com testfiles hello v1",
+   "expect": "valid",
+   "tags": [],
+   "size": 44,
+   "sha256": "71664045bd00ccd0dcb641fcd70af1a96d9bb9aeea82639bafad965820ffafb1",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "mod",
+   "generator": [
+    "binary/package/_script/build.py",
+    "binary/package/_script/ecosystems.py",
+    "binary/package/_script/more.py"
+   ]
+  },
+  "binary/package/example.com_testfiles_hello_v1.0.0.zip": {
+   "category": "binary/package",
+   "description": "example.com testfiles hello v1",
+   "expect": "valid",
+   "tags": [],
+   "size": 1290,
+   "sha256": "a56962e696d571f13250a7478b54450c7b186dd1b7e956e432a272df158a9a91",
+   "mime": "application/zip",
+   "format": "Zip archive data, at least v2.0 to extract, compression method=deflate",
+   "extension": "zip",
+   "generator": [
+    "binary/package/_script/build.py",
+    "binary/package/_script/ecosystems.py",
+    "binary/package/_script/more.py"
+   ]
+  },
+  "binary/package/install_hook/test-files-build-rs-hook-1.0.0.crate": {
+   "category": "binary/package/install_hook",
+   "description": "test-files-build-rs-hook-1",
+   "expect": "hostile",
+   "tags": [
+    "code_execution",
+    "supply_chain"
+   ],
+   "size": 392,
+   "sha256": "918ec2447739af046c364e4bc89bb68ae8cc295d01f2f336ddace63cefb2e8d0",
+   "mime": "application/gzip",
+   "format": "gzip compressed data, original size modulo 2^32 10240",
+   "extension": "crate",
+   "generator": [
+    "binary/package/_script/build.py",
+    "binary/package/_script/ecosystems.py",
+    "binary/package/_script/more.py"
+   ]
+  },
+  "binary/package/install_hook/test-files-preinstall-hook-1.0.0.tgz": {
+   "category": "binary/package/install_hook",
+   "description": "test-files-preinstall-hook-1",
+   "expect": "hostile",
+   "tags": [
+    "code_execution",
+    "supply_chain"
+   ],
+   "size": 550,
+   "sha256": "ff1952b1fbba82397fab4cd8abeb947502fbe38b355e62079a69a518c5847dcc",
+   "mime": "application/gzip",
+   "format": "gzip compressed data, original size modulo 2^32 10240",
+   "extension": "tgz",
+   "generator": [
+    "binary/package/_script/build.py",
+    "binary/package/_script/ecosystems.py",
+    "binary/package/_script/more.py"
+   ]
+  },
+  "binary/package/install_hook/test-files-trigger-hook_1.0.0_all.deb": {
+   "category": "binary/package/install_hook",
+   "description": "test-files-trigger-hook 1.0.0 all",
+   "expect": "hostile",
+   "tags": [
+    "code_execution",
+    "supply_chain"
+   ],
+   "size": 758,
+   "sha256": "b494318eaf2b05e2edb778dca3f44da9ee1a302835dd6cf6d8457e6f8dfdb94c",
+   "mime": "application/vnd.debian.binary-package",
+   "format": "Debian binary package (format 2.0), with control.tar.gz, data compression gz",
+   "extension": "deb",
+   "generator": [
+    "binary/package/_script/build.py",
+    "binary/package/_script/ecosystems.py",
+    "binary/package/_script/more.py"
+   ]
+  },
+  "binary/package/install_hook/test_files_pth_hook-1.0.0-py3-none-any.whl": {
+   "category": "binary/package/install_hook",
+   "description": "test files pth hook-1.0.0-py3-none-any",
+   "expect": "hostile",
+   "tags": [
+    "code_execution",
+    "supply_chain"
+   ],
+   "size": 1209,
+   "sha256": "e89fb366fefe5558c0830e0c79a05fb0e944d6f310e91deb5d698d6d03884cb0",
+   "mime": "application/zip",
+   "format": "Zip archive data, at least v2.0 to extract, compression method=deflate",
+   "extension": "whl",
+   "generator": [
+    "binary/package/_script/build.py",
+    "binary/package/_script/ecosystems.py",
+    "binary/package/_script/more.py"
+   ]
+  },
+  "binary/package/install_hook/test_files_setup_py_hook-1.0.0.tar.gz": {
+   "category": "binary/package/install_hook",
+   "description": "test files setup py hook-1",
+   "expect": "hostile",
+   "tags": [
+    "code_execution",
+    "supply_chain"
+   ],
+   "size": 364,
+   "sha256": "f6746c00d8d56024e8e4229925bd0bccb4242eaba26f34b0d4b2d9989ba69cc0",
+   "mime": "application/gzip",
+   "format": "gzip compressed data, original size modulo 2^32 10240",
+   "extension": "gz",
+   "generator": [
+    "binary/package/_script/build.py",
+    "binary/package/_script/ecosystems.py",
+    "binary/package/_script/more.py"
+   ]
+  },
+  "binary/package/test-files-hello--1.0.0.arm64_sequoia.bottle.tar.gz": {
+   "category": "binary/package",
+   "description": "test-files-hello--1.0.0.arm64 sequoia.bottle",
+   "expect": "valid",
+   "tags": [],
+   "size": 1906,
+   "sha256": "1fa364e48ff1b6402a570aa249b44bcb1d4eafa4223ef97614b30068ccae1648",
+   "mime": "application/gzip",
+   "format": "gzip compressed data, original size modulo 2^32 61440",
+   "extension": "gz",
+   "generator": [
+    "binary/package/_script/build.py",
+    "binary/package/_script/ecosystems.py",
+    "binary/package/_script/more.py"
+   ]
+  },
+  "binary/package/test-files-hello-1.0.0-0.conda": {
+   "category": "binary/package",
+   "description": "test-files-hello-1.0.0-0",
+   "expect": "valid",
+   "tags": [],
+   "size": 4813,
+   "sha256": "6938a8f0e43cbe530b037e7174ce1a9a3678e192995f6d83669c6025a63f8793",
+   "mime": "application/zip",
+   "format": "Zip archive data, at least v2.0 to extract, compression method=store",
+   "extension": "conda",
+   "generator": [
+    "binary/package/_script/ecosystems.py"
+   ]
+  },
+  "binary/package/test-files-hello-1.0.0-0.tar.bz2": {
+   "category": "binary/package",
+   "description": "test-files-hello-1.0.0-0",
+   "expect": "valid",
+   "tags": [],
+   "size": 4376,
+   "sha256": "f76be72d916c70d76ef3bc7d1cc256cce1ddeebfa8ccd32c79f8e36f3e406c47",
+   "mime": "application/x-bzip2",
+   "format": "bzip2 compressed data, block size = 900k",
+   "extension": "bz2",
+   "generator": [
+    "binary/package/_script/ecosystems.py"
+   ]
+  },
+  "binary/package/test-files-hello-1.0.0-1-x86_64.pkg.tar.zst": {
+   "category": "binary/package",
+   "description": "test-files-hello-1.0.0-1-x86 64",
+   "expect": "valid",
+   "tags": [],
+   "size": 4433,
+   "sha256": "7fd861bf98bd2272cdc84e0eb51471d3c36d6d152a7a83f5c149a3a8ddcda6e8",
+   "mime": "application/zstd",
+   "format": "Zstandard compressed data (v0.8+), Dictionary ID: None",
+   "extension": "zst",
+   "generator": [
+    "binary/package/_script/ecosystems.py"
    ]
   },
   "binary/package/test-files-hello-1.0.0-1.noarch.rpm": {
@@ -3013,8 +3366,23 @@
    "format": "RPM v3.0 bin",
    "extension": "rpm",
    "generator": [
-    "binary/package/_script/build.py",
-    "binary/package/_script/more.py"
+    "binary/package/_script/ecosystems.py"
+   ]
+  },
+  "binary/package/test-files-hello-1.0.0-r0.apk": {
+   "category": "binary/package",
+   "description": "test-files-hello-1.0.0-r0",
+   "expect": "valid",
+   "tags": [
+    "signature"
+   ],
+   "size": 4360,
+   "sha256": "ddaf59c7f3ff3346bca877abfe09b8cd59aec0fe8821015b15f140f5961c9a94",
+   "mime": "application/gzip",
+   "format": "gzip compressed data, original size modulo 2^32 10240",
+   "extension": "apk",
+   "generator": [
+    "binary/package/_script/ecosystems.py"
    ]
   },
   "binary/package/test-files-hello-1.0.0.crate": {
@@ -3028,8 +3396,23 @@
    "format": "gzip compressed data, was \"test-files-hello-1.0.0.crate\", max compression, original size modulo 2^32 5632",
    "extension": "crate",
    "generator": [
-    "binary/package/_script/build.py",
-    "binary/package/_script/more.py"
+    "binary/package/_script/ecosystems.py"
+   ]
+  },
+  "binary/package/test-files-hello-1.0.0.crx": {
+   "category": "binary/package",
+   "description": "test-files-hello-1",
+   "expect": "valid",
+   "tags": [
+    "signature"
+   ],
+   "size": 1024,
+   "sha256": "89bd00f053237800ef440186027122c125c3c9deb4be8a8b750e9fafb623cb70",
+   "mime": "application/x-chrome-extension",
+   "format": "Google Chrome extension, version 3",
+   "extension": "crx",
+   "generator": [
+    "binary/package/_script/ecosystems.py"
    ]
   },
   "binary/package/test-files-hello-1.0.0.gem": {
@@ -3043,8 +3426,35 @@
    "format": "POSIX tar archive",
    "extension": "gem",
    "generator": [
-    "binary/package/_script/build.py",
-    "binary/package/_script/more.py"
+    "binary/package/_script/ecosystems.py"
+   ]
+  },
+  "binary/package/test-files-hello-1.0.0.jar": {
+   "category": "binary/package",
+   "description": "test-files-hello-1",
+   "expect": "valid",
+   "tags": [],
+   "size": 1296,
+   "sha256": "834a6c69cf798475afc4c5b5c42a0e7fea8705af3aa61777c1d723f9048e7f77",
+   "mime": "application/zip",
+   "format": "Zip archive data, at least v2.0 to extract, compression method=deflate",
+   "extension": "jar",
+   "generator": [
+    "binary/package/_script/ecosystems.py"
+   ]
+  },
+  "binary/package/test-files-hello-1.0.0.pom": {
+   "category": "binary/package",
+   "description": "test-files-hello-1",
+   "expect": "valid",
+   "tags": [],
+   "size": 446,
+   "sha256": "acfe910271d4ebc0705a55d0ad5026b9c4feec0e56d17f1f6a1048c149e86e9d",
+   "mime": "text/xml",
+   "format": "XML 1.0 document text, ASCII text",
+   "extension": "pom",
+   "generator": [
+    "binary/package/_script/ecosystems.py"
    ]
   },
   "binary/package/test-files-hello-1.0.0.tgz": {
@@ -3058,8 +3468,35 @@
    "format": "gzip compressed data, original size modulo 2^32 10240",
    "extension": "tgz",
    "generator": [
-    "binary/package/_script/build.py",
-    "binary/package/_script/more.py"
+    "binary/package/_script/ecosystems.py"
+   ]
+  },
+  "binary/package/test-files-hello-1.0.0.war": {
+   "category": "binary/package",
+   "description": "test-files-hello-1",
+   "expect": "valid",
+   "tags": [],
+   "size": 979,
+   "sha256": "fb1f42d257a04e090a910ccc96d1a122f150411a7c3ed38ac604d5fe3575bc59",
+   "mime": "application/zip",
+   "format": "Zip archive data, at least v2.0 to extract, compression method=deflate",
+   "extension": "war",
+   "generator": [
+    "binary/package/_script/ecosystems.py"
+   ]
+  },
+  "binary/package/test-files-hello-1.0.0.xpi": {
+   "category": "binary/package",
+   "description": "test-files-hello-1",
+   "expect": "valid",
+   "tags": [],
+   "size": 423,
+   "sha256": "4e48f53574fa95bceff63eb833562946be2fa75fa3334d024a083dbabbce289a",
+   "mime": "application/zip",
+   "format": "Zip archive data, at least v2.0 to extract, compression method=deflate",
+   "extension": "xpi",
+   "generator": [
+    "binary/package/_script/ecosystems.py"
    ]
   },
   "binary/package/test-files-hello_1.0.0_amd64.deb": {
@@ -3074,6 +3511,39 @@
    "extension": "deb",
    "generator": [
     "binary/package/_script/build.py",
+    "binary/package/_script/ecosystems.py",
+    "binary/package/_script/more.py"
+   ]
+  },
+  "binary/package/test-files.rsa.pub": {
+   "category": "binary/package",
+   "description": "test-files",
+   "expect": "valid",
+   "tags": [],
+   "size": 451,
+   "sha256": "221c637ca611ce99f82a5dea67f188ec95369422bc2237a191d961cf66d85484",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "pub",
+   "generator": [
+    "binary/package/_script/build.py",
+    "binary/package/_script/ecosystems.py",
+    "binary/package/_script/more.py"
+   ]
+  },
+  "binary/package/test-files.test-files-hello-1.0.0.vsix": {
+   "category": "binary/package",
+   "description": "test-files.test-files-hello-1",
+   "expect": "valid",
+   "tags": [],
+   "size": 1387,
+   "sha256": "fc39bff01918a7d032cd65b9ae09b0b7547a2bdbf920288ef3578ac1fa8c99af",
+   "mime": "application/octet-stream",
+   "format": "Microsoft OOXML",
+   "extension": "vsix",
+   "generator": [
+    "binary/package/_script/build.py",
+    "binary/package/_script/ecosystems.py",
     "binary/package/_script/more.py"
    ]
   },
@@ -3089,6 +3559,7 @@
    "extension": "whl",
    "generator": [
     "binary/package/_script/build.py",
+    "binary/package/_script/ecosystems.py",
     "binary/package/_script/more.py"
    ]
   },
@@ -3104,6 +3575,7 @@
    "extension": "gz",
    "generator": [
     "binary/package/_script/build.py",
+    "binary/package/_script/ecosystems.py",
     "binary/package/_script/more.py"
    ]
   },

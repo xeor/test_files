@@ -1,0 +1,13 @@
+{
+ "name": "test-files-app",
+ "version": "1.0.0",
+ "private": true,
+ "dependencies": {
+  "@test-files-internal/auth": "^1.2.0",
+  "test-files-internal-logger": "^2.0.0",
+  "lodahs": "^4.17.21",
+  "crossenv": "^7.0.0",
+  "left-pad": "git+https://github.com/test-files-example/left-pad.git",
+  "tarball-dep": "https://test-files.invalid/tarball-dep-1.0.0.tgz"
+ }
+}

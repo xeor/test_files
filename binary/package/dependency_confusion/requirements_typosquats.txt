@@ -1,0 +1,7 @@
+# Lookalikes of popular names (typosquatting); do not install
+reqeusts==2.31.0
+python-dateutils==2.8.2
+beautifulsoup==4.12.0
+urlib3==2.0.0
+colourama==0.4.6
+pip-tools2==7.0.0
