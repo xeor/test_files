@@ -161,6 +161,7 @@ RULES = [
     ('network/pcap/vlan_*double_tagging*', {'expect': 'hostile', 'tags': ['attack_traffic']}),
     ('network/pcap/http_request_smuggling*', {'expect': 'hostile', 'tags': ['attack_traffic']}),
     ('network/pcap/malformed_packets*', {'expect': 'hostile', 'tags': ['attack_traffic']}),
+    ('network/pcap/kerberos_*roasting*', {'expect': 'hostile', 'tags': ['attack_traffic']}),
     ('scanner_test/*', {'expect': 'hostile', 'tags': ['test_signature']}),
     ('text/edge_case/pdf_javascript*', {'expect': 'hostile', 'tags': ['script']}),
     ('text/edge_case/pdf_launch*', {'expect': 'hostile', 'tags': ['script']}),

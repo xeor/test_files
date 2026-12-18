@@ -14743,6 +14743,23 @@
     "network/_script/protocols.py"
    ]
   },
+  "network/pcap/kerberos_preauth_kerberoasting_asreproasting.pcap": {
+   "category": "network",
+   "description": "kerberos preauth kerberoasting asreproasting (pcap)",
+   "expect": "hostile",
+   "tags": [
+    "attack_traffic",
+    "fake_secret"
+   ],
+   "size": 4072,
+   "sha256": "8e851dd4170c4e4c66e3b9a9dad008970ea264cf758a93d007b73c79208082a1",
+   "mime": "application/vnd.tcpdump.pcap",
+   "format": "pcap capture file, microsecond ts (little-endian) - version 2.4 (Ethernet, capture length 65535)",
+   "extension": "pcap",
+   "generator": [
+    "network/_script/windows_auth.py"
+   ]
+  },
   "network/pcap/malformed_packets.pcap": {
    "category": "network",
    "description": "malformed packets (pcap)",
@@ -14823,6 +14840,22 @@
    "extension": "txt",
    "generator": [
     "network/_script/sessions.py"
+   ]
+  },
+  "network/pcap/smb2_ntlmv2_session_setup_tree_connect.pcap": {
+   "category": "network",
+   "description": "smb2 ntlmv2 session setup tree connect (pcap)",
+   "expect": "valid",
+   "tags": [
+    "fake_secret"
+   ],
+   "size": 3078,
+   "sha256": "774e6370b43a1b19f7ad9fdd2a5168a1ecb936a2cbbb446d4f0a04e3d3c45137",
+   "mime": "application/vnd.tcpdump.pcap",
+   "format": "pcap capture file, microsecond ts (little-endian) - version 2.4 (Ethernet, capture length 65535)",
+   "extension": "pcap",
+   "generator": [
+    "network/_script/windows_auth.py"
    ]
   },
   "network/pcap/ssh_password_login_exec.pcap": {
