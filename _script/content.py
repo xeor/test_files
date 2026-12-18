@@ -1,0 +1,268 @@
+#!/usr/bin/env python3
+# Builds content.json: one entry per tracked file with size, sha256, MIME type, format, expectation, tags and generator.
+# Run after adding or regenerating files: python3 _script/content.py
+import fnmatch
+import functools
+import hashlib
+import json
+import re
+import subprocess
+from pathlib import Path
+
+root = Path(__file__).resolve().parent.parent
+OUTPUT = 'content.json'
+DEFAULT_PASSWORD = 'p4ssw0rd'
+SKIP = {OUTPUT, 'README.md', 'UNLICENSE', 'test_files.py', '.gitignore', '.gitattributes', 'nono.json', '.base.yaml'}
+
+EXPECT = {
+    'valid': 'well-formed, should open and parse',
+    'broken': 'malformed, invalid or corrupt: should be rejected or handled gracefully',
+    'hostile': 'well-formed but dangerous or deceptive: should be blocked, flagged or handled safely',
+}
+
+CATEGORIES = {
+    'archive_compressed': 'Archives and compressed files',
+    'archive_compressed/archive': 'Uncompressed archive formats',
+    'archive_compressed/compressed': 'Compressed archives and single-file compression',
+    'archive_compressed/edge_case': 'Path traversal, bombs, zip confusion, tar specials, awkward filenames',
+    'binary': 'Compiled binaries and packages',
+    'binary/bytecode': 'Java, Python and Lua bytecode',
+    'binary/executable': 'Hello world executables: ELF, Mach-O, PE, WASI',
+    'binary/library': 'Shared and static libraries, object files',
+    'binary/noise': 'Noise data and control characters',
+    'binary/package': 'Software packages with install hooks',
+    'cloud_native': 'Kubernetes, containers, IaC, CI/CD, policies, logs, supply chain (examples, not all validated)',
+    'code': 'Source code',
+    'code/countryinfo': 'The same program in many languages, reading data/countryinfo.*',
+    'code/edge_case': 'Trojan Source, homoglyphs, BOM, line endings, polyglots',
+    'code/vulnerable': 'Deliberately vulnerable code, outdated dependencies, fake secrets',
+    'crypto': 'Keys, certificates, encrypted files, hashes and tokens',
+    'crypto/certificate': 'X.509 certificates',
+    'crypto/certificate/chain': 'Root -> intermediate -> leaf chain for test-files.example',
+    'crypto/certificate/invalid': 'Certificates that must fail validation',
+    'crypto/certificate/pqc': 'Post-quantum certificates (ML-DSA, SLH-DSA, ML-KEM)',
+    'crypto/certificate/variants': 'Valid but unusual certificates',
+    'crypto/encrypted': 'Encrypted files (gpg, age, sops, KeePass, openssl enc)',
+    'crypto/hash': 'Password hashes of p4ssw0rd',
+    'crypto/key': 'Private and public keys',
+    'crypto/pgp': 'OpenPGP keys, signatures and encrypted messages',
+    'crypto/ssh': 'OpenSSH keys and certificates',
+    'crypto/token': 'JWT, JWE, JWK, PASETO, SAML incl. attack variants',
+    'data': 'The same data (data/countryinfo) in many serialisation formats',
+    'data/edge_case': 'Parser attacks and awkward data: XXE, bombs, deep nesting, CSV quirks',
+    'email': 'Email, mailboxes, calendar and contacts',
+    'font': 'Fonts',
+    'geo': 'Geospatial formats',
+    'image': 'Images',
+    'image/barcode': 'Barcodes and QR codes, see image/barcode/expected.json',
+    'image/color': 'Solid colour images',
+    'image/edge_case': 'Truncated, bombs, scripted SVG',
+    'image/metadata': 'EXIF, XMP, PNG text chunks, ICC profiles',
+    'image/object': 'Photos of objects',
+    'image/resolution': 'Images with resolution markers',
+    'image/type': 'One image per format',
+    'model_3d': '3D models',
+    'network': 'Network captures and HAR',
+    'scanner_test': 'Industry test signatures (EICAR, GTUBE), harmless but detected on purpose',
+    'size': 'Files of exact sizes',
+    'sound': 'Audio',
+    'text': 'Text and documents',
+    'video': 'Video',
+    'wrong_extension': 'Extension does not match content, deceptive names, polyglots',
+}
+
+# (glob, attributes); later rules win for expect/description, tags accumulate.
+RULES = [
+    ('*truncated*', {'expect': 'broken', 'tags': ['truncated']}),
+    ('*invalid*', {'expect': 'broken'}),
+    ('*malformed*', {'expect': 'broken'}),
+    ('*broken*', {'expect': 'broken'}),
+    ('*corrupt*', {'expect': 'broken'}),
+    ('*garbage*', {'expect': 'broken'}),
+    ('*crc_mismatch*', {'expect': 'broken'}),
+    ('*no_eof*', {'expect': 'broken'}),
+    ('*bad_signature*', {'expect': 'broken'}),
+    ('crypto/certificate/invalid/*', {'expect': 'broken'}),
+    ('crypto/token/*expired*', {'expect': 'broken'}),
+    ('crypto/token/*not_yet_valid*', {'expect': 'broken'}),
+    ('crypto/token/*wrong_audience*', {'expect': 'broken'}),
+    ('sound/edge_case/*', {'tags': ['edge_case']}),
+    ('*bomb*', {'expect': 'hostile', 'tags': ['bomb', 'resource_exhaustion']}),
+    ('*billion_laughs*', {'expect': 'hostile', 'tags': ['bomb', 'resource_exhaustion']}),
+    ('*quadratic_blowup*', {'expect': 'hostile', 'tags': ['bomb', 'resource_exhaustion']}),
+    ('*nested_10000*', {'expect': 'hostile', 'tags': ['resource_exhaustion']}),
+    ('*nested_multipart_100*', {'expect': 'hostile', 'tags': ['resource_exhaustion']}),
+    ('*pdf_1000_pages*', {'tags': ['resource_exhaustion']}),
+    ('*_slip_*', {'expect': 'hostile', 'tags': ['path_traversal']}),
+    ('*absolute_path*', {'expect': 'hostile', 'tags': ['path_traversal']}),
+    ('*_outside*', {'expect': 'hostile', 'tags': ['path_traversal']}),
+    ('*write_through*', {'expect': 'hostile', 'tags': ['path_traversal']}),
+    ('*awkward_filenames*', {'expect': 'hostile', 'tags': ['filename']}),
+    ('archive_compressed/edge_case/zip_*', {'expect': 'hostile'}),
+    ('archive_compressed/edge_case/tar_*', {'expect': 'hostile'}),
+    ('*xxe*', {'expect': 'hostile', 'tags': ['xxe']}),
+    ('*xinclude*', {'expect': 'hostile', 'tags': ['xxe']}),
+    ('*code_execution*', {'expect': 'hostile', 'tags': ['code_execution']}),
+    ('*python_object*', {'expect': 'hostile', 'tags': ['code_execution']}),
+    ('*formula_injection*', {'expect': 'hostile', 'tags': ['injection']}),
+    ('crypto/token/*attack*', {'expect': 'hostile', 'tags': ['token_attack']}),
+    ('crypto/token/*weak_secret*', {'tags': ['weak_secret']}),
+    ('code/vulnerable/*', {'expect': 'hostile', 'tags': ['vulnerable']}),
+    ('code/vulnerable/secrets/*', {'tags': ['fake_secret']}),
+    ('code/edge_case/trojan_source*', {'expect': 'hostile', 'tags': ['trojan_source']}),
+    ('code/edge_case/homoglyph*', {'expect': 'hostile', 'tags': ['trojan_source']}),
+    ('code/edge_case/invisible*', {'expect': 'hostile', 'tags': ['trojan_source']}),
+    ('cloud_native/*insecure*', {'expect': 'hostile', 'tags': ['insecure_config']}),
+    ('cloud_native/kubernetes/insecure/*', {'expect': 'hostile', 'tags': ['insecure_config']}),
+    ('cloud_native/iac/terraform/aws_insecure/*', {'tags': ['fake_secret']}),
+    ('cloud_native/kubernetes/config/secret.yaml', {'tags': ['fake_secret']}),
+    ('cloud_native/kubernetes/kubeconfig.yaml', {'tags': ['fake_secret']}),
+    ('cloud_native/container/db_password.txt', {'tags': ['fake_secret']}),
+    ('cloud_native/log/*', {'tags': ['incident']}),
+    ('email/message/*phishing*', {'expect': 'hostile', 'tags': ['phishing']}),
+    ('email/message/*dangerous*', {'expect': 'hostile', 'tags': ['dangerous_attachment']}),
+    ('email/message/*body_modified*', {'expect': 'broken', 'tags': ['signature']}),
+    ('email/message/dkim_private_key.pem', {'tags': ['fake_secret']}),
+    ('image/edge_case/svg_with_script*', {'expect': 'hostile', 'tags': ['script']}),
+    ('image/barcode/qr/content/ansi_escape*', {'expect': 'hostile', 'tags': ['injection']}),
+    ('image/barcode/qr/content/format_string*', {'expect': 'hostile', 'tags': ['injection']}),
+    ('image/barcode/qr/content/log4shell*', {'expect': 'hostile', 'tags': ['injection']}),
+    ('image/barcode/qr/content/null_byte*', {'expect': 'hostile', 'tags': ['injection']}),
+    ('image/barcode/qr/content/path_traversal*', {'expect': 'hostile', 'tags': ['injection']}),
+    ('image/barcode/qr/content/sql_injection*', {'expect': 'hostile', 'tags': ['injection']}),
+    ('image/barcode/qr/content/xss*', {'expect': 'hostile', 'tags': ['injection']}),
+    ('image/barcode/qr/content/url_javascript*', {'expect': 'hostile', 'tags': ['injection']}),
+    ('image/barcode/qr/content/url_data_html*', {'expect': 'hostile', 'tags': ['injection']}),
+    ('image/barcode/qr/content/url_lookalike*', {'expect': 'hostile', 'tags': ['phishing']}),
+    ('image/barcode/qr/damaged/*', {'tags': ['damaged']}),
+    ('network/*', {'tags': ['fake_secret']}),
+    ('network/pcap/syn_port_scan*', {'expect': 'hostile', 'tags': ['attack_traffic']}),
+    ('network/pcap/dns_tunnelling*', {'expect': 'hostile', 'tags': ['attack_traffic']}),
+    ('scanner_test/*', {'expect': 'hostile', 'tags': ['test_signature']}),
+    ('text/edge_case/pdf_javascript*', {'expect': 'hostile', 'tags': ['script']}),
+    ('text/edge_case/pdf_launch*', {'expect': 'hostile', 'tags': ['script']}),
+    ('text/edge_case/pdf_link_text*', {'expect': 'hostile', 'tags': ['phishing']}),
+    ('text/edge_case/pdf_hidden*', {'expect': 'hostile', 'tags': ['prompt_injection']}),
+    ('text/edge_case/pdf_incremental*', {'expect': 'hostile', 'tags': ['tampering']}),
+    ('text/edge_case/pdf_embedded_file*', {'tags': ['embedded_file']}),
+    ('text/edge_case/*macro*', {'expect': 'hostile', 'tags': ['macro']}),
+    ('text/edge_case/*vba*', {'expect': 'hostile', 'tags': ['macro']}),
+    ('text/edge_case/*xlm*', {'expect': 'hostile', 'tags': ['macro']}),
+    ('text/edge_case/*iqy*', {'expect': 'hostile', 'tags': ['external_content']}),
+    ('wrong_extension/*', {'expect': 'hostile', 'tags': ['type_confusion']}),
+    ('wrong_extension/mismatch/empty_named_as.pdf', {'expect': 'broken'}),
+    ('wrong_extension/polyglot/*', {'tags': ['polyglot']}),
+    ('*polyglot*', {'tags': ['polyglot']}),
+    ('*p4ssw0rd*', {'password': DEFAULT_PASSWORD, 'tags': ['password']}),
+    ('crypto/encrypted/*', {'tags': ['encrypted']}),
+    ('crypto/encrypted/*.gpg', {'password': DEFAULT_PASSWORD}),
+    ('crypto/encrypted/keepass*', {'password': DEFAULT_PASSWORD}),
+    ('crypto/encrypted/age_identity*', {'tags': ['private_key']}),
+    ('crypto/encrypted/rot13*', {'password': None}),
+    ('crypto/pgp/*secret*', {'password': DEFAULT_PASSWORD, 'tags': ['private_key']}),
+    ('crypto/*private*', {'tags': ['private_key']}),
+    ('crypto/*_key.pem', {'tags': ['private_key']}),
+    ('crypto/ssh/id_*[!b]', {'tags': ['private_key']}),
+    ('crypto/hash/*', {'password': DEFAULT_PASSWORD}),
+]
+
+
+def git_files():
+    out = subprocess.run(['git', 'ls-files', '-z'], cwd=root, check=True, capture_output=True).stdout
+    paths = [p for p in out.decode().split('\0') if p]
+    return sorted(p for p in paths if p not in SKIP and not any(part.startswith('_') for part in Path(p).parts[:-1])
+                  and not p.startswith('.base-state/'))
+
+
+def file_magic(path, *flags):
+    out = subprocess.run(['file', '-b', '-N', *flags, '--', path], cwd=root, check=True, capture_output=True)
+    # Fat binaries add one line per architecture; the first line summarises them.
+    return out.stdout.decode(errors='replace').splitlines()[0].strip()
+
+
+def category(path):
+    parts = Path(path).parts[:-1]
+    for n in range(len(parts), 0, -1):
+        key = '/'.join(parts[:n])
+        if key in CATEGORIES:
+            return key
+    return parts[0] if parts else ''
+
+
+@functools.cache
+def script_texts(script_dir):
+    return [(str(s.relative_to(root)), s.read_text(errors='replace')) for s in sorted(script_dir.iterdir()) if s.is_file()]
+
+
+def generators(path):
+    # Nearest _script/ folder up the tree; prefer scripts that mention the file name.
+    parts = Path(path).parts
+    for n in range(len(parts) - 1, 0, -1):
+        script_dir = root.joinpath(*parts[:n], '_script')
+        if script_dir.is_dir():
+            scripts = script_texts(script_dir)
+            stem = Path(path).name.split('.')[0]
+            named = [s for s, text in scripts if stem and stem in text]
+            return named or [s for s, _ in scripts]
+    return []
+
+
+def describe(path):
+    name = Path(path).name
+    if name.startswith('.') and name.count('.') == 1:
+        text = name
+    else:
+        stem = re.sub(r'(\.[A-Za-z0-9]{1,5})+$', '', name) or name
+        text = stem.replace('_', ' ').strip()
+    below = Path(path).parent.relative_to(category(path) or '.')
+    return f'{text} ({below})' if str(below) != '.' else text
+
+
+def entry(path):
+    data = (root / path).read_bytes()
+    attrs = {'expect': 'valid', 'tags': [], 'password': None}
+    for pattern, rule in RULES:
+        if fnmatch.fnmatchcase(path, pattern):
+            for key, value in rule.items():
+                if key == 'tags':
+                    attrs['tags'] += [t for t in value if t not in attrs['tags']]
+                else:
+                    attrs[key] = value
+    item = {
+        'category': category(path),
+        'description': describe(path),
+        'expect': attrs['expect'],
+        'tags': sorted(attrs['tags']),
+        'size': len(data),
+        'sha256': hashlib.sha256(data).hexdigest(),
+        'mime': file_magic(path, '--mime-type'),
+        'format': file_magic(path),
+        'extension': ''.join(Path(path).suffixes[-1:]).lower().lstrip('.'),
+    }
+    if attrs['password']:
+        item['password'] = attrs['password']
+    gen = generators(path)
+    if gen:
+        item['generator'] = gen
+    return item
+
+
+def main():
+    paths = git_files()
+    unknown = sorted(set(category(p) for p in paths) - set(CATEGORIES))
+    if unknown:
+        raise SystemExit(f'Add these to CATEGORIES in {Path(__file__).name}: {", ".join(unknown)}')
+    content = {
+        'schema': 1,
+        'default_password': DEFAULT_PASSWORD,
+        'magic': subprocess.run(['file', '--version'], capture_output=True, text=True).stdout.splitlines()[0],
+        'expect': EXPECT,
+        'categories': CATEGORIES,
+        'files': {p: entry(p) for p in paths},
+    }
+    (root / OUTPUT).write_text(json.dumps(content, indent=1, ensure_ascii=False) + '\n')
+    print(f'{OUTPUT}: {len(paths)} files')
+
+
+if __name__ == '__main__':
+    main()

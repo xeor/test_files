@@ -11,6 +11,24 @@ This project is about file types. Related projects with test material:
 
 - <https://github.com/dariusk/corpora> - lots of JSON datasets for testing.
 
+## Lookup
+
+`content.json` lists every file: description, category, `expect` (`valid`, `broken`, `hostile`), tags, password, MIME type, `file` output, size, sha256, generator script.
+`test_files.py` reads it (stdlib only; copy it with `content.json` anywhere):
+
+```sh
+./test_files.py                                   # summary
+./test_files.py tree image -d 3
+./test_files.py ls -e hostile -t path_traversal -l
+./test_files.py ls -m image/ -a -0 | xargs -0 file
+./test_files.py search jwt expired
+./test_files.py info crypto/token/jwt_rs256.jwt
+./test_files.py stats tags
+./test_files.py identify ~/Downloads/x.zip        # which test file is this (sha256)
+./test_files.py verify                            # disk vs content.json
+python3 _script/content.py                        # rebuild content.json after adding files
+```
+
 ## Structure
 
 Folders starting with `_` hold metadata used to generate the files next to them:
