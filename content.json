@@ -26,6 +26,7 @@
   "code/edge_case": "Trojan Source, homoglyphs, BOM, line endings, polyglots",
   "code/merge_conflict": "Conflict markers in merge, diff3 and zdiff3 style",
   "code/repo": "Git bundle with a fake secret in its history",
+  "code/spdx": "SPDX headers: REUSE-compliant project and invalid headers",
   "code/syntax_error": "One syntax error per language, see code/syntax_error/expected.json",
   "code/vulnerable": "Deliberately vulnerable code, outdated dependencies, fake secrets",
   "crypto": "Keys, certificates, encrypted files, hashes and tokens",
@@ -3817,6 +3818,7 @@
    "extension": "cs",
    "generator": [
     "code/_script/repo.py",
+    "code/_script/spdx.py",
     "code/_script/syntax_error.py"
    ]
   },
@@ -3832,6 +3834,7 @@
    "extension": "csproj",
    "generator": [
     "code/_script/repo.py",
+    "code/_script/spdx.py",
     "code/_script/syntax_error.py"
    ]
   },
@@ -3861,6 +3864,7 @@
    "extension": "yaml",
    "generator": [
     "code/_script/repo.py",
+    "code/_script/spdx.py",
     "code/_script/syntax_error.py"
    ]
   },
@@ -3890,6 +3894,7 @@
    "extension": "exs",
    "generator": [
     "code/_script/repo.py",
+    "code/_script/spdx.py",
     "code/_script/syntax_error.py"
    ]
   },
@@ -3919,6 +3924,7 @@
    "extension": "config",
    "generator": [
     "code/_script/repo.py",
+    "code/_script/spdx.py",
     "code/_script/syntax_error.py"
    ]
   },
@@ -3976,6 +3982,7 @@
    "extension": "mod",
    "generator": [
     "code/_script/repo.py",
+    "code/_script/spdx.py",
     "code/_script/syntax_error.py"
    ]
   },
@@ -4019,6 +4026,7 @@
    "extension": "java",
    "generator": [
     "code/_script/repo.py",
+    "code/_script/spdx.py",
     "code/_script/syntax_error.py"
    ]
   },
@@ -4034,6 +4042,7 @@
    "extension": "xml",
    "generator": [
     "code/_script/repo.py",
+    "code/_script/spdx.py",
     "code/_script/syntax_error.py"
    ]
   },
@@ -4063,6 +4072,7 @@
    "extension": "json",
    "generator": [
     "code/_script/repo.py",
+    "code/_script/spdx.py",
     "code/_script/syntax_error.py"
    ]
   },
@@ -4092,8 +4102,7 @@
    "format": "ASCII text",
    "extension": "toml",
    "generator": [
-    "code/_script/repo.py",
-    "code/_script/syntax_error.py"
+    "code/_script/spdx.py"
    ]
   },
   "code/countryinfo/julia/countryinfo.jl": {
@@ -4206,6 +4215,7 @@
    "extension": "",
    "generator": [
     "code/_script/repo.py",
+    "code/_script/spdx.py",
     "code/_script/syntax_error.py"
    ]
   },
@@ -4221,6 +4231,7 @@
    "extension": "",
    "generator": [
     "code/_script/repo.py",
+    "code/_script/spdx.py",
     "code/_script/syntax_error.py"
    ]
   },
@@ -4250,6 +4261,7 @@
    "extension": "json",
    "generator": [
     "code/_script/repo.py",
+    "code/_script/spdx.py",
     "code/_script/syntax_error.py"
    ]
   },
@@ -4307,6 +4319,7 @@
    "extension": "toml",
    "generator": [
     "code/_script/repo.py",
+    "code/_script/spdx.py",
     "code/_script/syntax_error.py"
    ]
   },
@@ -4322,6 +4335,7 @@
    "extension": "lock",
    "generator": [
     "code/_script/repo.py",
+    "code/_script/spdx.py",
     "code/_script/syntax_error.py"
    ]
   },
@@ -4337,6 +4351,7 @@
    "extension": "",
    "generator": [
     "code/_script/repo.py",
+    "code/_script/spdx.py",
     "code/_script/syntax_error.py"
    ]
   },
@@ -4366,6 +4381,7 @@
    "extension": "",
    "generator": [
     "code/_script/repo.py",
+    "code/_script/spdx.py",
     "code/_script/syntax_error.py"
    ]
   },
@@ -4381,6 +4397,7 @@
    "extension": "lock",
    "generator": [
     "code/_script/repo.py",
+    "code/_script/spdx.py",
     "code/_script/syntax_error.py"
    ]
   },
@@ -4410,6 +4427,7 @@
    "extension": "lock",
    "generator": [
     "code/_script/repo.py",
+    "code/_script/spdx.py",
     "code/_script/syntax_error.py"
    ]
   },
@@ -4425,6 +4443,7 @@
    "extension": "toml",
    "generator": [
     "code/_script/repo.py",
+    "code/_script/spdx.py",
     "code/_script/syntax_error.py"
    ]
   },
@@ -4496,6 +4515,7 @@
    "extension": "swift",
    "generator": [
     "code/_script/repo.py",
+    "code/_script/spdx.py",
     "code/_script/syntax_error.py"
    ]
   },
@@ -4539,6 +4559,7 @@
    "extension": "json",
    "generator": [
     "code/_script/repo.py",
+    "code/_script/spdx.py",
     "code/_script/syntax_error.py"
    ]
   },
@@ -4569,6 +4590,7 @@
    "extension": "json",
    "generator": [
     "code/_script/repo.py",
+    "code/_script/spdx.py",
     "code/_script/syntax_error.py"
    ]
   },
@@ -4864,6 +4886,7 @@
    "extension": "py",
    "generator": [
     "code/_script/repo.py",
+    "code/_script/spdx.py",
     "code/_script/syntax_error.py"
    ]
   },
@@ -4881,6 +4904,7 @@
    "extension": "py",
    "generator": [
     "code/_script/repo.py",
+    "code/_script/spdx.py",
     "code/_script/syntax_error.py"
    ]
   },
@@ -4898,6 +4922,7 @@
    "extension": "py",
    "generator": [
     "code/_script/repo.py",
+    "code/_script/spdx.py",
     "code/_script/syntax_error.py"
    ]
   },
@@ -4931,6 +4956,307 @@
    "extension": "bundle",
    "generator": [
     "code/_script/repo.py"
+   ]
+  },
+  "code/spdx/invalid/deprecated_identifier.c": {
+   "category": "code/spdx",
+   "description": "deprecated identifier (invalid)",
+   "expect": "broken",
+   "tags": [],
+   "size": 105,
+   "sha256": "433392aa8b18cb88d19df96b9d11b6b4ce39f0e63d29b239854b5cdf1ad38bb5",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "c",
+   "generator": [
+    "code/_script/spdx.py"
+   ]
+  },
+  "code/spdx/invalid/malformed_expression.js": {
+   "category": "code/spdx",
+   "description": "malformed expression (invalid)",
+   "expect": "broken",
+   "tags": [],
+   "size": 118,
+   "sha256": "6f252bd891b36fc419d92ce69a3fa659f9e981f019fd6f48b12e356d43dd5f59",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "js",
+   "generator": [
+    "code/_script/spdx.py"
+   ]
+  },
+  "code/spdx/invalid/missing_copyright.py": {
+   "category": "code/spdx",
+   "description": "missing copyright (invalid)",
+   "expect": "broken",
+   "tags": [],
+   "size": 31,
+   "sha256": "5be230fa13a76b43315ce684e1e849c7104db7aa30af69f7d91144b4b665e2d3",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "py",
+   "generator": [
+    "code/_script/spdx.py"
+   ]
+  },
+  "code/spdx/invalid/missing_license.py": {
+   "category": "code/spdx",
+   "description": "missing license (invalid)",
+   "expect": "broken",
+   "tags": [],
+   "size": 67,
+   "sha256": "ff06fb4bf2a834c94845acd341e8a0084f4f0acc1380bb7ba111c49c8671448f",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "py",
+   "generator": [
+    "code/_script/spdx.py"
+   ]
+  },
+  "code/spdx/invalid/two_identifiers.py": {
+   "category": "code/spdx",
+   "description": "two identifiers (invalid)",
+   "expect": "broken",
+   "tags": [],
+   "size": 138,
+   "sha256": "1c193d9577f8f8d40edfb0aaa88928dddc6e4ecca3ec930bb8731796bb70eede",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "py",
+   "generator": [
+    "code/_script/spdx.py"
+   ]
+  },
+  "code/spdx/invalid/unbalanced_parentheses.rs": {
+   "category": "code/spdx",
+   "description": "unbalanced parentheses (invalid)",
+   "expect": "broken",
+   "tags": [],
+   "size": 115,
+   "sha256": "92717ccd5ce042797481d98cbdf7a4e08542cade3e2040e1b6b65e09240de7ea",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "rs",
+   "generator": [
+    "code/_script/spdx.py"
+   ]
+  },
+  "code/spdx/invalid/unknown_identifier.py": {
+   "category": "code/spdx",
+   "description": "unknown identifier (invalid)",
+   "expect": "broken",
+   "tags": [],
+   "size": 102,
+   "sha256": "f1fed0ea9851db0c948ad330834eae5e5c3e6188fa5d349696c0cc3f9bf0bf9c",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "py",
+   "generator": [
+    "code/_script/spdx.py"
+   ]
+  },
+  "code/spdx/invalid/with_license_not_exception.go": {
+   "category": "code/spdx",
+   "description": "with license not exception (invalid)",
+   "expect": "broken",
+   "tags": [],
+   "size": 116,
+   "sha256": "a026f396bb9bd5d5a780103d635af9952b393e03cb7125fccf46e9ad2d38bfc5",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "go",
+   "generator": [
+    "code/_script/spdx.py"
+   ]
+  },
+  "code/spdx/reuse_project/LICENSES/Apache-2.0.txt": {
+   "category": "code/spdx",
+   "description": "Apache-2 (reuse_project/LICENSES)",
+   "expect": "valid",
+   "tags": [],
+   "size": 10280,
+   "sha256": "074e6e32c86a4c0ef8b3ed25b721ca23aca83df277cd88106ef7177c354615ff",
+   "mime": "text/plain",
+   "format": "ASCII text, with very long lines (952)",
+   "extension": "txt",
+   "generator": [
+    "code/_script/spdx.py"
+   ]
+  },
+  "code/spdx/reuse_project/LICENSES/LLVM-exception.txt": {
+   "category": "code/spdx",
+   "description": "LLVM-exception (reuse_project/LICENSES)",
+   "expect": "valid",
+   "tags": [],
+   "size": 919,
+   "sha256": "e34c58338bd89d43e709e226610d8f32b3e3c47f4ad9a99a8dc1d4ac7842488e",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "txt",
+   "generator": [
+    "code/_script/spdx.py"
+   ]
+  },
+  "code/spdx/reuse_project/LICENSES/LicenseRef-TestFiles-Proprietary.txt": {
+   "category": "code/spdx",
+   "description": "LicenseRef-TestFiles-Proprietary (reuse_project/LICENSES)",
+   "expect": "valid",
+   "tags": [],
+   "size": 105,
+   "sha256": "f23721a8670cf33248d0b07e6aa8014ff2905ecb3ae69ba7f3977911b4d582e8",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "txt",
+   "generator": [
+    "code/_script/spdx.py"
+   ]
+  },
+  "code/spdx/reuse_project/LICENSES/MIT.txt": {
+   "category": "code/spdx",
+   "description": "MIT (reuse_project/LICENSES)",
+   "expect": "valid",
+   "tags": [],
+   "size": 1078,
+   "sha256": "b05785f9f18e6716bab63424b11454513b9943a222595b70411009202fc592b5",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "txt",
+   "generator": [
+    "code/_script/repo.py",
+    "code/_script/spdx.py"
+   ]
+  },
+  "code/spdx/reuse_project/REUSE.toml": {
+   "category": "code/spdx",
+   "description": "REUSE (reuse_project)",
+   "expect": "valid",
+   "tags": [],
+   "size": 308,
+   "sha256": "517f84bb7585db9dae91a9cb3f3641a213f70f7ea6cb2a74f10bdaec8b77be9c",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "toml",
+   "generator": [
+    "code/_script/spdx.py"
+   ]
+  },
+  "code/spdx/reuse_project/assets/logo.png": {
+   "category": "code/spdx",
+   "description": "logo (reuse_project/assets)",
+   "expect": "valid",
+   "tags": [],
+   "size": 70,
+   "sha256": "1145f594fdccd16e2a2dab66ad0e868fd8b9bc184499ffeebf68c97185a42767",
+   "mime": "image/png",
+   "format": "PNG image data, 1 x 1, 8-bit/color RGBA, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "code/_script/repo.py",
+    "code/_script/spdx.py"
+   ]
+  },
+  "code/spdx/reuse_project/assets/logo.png.license": {
+   "category": "code/spdx",
+   "description": "logo.png.license (reuse_project/assets)",
+   "expect": "valid",
+   "tags": [],
+   "size": 94,
+   "sha256": "add8842f9781b384d52b936c909abcccaca4f68da83237edb84775cab6a1ffb1",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "license",
+   "generator": [
+    "code/_script/repo.py",
+    "code/_script/spdx.py"
+   ]
+  },
+  "code/spdx/reuse_project/data/countries.csv": {
+   "category": "code/spdx",
+   "description": "countries (reuse_project/data)",
+   "expect": "valid",
+   "tags": [],
+   "size": 28,
+   "sha256": "432da247b51cca91738268b14026b6c314dc10f39b7521336f72d07e12c525c2",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "csv",
+   "generator": [
+    "code/_script/spdx.py"
+   ]
+  },
+  "code/spdx/reuse_project/src/lib.rs": {
+   "category": "code/spdx",
+   "description": "lib (reuse_project/src)",
+   "expect": "valid",
+   "tags": [],
+   "size": 169,
+   "sha256": "64c9e667683731db0a2e4c1a7b745db9599a5aec5acbd667c20378077eb8bca4",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "rs",
+   "generator": [
+    "code/_script/repo.py",
+    "code/_script/spdx.py",
+    "code/_script/syntax_error.py"
+   ]
+  },
+  "code/spdx/reuse_project/src/licensing.js": {
+   "category": "code/spdx",
+   "description": "licensing (reuse_project/src)",
+   "expect": "valid",
+   "tags": [],
+   "size": 164,
+   "sha256": "dace0ac4b231507e54fa69f336a2b63b258e747fe31a7c17e404d78ba3b85d19",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "js",
+   "generator": [
+    "code/_script/spdx.py"
+   ]
+  },
+  "code/spdx/reuse_project/src/main.py": {
+   "category": "code/spdx",
+   "description": "main (reuse_project/src)",
+   "expect": "valid",
+   "tags": [],
+   "size": 123,
+   "sha256": "6646c3fc8a1fc8e3302f355ed8f575b0efd3f7e24b874ca69b516ca3889feb5e",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "py",
+   "generator": [
+    "code/_script/repo.py",
+    "code/_script/spdx.py",
+    "code/_script/syntax_error.py"
+   ]
+  },
+  "code/spdx/reuse_project/src/runtime.c": {
+   "category": "code/spdx",
+   "description": "runtime (reuse_project/src)",
+   "expect": "valid",
+   "tags": [],
+   "size": 167,
+   "sha256": "607a0d5df753c8f8401b5630bfd75ce63582121d7c74fb904c14ecc1d93176d0",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "c",
+   "generator": [
+    "code/_script/spdx.py"
+   ]
+  },
+  "code/spdx/reuse_project/src/vendored.py": {
+   "category": "code/spdx",
+   "description": "vendored (reuse_project/src)",
+   "expect": "valid",
+   "tags": [],
+   "size": 322,
+   "sha256": "b54926df5f8031d205dcb9d978aa45efebb025a098f40f538b703e29d836e149",
+   "mime": "text/x-script.python",
+   "format": "Python script text executable, ASCII text",
+   "extension": "py",
+   "generator": [
+    "code/_script/spdx.py"
    ]
   },
   "code/syntax_error/SyntaxError.java": {
@@ -5473,6 +5799,7 @@
    "extension": "c",
    "generator": [
     "code/_script/repo.py",
+    "code/_script/spdx.py",
     "code/_script/syntax_error.py"
    ]
   },
@@ -5490,6 +5817,7 @@
    "extension": "cs",
    "generator": [
     "code/_script/repo.py",
+    "code/_script/spdx.py",
     "code/_script/syntax_error.py"
    ]
   },
@@ -5507,6 +5835,7 @@
    "extension": "mod",
    "generator": [
     "code/_script/repo.py",
+    "code/_script/spdx.py",
     "code/_script/syntax_error.py"
    ]
   },
@@ -5524,6 +5853,7 @@
    "extension": "xml",
    "generator": [
     "code/_script/repo.py",
+    "code/_script/spdx.py",
     "code/_script/syntax_error.py"
    ]
   },
@@ -5541,6 +5871,7 @@
    "extension": "json",
    "generator": [
     "code/_script/repo.py",
+    "code/_script/spdx.py",
     "code/_script/syntax_error.py"
    ]
   },
@@ -5575,6 +5906,7 @@
    "extension": "txt",
    "generator": [
     "code/_script/repo.py",
+    "code/_script/spdx.py",
     "code/_script/syntax_error.py"
    ]
   },
@@ -5592,6 +5924,7 @@
    "extension": "lock",
    "generator": [
     "code/_script/repo.py",
+    "code/_script/spdx.py",
     "code/_script/syntax_error.py"
    ]
   },
@@ -5609,6 +5942,7 @@
    "extension": "go",
    "generator": [
     "code/_script/repo.py",
+    "code/_script/spdx.py",
     "code/_script/syntax_error.py"
    ]
   },
@@ -5626,6 +5960,7 @@
    "extension": "java",
    "generator": [
     "code/_script/repo.py",
+    "code/_script/spdx.py",
     "code/_script/syntax_error.py"
    ]
   },
@@ -5659,6 +5994,7 @@
    "extension": "php",
    "generator": [
     "code/_script/repo.py",
+    "code/_script/spdx.py",
     "code/_script/syntax_error.py"
    ]
   },
@@ -5709,6 +6045,7 @@
    "extension": "",
    "generator": [
     "code/_script/repo.py",
+    "code/_script/spdx.py",
     "code/_script/syntax_error.py"
    ]
   },
@@ -5727,6 +6064,7 @@
    "extension": "",
    "generator": [
     "code/_script/repo.py",
+    "code/_script/spdx.py",
     "code/_script/syntax_error.py"
    ]
   },
@@ -5745,6 +6083,7 @@
    "extension": "",
    "generator": [
     "code/_script/repo.py",
+    "code/_script/spdx.py",
     "code/_script/syntax_error.py"
    ]
   },
@@ -5763,6 +6102,7 @@
    "extension": "",
    "generator": [
     "code/_script/repo.py",
+    "code/_script/spdx.py",
     "code/_script/syntax_error.py"
    ]
   },
@@ -5781,6 +6121,7 @@
    "extension": "yaml",
    "generator": [
     "code/_script/repo.py",
+    "code/_script/spdx.py",
     "code/_script/syntax_error.py"
    ]
   },
@@ -5799,6 +6140,7 @@
    "extension": "",
    "generator": [
     "code/_script/repo.py",
+    "code/_script/spdx.py",
     "code/_script/syntax_error.py"
    ]
   },
@@ -5817,6 +6159,7 @@
    "extension": "json",
    "generator": [
     "code/_script/repo.py",
+    "code/_script/spdx.py",
     "code/_script/syntax_error.py"
    ]
   },

@@ -85,6 +85,7 @@ Folders starting with `_` hold metadata used to generate the files next to them:
   - `diff/` - unified and context diff, git diff with rename, mode change, binary and delete, `format-patch` mbox, broken hunk header, path traversal patch
   - `merge_conflict/` - the same conflict in `merge`, `diff3` and `zdiff3` style, conflicted `package.json`
   - `syntax_error/` - one syntax error per `countryinfo` language (32), line and check command in `expected.json`
+  - `spdx/` - `reuse_project/` (REUSE 3.3 compliant: OR, WITH, LicenseRef, `.license` sidecar, `REUSE.toml`, snippet) and `invalid/` headers
   - `vulnerable/` - deliberately vulnerable code (SQLi, command injection, path traversal, deserialization, XSS, SSRF, memory bugs) in 8 languages, outdated dependencies with known CVEs, `secrets/` with fake credentials
   - `countryinfo/<language>/` - the same program in 32 languages: read `data/countryinfo.{json,csv,sqlite}`, sort by population, print a table. Run from the repo root. Each has its project manifest (`pyproject.toml`/`uv.lock`, `Cargo.toml`/`Cargo.lock`, `package.json`/`package-lock.json`, `go.mod`, `pom.xml`, `build.gradle.kts`, `Gemfile.lock`, `composer.json`, ...)
 - `crypto/`
