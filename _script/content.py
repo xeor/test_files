@@ -68,6 +68,7 @@ CATEGORIES = {
     'size': 'Files of exact sizes',
     'sound': 'Audio',
     'text': 'Text and documents',
+    'text/i18n': 'Localisation files',
     'text/pdf': 'PDF variants: archival, tagged, signed, forms, encryption, scanned',
     'video': 'Video',
     'wrong_extension': 'Extension does not match content, deceptive names, polyglots',

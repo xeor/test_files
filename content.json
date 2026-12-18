@@ -55,6 +55,7 @@
   "size": "Files of exact sizes",
   "sound": "Audio",
   "text": "Text and documents",
+  "text/i18n": "Localisation files",
   "text/pdf": "PDF variants: archival, tagged, signed, forms, encryption, scanned",
   "video": "Video",
   "wrong_extension": "Extension does not match content, deceptive names, polyglots"
@@ -15311,6 +15312,132 @@
     "text/_script/office_external.py",
     "text/_script/pdf_variants.py",
     "text/_script/vba.py"
+   ]
+  },
+  "text/i18n/Localizable.xcstrings": {
+   "category": "text/i18n",
+   "description": "Localizable.xcstrings",
+   "expect": "valid",
+   "tags": [],
+   "size": 1125,
+   "sha256": "a1f569977fd5de3781ba829ff53af81e8e16589d6342bebb4169034aae8a42f4",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "xcstrings",
+   "generator": [
+    "text/_script/i18n.py"
+   ]
+  },
+  "text/i18n/Localizable_nb.strings": {
+   "category": "text/i18n",
+   "description": "Localizable nb.strings",
+   "expect": "valid",
+   "tags": [],
+   "size": 120,
+   "sha256": "c46d2787309f17e2be90a26f3102c2bb507fdeaa234da715f19c667d2a056041",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "strings",
+   "generator": [
+    "text/_script/i18n.py"
+   ]
+  },
+  "text/i18n/android_strings_nb.xml": {
+   "category": "text/i18n",
+   "description": "android strings nb",
+   "expect": "valid",
+   "tags": [],
+   "size": 328,
+   "sha256": "d9763cf44d813b81f846940939431d28e4957d1079d0826249cf99bef2c9d7ba",
+   "mime": "text/xml",
+   "format": "XML 1.0 document text, ASCII text",
+   "extension": "xml",
+   "generator": [
+    "text/_script/i18n.py"
+   ]
+  },
+  "text/i18n/app_nb.arb": {
+   "category": "text/i18n",
+   "description": "app nb",
+   "expect": "valid",
+   "tags": [],
+   "size": 264,
+   "sha256": "48bd9082c49d8170721979c75c36112a71a871cacaab8c2b2e98f50b7493ac0a",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "arb",
+   "generator": [
+    "text/_script/i18n.py"
+   ]
+  },
+  "text/i18n/messages_nb.mo": {
+   "category": "text/i18n",
+   "description": "messages nb",
+   "expect": "valid",
+   "tags": [],
+   "size": 499,
+   "sha256": "70276173d36b2827930d5cb865841f52cbd22cacee48438b95baa26e67143012",
+   "mime": "application/x-gettext-translation",
+   "format": "GNU message catalog (little endian), revision 0.0, 5 messages, Project-Id-Version: test_files 1.0 '%(count)d fil'",
+   "extension": "mo",
+   "generator": [
+    "text/_script/i18n.py"
+   ]
+  },
+  "text/i18n/messages_nb.po": {
+   "category": "text/i18n",
+   "description": "messages nb",
+   "expect": "valid",
+   "tags": [],
+   "size": 721,
+   "sha256": "be51660708e5e3a07bfd99272aa8137500e7e01c9098a641de49bd4384c1f1b0",
+   "mime": "text/x-po",
+   "format": "GNU gettext message catalogue text, Unicode text, UTF-8 text",
+   "extension": "po",
+   "generator": [
+    "text/_script/i18n.py"
+   ]
+  },
+  "text/i18n/messages_nb.ts": {
+   "category": "text/i18n",
+   "description": "messages nb",
+   "expect": "valid",
+   "tags": [],
+   "size": 380,
+   "sha256": "9fa8fb19b861323bd01c8e53e9a9eb67f1ae88fbaa11cb646e065f4930615347",
+   "mime": "text/xml",
+   "format": "XML 1.0 document text, ASCII text",
+   "extension": "ts",
+   "generator": [
+    "text/_script/i18n.py"
+   ]
+  },
+  "text/i18n/messages_nb.xlf": {
+   "category": "text/i18n",
+   "description": "messages nb",
+   "expect": "valid",
+   "tags": [],
+   "size": 500,
+   "sha256": "a7ecbc6aff5c29699a2a7a48f49b27d09ca0d8a86078dc3ad9d26b2608ef7ea2",
+   "mime": "text/xml",
+   "format": "XML 1.0 document text, ASCII text",
+   "extension": "xlf",
+   "generator": [
+    "text/_script/i18n.py"
+   ]
+  },
+  "text/i18n/messages_nb.xliff": {
+   "category": "text/i18n",
+   "description": "messages nb",
+   "expect": "valid",
+   "tags": [],
+   "size": 550,
+   "sha256": "bb8b5bb61d3449e0a5f2113226e2ac340dd94e46178fa8c70c0bf0a9d8d98e1b",
+   "mime": "text/xml",
+   "format": "XML 1.0 document text, ASCII text",
+   "extension": "xliff",
+   "generator": [
+    "text/_script/i18n.py"
    ]
   },
   "text/pdf/linearized_fast_web_view.pdf": {

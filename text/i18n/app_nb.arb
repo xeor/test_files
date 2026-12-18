@@ -1,0 +1,14 @@
+{
+  "@@locale": "nb",
+  "hello": "Hei, verden",
+  "greeting": "Hei, {name}",
+  "save": "Lagre",
+  "@greeting": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "files": "{count, plural, =1{{count} fil} other{{count} filer}}"
+}

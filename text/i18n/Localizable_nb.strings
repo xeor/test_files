@@ -1,0 +1,9 @@
+/* Hello, world */
+"hello" = "Hei, verden";
+
+/* Hello, {name} */
+"greeting" = "Hei, %@";
+
+/* Save */
+"save" = "Lagre";
+

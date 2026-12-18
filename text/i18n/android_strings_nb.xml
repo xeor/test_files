@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hello">Hei, verden</string>
+    <string name="greeting">Hei, %1$s</string>
+    <string name="save">Lagre</string>
+    <plurals name="files">
+        <item quantity="one">%d fil</item>
+        <item quantity="other">%d filer</item>
+    </plurals>
+</resources>
