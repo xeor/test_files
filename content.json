@@ -6902,6 +6902,7 @@
    "extension": "rdata",
    "generator": [
     "data/_script/countryinfo.py",
+    "data/_script/databases.py",
     "data/_script/spreadsheet.py",
     "data/_script/statistics_ml.py"
    ]
@@ -6918,6 +6919,7 @@
    "extension": "arrow",
    "generator": [
     "data/_script/countryinfo.py",
+    "data/_script/databases.py",
     "data/_script/spreadsheet.py",
     "data/_script/statistics_ml.py"
    ]
@@ -6934,6 +6936,7 @@
    "extension": "arrows",
    "generator": [
     "data/_script/countryinfo.py",
+    "data/_script/databases.py",
     "data/_script/spreadsheet.py",
     "data/_script/statistics_ml.py"
    ]
@@ -6950,6 +6953,7 @@
    "extension": "avro",
    "generator": [
     "data/_script/countryinfo.py",
+    "data/_script/databases.py",
     "data/_script/spreadsheet.py",
     "data/_script/statistics_ml.py"
    ]
@@ -6966,6 +6970,7 @@
    "extension": "avsc",
    "generator": [
     "data/_script/countryinfo.py",
+    "data/_script/databases.py",
     "data/_script/spreadsheet.py",
     "data/_script/statistics_ml.py"
    ]
@@ -6982,6 +6987,7 @@
    "extension": "bson",
    "generator": [
     "data/_script/countryinfo.py",
+    "data/_script/databases.py",
     "data/_script/spreadsheet.py",
     "data/_script/statistics_ml.py"
    ]
@@ -6998,6 +7004,7 @@
    "extension": "cbor",
    "generator": [
     "data/_script/countryinfo.py",
+    "data/_script/databases.py",
     "data/_script/spreadsheet.py",
     "data/_script/statistics_ml.py"
    ]
@@ -7014,6 +7021,24 @@
    "extension": "csv",
    "generator": [
     "data/_script/countryinfo.py",
+    "data/_script/databases.py",
+    "data/_script/spreadsheet.py",
+    "data/_script/statistics_ml.py"
+   ]
+  },
+  "data/countryinfo.dbf": {
+   "category": "data",
+   "description": "countryinfo",
+   "expect": "valid",
+   "tags": [],
+   "size": 667,
+   "sha256": "486cbc97afdce06ed7f56694138861927d95fa4c60dc25773d34f1a04d5b9ee8",
+   "mime": "application/x-dbf",
+   "format": "FoxBase+/dBase III DBF, 5 records * 101, update-date 113-6-24, at offset 161 1st record \"china              13540400020121231chinese, mongolian, tibetan, uyghur, zhuang                      india             12105695\"",
+   "extension": "dbf",
+   "generator": [
+    "data/_script/countryinfo.py",
+    "data/_script/databases.py",
     "data/_script/spreadsheet.py",
     "data/_script/statistics_ml.py"
    ]
@@ -7030,6 +7055,24 @@
    "extension": "dta",
    "generator": [
     "data/_script/countryinfo.py",
+    "data/_script/databases.py",
+    "data/_script/spreadsheet.py",
+    "data/_script/statistics_ml.py"
+   ]
+  },
+  "data/countryinfo.duckdb": {
+   "category": "data",
+   "description": "countryinfo.duckdb",
+   "expect": "valid",
+   "tags": [],
+   "size": 61440,
+   "sha256": "e71e130f8e7f3442980da20ba2d690b6abd034775dcd4cb7aef86d6d5239f06e",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "duckdb",
+   "generator": [
+    "data/_script/countryinfo.py",
+    "data/_script/databases.py",
     "data/_script/spreadsheet.py",
     "data/_script/statistics_ml.py"
    ]
@@ -7046,6 +7089,7 @@
    "extension": "edn",
    "generator": [
     "data/_script/countryinfo.py",
+    "data/_script/databases.py",
     "data/_script/spreadsheet.py",
     "data/_script/statistics_ml.py"
    ]
@@ -7062,6 +7106,7 @@
    "extension": "feather",
    "generator": [
     "data/_script/countryinfo.py",
+    "data/_script/databases.py",
     "data/_script/spreadsheet.py",
     "data/_script/statistics_ml.py"
    ]
@@ -7078,6 +7123,7 @@
    "extension": "h5",
    "generator": [
     "data/_script/countryinfo.py",
+    "data/_script/databases.py",
     "data/_script/spreadsheet.py",
     "data/_script/statistics_ml.py"
    ]
@@ -7094,6 +7140,7 @@
    "extension": "hcl",
    "generator": [
     "data/_script/countryinfo.py",
+    "data/_script/databases.py",
     "data/_script/spreadsheet.py",
     "data/_script/statistics_ml.py"
    ]
@@ -7110,6 +7157,7 @@
    "extension": "ini",
    "generator": [
     "data/_script/countryinfo.py",
+    "data/_script/databases.py",
     "data/_script/spreadsheet.py",
     "data/_script/statistics_ml.py"
    ]
@@ -7126,6 +7174,7 @@
    "extension": "ipynb",
    "generator": [
     "data/_script/countryinfo.py",
+    "data/_script/databases.py",
     "data/_script/spreadsheet.py",
     "data/_script/statistics_ml.py"
    ]
@@ -7142,6 +7191,7 @@
    "extension": "json",
    "generator": [
     "data/_script/countryinfo.py",
+    "data/_script/databases.py",
     "data/_script/spreadsheet.py",
     "data/_script/statistics_ml.py"
    ]
@@ -7158,6 +7208,7 @@
    "extension": "json5",
    "generator": [
     "data/_script/countryinfo.py",
+    "data/_script/databases.py",
     "data/_script/spreadsheet.py",
     "data/_script/statistics_ml.py"
    ]
@@ -7174,6 +7225,7 @@
    "extension": "jsonc",
    "generator": [
     "data/_script/countryinfo.py",
+    "data/_script/databases.py",
     "data/_script/spreadsheet.py",
     "data/_script/statistics_ml.py"
    ]
@@ -7190,6 +7242,7 @@
    "extension": "msgpack",
    "generator": [
     "data/_script/countryinfo.py",
+    "data/_script/databases.py",
     "data/_script/spreadsheet.py",
     "data/_script/statistics_ml.py"
    ]
@@ -7206,6 +7259,7 @@
    "extension": "ndjson",
    "generator": [
     "data/_script/countryinfo.py",
+    "data/_script/databases.py",
     "data/_script/spreadsheet.py",
     "data/_script/statistics_ml.py"
    ]
@@ -7222,6 +7276,7 @@
    "extension": "npz",
    "generator": [
     "data/_script/countryinfo.py",
+    "data/_script/databases.py",
     "data/_script/spreadsheet.py",
     "data/_script/statistics_ml.py"
    ]
@@ -7238,6 +7293,7 @@
    "extension": "numbers",
    "generator": [
     "data/_script/countryinfo.py",
+    "data/_script/databases.py",
     "data/_script/spreadsheet.py",
     "data/_script/statistics_ml.py"
    ]
@@ -7254,6 +7310,7 @@
    "extension": "ods",
    "generator": [
     "data/_script/countryinfo.py",
+    "data/_script/databases.py",
     "data/_script/spreadsheet.py",
     "data/_script/statistics_ml.py"
    ]
@@ -7270,6 +7327,7 @@
    "extension": "orc",
    "generator": [
     "data/_script/countryinfo.py",
+    "data/_script/databases.py",
     "data/_script/spreadsheet.py",
     "data/_script/statistics_ml.py"
    ]
@@ -7286,6 +7344,7 @@
    "extension": "parquet",
    "generator": [
     "data/_script/countryinfo.py",
+    "data/_script/databases.py",
     "data/_script/spreadsheet.py",
     "data/_script/statistics_ml.py"
    ]
@@ -7302,6 +7361,7 @@
    "extension": "pb",
    "generator": [
     "data/_script/countryinfo.py",
+    "data/_script/databases.py",
     "data/_script/spreadsheet.py",
     "data/_script/statistics_ml.py"
    ]
@@ -7318,6 +7378,7 @@
    "extension": "plist",
    "generator": [
     "data/_script/countryinfo.py",
+    "data/_script/databases.py",
     "data/_script/spreadsheet.py",
     "data/_script/statistics_ml.py"
    ]
@@ -7334,6 +7395,7 @@
    "extension": "por",
    "generator": [
     "data/_script/countryinfo.py",
+    "data/_script/databases.py",
     "data/_script/spreadsheet.py",
     "data/_script/statistics_ml.py"
    ]
@@ -7350,6 +7412,7 @@
    "extension": "properties",
    "generator": [
     "data/_script/countryinfo.py",
+    "data/_script/databases.py",
     "data/_script/spreadsheet.py",
     "data/_script/statistics_ml.py"
    ]
@@ -7366,6 +7429,7 @@
    "extension": "python_pickle",
    "generator": [
     "data/_script/countryinfo.py",
+    "data/_script/databases.py",
     "data/_script/spreadsheet.py",
     "data/_script/statistics_ml.py"
    ]
@@ -7382,6 +7446,7 @@
    "extension": "rds",
    "generator": [
     "data/_script/countryinfo.py",
+    "data/_script/databases.py",
     "data/_script/spreadsheet.py",
     "data/_script/statistics_ml.py"
    ]
@@ -7398,6 +7463,7 @@
    "extension": "sav",
    "generator": [
     "data/_script/countryinfo.py",
+    "data/_script/databases.py",
     "data/_script/spreadsheet.py",
     "data/_script/statistics_ml.py"
    ]
@@ -7414,6 +7480,7 @@
    "extension": "sqlite",
    "generator": [
     "data/_script/countryinfo.py",
+    "data/_script/databases.py",
     "data/_script/spreadsheet.py",
     "data/_script/statistics_ml.py"
    ]
@@ -7430,6 +7497,7 @@
    "extension": "toml",
    "generator": [
     "data/_script/countryinfo.py",
+    "data/_script/databases.py",
     "data/_script/spreadsheet.py",
     "data/_script/statistics_ml.py"
    ]
@@ -7446,6 +7514,7 @@
    "extension": "xls",
    "generator": [
     "data/_script/countryinfo.py",
+    "data/_script/databases.py",
     "data/_script/spreadsheet.py",
     "data/_script/statistics_ml.py"
    ]
@@ -7462,6 +7531,7 @@
    "extension": "xlsx",
    "generator": [
     "data/_script/countryinfo.py",
+    "data/_script/databases.py",
     "data/_script/spreadsheet.py",
     "data/_script/statistics_ml.py"
    ]
@@ -7478,6 +7548,7 @@
    "extension": "xml",
    "generator": [
     "data/_script/countryinfo.py",
+    "data/_script/databases.py",
     "data/_script/spreadsheet.py",
     "data/_script/statistics_ml.py"
    ]
@@ -7494,6 +7565,7 @@
    "extension": "xpt",
    "generator": [
     "data/_script/countryinfo.py",
+    "data/_script/databases.py",
     "data/_script/spreadsheet.py",
     "data/_script/statistics_ml.py"
    ]
@@ -7510,6 +7582,7 @@
    "extension": "yaml",
    "generator": [
     "data/_script/countryinfo.py",
+    "data/_script/databases.py",
     "data/_script/spreadsheet.py",
     "data/_script/statistics_ml.py"
    ]
@@ -7526,6 +7599,38 @@
    "extension": "plist",
    "generator": [
     "data/_script/countryinfo.py"
+   ]
+  },
+  "data/countryinfo_delta/part-00000-6f128fa2-a39c-4bf8-8d67-b6291a2ebc3b-c000.snappy.parquet": {
+   "category": "data",
+   "description": "part-00000-6f128fa2-a39c-4bf8-8d67-b6291a2ebc3b-c000.snappy.parquet (countryinfo_delta)",
+   "expect": "valid",
+   "tags": [],
+   "size": 1637,
+   "sha256": "e588ee1e3b3682c55757ad242ef6b2a1f5d4e385e8f449d2a7f59f2106586fe5",
+   "mime": "application/octet-stream",
+   "format": "Apache Parquet",
+   "extension": "parquet",
+   "generator": [
+    "data/_script/countryinfo.py",
+    "data/_script/databases.py",
+    "data/_script/datetime_edge_cases.py",
+    "data/_script/spreadsheet.py",
+    "data/_script/statistics_ml.py"
+   ]
+  },
+  "data/countryinfo_fixed_width.txt": {
+   "category": "data",
+   "description": "countryinfo fixed width",
+   "expect": "valid",
+   "tags": [],
+   "size": 315,
+   "sha256": "d289d535dbb3293f5ca81f837a3afa1ba2b1605ad67f70cb05f073af142bf838",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "txt",
+   "generator": [
+    "data/_script/databases.py"
    ]
   },
   "data/countryinfo_invalid.json": {
@@ -7556,6 +7661,34 @@
     "data/_script/countryinfo.py"
    ]
   },
+  "data/countryinfo_mysqldump.sql": {
+   "category": "data",
+   "description": "countryinfo mysqldump",
+   "expect": "valid",
+   "tags": [],
+   "size": 1040,
+   "sha256": "4ccea5b3e432149765c34240503db3bd1635c48a43e9883bfa0298efcaf80d3f",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "sql",
+   "generator": [
+    "data/_script/databases.py"
+   ]
+  },
+  "data/countryinfo_pg_dump.sql": {
+   "category": "data",
+   "description": "countryinfo pg dump",
+   "expect": "valid",
+   "tags": [],
+   "size": 924,
+   "sha256": "11187132dd7a1d320c28ac86f99b69374dab7040b3077fd973ef2f6f7d6ceb35",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "sql",
+   "generator": [
+    "data/_script/databases.py"
+   ]
+  },
   "data/countryinfo_population.npy": {
    "category": "data",
    "description": "countryinfo population",
@@ -7568,6 +7701,20 @@
    "extension": "npy",
    "generator": [
     "data/_script/statistics_ml.py"
+   ]
+  },
+  "data/countryinfo_redis.rdb": {
+   "category": "data",
+   "description": "countryinfo redis",
+   "expect": "valid",
+   "tags": [],
+   "size": 626,
+   "sha256": "d8a91d169900fae7a0b56f6116896f19a06f71db58c3dd04b8b584394edbd3d0",
+   "mime": "application/octet-stream",
+   "format": "Redis RDB file, version 0009",
+   "extension": "rdb",
+   "generator": [
+    "data/_script/databases.py"
    ]
   },
   "data/edge_case/csv_crlf_line_endings.csv": {
