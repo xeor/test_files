@@ -190,6 +190,7 @@ RULES = [
     ('email/message/*dangerous*', {'expect': 'hostile', 'tags': ['dangerous_attachment']}),
     ('email/message/*body_modified*', {'expect': 'broken', 'tags': ['signature']}),
     ('email/message/quoted_printable_broken*', {'expect': 'broken'}),
+    ('binary/firmware/*_broken.*', {'expect': 'broken', 'tags': ['checksum']}),
     ('email/message/dkim_private_key.pem', {'tags': ['fake_secret']}),
     ('image/edge_case/svg_with_script*', {'expect': 'hostile', 'tags': ['script']}),
     ('image/edge_case/svg_foreignobject*', {'expect': 'hostile', 'tags': ['script']}),

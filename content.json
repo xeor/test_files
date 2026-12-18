@@ -2793,6 +2793,20 @@
     "binary/executable/_script/more.sh"
    ]
   },
+  "binary/firmware/android_boot_v0.img": {
+   "category": "binary/firmware",
+   "description": "android boot v0",
+   "expect": "valid",
+   "tags": [],
+   "size": 6144,
+   "sha256": "0952cc5d40e5209eaf4ee3207c29c29f4f30778debde136a5a2d553268759802",
+   "mime": "application/octet-stream",
+   "format": "Android bootimg, kernel (0x10008000), ramdisk (0x11000000), page size: 2048, cmdline (console=ttyS0 androidboot.hardware=test_files)",
+   "extension": "img",
+   "generator": [
+    "binary/firmware/_script/more.py"
+   ]
+  },
   "binary/firmware/firmware_0x08000000.bin": {
    "category": "binary/firmware",
    "description": "firmware 0x08000000",
@@ -2804,7 +2818,23 @@
    "format": "data",
    "extension": "bin",
    "generator": [
-    "binary/firmware/_script/firmware.py"
+    "binary/firmware/_script/firmware.py",
+    "binary/firmware/_script/more.py"
+   ]
+  },
+  "binary/firmware/firmware_0x08000000.dfu": {
+   "category": "binary/firmware",
+   "description": "firmware 0x08000000",
+   "expect": "valid",
+   "tags": [],
+   "size": 821,
+   "sha256": "5a2b5aa2ce3040d56319fdf6d06e8b1e4eef98b5d3d761877b1531ef3e250ed9",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "dfu",
+   "generator": [
+    "binary/firmware/_script/firmware.py",
+    "binary/firmware/_script/more.py"
    ]
   },
   "binary/firmware/firmware_0x08000000.hex": {
@@ -2818,7 +2848,8 @@
    "format": "ASCII text",
    "extension": "hex",
    "generator": [
-    "binary/firmware/_script/firmware.py"
+    "binary/firmware/_script/firmware.py",
+    "binary/firmware/_script/more.py"
    ]
   },
   "binary/firmware/firmware_0x08000000.srec": {
@@ -2832,7 +2863,8 @@
    "format": "Motorola S-Record; binary data in text format",
    "extension": "srec",
    "generator": [
-    "binary/firmware/_script/firmware.py"
+    "binary/firmware/_script/firmware.py",
+    "binary/firmware/_script/more.py"
    ]
   },
   "binary/firmware/firmware_0x08000000.uimage": {
@@ -2846,7 +2878,108 @@
    "format": "u-boot legacy uImage, test_files firmware, Firmware/ARM, Firmware Image (Not compressed), 512 bytes, Mon Jun 24 00:00:00 2013, Load Address: 0X8000000, Entry Point: 0X8000000, Header CRC: 0X4E2050B7, Data CRC: 0XB713B003",
    "extension": "uimage",
    "generator": [
-    "binary/firmware/_script/firmware.py"
+    "binary/firmware/_script/firmware.py",
+    "binary/firmware/_script/more.py"
+   ]
+  },
+  "binary/firmware/firmware_0x08000000_stm32f4.uf2": {
+   "category": "binary/firmware",
+   "description": "firmware 0x08000000 stm32f4",
+   "expect": "valid",
+   "tags": [],
+   "size": 1024,
+   "sha256": "07895bfdfae70f29fba83ec6bcc74a5faa2028931dc923f9a0e560a6294caa10",
+   "mime": "application/octet-stream",
+   "format": "UF2 firmware image, family ST STM32F401, address 0x8000000, 2 total blocks",
+   "extension": "uf2",
+   "generator": [
+    "binary/firmware/_script/more.py"
+   ]
+  },
+  "binary/firmware/firmware_bad_checksum_broken.hex": {
+   "category": "binary/firmware",
+   "description": "firmware bad checksum broken",
+   "expect": "broken",
+   "tags": [
+    "checksum"
+   ],
+   "size": 432,
+   "sha256": "9083c1cc6416bac3bd7ae38a817588cf131c32eb597514731807aeec3a6b63f9",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "hex",
+   "generator": [
+    "binary/firmware/_script/more.py"
+   ]
+  },
+  "binary/firmware/firmware_combined_uimage_squashfs.bin": {
+   "category": "binary/firmware",
+   "description": "firmware combined uimage squashfs",
+   "expect": "valid",
+   "tags": [],
+   "size": 69632,
+   "sha256": "164b62ed126d2dd8225d1541d81fa34df90978c95fc0b78cc71bebdeed39c686",
+   "mime": "application/octet-stream",
+   "format": "u-boot legacy uImage, test_files kernel, Linux/ARM, OS Kernel Image (Not compressed), 512 bytes, Mon Jun 24 00:00:00 2013, Load Address: 0X8000000, Entry Point: 0X8000000, Header CRC: 0X955C72BE, Data CRC: 0XB713B003",
+   "extension": "bin",
+   "generator": [
+    "binary/firmware/_script/more.py"
+   ]
+  },
+  "binary/firmware/firmware_esp32.bin": {
+   "category": "binary/firmware",
+   "description": "firmware esp32",
+   "expect": "valid",
+   "tags": [],
+   "size": 592,
+   "sha256": "8d3a2417a9596be0fca17982fc90f08395797c097515f2edfaf651464a9d876d",
+   "mime": "application/x-dosexec",
+   "format": "DOS executable (COM)",
+   "extension": "bin",
+   "generator": [
+    "binary/firmware/_script/more.py"
+   ]
+  },
+  "binary/firmware/firmware_extended_addresses.hex": {
+   "category": "binary/firmware",
+   "description": "firmware extended addresses",
+   "expect": "valid",
+   "tags": [],
+   "size": 432,
+   "sha256": "f5e64e59d5b4b501f85dc4bc9affae484ccd0f119b5b3b95a414c454f1a522c0",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "hex",
+   "generator": [
+    "binary/firmware/_script/more.py"
+   ]
+  },
+  "binary/firmware/firmware_fit_image.itb": {
+   "category": "binary/firmware",
+   "description": "firmware fit image",
+   "expect": "valid",
+   "tags": [],
+   "size": 1974,
+   "sha256": "ae2e3edecec1d0417a5bc2f4cc2ef544eabbb062df1363aa36722ac4f11aced1",
+   "mime": "application/octet-stream",
+   "format": "Device Tree Blob version 17, size=1974, boot CPU=0, string block size=110, DT structure block size=1808",
+   "extension": "itb",
+   "generator": [
+    "binary/firmware/_script/more.py"
+   ]
+  },
+  "binary/firmware/test_files_board.dtb": {
+   "category": "binary/firmware",
+   "description": "test files board",
+   "expect": "valid",
+   "tags": [],
+   "size": 626,
+   "sha256": "fa182ac989f1ad875c658ac5cc52eb14c2f5d5ae21fb14de7efe4359f1120d0e",
+   "mime": "application/octet-stream",
+   "format": "Device Tree Blob version 17, size=626, boot CPU=0, string block size=86, DT structure block size=484",
+   "extension": "dtb",
+   "generator": [
+    "binary/firmware/_script/more.py"
    ]
   },
   "binary/library/hello_linux_x86_64.o": {
