@@ -125,6 +125,7 @@ Folders starting with `_` hold metadata used to generate the files next to them:
   - `hash/` - `p4ssw0rd` as MD5/SHA, NTLM, md5crypt, apr1, sha256crypt, sha512crypt, bcrypt, Argon2id, scrypt, PBKDF2 (Django), LDAP SSHA, MySQL, PostgreSQL MD5 and SCRAM-SHA-256 (`hashes.json`); `shadow`, `passwd`, `.htpasswd`, `.pgpass`
   - `identity/`:
     - `otp/expected.json` - RFC 4226 HOTP and RFC 6238 TOTP (SHA-1/256/512) vectors, codes of the `image/barcode/qr/auth` otpauth secret at 2013-06-24T00:00:00Z
+    - `cose/` - COSE keys from `key/` (EC2 P-256 public/private, OKP Ed25519, symmetric, key set); CWTs ES256, EdDSA, HMAC MAC0, expired, tampered payload, `alg` only unprotected (checked with pycose)
     - `did/` - `did:web` (P-256 JsonWebKey2020 + Ed25519 Multikey, services), `did:key` Ed25519 and P-256, `did:jwk`, from `key/`; hostile service endpoints (metadata IP, localhost, `javascript:`, `file:`), id not matching the DID
     - `ldif/` - directory (base64, folded, non-ASCII DN, binary photo, SSHA `p4ssw0rd`), AD export with the Kerberos capture's accounts (SPN, `DONT_REQ_PREAUTH`), change records (`ldapmodify -n -f changes.ldif`), `file://`/`http://` value includes, broken
   - `kerberos/` - principals of `network/pcap/kerberos_*.pcap`: keytab (jane AES/RC4, svc_sql + `MSSQLSvc` SPN, legacy_app, krbtgt), ccache for jane with the capture's TGT and MSSQLSvc ticket (expired 2013), `krb5.conf`; `KRB5CCNAME=FILE:krb5cc_jane klist`, `ktutil -k test_files_example.keytab list`

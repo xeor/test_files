@@ -53,6 +53,7 @@
   "crypto/identity/otp": "HOTP/TOTP test vectors (RFC 4226, RFC 6238, otpauth QR secret) in expected.json",
   "crypto/identity/ldif": "LDIF: directory, Active Directory export, change records, file:// include, broken",
   "crypto/identity/did": "DID documents (did:web, did:key, did:jwk) for crypto/key keys",
+  "crypto/identity/cose": "COSE keys and CWTs (ES256, EdDSA, HMAC MAC0) from crypto/key, with attack variants",
   "crypto/kerberos": "Keytab, ccache and krb5.conf for the principals in the Kerberos capture",
   "crypto/key": "Private and public keys",
   "crypto/openpgp": "OpenPGP keys, signatures and encrypted messages",
@@ -11269,6 +11270,169 @@
    "password": "p4ssw0rd",
    "generator": [
     "crypto/hash/_script/hashes.py"
+   ]
+  },
+  "crypto/identity/cose/cose_key_ec2_p256_private.cbor": {
+   "category": "crypto/identity/cose",
+   "description": "cose key ec2 p256 private",
+   "expect": "valid",
+   "tags": [
+    "private_key"
+   ],
+   "size": 118,
+   "sha256": "b1034622faa81cc7cd2b56b10b7fcd78c54023ea5d1f8ed0ade5ae4039f1ff62",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "cbor",
+   "generator": [
+    "crypto/identity/_script/cose.py"
+   ]
+  },
+  "crypto/identity/cose/cose_key_ec2_p256_public.cbor": {
+   "category": "crypto/identity/cose",
+   "description": "cose key ec2 p256 public",
+   "expect": "valid",
+   "tags": [],
+   "size": 83,
+   "sha256": "a58ff23b37db84d9a7b0bcd80232019ba94ec3f6c7ee1002851e2419df5d1471",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "cbor",
+   "generator": [
+    "crypto/identity/_script/cose.py"
+   ]
+  },
+  "crypto/identity/cose/cose_key_okp_ed25519_public.cbor": {
+   "category": "crypto/identity/cose",
+   "description": "cose key okp ed25519 public",
+   "expect": "valid",
+   "tags": [],
+   "size": 51,
+   "sha256": "fa0d84e48a58fc60d41d251ca09d633c266103bb18d30c6537331078b7968d7b",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "cbor",
+   "generator": [
+    "crypto/identity/_script/cose.py"
+   ]
+  },
+  "crypto/identity/cose/cose_key_symmetric_hmac256.cbor": {
+   "category": "crypto/identity/cose",
+   "description": "cose key symmetric hmac256",
+   "expect": "valid",
+   "tags": [
+    "private_key"
+   ],
+   "size": 46,
+   "sha256": "5dd794aeaaf6b01eab6bcdadc97d0349cd04fe406184252a29e8018206eefd66",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "cbor",
+   "generator": [
+    "crypto/identity/_script/cose.py"
+   ]
+  },
+  "crypto/identity/cose/cose_keyset_public.cbor": {
+   "category": "crypto/identity/cose",
+   "description": "cose keyset public",
+   "expect": "valid",
+   "tags": [],
+   "size": 135,
+   "sha256": "916908ab901b867ff73e30d4332740cc140df273c37e6e96bd5903b1f4586eeb",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "cbor",
+   "generator": [
+    "crypto/identity/_script/cose.py"
+   ]
+  },
+  "crypto/identity/cose/cwt_eddsa.cwt": {
+   "category": "crypto/identity/cose",
+   "description": "cwt eddsa",
+   "expect": "valid",
+   "tags": [],
+   "size": 198,
+   "sha256": "c7ab0a0f924bb5207e4f3bddb79a197ebb21a692ef723edf7500e2bbc0b3f04a",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "cwt",
+   "generator": [
+    "crypto/identity/_script/cose.py"
+   ]
+  },
+  "crypto/identity/cose/cwt_es256.cwt": {
+   "category": "crypto/identity/cose",
+   "description": "cwt es256",
+   "expect": "valid",
+   "tags": [],
+   "size": 195,
+   "sha256": "dd9ce9314b58f7a8719b28d2d4e7785ae1460298bb10048d154d5d539fbb3dcb",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "cwt",
+   "generator": [
+    "crypto/identity/_script/cose.py"
+   ]
+  },
+  "crypto/identity/cose/cwt_es256_alg_unprotected.cwt": {
+   "category": "crypto/identity/cose",
+   "description": "cwt es256 alg unprotected",
+   "expect": "broken",
+   "tags": [
+    "token_attack"
+   ],
+   "size": 194,
+   "sha256": "2fe8efc194020e22849255eb43220ebd10a9c644bc3d192c2d430a4dd6bf4665",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "cwt",
+   "generator": [
+    "crypto/identity/_script/cose.py"
+   ]
+  },
+  "crypto/identity/cose/cwt_es256_expired.cwt": {
+   "category": "crypto/identity/cose",
+   "description": "cwt es256 expired",
+   "expect": "broken",
+   "tags": [],
+   "size": 195,
+   "sha256": "051b1a6eb04298fbab69d1465f8f4856de01edbb336e8c84f4917a4f6c6aa61a",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "cwt",
+   "generator": [
+    "crypto/identity/_script/cose.py"
+   ]
+  },
+  "crypto/identity/cose/cwt_es256_tampered_payload.cwt": {
+   "category": "crypto/identity/cose",
+   "description": "cwt es256 tampered payload",
+   "expect": "broken",
+   "tags": [
+    "signature",
+    "tampering"
+   ],
+   "size": 196,
+   "sha256": "c94cc70a5c1bb4f87caea76070f2611cd9ee5756c01014f44ec19da1ddb1d612",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "cwt",
+   "generator": [
+    "crypto/identity/_script/cose.py"
+   ]
+  },
+  "crypto/identity/cose/cwt_hmac256_mac0.cwt": {
+   "category": "crypto/identity/cose",
+   "description": "cwt hmac256 mac0",
+   "expect": "valid",
+   "tags": [],
+   "size": 163,
+   "sha256": "149a46e4f964c9297b913e48c31d7d5e66caad2cb0e975aebb31abf0246e79c2",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "cwt",
+   "generator": [
+    "crypto/identity/_script/cose.py"
    ]
   },
   "crypto/identity/did/broken_did_web_id_mismatch.json": {
