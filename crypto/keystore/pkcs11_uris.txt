@@ -1,0 +1,7 @@
+# RFC 7512 PKCS#11 URIs
+pkcs11:token=test-files;object=leaf;type=private
+pkcs11:token=test-files;object=leaf;type=cert
+pkcs11:model=SoftHSM%20v2;manufacturer=SoftHSM%20project;serial=7e57f11e5;token=test-files;id=%01%02;object=leaf;type=private?pin-value=1234
+pkcs11:token=test-files;object=leaf;type=private?module-path=/usr/lib/softhsm/libsofthsm2.so&pin-source=file:/run/secrets/pin
+pkcs11:slot-id=0;object=My%20Key%20%E2%9C%93;type=secret-key
+pkcs11:

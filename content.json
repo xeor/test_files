@@ -42,6 +42,7 @@
   "crypto/certificate": "X.509 certificates",
   "crypto/certificate/chain": "Root -> intermediate -> leaf chain for test-files.example",
   "crypto/certificate/invalid": "Certificates that must fail validation",
+  "crypto/keystore": "PKCS#12 variants, encrypted PKCS#8, JKS, PKCS#11 URIs",
   "crypto/certificate/pki": "CRL, OCSP, RFC 3161 timestamp, CMS, Certificate Transparency, cross-signing, attribute certificate",
   "crypto/certificate/pqc": "Post-quantum certificates (ML-DSA, SLH-DSA, ML-KEM)",
   "crypto/certificate/variants": "Valid but unusual certificates",
@@ -11823,6 +11824,164 @@
     "crypto/key/_script/keys.py"
    ]
   },
+  "crypto/keystore/leaf_aes256_pbmac1_p4ssw0rd.p12": {
+   "category": "crypto/keystore",
+   "description": "leaf aes256 pbmac1 p4ssw0rd",
+   "expect": "valid",
+   "tags": [
+    "password"
+   ],
+   "size": 1734,
+   "sha256": "bdee539bc2a59875c574b5247b47fe092ecb4388f9cc4363f2411c5786d01051",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "p12",
+   "password": "p4ssw0rd",
+   "generator": [
+    "crypto/keystore/_script/keystores.py"
+   ]
+  },
+  "crypto/keystore/leaf_empty_password.p12": {
+   "category": "crypto/keystore",
+   "description": "leaf empty password",
+   "expect": "valid",
+   "tags": [],
+   "size": 1665,
+   "sha256": "f16f6e8d77671dd73a4555a6f4a637ddefb7ed33dffe8efb7a76c349d81a80da",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "p12",
+   "generator": [
+    "crypto/keystore/_script/keystores.py"
+   ]
+  },
+  "crypto/keystore/leaf_key_pkcs8_aes256_p4ssw0rd.der": {
+   "category": "crypto/keystore",
+   "description": "leaf key pkcs8 aes256 p4ssw0rd",
+   "expect": "valid",
+   "tags": [
+    "password"
+   ],
+   "size": 247,
+   "sha256": "f56ac3a9b3628167c68f8233a3bde2120dc61b08596a075d4f36cafd59702a04",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "der",
+   "password": "p4ssw0rd",
+   "generator": [
+    "crypto/keystore/_script/keystores.py"
+   ]
+  },
+  "crypto/keystore/leaf_key_pkcs8_pbes1_sha1_3des_p4ssw0rd.pem": {
+   "category": "crypto/keystore",
+   "description": "leaf key pkcs8 pbes1 sha1 3des p4ssw0rd",
+   "expect": "valid",
+   "tags": [
+    "password"
+   ],
+   "size": 318,
+   "sha256": "60d0ea7c7581e15ca7b15216c28a39d62a7b9b4310a1f0344e1bf0dbf991833b",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "pem",
+   "password": "p4ssw0rd",
+   "generator": [
+    "crypto/keystore/_script/keystores.py"
+   ]
+  },
+  "crypto/keystore/leaf_key_pkcs8_scrypt_p4ssw0rd.pem": {
+   "category": "crypto/keystore",
+   "description": "leaf key pkcs8 scrypt p4ssw0rd",
+   "expect": "valid",
+   "tags": [
+    "password"
+   ],
+   "size": 399,
+   "sha256": "cb3c7eeb2e16a21b65144a4531f2b41aa004408cc68a1b1f9db4055ee7f433d7",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "pem",
+   "password": "p4ssw0rd",
+   "generator": [
+    "crypto/keystore/_script/keystores.py"
+   ]
+  },
+  "crypto/keystore/leaf_legacy_rc2_40_3des_p4ssw0rd.p12": {
+   "category": "crypto/keystore",
+   "description": "leaf legacy rc2 40 3des p4ssw0rd",
+   "expect": "valid",
+   "tags": [
+    "password"
+   ],
+   "size": 1515,
+   "sha256": "69d4d1dc96b9b15509e8f02bfb96d6c7894bc853d921cd99f09b48e31078a308",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "p12",
+   "password": "p4ssw0rd",
+   "generator": [
+    "crypto/keystore/_script/keystores.py"
+   ]
+  },
+  "crypto/keystore/leaf_no_mac_no_encryption.p12": {
+   "category": "crypto/keystore",
+   "description": "leaf no mac no encryption",
+   "expect": "valid",
+   "tags": [],
+   "size": 1355,
+   "sha256": "3bcf957d71865ad06ddacfcebb707f48baec69b6967a67028929cf9482702612",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "p12",
+   "generator": [
+    "crypto/keystore/_script/keystores.py"
+   ]
+  },
+  "crypto/keystore/leaf_p4ssw0rd.jks": {
+   "category": "crypto/keystore",
+   "description": "leaf p4ssw0rd",
+   "expect": "valid",
+   "tags": [
+    "password"
+   ],
+   "size": 2129,
+   "sha256": "4192f8639644d5bd73433a1fcf7559685c16d724bdd3abe87a987ecc303d7aba",
+   "mime": "application/x-java-keystore",
+   "format": "Java KeyStore",
+   "extension": "jks",
+   "password": "p4ssw0rd",
+   "generator": [
+    "crypto/keystore/_script/keystores.py"
+   ]
+  },
+  "crypto/keystore/pkcs11_uris.txt": {
+   "category": "crypto/keystore",
+   "description": "pkcs11 uris",
+   "expect": "valid",
+   "tags": [],
+   "size": 455,
+   "sha256": "8f9deca99f418f1b4ace739d1e0ef518838388c44f653bc15099313fcfa475d8",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "txt",
+   "generator": [
+    "crypto/keystore/_script/keystores.py"
+   ]
+  },
+  "crypto/keystore/truststore_changeit.jks": {
+   "category": "crypto/keystore",
+   "description": "truststore changeit",
+   "expect": "valid",
+   "tags": [],
+   "size": 1036,
+   "sha256": "d0954b12b242e60b8cd678bb26e2e01b41be0092c289a8e994db47ccc0d78c38",
+   "mime": "application/x-java-keystore",
+   "format": "Java KeyStore",
+   "extension": "jks",
+   "generator": [
+    "crypto/keystore/_script/keystores.py"
+   ]
+  },
   "crypto/openpgp/ed25519_public.asc": {
    "category": "crypto/openpgp",
    "description": "ed25519 public",
@@ -12091,6 +12250,7 @@
    "format": "OpenSSH private key",
    "extension": "",
    "generator": [
+    "crypto/ssh/_script/extra.py",
     "crypto/ssh/_script/ssh.sh"
    ]
   },
@@ -12105,6 +12265,7 @@
    "format": "OpenSSH ECDSA public key",
    "extension": "pub",
    "generator": [
+    "crypto/ssh/_script/extra.py",
     "crypto/ssh/_script/ssh.sh"
    ]
   },
@@ -12119,6 +12280,7 @@
    "format": "OpenSSH ECDSA public key",
    "extension": "pub",
    "generator": [
+    "crypto/ssh/_script/extra.py",
     "crypto/ssh/_script/ssh.sh"
    ]
   },
@@ -12135,6 +12297,7 @@
    "format": "OpenSSH private key",
    "extension": "",
    "generator": [
+    "crypto/ssh/_script/extra.py",
     "crypto/ssh/_script/ssh.sh"
    ]
   },
@@ -12149,6 +12312,7 @@
    "format": "OpenSSH ED25519 public key",
    "extension": "pub",
    "generator": [
+    "crypto/ssh/_script/extra.py",
     "crypto/ssh/_script/ssh.sh"
    ]
   },
@@ -12200,6 +12364,7 @@
    "format": "OpenSSH private key",
    "extension": "",
    "generator": [
+    "crypto/ssh/_script/extra.py",
     "crypto/ssh/_script/ssh.sh"
    ]
   },
@@ -12214,6 +12379,7 @@
    "format": "ASCII text, with very long lines (972)",
    "extension": "pub",
    "generator": [
+    "crypto/ssh/_script/extra.py",
     "crypto/ssh/_script/ssh.sh"
    ]
   },
@@ -12228,6 +12394,7 @@
    "format": "OpenSSH RSA public key",
    "extension": "pub",
    "generator": [
+    "crypto/ssh/_script/extra.py",
     "crypto/ssh/_script/ssh.sh"
    ]
   },

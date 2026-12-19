@@ -55,6 +55,7 @@ CATEGORIES = {
     'crypto/certificate': 'X.509 certificates',
     'crypto/certificate/chain': 'Root -> intermediate -> leaf chain for test-files.example',
     'crypto/certificate/invalid': 'Certificates that must fail validation',
+    'crypto/keystore': 'PKCS#12 variants, encrypted PKCS#8, JKS, PKCS#11 URIs',
     'crypto/certificate/pki': 'CRL, OCSP, RFC 3161 timestamp, CMS, Certificate Transparency, cross-signing, attribute certificate',
     'crypto/certificate/pqc': 'Post-quantum certificates (ML-DSA, SLH-DSA, ML-KEM)',
     'crypto/certificate/variants': 'Valid but unusual certificates',
