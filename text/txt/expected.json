@@ -1,0 +1,837 @@
+{
+ "versions": {
+  "python unicodedata": "15.1.0",
+  "regex": "2026.12.19",
+  "wcwidth": "0.9.6",
+  "google-re2": "1.1.20261208",
+  "node node": "26.15.1",
+  "node icu": "78.3",
+  "node unicode": "17.0"
+ },
+ "grapheme_clusters.txt": {
+  "flag NO": {
+   "code points": 2,
+   "UTF-16 units": 4,
+   "UTF-8 bytes": 8,
+   "regex \\X": 1,
+   "Intl.Segmenter": 1,
+   "wcwidth.wcswidth": 2,
+   "code point list": "U+1F1F3 U+1F1F4"
+  },
+  "three regional indicators": {
+   "code points": 3,
+   "UTF-16 units": 6,
+   "UTF-8 bytes": 12,
+   "regex \\X": 2,
+   "Intl.Segmenter": 2,
+   "wcwidth.wcswidth": 4,
+   "code point list": "U+1F1F3 U+1F1F4 U+1F1F8"
+  },
+  "subdivision flag Scotland (tag sequence)": {
+   "code points": 7,
+   "UTF-16 units": 14,
+   "UTF-8 bytes": 28,
+   "regex \\X": 1,
+   "Intl.Segmenter": 1,
+   "wcwidth.wcswidth": 2,
+   "code point list": "U+1F3F4 U+E0067 U+E0062 U+E0073 U+E0063 U+E0074 U+E007F"
+  },
+  "rainbow flag (ZWJ)": {
+   "code points": 4,
+   "UTF-16 units": 6,
+   "UTF-8 bytes": 14,
+   "regex \\X": 1,
+   "Intl.Segmenter": 1,
+   "wcwidth.wcswidth": 2,
+   "code point list": "U+1F3F3 U+FE0F U+200D U+1F308"
+  },
+  "ZWJ family": {
+   "code points": 7,
+   "UTF-16 units": 11,
+   "UTF-8 bytes": 25,
+   "regex \\X": 1,
+   "Intl.Segmenter": 1,
+   "wcwidth.wcswidth": 2,
+   "code point list": "U+1F468 U+200D U+1F469 U+200D U+1F467 U+200D U+1F466"
+  },
+  "ZWJ couple with skin tones": {
+   "code points": 7,
+   "UTF-16 units": 12,
+   "UTF-8 bytes": 26,
+   "regex \\X": 1,
+   "Intl.Segmenter": 1,
+   "wcwidth.wcswidth": 2,
+   "code point list": "U+1F469 U+1F3FD U+200D U+1F91D U+200D U+1F468 U+1F3FB"
+  },
+  "skin tone modifiers": {
+   "code points": 4,
+   "UTF-16 units": 8,
+   "UTF-8 bytes": 16,
+   "regex \\X": 2,
+   "Intl.Segmenter": 2,
+   "wcwidth.wcswidth": 4,
+   "code point list": "U+1F44D U+1F3FB U+1F44D U+1F3FF"
+  },
+  "lone skin tone modifier": {
+   "code points": 1,
+   "UTF-16 units": 2,
+   "UTF-8 bytes": 4,
+   "regex \\X": 1,
+   "Intl.Segmenter": 1,
+   "wcwidth.wcswidth": 2,
+   "code point list": "U+1F3FD"
+  },
+  "keycap": {
+   "code points": 3,
+   "UTF-16 units": 3,
+   "UTF-8 bytes": 7,
+   "regex \\X": 1,
+   "Intl.Segmenter": 1,
+   "wcwidth.wcswidth": 2,
+   "code point list": "U+0023 U+FE0F U+20E3"
+  },
+  "text vs emoji presentation": {
+   "code points": 5,
+   "UTF-16 units": 5,
+   "UTF-8 bytes": 13,
+   "regex \\X": 3,
+   "Intl.Segmenter": 3,
+   "wcwidth.wcswidth": 4,
+   "code point list": "U+2764 U+FE0E U+0020 U+2764 U+FE0F"
+  },
+  "combining stack": {
+   "code points": 5,
+   "UTF-16 units": 5,
+   "UTF-8 bytes": 9,
+   "regex \\X": 1,
+   "Intl.Segmenter": 1,
+   "wcwidth.wcswidth": 1,
+   "code point list": "U+0065 U+0301 U+0302 U+0303 U+0304"
+  },
+  "Hangul jamo": {
+   "code points": 3,
+   "UTF-16 units": 3,
+   "UTF-8 bytes": 9,
+   "regex \\X": 1,
+   "Intl.Segmenter": 1,
+   "wcwidth.wcswidth": 2,
+   "code point list": "U+1100 U+1161 U+11A8"
+  },
+  "Devanagari conjunct (GB9c, Unicode 15.1)": {
+   "code points": 4,
+   "UTF-16 units": 4,
+   "UTF-8 bytes": 12,
+   "regex \\X": 1,
+   "Intl.Segmenter": 1,
+   "wcwidth.wcswidth": 2,
+   "code point list": "U+0915 U+094D U+0937 U+093F"
+  },
+  "Thai": {
+   "code points": 2,
+   "UTF-16 units": 2,
+   "UTF-8 bytes": 6,
+   "regex \\X": 1,
+   "Intl.Segmenter": 1,
+   "wcwidth.wcswidth": 2,
+   "code point list": "U+0E01 U+0E33"
+  }
+ },
+ "east_asian_width.txt": {
+  "ASCII": {
+   "len": 3,
+   "wcwidth.wcswidth": 3,
+   "East_Asian_Width": "Na Na Na"
+  },
+  "CJK ideographs": {
+   "len": 3,
+   "wcwidth.wcswidth": 6,
+   "East_Asian_Width": "W W W"
+  },
+  "fullwidth Latin": {
+   "len": 6,
+   "wcwidth.wcswidth": 12,
+   "East_Asian_Width": "F F F F F F"
+  },
+  "halfwidth katakana": {
+   "len": 4,
+   "wcwidth.wcswidth": 4,
+   "East_Asian_Width": "H H H H"
+  },
+  "Hangul": {
+   "len": 3,
+   "wcwidth.wcswidth": 6,
+   "East_Asian_Width": "W W W"
+  },
+  "ambiguous width": {
+   "len": 10,
+   "wcwidth.wcswidth": 10,
+   "East_Asian_Width": "A A A A A A A A A A"
+  },
+  "emoji": {
+   "len": 3,
+   "wcwidth.wcswidth": 4,
+   "East_Asian_Width": "W W W"
+  },
+  "combining": {
+   "len": 2,
+   "wcwidth.wcswidth": 1,
+   "East_Asian_Width": "Na A"
+  },
+  "zero width": {
+   "len": 5,
+   "wcwidth.wcswidth": 3,
+   "East_Asian_Width": "Na N Na N Na"
+  }
+ },
+ "bidi_isolates.txt": {
+  "LRI..PDI around Arabic": [
+   "U+2066 LEFT-TO-RIGHT ISOLATE",
+   "U+2069 POP DIRECTIONAL ISOLATE"
+  ],
+  "RLI..PDI around Latin in Hebrew": [
+   "U+2067 RIGHT-TO-LEFT ISOLATE",
+   "U+2069 POP DIRECTIONAL ISOLATE"
+  ],
+  "FSI..PDI": [
+   "U+2068 FIRST STRONG ISOLATE",
+   "U+2069 POP DIRECTIONAL ISOLATE"
+  ],
+  "unterminated RLI": [
+   "U+2067 RIGHT-TO-LEFT ISOLATE"
+  ],
+  "PDI without opener": [
+   "U+2069 POP DIRECTIONAL ISOLATE"
+  ],
+  "RLO without PDF": [
+   "U+202E RIGHT-TO-LEFT OVERRIDE"
+  ],
+  "LRM and RLM": [
+   "U+200E LEFT-TO-RIGHT MARK",
+   "U+200F RIGHT-TO-LEFT MARK"
+  ],
+  "Hebrew with parentheses (mirrored)": [],
+  "Arabic with digits": []
+ },
+ "locale_sort_words.txt": {
+  "Python sorted() (code points)": [
+   "1",
+   "10",
+   "2",
+   "Aaron",
+   "Ab",
+   "Istanbul",
+   "Resume",
+   "Strasse",
+   "Straße",
+   "a b",
+   "a-b",
+   "aa",
+   "ab",
+   "cote",
+   "coté",
+   "côte",
+   "côté",
+   "ilik",
+   "resume",
+   "résumé",
+   "strasse",
+   "zebra",
+   "Ærlig",
+   "Öl",
+   "ä",
+   "ål",
+   "ærlig",
+   "ö",
+   "øl",
+   "İstanbul",
+   "ılık"
+  ],
+  "Python sorted(key=str.casefold)": [
+   "1",
+   "10",
+   "2",
+   "a b",
+   "a-b",
+   "aa",
+   "Aaron",
+   "ab",
+   "Ab",
+   "cote",
+   "coté",
+   "côte",
+   "côté",
+   "ilik",
+   "Istanbul",
+   "İstanbul",
+   "resume",
+   "Resume",
+   "résumé",
+   "Straße",
+   "Strasse",
+   "strasse",
+   "zebra",
+   "ä",
+   "ål",
+   "Ærlig",
+   "ærlig",
+   "ö",
+   "Öl",
+   "øl",
+   "ılık"
+  ],
+  "Intl.Collator root": [
+   "1",
+   "10",
+   "2",
+   "ä",
+   "a b",
+   "a-b",
+   "aa",
+   "Aaron",
+   "ab",
+   "Ab",
+   "ærlig",
+   "Ærlig",
+   "ål",
+   "cote",
+   "coté",
+   "côte",
+   "côté",
+   "ilik",
+   "Istanbul",
+   "İstanbul",
+   "ılık",
+   "ö",
+   "Öl",
+   "øl",
+   "resume",
+   "Resume",
+   "résumé",
+   "strasse",
+   "Strasse",
+   "Straße",
+   "zebra"
+  ],
+  "Intl.Collator en": [
+   "1",
+   "10",
+   "2",
+   "ä",
+   "a b",
+   "a-b",
+   "aa",
+   "Aaron",
+   "ab",
+   "Ab",
+   "ærlig",
+   "Ærlig",
+   "ål",
+   "cote",
+   "coté",
+   "côte",
+   "côté",
+   "ilik",
+   "Istanbul",
+   "İstanbul",
+   "ılık",
+   "ö",
+   "Öl",
+   "øl",
+   "resume",
+   "Resume",
+   "résumé",
+   "strasse",
+   "Strasse",
+   "Straße",
+   "zebra"
+  ],
+  "Intl.Collator en numeric": [
+   "1",
+   "2",
+   "10",
+   "ä",
+   "a b",
+   "a-b",
+   "aa",
+   "Aaron",
+   "ab",
+   "Ab",
+   "ærlig",
+   "Ærlig",
+   "ål",
+   "cote",
+   "coté",
+   "côte",
+   "côté",
+   "ilik",
+   "Istanbul",
+   "İstanbul",
+   "ılık",
+   "ö",
+   "Öl",
+   "øl",
+   "resume",
+   "Resume",
+   "résumé",
+   "strasse",
+   "Strasse",
+   "Straße",
+   "zebra"
+  ],
+  "Intl.Collator nb": [
+   "1",
+   "10",
+   "2",
+   "a b",
+   "a-b",
+   "ab",
+   "Ab",
+   "cote",
+   "coté",
+   "côte",
+   "côté",
+   "ilik",
+   "Istanbul",
+   "İstanbul",
+   "ılık",
+   "resume",
+   "Resume",
+   "résumé",
+   "strasse",
+   "Strasse",
+   "Straße",
+   "zebra",
+   "ä",
+   "ærlig",
+   "Ærlig",
+   "ö",
+   "øl",
+   "Öl",
+   "aa",
+   "ål",
+   "Aaron"
+  ],
+  "Intl.Collator da": [
+   "1",
+   "10",
+   "2",
+   "a b",
+   "a-b",
+   "Ab",
+   "ab",
+   "cote",
+   "coté",
+   "côte",
+   "côté",
+   "ilik",
+   "Istanbul",
+   "İstanbul",
+   "ılık",
+   "Resume",
+   "resume",
+   "résumé",
+   "Strasse",
+   "strasse",
+   "Straße",
+   "zebra",
+   "ä",
+   "Ærlig",
+   "ærlig",
+   "ö",
+   "øl",
+   "Öl",
+   "aa",
+   "ål",
+   "Aaron"
+  ],
+  "Intl.Collator sv": [
+   "1",
+   "10",
+   "2",
+   "a b",
+   "a-b",
+   "aa",
+   "Aaron",
+   "ab",
+   "Ab",
+   "cote",
+   "coté",
+   "côte",
+   "côté",
+   "ilik",
+   "Istanbul",
+   "İstanbul",
+   "ılık",
+   "resume",
+   "Resume",
+   "résumé",
+   "strasse",
+   "Strasse",
+   "Straße",
+   "zebra",
+   "ål",
+   "ä",
+   "ærlig",
+   "Ærlig",
+   "ö",
+   "Öl",
+   "øl"
+  ],
+  "Intl.Collator de": [
+   "1",
+   "10",
+   "2",
+   "ä",
+   "a b",
+   "a-b",
+   "aa",
+   "Aaron",
+   "ab",
+   "Ab",
+   "ærlig",
+   "Ærlig",
+   "ål",
+   "cote",
+   "coté",
+   "côte",
+   "côté",
+   "ilik",
+   "Istanbul",
+   "İstanbul",
+   "ılık",
+   "ö",
+   "Öl",
+   "øl",
+   "resume",
+   "Resume",
+   "résumé",
+   "strasse",
+   "Strasse",
+   "Straße",
+   "zebra"
+  ],
+  "Intl.Collator de phonebook": [
+   "1",
+   "10",
+   "2",
+   "a b",
+   "a-b",
+   "aa",
+   "Aaron",
+   "ab",
+   "Ab",
+   "ä",
+   "ærlig",
+   "Ærlig",
+   "ål",
+   "cote",
+   "coté",
+   "côte",
+   "côté",
+   "ilik",
+   "Istanbul",
+   "İstanbul",
+   "ılık",
+   "ö",
+   "Öl",
+   "øl",
+   "resume",
+   "Resume",
+   "résumé",
+   "strasse",
+   "Strasse",
+   "Straße",
+   "zebra"
+  ],
+  "Intl.Collator tr": [
+   "1",
+   "10",
+   "2",
+   "ä",
+   "a b",
+   "a-b",
+   "aa",
+   "Aaron",
+   "ab",
+   "Ab",
+   "ærlig",
+   "Ærlig",
+   "ål",
+   "cote",
+   "coté",
+   "côte",
+   "côté",
+   "ılık",
+   "Istanbul",
+   "ilik",
+   "İstanbul",
+   "øl",
+   "ö",
+   "Öl",
+   "resume",
+   "Resume",
+   "résumé",
+   "strasse",
+   "Strasse",
+   "Straße",
+   "zebra"
+  ],
+  "Intl.Collator fr-CA": [
+   "1",
+   "10",
+   "2",
+   "ä",
+   "a b",
+   "a-b",
+   "aa",
+   "Aaron",
+   "ab",
+   "Ab",
+   "ærlig",
+   "Ærlig",
+   "ål",
+   "cote",
+   "côte",
+   "coté",
+   "côté",
+   "ilik",
+   "Istanbul",
+   "İstanbul",
+   "ılık",
+   "ö",
+   "Öl",
+   "øl",
+   "resume",
+   "Resume",
+   "résumé",
+   "strasse",
+   "Strasse",
+   "Straße",
+   "zebra"
+  ]
+ },
+ "case mapping": {
+  "i": {
+   "Python upper": "I",
+   "Python lower": "i",
+   "Python casefold": "i",
+   "Python title": "I",
+   "JS toUpperCase": "I",
+   "JS toLowerCase": "i",
+   "JS toLocaleUpperCase(tr)": "İ",
+   "JS toLocaleLowerCase(tr)": "i"
+  },
+  "I": {
+   "Python upper": "I",
+   "Python lower": "i",
+   "Python casefold": "i",
+   "Python title": "I",
+   "JS toUpperCase": "I",
+   "JS toLowerCase": "i",
+   "JS toLocaleUpperCase(tr)": "I",
+   "JS toLocaleLowerCase(tr)": "ı"
+  },
+  "ı": {
+   "Python upper": "I",
+   "Python lower": "ı",
+   "Python casefold": "ı",
+   "Python title": "I",
+   "JS toUpperCase": "I",
+   "JS toLowerCase": "ı",
+   "JS toLocaleUpperCase(tr)": "I",
+   "JS toLocaleLowerCase(tr)": "ı"
+  },
+  "İ": {
+   "Python upper": "İ",
+   "Python lower": "i̇",
+   "Python casefold": "i̇",
+   "Python title": "İ",
+   "JS toUpperCase": "İ",
+   "JS toLowerCase": "i̇",
+   "JS toLocaleUpperCase(tr)": "İ",
+   "JS toLocaleLowerCase(tr)": "i"
+  },
+  "ß": {
+   "Python upper": "SS",
+   "Python lower": "ß",
+   "Python casefold": "ss",
+   "Python title": "Ss",
+   "JS toUpperCase": "SS",
+   "JS toLowerCase": "ß",
+   "JS toLocaleUpperCase(tr)": "SS",
+   "JS toLocaleLowerCase(tr)": "ß"
+  },
+  "ẞ": {
+   "Python upper": "ẞ",
+   "Python lower": "ß",
+   "Python casefold": "ss",
+   "Python title": "ẞ",
+   "JS toUpperCase": "ẞ",
+   "JS toLowerCase": "ß",
+   "JS toLocaleUpperCase(tr)": "ẞ",
+   "JS toLocaleLowerCase(tr)": "ß"
+  },
+  "ﬁ": {
+   "Python upper": "FI",
+   "Python lower": "ﬁ",
+   "Python casefold": "fi",
+   "Python title": "Fi",
+   "JS toUpperCase": "FI",
+   "JS toLowerCase": "ﬁ",
+   "JS toLocaleUpperCase(tr)": "FI",
+   "JS toLocaleLowerCase(tr)": "ﬁ"
+  },
+  "ǅ": {
+   "Python upper": "Ǆ",
+   "Python lower": "ǆ",
+   "Python casefold": "ǆ",
+   "Python title": "ǅ",
+   "JS toUpperCase": "Ǆ",
+   "JS toLowerCase": "ǆ",
+   "JS toLocaleUpperCase(tr)": "Ǆ",
+   "JS toLocaleLowerCase(tr)": "ǆ"
+  },
+  "ΟΔΟΣ": {
+   "Python upper": "ΟΔΟΣ",
+   "Python lower": "οδος",
+   "Python casefold": "οδοσ",
+   "Python title": "Οδος",
+   "JS toUpperCase": "ΟΔΟΣ",
+   "JS toLowerCase": "οδος",
+   "JS toLocaleUpperCase(tr)": "ΟΔΟΣ",
+   "JS toLocaleLowerCase(tr)": "οδος"
+  },
+  "Σ": {
+   "Python upper": "Σ",
+   "Python lower": "σ",
+   "Python casefold": "σ",
+   "Python title": "Σ",
+   "JS toUpperCase": "Σ",
+   "JS toLowerCase": "σ",
+   "JS toLocaleUpperCase(tr)": "Σ",
+   "JS toLocaleLowerCase(tr)": "σ"
+  }
+ },
+ "tab_widths.txt": {
+  "'a\\tb'": {
+   "expandtabs(2)": "a b",
+   "expandtabs(4)": "a   b",
+   "expandtabs(8)": "a       b"
+  },
+  "'ab\\tc'": {
+   "expandtabs(2)": "ab  c",
+   "expandtabs(4)": "ab  c",
+   "expandtabs(8)": "ab      c"
+  },
+  "'abcdefgh\\ti'": {
+   "expandtabs(2)": "abcdefgh  i",
+   "expandtabs(4)": "abcdefgh    i",
+   "expandtabs(8)": "abcdefgh        i"
+  },
+  "'\\tindented'": {
+   "expandtabs(2)": "  indented",
+   "expandtabs(4)": "    indented",
+   "expandtabs(8)": "        indented"
+  },
+  "'  \\tspaces then tab'": {
+   "expandtabs(2)": "    spaces then tab",
+   "expandtabs(4)": "    spaces then tab",
+   "expandtabs(8)": "        spaces then tab"
+  },
+  "'x\\t\\ty'": {
+   "expandtabs(2)": "x   y",
+   "expandtabs(4)": "x       y",
+   "expandtabs(8)": "x               y"
+  },
+  "'日本\\tCJK before tab'": {
+   "expandtabs(2)": "日本  CJK before tab",
+   "expandtabs(4)": "日本  CJK before tab",
+   "expandtabs(8)": "日本      CJK before tab"
+  }
+ },
+ "line_separators_c0_c1_unicode.txt": {
+  "split(\"\\n\")": [
+   "vt\u000bff\ffs\u001cgs\u001drs\u001enells ps end",
+   ""
+  ],
+  "str.splitlines()": [
+   "vt",
+   "ff",
+   "fs",
+   "gs",
+   "rs",
+   "nel",
+   "ls",
+   "ps",
+   "end"
+  ]
+ },
+ "lone_cr_in_lf_text.txt": {
+  "split(\"\\n\")": [
+   "progress 10%\rprogress 100%",
+   "next line",
+   ""
+  ],
+  "str.splitlines()": [
+   "progress 10%",
+   "progress 100%",
+   "next line"
+  ],
+  "terminal shows": [
+   "progress 100%",
+   "next line"
+  ]
+ },
+ "nul_in_middle.txt": {
+  "bytes": 13,
+  "C strlen": 6
+ },
+ "overstrike_backspace.txt": {
+  "nroff meaning": "\"bold\" in bold, \"underline\" underlined",
+  "col -b": "bold and underline"
+ },
+ "regex_redos_cases.json": {
+  "nested quantifier": {
+   "Python re": "timeout > 2 s",
+   "Python regex": "no match",
+   "Python RE2 (google-re2)": "no match",
+   "Node RegExp (V8 irregexp)": "timeout > 2 s"
+  },
+  "overlapping alternation": {
+   "Python re": "timeout > 2 s",
+   "Python regex": "timeout > 2 s",
+   "Python RE2 (google-re2)": "no match",
+   "Node RegExp (V8 irregexp)": "timeout > 2 s"
+  },
+  "optional inside repetition": {
+   "Python re": "timeout > 2 s",
+   "Python regex": "no match",
+   "Python RE2 (google-re2)": "no match",
+   "Node RegExp (V8 irregexp)": "timeout > 2 s"
+  },
+  "word with optional space": {
+   "Python re": "timeout > 2 s",
+   "Python regex": "no match",
+   "Python RE2 (google-re2)": "no match",
+   "Node RegExp (V8 irregexp)": "timeout > 2 s"
+  },
+  "email (OWASP)": {
+   "Python re": "timeout > 2 s",
+   "Python regex": "no match",
+   "Python RE2 (google-re2)": "no match",
+   "Node RegExp (V8 irregexp)": "timeout > 2 s"
+  },
+  "trailing whitespace, unanchored search (Stack Overflow 2016)": {
+   "Python re": "timeout > 2 s",
+   "Python regex": "timeout > 2 s",
+   "Python RE2 (google-re2)": "no match",
+   "Node RegExp (V8 irregexp)": "timeout > 2 s"
+  },
+  "linear control": {
+   "Python re": "no match",
+   "Python regex": "no match",
+   "Python RE2 (google-re2)": "no match",
+   "Node RegExp (V8 irregexp)": "no match"
+  }
+ }
+}

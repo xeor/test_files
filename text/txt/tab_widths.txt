@@ -1,0 +1,7 @@
+a	b
+ab	c
+abcdefgh	i
+	indented
+  	spaces then tab
+x		y
+日本	CJK before tab

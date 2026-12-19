@@ -1,0 +1,9 @@
+ASCII	abc
+CJK ideographs	日本語
+fullwidth Latin	ＡＢＣ１２３
+halfwidth katakana	ｶﾀｶﾅ
+Hangul	한국어
+ambiguous width	°±×÷Ω①─│¶§
+emoji	😀👍🏽
+combining	é
+zero width	a​b⁠c

@@ -1,0 +1,9 @@
+LRI..PDI around Arabic	user ⁦مرحبا⁩ joined
+RLI..PDI around Latin in Hebrew	שלום ⁧abc 123⁩ עולם
+FSI..PDI	name: ⁨שלום⁩ (3 points)
+unterminated RLI	a ⁧abc and no PDI
+PDI without opener	a ⁩ b
+RLO without PDF	file ‮gnp.exe
+LRM and RLM	a‎b‏c
+Hebrew with parentheses (mirrored)	שלום (עולם) [1]
+Arabic with digits	العدد 123 و ٤٥٦

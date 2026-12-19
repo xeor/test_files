@@ -1,0 +1,5 @@
+country     language
+日本        日本語
+Ｎｏｒｇｅ  norsk
+한국        한국어
+°±×         ambiguous

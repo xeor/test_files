@@ -1,0 +1,14 @@
+flag NO	🇳🇴
+three regional indicators	🇳🇴🇸
+subdivision flag Scotland (tag sequence)	🏴󠁧󠁢󠁳󠁣󠁴󠁿
+rainbow flag (ZWJ)	🏳️‍🌈
+ZWJ family	👨‍👩‍👧‍👦
+ZWJ couple with skin tones	👩🏽‍🤝‍👨🏻
+skin tone modifiers	👍🏻👍🏿
+lone skin tone modifier	🏽
+keycap	#️⃣
+text vs emoji presentation	❤︎ ❤️
+combining stack	é̂̃̄
+Hangul jamo	각
+Devanagari conjunct (GB9c, Unicode 15.1)	क्षि
+Thai	กำ

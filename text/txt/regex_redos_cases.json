@@ -1,0 +1,58 @@
+{
+ "nested quantifier": {
+  "pattern": "^(a+)+$",
+  "input": {
+   "repeat": "a",
+   "count": 32,
+   "suffix": "!"
+  }
+ },
+ "overlapping alternation": {
+  "pattern": "^(a|aa)+$",
+  "input": {
+   "repeat": "a",
+   "count": 40,
+   "suffix": "!"
+  }
+ },
+ "optional inside repetition": {
+  "pattern": "^(a|a?)+$",
+  "input": {
+   "repeat": "a",
+   "count": 32,
+   "suffix": "!"
+  }
+ },
+ "word with optional space": {
+  "pattern": "^(\\w+\\s?)*$",
+  "input": {
+   "repeat": "a",
+   "count": 32,
+   "suffix": "!"
+  }
+ },
+ "email (OWASP)": {
+  "pattern": "^([a-zA-Z0-9])(([\\-.]|[_]+)?([a-zA-Z0-9]+))*(@){1}[a-z0-9]+[.]{1}(([a-z]{2,3})|([a-z]{2,3}[.]{1}[a-z]{2,3}))$",
+  "input": {
+   "repeat": "a",
+   "count": 32,
+   "suffix": "!"
+  }
+ },
+ "trailing whitespace, unanchored search (Stack Overflow 2016)": {
+  "pattern": "\\s+$",
+  "input": {
+   "repeat": " ",
+   "count": 50000,
+   "suffix": "x"
+  }
+ },
+ "linear control": {
+  "pattern": "^a+$",
+  "input": {
+   "repeat": "a",
+   "count": 100000,
+   "suffix": "!"
+  }
+ }
+}
