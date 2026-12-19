@@ -1,0 +1,307 @@
+{
+ "siemens_star_144_sectors_1024.png": {
+  "sectors": 144,
+  "cycles": 72,
+  "radius px": 504.0,
+  "resolved radius r -> cycles/px": "72 / (2 pi r)"
+ },
+ "zone_plate_circular_512.png": {
+  "formula": "I = 127.5 + 127.5 cos(pi r^2 / 512)",
+  "local frequency": "r / 512 cycles/px",
+  "Nyquist at": "r = 256 (edge midpoints)",
+  "reading": "rings beyond the inscribed circle alias; any rings inside it after scaling = resampler aliasing"
+ },
+ "zone_plate_hyperbolic_512.png": {
+  "formula": "I = 127.5 + 127.5 cos(pi x y / 512)",
+  "local frequency": "x: y / 1024, y: x / 1024 cycles/px",
+  "Nyquist at": "far edges"
+ },
+ "slanted_edge_5deg_512.png": {
+  "angle from vertical deg": 5.0,
+  "dark": 51,
+  "light": 204,
+  "edge through": [
+   256.0,
+   256.0
+  ],
+  "use": "slanted-edge MTF (sfrmat, MTF Mapper, imatest); dark on the left"
+ },
+ "usaf1951_style_bars_groups_0_3_1100x580.png": {
+  "bar width px per group.element": {
+   "0.1": 16.0,
+   "0.2": 14.2544,
+   "0.3": 12.6992,
+   "0.4": 11.3137,
+   "0.5": 10.0794,
+   "0.6": 8.9797,
+   "1.1": 8.0,
+   "1.2": 7.1272,
+   "1.3": 6.3496,
+   "1.4": 5.6569,
+   "1.5": 5.0397,
+   "1.6": 4.4898,
+   "2.1": 4.0,
+   "2.2": 3.5636,
+   "2.3": 3.1748,
+   "2.4": 2.8284,
+   "2.5": 2.5198,
+   "2.6": 2.2449,
+   "3.1": 2.0,
+   "3.2": 1.7818,
+   "3.3": 1.5874,
+   "3.4": 1.4142,
+   "3.5": 1.2599,
+   "3.6": 1.1225
+  },
+  "formula": "16 * 2^-(group + (element - 1) / 6)",
+  "layout": "per element 3 horizontal and 3 vertical bars, bar length 5 widths; groups in columns left to right",
+  "note": "pixel units, not line pairs/mm; widths below 1 px are anti-aliased"
+ },
+ "landolt_c_chart_4px_per_arcmin_1400x1100.png": {
+  "px per arcmin": 4,
+  "rows top to bottom": [
+   {
+    "decimal acuity": 0.1,
+    "gap px": 40.0,
+    "diameter px": 200.0,
+    "gap direction deg (0 = right, counter-clockwise)": [
+     135
+    ]
+   },
+   {
+    "decimal acuity": 0.2,
+    "gap px": 20.0,
+    "diameter px": 100.0,
+    "gap direction deg (0 = right, counter-clockwise)": [
+     90,
+     225,
+     90,
+     315,
+     45
+    ]
+   },
+   {
+    "decimal acuity": 0.3,
+    "gap px": 13.333,
+    "diameter px": 66.667,
+    "gap direction deg (0 = right, counter-clockwise)": [
+     180,
+     315,
+     45,
+     270,
+     315
+    ]
+   },
+   {
+    "decimal acuity": 0.4,
+    "gap px": 10.0,
+    "diameter px": 50.0,
+    "gap direction deg (0 = right, counter-clockwise)": [
+     180,
+     180,
+     180,
+     315,
+     315
+    ]
+   },
+   {
+    "decimal acuity": 0.5,
+    "gap px": 8.0,
+    "diameter px": 40.0,
+    "gap direction deg (0 = right, counter-clockwise)": [
+     180,
+     315,
+     135,
+     135,
+     225
+    ]
+   },
+   {
+    "decimal acuity": 0.6,
+    "gap px": 6.667,
+    "diameter px": 33.333,
+    "gap direction deg (0 = right, counter-clockwise)": [
+     45,
+     0,
+     135,
+     90,
+     135
+    ]
+   },
+   {
+    "decimal acuity": 0.8,
+    "gap px": 5.0,
+    "diameter px": 25.0,
+    "gap direction deg (0 = right, counter-clockwise)": [
+     180,
+     180,
+     90,
+     225,
+     45
+    ]
+   },
+   {
+    "decimal acuity": 1.0,
+    "gap px": 4.0,
+    "diameter px": 20.0,
+    "gap direction deg (0 = right, counter-clockwise)": [
+     315,
+     315,
+     180,
+     90,
+     315
+    ]
+   },
+   {
+    "decimal acuity": 1.25,
+    "gap px": 3.2,
+    "diameter px": 16.0,
+    "gap direction deg (0 = right, counter-clockwise)": [
+     315,
+     45,
+     135,
+     270,
+     0
+    ]
+   },
+   {
+    "decimal acuity": 1.6,
+    "gap px": 2.5,
+    "diameter px": 12.5,
+    "gap direction deg (0 = right, counter-clockwise)": [
+     0,
+     135,
+     90,
+     135,
+     135
+    ]
+   },
+   {
+    "decimal acuity": 2.0,
+    "gap px": 2.0,
+    "diameter px": 10.0,
+    "gap direction deg (0 = right, counter-clockwise)": [
+     225,
+     90,
+     270,
+     45,
+     180
+    ]
+   }
+  ],
+  "viewing distance for 1 arcmin = 4 px": "distance = 4 px pitch / tan(1/60 deg) = 13751 px pitches (e.g. 3.78 m at 0.275 mm pitch)"
+ },
+ "checkerboard_9x6_inner_corners_80px.png": {
+  "squares": [
+   10,
+   7
+  ],
+  "inner corners (cv2 pattern size)": [
+   9,
+   6
+  ],
+  "square px": 80,
+  "margin px": 80,
+  "cv2.findChessboardCorners": "found"
+ },
+ "charuco_7x5_dict_5x5_100.png": {
+  "squares": [
+   7,
+   5
+  ],
+  "square length m": 0.04,
+  "marker length m": 0.03,
+  "dictionary": "DICT_5X5_100",
+  "image px": [
+   1400,
+   1000
+  ],
+  "margin px": 50,
+  "cv2 CharucoDetector corners": 24
+ },
+ "apriltag_36h11_grid_4x3.png": {
+  "family": "tag36h11",
+  "ids": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "grid": [
+   4,
+   3
+  ],
+  "marker length m": 0.06,
+  "separation m": 0.015,
+  "image px": [
+   1402,
+   1065
+  ],
+  "margin px": 60,
+  "cv2 ArucoDetector ids": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ]
+ },
+ "circle_grid_symmetric_7x5.png": {
+  "pattern size (cv2)": [
+   7,
+   5
+  ],
+  "asymmetric": false,
+  "spacing px": 100,
+  "radius px": 30,
+  "cv2.findCirclesGrid": "found"
+ },
+ "circle_grid_asymmetric_4x11.png": {
+  "pattern size (cv2)": [
+   4,
+   11
+  ],
+  "asymmetric": true,
+  "spacing px": 100,
+  "radius px": 30,
+  "cv2.findCirclesGrid": "found"
+ },
+ "distortion_grid_undistorted_1024.png": {
+  "k1": 0.0,
+  "model": "undistorted = distorted * (1 + k1 r^2), r normalised to half the width, centre (512, 512); in this direction k1 < 0 gives pincushion",
+  "grid": "2-px lines every 64 px before distortion"
+ },
+ "distortion_grid_pincushion_k1_minus_0.2_1024.png": {
+  "k1": -0.2,
+  "model": "undistorted = distorted * (1 + k1 r^2), r normalised to half the width, centre (512, 512); in this direction k1 < 0 gives pincushion",
+  "grid": "2-px lines every 64 px before distortion"
+ },
+ "distortion_grid_barrel_k1_plus_0.15_1024.png": {
+  "k1": 0.15,
+  "model": "undistorted = distorted * (1 + k1 r^2), r normalised to half the width, centre (512, 512); in this direction k1 < 0 gives pincushion",
+  "grid": "2-px lines every 64 px before distortion"
+ },
+ "aliasing_stripes_period_2.2px_1024.png": {
+  "period px": 2.2,
+  "reading": "nearest/bilinear 2x downscale shows coarse beats; a proper low-pass gives flat grey"
+ },
+ "aliasing_rings_period_3px_512.png": {
+  "period px": 3.0,
+  "reading": "concentric moir\u00e9 appears when downscaled without filtering"
+ }
+}
