@@ -1,0 +1,31 @@
+# Image tools for image/: Debian libjxl, libavif, libheif (x265, libde265), exiftool, OpenEXR, OpenImageIO, jxrlib, GIMP, Krita,
+# ffmpeg, ImageMagick, colord FOGRA39; upstream libultrahdr and FLIF (built here) and KTX-Software (release .deb).
+# Run: _script/container.sh image   (one step: _script/container.sh image python3 _script/container_build.py hdr)
+FROM --platform=$BUILDPLATFORM docker.io/library/debian:trixie-slim AS build
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates curl cmake g++ make pkg-config \
+      libjpeg62-turbo-dev libpng-dev zlib1g-dev \
+ && rm -rf /var/lib/apt/lists/*
+WORKDIR /src
+ARG ULTRAHDR=1.4.0
+RUN curl -fsSL https://github.com/google/libultrahdr/archive/refs/tags/v$ULTRAHDR.tar.gz | tar xz \
+ && cmake -S libultrahdr-$ULTRAHDR -B uhdr -DCMAKE_BUILD_TYPE=Release -DUHDR_BUILD_EXAMPLES=ON -DUHDR_BUILD_TESTS=OFF -DBUILD_SHARED_LIBS=OFF \
+ && cmake --build uhdr -j"$(nproc)" --target ultrahdr_app \
+ && install -D -m 755 uhdr/ultrahdr_app /opt/bin/ultrahdr_app
+ARG FLIF=0.4
+RUN curl -fsSL https://github.com/FLIF-hub/FLIF/archive/refs/tags/v$FLIF.tar.gz | tar xz \
+ && make -C FLIF-$FLIF/src -j"$(nproc)" flif CXXFLAGS='-include cstdint' \
+ && install -D -m 755 FLIF-$FLIF/src/flif /opt/bin/flif
+
+FROM --platform=$BUILDPLATFORM docker.io/library/debian:trixie-slim
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates curl file \
+      python3 python3-numpy python3-pil \
+      libjxl-tools libavif-bin libheif-examples libheif-plugin-x265 libheif-plugin-libde265 libimage-exiftool-perl \
+      openexr openimageio-tools libjxr-tools gimp krita xvfb xauth ffmpeg imagemagick colord-data libjpeg62-turbo libpng16-16t64 \
+ && rm -rf /var/lib/apt/lists/*
+ARG KTX=4.4.2
+RUN arch=$(dpkg --print-architecture | sed 's/amd64/x86_64/') \
+ && curl -fsSLo /tmp/ktx.deb https://github.com/KhronosGroup/KTX-Software/releases/download/v$KTX/KTX-Software-$KTX-Linux-$arch.deb \
+ && apt-get update && apt-get install -y --no-install-recommends /tmp/ktx.deb && rm -rf /tmp/ktx.deb /var/lib/apt/lists/*
+COPY --from=build /opt/bin/ /usr/local/bin/
+ENV QT_QPA_PLATFORM=offscreen HOME=/tmp/home XDG_RUNTIME_DIR=/tmp/xdg
+CMD ["python3", "_script/container_build.py"]
