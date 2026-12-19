@@ -1,0 +1,45 @@
+Include ~/.ssh/config.d/*
+
+Host bastion
+    HostName bastion.test-files.example
+    User admin
+    Port 2222
+    IdentityFile ~/.ssh/id_ed25519
+    IdentitiesOnly yes
+
+Host *.internal.test-files.example 192.0.2.*
+    ProxyJump bastion
+    User deploy
+    ForwardAgent no
+    StrictHostKeyChecking yes
+    UserKnownHostsFile ~/.ssh/known_hosts_test_files
+
+Host legacy
+    HostName 192.0.2.20
+    HostKeyAlgorithms +ssh-rsa
+    PubkeyAcceptedAlgorithms +ssh-rsa
+    KexAlgorithms +diffie-hellman-group14-sha1
+
+Host tunnel
+    HostName test-files.example
+    LocalForward 5432 db.internal.test-files.example:5432
+    DynamicForward 1080
+    ControlMaster auto
+    ControlPath ~/.ssh/cm-%r@%h:%p
+    ControlPersist 10m
+
+Host insecure
+    HostName 203.0.113.66
+    StrictHostKeyChecking no
+    UserKnownHostsFile /dev/null
+    ForwardAgent yes
+    ProxyCommand nc -X 5 -x 127.0.0.1:1080 %h %p
+
+Match host *.test-files.example exec "test -f ~/.ssh/use_sk"
+    IdentityFile ~/.ssh/id_ed25519_sk
+    SecurityKeyProvider internal
+
+Host *
+    ServerAliveInterval 60
+    AddKeysToAgent yes
+    HashKnownHosts yes

@@ -12284,6 +12284,36 @@
     "crypto/ssh/_script/ssh.sh"
    ]
   },
+  "crypto/ssh/id_ecdsa_sk_resident": {
+   "category": "crypto/ssh",
+   "description": "id ecdsa sk resident",
+   "expect": "valid",
+   "tags": [
+    "private_key"
+   ],
+   "size": 647,
+   "sha256": "195987eee0299e25436ece674a158fe18648a0c288fd670a099085117d508e0b",
+   "mime": "text/plain",
+   "format": "OpenSSH private key",
+   "extension": "",
+   "generator": [
+    "crypto/ssh/_script/extra.py"
+   ]
+  },
+  "crypto/ssh/id_ecdsa_sk_resident.pub": {
+   "category": "crypto/ssh",
+   "description": "id ecdsa sk resident",
+   "expect": "valid",
+   "tags": [],
+   "size": 239,
+   "sha256": "02b43b263566d841e794352c6a96a9b8a8701f9859efb84b8231f1914dd529ed",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "pub",
+   "generator": [
+    "crypto/ssh/_script/extra.py"
+   ]
+  },
   "crypto/ssh/id_ed25519": {
    "category": "crypto/ssh",
    "description": "id ed25519",
@@ -12349,6 +12379,36 @@
    "password": "p4ssw0rd",
    "generator": [
     "crypto/ssh/_script/ssh.sh"
+   ]
+  },
+  "crypto/ssh/id_ed25519_sk": {
+   "category": "crypto/ssh",
+   "description": "id ed25519 sk",
+   "expect": "valid",
+   "tags": [
+    "private_key"
+   ],
+   "size": 484,
+   "sha256": "7fd43810c09e68d0122382cb643c334c96e317542da5a0eb75bd61beade62dae",
+   "mime": "text/plain",
+   "format": "OpenSSH private key",
+   "extension": "",
+   "generator": [
+    "crypto/ssh/_script/extra.py"
+   ]
+  },
+  "crypto/ssh/id_ed25519_sk.pub": {
+   "category": "crypto/ssh",
+   "description": "id ed25519 sk",
+   "expect": "valid",
+   "tags": [],
+   "size": 147,
+   "sha256": "265eb70ad874dc5c7accc53ab7932a019c6de493e8f235db872d290dd3a557c7",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "pub",
+   "generator": [
+    "crypto/ssh/_script/extra.py"
    ]
   },
   "crypto/ssh/id_rsa_3072": {
@@ -12426,6 +12486,48 @@
    "extension": "pub",
    "generator": [
     "crypto/ssh/_script/ssh.sh"
+   ]
+  },
+  "crypto/ssh/known_hosts": {
+   "category": "crypto/ssh",
+   "description": "known hosts",
+   "expect": "valid",
+   "tags": [],
+   "size": 2559,
+   "sha256": "e185a2aa9c1aea1468f080acda2c226ad1113b672909ffcb544870d8c3d5b03e",
+   "mime": "text/plain",
+   "format": "ASCII text, with very long lines (601)",
+   "extension": "",
+   "generator": [
+    "crypto/ssh/_script/extra.py"
+   ]
+  },
+  "crypto/ssh/known_hosts_hashed": {
+   "category": "crypto/ssh",
+   "description": "known hosts hashed",
+   "expect": "valid",
+   "tags": [],
+   "size": 3372,
+   "sha256": "441aa081669bc96da7521ae74e45a65a6151c1302c43b419ae6c7298b8118e32",
+   "mime": "text/plain",
+   "format": "ASCII text, with very long lines (613)",
+   "extension": "",
+   "generator": [
+    "crypto/ssh/_script/extra.py"
+   ]
+  },
+  "crypto/ssh/ssh_config": {
+   "category": "crypto/ssh",
+   "description": "ssh config",
+   "expect": "valid",
+   "tags": [],
+   "size": 1102,
+   "sha256": "451d7f5417fa56e03051c40e12e69517829ce33ce425f8bc0e839ced8b8aeadb",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "",
+   "generator": [
+    "crypto/ssh/_script/extra.py"
    ]
   },
   "crypto/token/jwe_nested_signed_then_encrypted_ecdh_es.jwe": {
