@@ -55,6 +55,7 @@
   "crypto/identity/did": "DID documents (did:web, did:key, did:jwk) for crypto/key keys",
   "crypto/identity/cose": "COSE keys and CWTs (ES256, EdDSA, HMAC MAC0) from crypto/key, with attack variants",
   "crypto/identity/webauthn": "WebAuthn registration (none, packed, fido-u2f) and authentication responses, see expected.json",
+  "crypto/identity/mdoc": "ISO 18013-5 mDL DeviceResponse for the mDL engagement QR, IACA and DS certificates, see expected.json",
   "crypto/kerberos": "Keytab, ccache and krb5.conf for the principals in the Kerberos capture",
   "crypto/key": "Private and public keys",
   "crypto/openpgp": "OpenPGP keys, signatures and encrypted messages",
@@ -11653,6 +11654,125 @@
     "crypto/identity/_script/ldap_ldif.py"
    ]
   },
+  "crypto/identity/mdoc/device_response.cbor": {
+   "category": "crypto/identity/mdoc",
+   "description": "device response",
+   "expect": "valid",
+   "tags": [],
+   "size": 2492,
+   "sha256": "173d6412ea1451ec2eb726e1526b54b962d95a7b17f5544778b30063eb3f7f1c",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "cbor",
+   "generator": [
+    "crypto/identity/_script/mdoc.py"
+   ]
+  },
+  "crypto/identity/mdoc/device_response_expired_mso.cbor": {
+   "category": "crypto/identity/mdoc",
+   "description": "device response expired mso",
+   "expect": "broken",
+   "tags": [],
+   "size": 2492,
+   "sha256": "4daf58b6ab91148eaa88bdbf4f894b865ed04488edf91d323300e817167522d9",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "cbor",
+   "generator": [
+    "crypto/identity/_script/mdoc.py"
+   ]
+  },
+  "crypto/identity/mdoc/device_response_other_session.cbor": {
+   "category": "crypto/identity/mdoc",
+   "description": "device response other session",
+   "expect": "hostile",
+   "tags": [
+    "replay"
+   ],
+   "size": 2492,
+   "sha256": "4a3a8a68471e2dcf417ce430922b1c576e2b2834fe62aa472b901f0c28c9a5f0",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "cbor",
+   "generator": [
+    "crypto/identity/_script/mdoc.py"
+   ]
+  },
+  "crypto/identity/mdoc/device_response_tampered_element.cbor": {
+   "category": "crypto/identity/mdoc",
+   "description": "device response tampered element",
+   "expect": "broken",
+   "tags": [
+    "signature",
+    "tampering"
+   ],
+   "size": 2495,
+   "sha256": "9a27d709ab2bab244ba6250e7fbfb0362cd871ef5c03423f1cfdf8ef35283174",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "cbor",
+   "generator": [
+    "crypto/identity/_script/mdoc.py"
+   ]
+  },
+  "crypto/identity/mdoc/document_signer_cert.pem": {
+   "category": "crypto/identity/mdoc",
+   "description": "document signer cert",
+   "expect": "valid",
+   "tags": [],
+   "size": 774,
+   "sha256": "bbb65c0210f8cb669a7a078940a2cdce8095b543ef33a64e5ed4fe92bc38ded0",
+   "mime": "text/plain",
+   "format": "PEM certificate",
+   "extension": "pem",
+   "generator": [
+    "crypto/identity/_script/mdoc.py"
+   ]
+  },
+  "crypto/identity/mdoc/expected.json": {
+   "category": "crypto/identity/mdoc",
+   "description": "expected",
+   "expect": "valid",
+   "tags": [],
+   "size": 1079,
+   "sha256": "271c55ace9b17971c8661780dbd75358ed933d4624bf87c0492e65ac080a04bf",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "crypto/identity/_script/mdoc.py",
+    "crypto/identity/_script/otp.py",
+    "crypto/identity/_script/webauthn.py"
+   ]
+  },
+  "crypto/identity/mdoc/iaca_cert.pem": {
+   "category": "crypto/identity/mdoc",
+   "description": "iaca cert",
+   "expect": "valid",
+   "tags": [],
+   "size": 757,
+   "sha256": "33f76588630d109a3606bda72aae2bfbb0c1166c94f59e57ba1a27f3e662d765",
+   "mime": "text/plain",
+   "format": "PEM certificate",
+   "extension": "pem",
+   "generator": [
+    "crypto/identity/_script/mdoc.py"
+   ]
+  },
+  "crypto/identity/mdoc/session_transcript.cbor": {
+   "category": "crypto/identity/mdoc",
+   "description": "session transcript",
+   "expect": "valid",
+   "tags": [],
+   "size": 198,
+   "sha256": "320220973b6d9d74107288595e0a351237245b4d715db1df778e45eeb0d6e7c9",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "cbor",
+   "generator": [
+    "crypto/identity/_script/mdoc.py"
+   ]
+  },
   "crypto/identity/otp/expected.json": {
    "category": "crypto/identity/otp",
    "description": "expected",
@@ -11664,6 +11784,7 @@
    "format": "JSON data",
    "extension": "json",
    "generator": [
+    "crypto/identity/_script/mdoc.py",
     "crypto/identity/_script/otp.py",
     "crypto/identity/_script/webauthn.py"
    ]
@@ -11757,6 +11878,7 @@
    "format": "JSON data",
    "extension": "json",
    "generator": [
+    "crypto/identity/_script/mdoc.py",
     "crypto/identity/_script/otp.py",
     "crypto/identity/_script/webauthn.py"
    ]

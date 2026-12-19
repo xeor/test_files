@@ -1,0 +1,42 @@
+{
+  "doc_type": "org.iso.18013.5.1.mDL",
+  "engagement_qr": "image/barcode/qr/auth/mdl_device_engagement.png",
+  "session_transcript": "session_transcript.cbor",
+  "trust_anchor": "iaca_cert.pem",
+  "verify_at": "2014-01-01T00:00:00Z",
+  "elements": {
+    "family_name": "Doe",
+    "given_name": "Jane",
+    "birth_date": "1990-01-01",
+    "issue_date": "2013-06-24",
+    "expiry_date": "2033-06-24",
+    "issuing_country": "NO",
+    "issuing_authority": "Test Files DMV",
+    "document_number": "TF1372032",
+    "age_over_18": true,
+    "driving_privileges": [
+      {
+        "vehicle_category_code": "B",
+        "issue_date": "2013-06-24"
+      }
+    ]
+  },
+  "files": {
+    "device_response.cbor": {
+      "expect": "valid",
+      "fails": null
+    },
+    "device_response_tampered_element.cbor": {
+      "expect": "broken",
+      "fails": "digest"
+    },
+    "device_response_expired_mso.cbor": {
+      "expect": "broken",
+      "fails": "validity"
+    },
+    "device_response_other_session.cbor": {
+      "expect": "hostile",
+      "fails": "device signature"
+    }
+  }
+}
