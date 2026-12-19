@@ -1,0 +1,28 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/did/v1",
+    "https://w3id.org/security/multikey/v1",
+    "https://w3id.org/security/suites/jws-2020/v1"
+  ],
+  "id": "did:jwk:eyJrdHkiOiJFQyIsImNydiI6IlAtMjU2IiwieCI6IkZ0NUpiMDVVOWhNXzdOclJFeklETmlQZnVlZkx5WVBqd3RULUJKMEtlUmMiLCJ5IjoidGVEd3F6MVA3WUY0WXNRVUh4aVVySjFld3pFSWFKMXRSVE55N0xKaDgxdyIsInVzZSI6InNpZyJ9",
+  "verificationMethod": [
+    {
+      "id": "did:jwk:eyJrdHkiOiJFQyIsImNydiI6IlAtMjU2IiwieCI6IkZ0NUpiMDVVOWhNXzdOclJFeklETmlQZnVlZkx5WVBqd3RULUJKMEtlUmMiLCJ5IjoidGVEd3F6MVA3WUY0WXNRVUh4aVVySjFld3pFSWFKMXRSVE55N0xKaDgxdyIsInVzZSI6InNpZyJ9#0",
+      "type": "JsonWebKey2020",
+      "controller": "did:jwk:eyJrdHkiOiJFQyIsImNydiI6IlAtMjU2IiwieCI6IkZ0NUpiMDVVOWhNXzdOclJFeklETmlQZnVlZkx5WVBqd3RULUJKMEtlUmMiLCJ5IjoidGVEd3F6MVA3WUY0WXNRVUh4aVVySjFld3pFSWFKMXRSVE55N0xKaDgxdyIsInVzZSI6InNpZyJ9",
+      "publicKeyJwk": {
+        "kty": "EC",
+        "crv": "P-256",
+        "x": "Ft5Jb05U9hM_7NrREzIDNiPfuefLyYPjwtT-BJ0KeRc",
+        "y": "teDwqz1P7YF4YsQUHxiUrJ1ewzEIaJ1tRTNy7LJh81w",
+        "use": "sig"
+      }
+    }
+  ],
+  "authentication": [
+    "did:jwk:eyJrdHkiOiJFQyIsImNydiI6IlAtMjU2IiwieCI6IkZ0NUpiMDVVOWhNXzdOclJFeklETmlQZnVlZkx5WVBqd3RULUJKMEtlUmMiLCJ5IjoidGVEd3F6MVA3WUY0WXNRVUh4aVVySjFld3pFSWFKMXRSVE55N0xKaDgxdyIsInVzZSI6InNpZyJ9#0"
+  ],
+  "assertionMethod": [
+    "did:jwk:eyJrdHkiOiJFQyIsImNydiI6IlAtMjU2IiwieCI6IkZ0NUpiMDVVOWhNXzdOclJFeklETmlQZnVlZkx5WVBqd3RULUJKMEtlUmMiLCJ5IjoidGVEd3F6MVA3WUY0WXNRVUh4aVVySjFld3pFSWFKMXRSVE55N0xKaDgxdyIsInVzZSI6InNpZyJ9#0"
+  ]
+}

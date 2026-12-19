@@ -125,6 +125,7 @@ Folders starting with `_` hold metadata used to generate the files next to them:
   - `hash/` - `p4ssw0rd` as MD5/SHA, NTLM, md5crypt, apr1, sha256crypt, sha512crypt, bcrypt, Argon2id, scrypt, PBKDF2 (Django), LDAP SSHA, MySQL, PostgreSQL MD5 and SCRAM-SHA-256 (`hashes.json`); `shadow`, `passwd`, `.htpasswd`, `.pgpass`
   - `identity/`:
     - `otp/expected.json` - RFC 4226 HOTP and RFC 6238 TOTP (SHA-1/256/512) vectors, codes of the `image/barcode/qr/auth` otpauth secret at 2013-06-24T00:00:00Z
+    - `did/` - `did:web` (P-256 JsonWebKey2020 + Ed25519 Multikey, services), `did:key` Ed25519 and P-256, `did:jwk`, from `key/`; hostile service endpoints (metadata IP, localhost, `javascript:`, `file:`), id not matching the DID
     - `ldif/` - directory (base64, folded, non-ASCII DN, binary photo, SSHA `p4ssw0rd`), AD export with the Kerberos capture's accounts (SPN, `DONT_REQ_PREAUTH`), change records (`ldapmodify -n -f changes.ldif`), `file://`/`http://` value includes, broken
   - `kerberos/` - principals of `network/pcap/kerberos_*.pcap`: keytab (jane AES/RC4, svc_sql + `MSSQLSvc` SPN, legacy_app, krbtgt), ccache for jane with the capture's TGT and MSSQLSvc ticket (expired 2013), `krb5.conf`; `KRB5CCNAME=FILE:krb5cc_jane klist`, `ktutil -k test_files_example.keytab list`
   - `key/` - private/public keys: RSA 1024-4096, EC (P-256/384/521, secp256k1), Ed25519, Ed448, post-quantum ML-DSA, ML-KEM, SLH-DSA; PEM, DER, PKCS#1, SEC1, encrypted PKCS#8 (`p4ssw0rd`)

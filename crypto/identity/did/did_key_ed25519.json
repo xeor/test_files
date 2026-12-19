@@ -1,0 +1,28 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/did/v1",
+    "https://w3id.org/security/multikey/v1",
+    "https://w3id.org/security/suites/jws-2020/v1"
+  ],
+  "id": "did:key:z6MksGhd9nP1V7h9Mk8t6y8FmG1tvzLcs2YBhMFCEMSWH9sq",
+  "capabilityInvocation": [
+    "did:key:z6MksGhd9nP1V7h9Mk8t6y8FmG1tvzLcs2YBhMFCEMSWH9sq#z6MksGhd9nP1V7h9Mk8t6y8FmG1tvzLcs2YBhMFCEMSWH9sq"
+  ],
+  "capabilityDelegation": [
+    "did:key:z6MksGhd9nP1V7h9Mk8t6y8FmG1tvzLcs2YBhMFCEMSWH9sq#z6MksGhd9nP1V7h9Mk8t6y8FmG1tvzLcs2YBhMFCEMSWH9sq"
+  ],
+  "verificationMethod": [
+    {
+      "id": "did:key:z6MksGhd9nP1V7h9Mk8t6y8FmG1tvzLcs2YBhMFCEMSWH9sq#z6MksGhd9nP1V7h9Mk8t6y8FmG1tvzLcs2YBhMFCEMSWH9sq",
+      "type": "Multikey",
+      "controller": "did:key:z6MksGhd9nP1V7h9Mk8t6y8FmG1tvzLcs2YBhMFCEMSWH9sq",
+      "publicKeyMultibase": "z6MksGhd9nP1V7h9Mk8t6y8FmG1tvzLcs2YBhMFCEMSWH9sq"
+    }
+  ],
+  "authentication": [
+    "did:key:z6MksGhd9nP1V7h9Mk8t6y8FmG1tvzLcs2YBhMFCEMSWH9sq#z6MksGhd9nP1V7h9Mk8t6y8FmG1tvzLcs2YBhMFCEMSWH9sq"
+  ],
+  "assertionMethod": [
+    "did:key:z6MksGhd9nP1V7h9Mk8t6y8FmG1tvzLcs2YBhMFCEMSWH9sq#z6MksGhd9nP1V7h9Mk8t6y8FmG1tvzLcs2YBhMFCEMSWH9sq"
+  ]
+}

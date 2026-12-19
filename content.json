@@ -52,6 +52,7 @@
   "crypto/identity": "Identity and authentication objects",
   "crypto/identity/otp": "HOTP/TOTP test vectors (RFC 4226, RFC 6238, otpauth QR secret) in expected.json",
   "crypto/identity/ldif": "LDIF: directory, Active Directory export, change records, file:// include, broken",
+  "crypto/identity/did": "DID documents (did:web, did:key, did:jwk) for crypto/key keys",
   "crypto/kerberos": "Keytab, ccache and krb5.conf for the principals in the Kerberos capture",
   "crypto/key": "Private and public keys",
   "crypto/openpgp": "OpenPGP keys, signatures and encrypted messages",
@@ -11268,6 +11269,93 @@
    "password": "p4ssw0rd",
    "generator": [
     "crypto/hash/_script/hashes.py"
+   ]
+  },
+  "crypto/identity/did/broken_did_web_id_mismatch.json": {
+   "category": "crypto/identity/did",
+   "description": "broken did web id mismatch",
+   "expect": "broken",
+   "tags": [],
+   "size": 1498,
+   "sha256": "4d737bdc007e4c31bf44aa53e4a8bbfcc24b6e95e221263d0cdcc15f2ba32832",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "crypto/identity/_script/did.py"
+   ]
+  },
+  "crypto/identity/did/did_jwk_p256.json": {
+   "category": "crypto/identity/did",
+   "description": "did jwk p256",
+   "expect": "valid",
+   "tags": [],
+   "size": 1536,
+   "sha256": "c0b262630f825f12190fcf41927e689fc21fbe04fb5033bac8dcee0a1e937a27",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "crypto/identity/_script/did.py"
+   ]
+  },
+  "crypto/identity/did/did_key_ed25519.json": {
+   "category": "crypto/identity/did",
+   "description": "did key ed25519",
+   "expect": "valid",
+   "tags": [],
+   "size": 1142,
+   "sha256": "5480805f7e0442dee0d8610a68699d6196975b08c663b815a2bb2f93cfddb171",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "crypto/identity/_script/did.py"
+   ]
+  },
+  "crypto/identity/did/did_key_p256.json": {
+   "category": "crypto/identity/did",
+   "description": "did key p256",
+   "expect": "valid",
+   "tags": [],
+   "size": 1155,
+   "sha256": "6a297c99382f4e8d0dc1228be310647ae4df4118297e0227f69498dd5b673654",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "crypto/identity/_script/did.py"
+   ]
+  },
+  "crypto/identity/did/did_web_hostile_service_endpoints.json": {
+   "category": "crypto/identity/did",
+   "description": "did web hostile service endpoints",
+   "expect": "hostile",
+   "tags": [
+    "ssrf",
+    "xss"
+   ],
+   "size": 1710,
+   "sha256": "cdf8b49cf83d3d41f6f4d20df19f66a09680e1153f443ba01206a28de3324e3d",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "crypto/identity/_script/did.py"
+   ]
+  },
+  "crypto/identity/did/did_web_test_files_example.json": {
+   "category": "crypto/identity/did",
+   "description": "did web test files example",
+   "expect": "valid",
+   "tags": [],
+   "size": 1489,
+   "sha256": "a63cc63cef1f70575dd72f8ac14709ac597e63a6c1b9cc15bdfbb7a83e882db6",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "crypto/identity/_script/did.py"
    ]
   },
   "crypto/identity/ldif/active_directory_export.ldif": {

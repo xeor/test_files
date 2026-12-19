@@ -65,6 +65,7 @@ CATEGORIES = {
     'crypto/identity': 'Identity and authentication objects',
     'crypto/identity/otp': 'HOTP/TOTP test vectors (RFC 4226, RFC 6238, otpauth QR secret) in expected.json',
     'crypto/identity/ldif': 'LDIF: directory, Active Directory export, change records, file:// include, broken',
+    'crypto/identity/did': 'DID documents (did:web, did:key, did:jwk) for crypto/key keys',
     'crypto/kerberos': 'Keytab, ccache and krb5.conf for the principals in the Kerberos capture',
     'crypto/key': 'Private and public keys',
     'crypto/openpgp': 'OpenPGP keys, signatures and encrypted messages',
@@ -312,6 +313,7 @@ RULES = [
     ('crypto/kerberos/*.keytab', {'password': DEFAULT_PASSWORD, 'tags': ['private_key', 'kerberos']}),
     ('crypto/kerberos/krb5cc_*', {'tags': ['credential', 'kerberos', 'expired']}),
     ('crypto/identity/ldif/hostile_*', {'expect': 'hostile', 'tags': ['file_inclusion', 'ssrf']}),
+    ('crypto/identity/did/*hostile*', {'expect': 'hostile', 'tags': ['ssrf', 'xss']}),
     ('crypto/identity/ldif/*', {'tags': ['ldap']}),
     ('crypto/vpn/*', {'tags': ['fake_secret', 'private_key']}),
 ]

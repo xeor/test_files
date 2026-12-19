@@ -1,0 +1,55 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/did/v1",
+    "https://w3id.org/security/multikey/v1",
+    "https://w3id.org/security/suites/jws-2020/v1"
+  ],
+  "id": "did:web:attacker.test-files.example",
+  "alsoKnownAs": [
+    "https://test-files.example/"
+  ],
+  "service": [
+    {
+      "id": "did:web:test-files.example#linked-domain",
+      "type": "LinkedDomains",
+      "serviceEndpoint": "https://test-files.example/"
+    },
+    {
+      "id": "did:web:test-files.example#didcomm",
+      "type": "DIDCommMessaging",
+      "serviceEndpoint": {
+        "uri": "https://test-files.example/didcomm",
+        "accept": [
+          "didcomm/v2"
+        ]
+      }
+    }
+  ],
+  "verificationMethod": [
+    {
+      "id": "did:web:test-files.example#key-p256",
+      "type": "JsonWebKey2020",
+      "controller": "did:web:test-files.example",
+      "publicKeyJwk": {
+        "kty": "EC",
+        "crv": "P-256",
+        "x": "Ft5Jb05U9hM_7NrREzIDNiPfuefLyYPjwtT-BJ0KeRc",
+        "y": "teDwqz1P7YF4YsQUHxiUrJ1ewzEIaJ1tRTNy7LJh81w"
+      }
+    },
+    {
+      "id": "did:web:test-files.example#key-ed25519",
+      "type": "Multikey",
+      "controller": "did:web:test-files.example",
+      "publicKeyMultibase": "z6MksGhd9nP1V7h9Mk8t6y8FmG1tvzLcs2YBhMFCEMSWH9sq"
+    }
+  ],
+  "authentication": [
+    "did:web:test-files.example#key-p256",
+    "did:web:test-files.example#key-ed25519"
+  ],
+  "assertionMethod": [
+    "did:web:test-files.example#key-p256",
+    "did:web:test-files.example#key-ed25519"
+  ]
+}
