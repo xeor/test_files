@@ -1,0 +1,7 @@
+{
+  "hello": "Hei, verden",
+  "greeting": "Hei, {{name}}",
+  "save": "Lagre",
+  "files_one": "{{count}} fil",
+  "files_other": "{{count}} filer"
+}

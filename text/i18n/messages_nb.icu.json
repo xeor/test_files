@@ -1,0 +1,6 @@
+{
+  "hello": "Hei, verden",
+  "greeting": "Hei, {name}",
+  "save": "Lagre",
+  "files": "{count, plural, one {# fil} other {# filer}}"
+}
