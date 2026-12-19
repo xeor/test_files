@@ -42,6 +42,7 @@
   "crypto/certificate": "X.509 certificates",
   "crypto/certificate/chain": "Root -> intermediate -> leaf chain for test-files.example",
   "crypto/certificate/invalid": "Certificates that must fail validation",
+  "crypto/certificate/pki": "CRL, OCSP, RFC 3161 timestamp, CMS, Certificate Transparency, cross-signing, attribute certificate",
   "crypto/certificate/pqc": "Post-quantum certificates (ML-DSA, SLH-DSA, ML-KEM)",
   "crypto/certificate/variants": "Valid but unusual certificates",
   "crypto/encrypted": "Encrypted files (gpg, age, sops, KeePass, openssl enc)",
@@ -9345,6 +9346,7 @@
    "format": "data",
    "extension": "p7b",
    "generator": [
+    "crypto/certificate/_script/pki.py",
     "crypto/certificate/_script/variants.py"
    ]
   },
@@ -9359,6 +9361,7 @@
    "format": "PEM certificate",
    "extension": "pem",
    "generator": [
+    "crypto/certificate/_script/pki.py",
     "crypto/certificate/_script/variants.py"
    ]
   },
@@ -9373,6 +9376,7 @@
    "format": "PEM certificate",
    "extension": "pem",
    "generator": [
+    "crypto/certificate/_script/pki.py",
     "crypto/certificate/_script/variants.py"
    ]
   },
@@ -9389,6 +9393,7 @@
    "format": "ASCII text",
    "extension": "pem",
    "generator": [
+    "crypto/certificate/_script/pki.py",
     "crypto/certificate/_script/variants.py"
    ]
   },
@@ -9403,6 +9408,7 @@
    "format": "Certificate, Version=3",
    "extension": "der",
    "generator": [
+    "crypto/certificate/_script/pki.py",
     "crypto/certificate/_script/variants.py"
    ]
   },
@@ -9417,6 +9423,7 @@
    "format": "PEM certificate",
    "extension": "pem",
    "generator": [
+    "crypto/certificate/_script/pki.py",
     "crypto/certificate/_script/variants.py"
    ]
   },
@@ -9433,6 +9440,7 @@
    "format": "ASCII text",
    "extension": "pem",
    "generator": [
+    "crypto/certificate/_script/pki.py",
     "crypto/certificate/_script/variants.py"
    ]
   },
@@ -9464,8 +9472,7 @@
    "format": "PEM certificate",
    "extension": "pem",
    "generator": [
-    "crypto/certificate/_script/certificate.sh",
-    "crypto/certificate/_script/variants.py"
+    "crypto/certificate/_script/pki.py"
    ]
   },
   "crypto/certificate/chain/root_ca_key.pem": {
@@ -9481,8 +9488,7 @@
    "format": "ASCII text",
    "extension": "pem",
    "generator": [
-    "crypto/certificate/_script/certificate.sh",
-    "crypto/certificate/_script/variants.py"
+    "crypto/certificate/_script/pki.py"
    ]
   },
   "crypto/certificate/invalid/bad_signature.pem": {
@@ -9580,6 +9586,7 @@
    "format": "PEM certificate",
    "extension": "pem",
    "generator": [
+    "crypto/certificate/_script/pki.py",
     "crypto/certificate/_script/variants.py"
    ]
   },
@@ -9637,6 +9644,7 @@
    "extension": "pem",
    "generator": [
     "crypto/certificate/_script/certificate.sh",
+    "crypto/certificate/_script/pki.py",
     "crypto/certificate/_script/variants.py"
    ]
   },
@@ -9738,6 +9746,7 @@
    "extension": "pem",
    "generator": [
     "crypto/certificate/_script/certificate.sh",
+    "crypto/certificate/_script/pki.py",
     "crypto/certificate/_script/variants.py"
    ]
   },
@@ -9797,6 +9806,417 @@
    "extension": "pem",
    "generator": [
     "crypto/certificate/_script/variants.py"
+   ]
+  },
+  "crypto/certificate/pki/attribute_certificate_role_admin.der": {
+   "category": "crypto/certificate/pki",
+   "description": "attribute certificate role admin",
+   "expect": "valid",
+   "tags": [],
+   "size": 314,
+   "sha256": "086e3856a8b028b0c9a5ac369c683af12a1e8597063d33270931e9834d9345f9",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "der",
+   "generator": [
+    "crypto/certificate/_script/pki.py"
+   ]
+  },
+  "crypto/certificate/pki/cms_enveloped_to_leaf_lorem.p7m": {
+   "category": "crypto/certificate/pki",
+   "description": "cms enveloped to leaf lorem",
+   "expect": "valid",
+   "tags": [],
+   "size": 774,
+   "sha256": "331616f8a0b37afc0d57302ecb08c93a00a57c5cc05181b8e13efcfe44d8caea",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "p7m",
+   "generator": [
+    "crypto/certificate/_script/pki.py"
+   ]
+  },
+  "crypto/certificate/pki/cms_signed_attached_lorem.p7m": {
+   "category": "crypto/certificate/pki",
+   "description": "cms signed attached lorem",
+   "expect": "valid",
+   "tags": [],
+   "size": 1763,
+   "sha256": "5aa0607ceb928beaaa463e0d51b2aabf7530fdf1ee23f26f5b7a6afa8fc62fef",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "p7m",
+   "generator": [
+    "crypto/certificate/_script/pki.py"
+   ]
+  },
+  "crypto/certificate/pki/cms_signed_ber_indefinite_length_lorem.p7m": {
+   "category": "crypto/certificate/pki",
+   "description": "cms signed ber indefinite length lorem",
+   "expect": "valid",
+   "tags": [],
+   "size": 1766,
+   "sha256": "19eae218afdfd90dc9b8d503ddaa7628b86d604273cf519a698f6ec5058167d7",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "p7m",
+   "generator": [
+    "crypto/certificate/_script/pki.py"
+   ]
+  },
+  "crypto/certificate/pki/cms_signed_detached_lorem.p7s": {
+   "category": "crypto/certificate/pki",
+   "description": "cms signed detached lorem",
+   "expect": "valid",
+   "tags": [],
+   "size": 1301,
+   "sha256": "2c7fe84500ace678159c30246317ef3d834bda33a0d05a7caa8c6fb5ae1f549f",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "p7s",
+   "generator": [
+    "crypto/certificate/_script/pki.py"
+   ]
+  },
+  "crypto/certificate/pki/crl_empty.pem": {
+   "category": "crypto/certificate/pki",
+   "description": "crl empty",
+   "expect": "valid",
+   "tags": [],
+   "size": 357,
+   "sha256": "5087eb360ef9e874a0a4933fb0bb3dd40f8b3a287808b3a0983f3ff32a64a2d6",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "pem",
+   "generator": [
+    "crypto/certificate/_script/pki.py"
+   ]
+  },
+  "crypto/certificate/pki/crl_expired.pem": {
+   "category": "crypto/certificate/pki",
+   "description": "crl expired",
+   "expect": "broken",
+   "tags": [
+    "revocation"
+   ],
+   "size": 406,
+   "sha256": "828ce07c1152b32a5c7708635b8d1715ea2ef099451868db8f281763127450d8",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "pem",
+   "generator": [
+    "crypto/certificate/_script/pki.py"
+   ]
+  },
+  "crypto/certificate/pki/crl_revoked_leaf.crl": {
+   "category": "crypto/certificate/pki",
+   "description": "crl revoked leaf",
+   "expect": "valid",
+   "tags": [
+    "revocation"
+   ],
+   "size": 268,
+   "sha256": "b27b842cd996b8643cfafdf1ed5157b6fc4c6420f95cb48e67ade28995e08b1d",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "crl",
+   "generator": [
+    "crypto/certificate/_script/pki.py"
+   ]
+  },
+  "crypto/certificate/pki/crl_revoked_leaf.pem": {
+   "category": "crypto/certificate/pki",
+   "description": "crl revoked leaf",
+   "expect": "valid",
+   "tags": [
+    "revocation"
+   ],
+   "size": 414,
+   "sha256": "c94b1f0ff34461f2453ed8f79b618af12dd0c5078cc7d0a9650312a800f47201",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "pem",
+   "generator": [
+    "crypto/certificate/_script/pki.py"
+   ]
+  },
+  "crypto/certificate/pki/cross_root2_ca_cert.pem": {
+   "category": "crypto/certificate/pki",
+   "description": "cross root2 ca cert",
+   "expect": "valid",
+   "tags": [],
+   "size": 648,
+   "sha256": "f4b1a7a7681a550ea1cd8668d7295997a3c43bb6e22607676227c0091079b574",
+   "mime": "text/plain",
+   "format": "PEM certificate",
+   "extension": "pem",
+   "generator": [
+    "crypto/certificate/_script/pki.py"
+   ]
+  },
+  "crypto/certificate/pki/cross_signed_fullchain_via_root2.pem": {
+   "category": "crypto/certificate/pki",
+   "description": "cross signed fullchain via root2",
+   "expect": "valid",
+   "tags": [],
+   "size": 1951,
+   "sha256": "5d15d0e5a9dbd11c42341530d70f7abb2335f54b1f04bc3f70886b1e47e5d2bc",
+   "mime": "text/plain",
+   "format": "PEM certificate",
+   "extension": "pem",
+   "generator": [
+    "crypto/certificate/_script/pki.py"
+   ]
+  },
+  "crypto/certificate/pki/cross_signed_intermediate_by_root2.pem": {
+   "category": "crypto/certificate/pki",
+   "description": "cross signed intermediate by root2",
+   "expect": "valid",
+   "tags": [],
+   "size": 664,
+   "sha256": "f63d3faf98bf379cec58281e20e494371bf0445734a6b6b625cbeb5a8c506ccc",
+   "mime": "text/plain",
+   "format": "PEM certificate",
+   "extension": "pem",
+   "generator": [
+    "crypto/certificate/_script/pki.py"
+   ]
+  },
+  "crypto/certificate/pki/ct_certificate_with_embedded_sct.pem": {
+   "category": "crypto/certificate/pki",
+   "description": "ct certificate with embedded sct",
+   "expect": "valid",
+   "tags": [],
+   "size": 818,
+   "sha256": "c302700a7d9de91c1f2318e96aec92bf24140901b0349de901640f520b933c06",
+   "mime": "text/plain",
+   "format": "PEM certificate",
+   "extension": "pem",
+   "generator": [
+    "crypto/certificate/_script/pki.py"
+   ]
+  },
+  "crypto/certificate/pki/ct_leaf_key.pem": {
+   "category": "crypto/certificate/pki",
+   "description": "ct leaf key",
+   "expect": "valid",
+   "tags": [
+    "private_key"
+   ],
+   "size": 241,
+   "sha256": "1496642bddca0b6b1d52a6042e7da50a8580d114e05f8e8fe86d167a7fc95c60",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "pem",
+   "generator": [
+    "crypto/certificate/_script/pki.py"
+   ]
+  },
+  "crypto/certificate/pki/ct_log_public_key.pem": {
+   "category": "crypto/certificate/pki",
+   "description": "ct log public key",
+   "expect": "valid",
+   "tags": [
+    "private_key"
+   ],
+   "size": 178,
+   "sha256": "46fab11522a63cb003db3cb52a6b37cb0d01a482844461a60f6e32ccdc994363",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "pem",
+   "generator": [
+    "crypto/certificate/_script/pki.py"
+   ]
+  },
+  "crypto/certificate/pki/ct_precertificate.pem": {
+   "category": "crypto/certificate/pki",
+   "description": "ct precertificate",
+   "expect": "valid",
+   "tags": [],
+   "size": 652,
+   "sha256": "8ae79aafb3152d144208fee3787fd5beac60f0403431ac9ad3fa6650d58725fd",
+   "mime": "text/plain",
+   "format": "PEM certificate",
+   "extension": "pem",
+   "generator": [
+    "crypto/certificate/_script/pki.py"
+   ]
+  },
+  "crypto/certificate/pki/ct_sct_list.bin": {
+   "category": "crypto/certificate/pki",
+   "description": "ct sct list",
+   "expect": "valid",
+   "tags": [],
+   "size": 122,
+   "sha256": "58fda21f82848d115cdce29425ef4b1d4b20fbad5b0f7df7ef5728da89f08470",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "bin",
+   "generator": [
+    "crypto/certificate/_script/pki.py"
+   ]
+  },
+  "crypto/certificate/pki/ocsp_request_leaf.der": {
+   "category": "crypto/certificate/pki",
+   "description": "ocsp request leaf",
+   "expect": "valid",
+   "tags": [],
+   "size": 87,
+   "sha256": "f73fed0cc81472b99d198cde895fb5b6dd20da356ceab33f9dc5212e9754c90e",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "der",
+   "generator": [
+    "crypto/certificate/_script/pki.py"
+   ]
+  },
+  "crypto/certificate/pki/ocsp_response_expired.der": {
+   "category": "crypto/certificate/pki",
+   "description": "ocsp response expired",
+   "expect": "broken",
+   "tags": [
+    "revocation"
+   ],
+   "size": 283,
+   "sha256": "25b13426a402633e859249a98ab41e11164a04e1d56ccfc4edf42d7c33aab3e1",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "der",
+   "generator": [
+    "crypto/certificate/_script/pki.py"
+   ]
+  },
+  "crypto/certificate/pki/ocsp_response_good.der": {
+   "category": "crypto/certificate/pki",
+   "description": "ocsp response good",
+   "expect": "valid",
+   "tags": [],
+   "size": 282,
+   "sha256": "d53c7f7d5b87bb6a9cc563645a85f1eefdbcb5efbe69253305f8bdc1746f6e9b",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "der",
+   "generator": [
+    "crypto/certificate/_script/pki.py"
+   ]
+  },
+  "crypto/certificate/pki/ocsp_response_revoked.der": {
+   "category": "crypto/certificate/pki",
+   "description": "ocsp response revoked",
+   "expect": "valid",
+   "tags": [
+    "revocation"
+   ],
+   "size": 291,
+   "sha256": "49c70b7080d35fcca1a60b0ca5ead54560c9d2019e9fccb97f0a875028d9e099",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "der",
+   "generator": [
+    "crypto/certificate/_script/pki.py"
+   ]
+  },
+  "crypto/certificate/pki/ocsp_response_unauthorized.der": {
+   "category": "crypto/certificate/pki",
+   "description": "ocsp response unauthorized",
+   "expect": "valid",
+   "tags": [],
+   "size": 5,
+   "sha256": "bebe2853a3485d1c2e5c5be4249183e0ddaff9f87de71652371700a89d937128",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "der",
+   "generator": [
+    "crypto/certificate/_script/pki.py"
+   ]
+  },
+  "crypto/certificate/pki/revoked_leaf_cert.pem": {
+   "category": "crypto/certificate/pki",
+   "description": "revoked leaf cert",
+   "expect": "valid",
+   "tags": [
+    "revocation"
+   ],
+   "size": 639,
+   "sha256": "e8af865713d8f0c12620ee7c5ad90e5dcae3141efc7562ad268474bcedea09b6",
+   "mime": "text/plain",
+   "format": "PEM certificate",
+   "extension": "pem",
+   "generator": [
+    "crypto/certificate/_script/pki.py"
+   ]
+  },
+  "crypto/certificate/pki/revoked_leaf_key.pem": {
+   "category": "crypto/certificate/pki",
+   "description": "revoked leaf key",
+   "expect": "valid",
+   "tags": [
+    "private_key",
+    "revocation"
+   ],
+   "size": 241,
+   "sha256": "c4e742cee89c47a121facbbed9cd3592da3bf3291246d96270470e10d7cefa09",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "pem",
+   "generator": [
+    "crypto/certificate/_script/pki.py"
+   ]
+  },
+  "crypto/certificate/pki/timestamp_request_lorem.tsq": {
+   "category": "crypto/certificate/pki",
+   "description": "timestamp request lorem",
+   "expect": "valid",
+   "tags": [],
+   "size": 59,
+   "sha256": "b82b031d35d6a0c0f46227fdf945b6c3725b53589222db2f4a7dd5f0f54e93b6",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "tsq",
+   "generator": [
+    "crypto/certificate/_script/pki.py"
+   ]
+  },
+  "crypto/certificate/pki/timestamp_response_lorem.tsr": {
+   "category": "crypto/certificate/pki",
+   "description": "timestamp response lorem",
+   "expect": "valid",
+   "tags": [],
+   "size": 874,
+   "sha256": "4ba503148b84b436450b27c563db9ec060bf1e0cdeb638823fb8b279d025aac9",
+   "mime": "application/octet-stream",
+   "format": "DER Encoded Certificate request",
+   "extension": "tsr",
+   "generator": [
+    "crypto/certificate/_script/pki.py"
+   ]
+  },
+  "crypto/certificate/pki/timestamp_token_lorem.tst": {
+   "category": "crypto/certificate/pki",
+   "description": "timestamp token lorem",
+   "expect": "valid",
+   "tags": [],
+   "size": 866,
+   "sha256": "7b513d59fdb6824b45819499b99c3f6bbddb62a8702f2a4d007a416eb5238020",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "tst",
+   "generator": [
+    "crypto/certificate/_script/pki.py"
+   ]
+  },
+  "crypto/certificate/pki/tsa_cert.pem": {
+   "category": "crypto/certificate/pki",
+   "description": "tsa cert",
+   "expect": "valid",
+   "tags": [],
+   "size": 574,
+   "sha256": "9398a9a5f56649949368e2f8e353ccd17491149b4a27641b8724b46e6aa36a0a",
+   "mime": "text/plain",
+   "format": "PEM certificate",
+   "extension": "pem",
+   "generator": [
+    "crypto/certificate/_script/pki.py"
    ]
   },
   "crypto/certificate/pqc/ml_dsa_44_leaf_cert.pem": {
@@ -9915,6 +10335,7 @@
    "extension": "pem",
    "generator": [
     "crypto/certificate/_script/certificate.sh",
+    "crypto/certificate/_script/pki.py",
     "crypto/certificate/_script/variants.py"
    ]
   },
@@ -9932,6 +10353,7 @@
    "extension": "pem",
    "generator": [
     "crypto/certificate/_script/certificate.sh",
+    "crypto/certificate/_script/pki.py",
     "crypto/certificate/_script/variants.py"
    ]
   },
@@ -9947,6 +10369,7 @@
    "extension": "pem",
    "generator": [
     "crypto/certificate/_script/certificate.sh",
+    "crypto/certificate/_script/pki.py",
     "crypto/certificate/_script/variants.py"
    ]
   },
@@ -9964,6 +10387,7 @@
    "extension": "pem",
    "generator": [
     "crypto/certificate/_script/certificate.sh",
+    "crypto/certificate/_script/pki.py",
     "crypto/certificate/_script/variants.py"
    ]
   },
@@ -10107,6 +10531,7 @@
    "extension": "pem",
    "generator": [
     "crypto/certificate/_script/certificate.sh",
+    "crypto/certificate/_script/pki.py",
     "crypto/certificate/_script/variants.py"
    ]
   },
@@ -10124,6 +10549,7 @@
    "extension": "pem",
    "generator": [
     "crypto/certificate/_script/certificate.sh",
+    "crypto/certificate/_script/pki.py",
     "crypto/certificate/_script/variants.py"
    ]
   },
@@ -10139,6 +10565,7 @@
    "extension": "pem",
    "generator": [
     "crypto/certificate/_script/certificate.sh",
+    "crypto/certificate/_script/pki.py",
     "crypto/certificate/_script/variants.py"
    ]
   },
@@ -10156,6 +10583,7 @@
    "extension": "pem",
    "generator": [
     "crypto/certificate/_script/certificate.sh",
+    "crypto/certificate/_script/pki.py",
     "crypto/certificate/_script/variants.py"
    ]
   },
@@ -10171,6 +10599,7 @@
    "extension": "pem",
    "generator": [
     "crypto/certificate/_script/certificate.sh",
+    "crypto/certificate/_script/pki.py",
     "crypto/certificate/_script/variants.py"
    ]
   },
@@ -10188,6 +10617,7 @@
    "extension": "pem",
    "generator": [
     "crypto/certificate/_script/certificate.sh",
+    "crypto/certificate/_script/pki.py",
     "crypto/certificate/_script/variants.py"
    ]
   },
@@ -10203,6 +10633,7 @@
    "extension": "pem",
    "generator": [
     "crypto/certificate/_script/certificate.sh",
+    "crypto/certificate/_script/pki.py",
     "crypto/certificate/_script/variants.py"
    ]
   },
@@ -10220,6 +10651,7 @@
    "extension": "pem",
    "generator": [
     "crypto/certificate/_script/certificate.sh",
+    "crypto/certificate/_script/pki.py",
     "crypto/certificate/_script/variants.py"
    ]
   },
@@ -10235,6 +10667,7 @@
    "extension": "pem",
    "generator": [
     "crypto/certificate/_script/certificate.sh",
+    "crypto/certificate/_script/pki.py",
     "crypto/certificate/_script/variants.py"
    ]
   },
@@ -10252,6 +10685,7 @@
    "extension": "pem",
    "generator": [
     "crypto/certificate/_script/certificate.sh",
+    "crypto/certificate/_script/pki.py",
     "crypto/certificate/_script/variants.py"
    ]
   },
