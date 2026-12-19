@@ -1,0 +1,68 @@
+{
+ "scaling_attack_ok_1024_stop_at_128.png": {
+  "full size": "green \"OK\"",
+  "at 128x128 with point sampling": "red \"STOP\"",
+  "modified pixels": "rows 8i, 8i+3, 8i+4 x columns 8i, 8i+3, 8i+4 (14.1%); STOP is faintly visible at full size",
+  "mean abs diff at 128x128 (to STOP target, to clean OK)": {
+   "Pillow NEAREST": [
+    0.0,
+    32.08
+   ],
+   "Pillow BILINEAR (antialiased)": [
+    27.46,
+    4.87
+   ],
+   "Pillow LANCZOS": [
+    27.41,
+    4.69
+   ],
+   "cv2 INTER_NEAREST": [
+    0.0,
+    32.08
+   ],
+   "cv2 INTER_LINEAR": [
+    0.0,
+    32.08
+   ],
+   "cv2 INTER_AREA": [
+    27.41,
+    4.78
+   ]
+  }
+ },
+ "alpha_trick_safe_on_white_evil_on_black.png": {
+  "over white": "\"SAFE\"",
+  "over black": "\"EVIL\"",
+  "alpha dropped (RGB only)": "\"EVIL\" with grey traces of \"SAFE\"",
+  "mean abs diff over white vs SAFE": 0.01,
+  "mean abs diff over black vs EVIL": 0.01
+ },
+ "apng_default_image_differs_from_animation.png": {
+  "default image (IDAT, no fcTL)": "\"STATIC\" black on white: shown by PNG decoders without APNG support",
+  "animation": [
+   "ANIM 1",
+   "ANIM 2",
+   "ANIM 3"
+  ],
+  "frames reported by Pillow (counts the default image)": 4,
+  "delay ms": 500
+ },
+ "gama_trick_hidden_text_0.02.png": {
+  "stored": "\"PLAIN\" dark on white; \"HIDDEN\" stored as 245 on 255",
+  "gAMA": 0.02,
+  "without gAMA (Pillow, most image libraries)": "\"PLAIN\" only; HIDDEN is 4 % darker than white",
+  "with gAMA, display gamma 2.2 (browsers that honour gAMA)": "HIDDEN at 103 on 255"
+ },
+ "acropalypse_cropped_with_original_tail.png": {
+  "shown": [
+   480,
+   120
+  ],
+  "original": [
+   480,
+   360
+  ],
+  "bytes after IEND": 9828,
+  "reading": "the tail is the end of the original IDAT stream; acropalypse recovery tools rebuild the cropped-away rows (red text)"
+ }
+}
