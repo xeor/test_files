@@ -1,0 +1,46 @@
+{
+ "blue_red_square_200x200.xcf": {
+  "GIMP": "GNU Image Manipulation Program version 3.0.4",
+  "file": "GIMP XCF image data, version 011, 200 x 200, RGB Color",
+  "GIMP reload": [
+   "layers ['red square', 'blue background']"
+  ],
+  "ImageMagick": "blue_red_square_200x200.xcf[0] XCF 200x200 200x200+0+0 8-bit sRGB 0.000u 0:00.000\nblue_red_square_200x200.xcf[1] XCF 100x100 100x100+50+50 8-bit sRGB 0.000u 0:0"
+ },
+ "blue_red_square_200x200.kra": {
+  "Krita": "krita 5.2.9",
+  "source": "blue_red_square_200x200.ora",
+  "mergedimage.png equals the composite": true,
+  "layers in maindoc.xml": 2,
+  "zip entries": 13
+ },
+ "blue_red_square_200x200_lossless.jxr": {
+  "JxrDecApp mean abs diff": 0.0,
+  "file": "JPEG-XR Image, codestream present, spatial xform=TL, short header, 200x200, bitdepth=1-WHITE=1, colorfmt=YONLY"
+ },
+ "blue_red_square_200x200.flif": {
+  "flif -d mean abs diff": 0.0,
+  "file": "FLIF image data, 4294934855x4294934855, 8-bit/color,, RGB, interlaced"
+ },
+ "red_green_blue_animated_200x200.jxl": {
+  "source": "red_green_blue_animated_200x200.png (APNG)",
+  "jxlinfo": [
+   "JPEG XL animation, 200x200, (possibly) lossless, 8-bit RGB",
+   "Color space: RGB, D65, sRGB primaries, sRGB transfer function, rendering intent: Relative",
+   "frame: full image size, duration: 500.0 ms",
+   "frame: full image size, duration: 500.0 ms",
+   "frame: full image size, duration: 500.0 ms",
+   "Animation length: 1.500 seconds (looping)"
+  ]
+ },
+ "blue_red_square_200x200_rgba8_srgb.ktx2": {
+  "ktx validate exit": 0,
+  "ktx validate": "",
+  "ktx extract mean abs diff": 0.0
+ },
+ "blue_red_square_200x200_basis_lz.ktx2": {
+  "ktx validate exit": 0,
+  "ktx": "ktx version: v4.4.2",
+  "transcoded to rgba8, mean abs diff": 4.188
+ }
+}

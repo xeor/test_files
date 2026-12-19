@@ -81,6 +81,9 @@ def read16(path):
 
 def formats():
     type_dir = image_dir / 'type'
+    for name in ('blue_red_square_200x200.xcf', 'blue_red_square_200x200.kra', 'blue_red_square_200x200_lossless.jxr',
+                 'blue_red_square_200x200.flif', 'red_green_blue_animated_200x200.jxl', 'blue_red_square_200x200_basis_lz.ktx2'):
+        (type_dir / name).unlink(missing_ok=True)  # flif and others refuse to overwrite
     square = square_rgb()
     results = {}
 
