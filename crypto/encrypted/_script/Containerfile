@@ -1,0 +1,13 @@
+# Ansible Vault, LibreOffice (UNO), msoffcrypto-tool, qpdf/pikepdf, pass, git-crypt, restic, borg, KeePassXC
+# for crypto/encrypted. Run: _script/container.sh crypto/encrypted
+# $BUILDPLATFORM: the amd64 pins elsewhere leave an amd64 debian:trixie-slim in local storage; restic crashes emulated
+FROM --platform=$BUILDPLATFORM docker.io/library/debian:trixie-slim
+RUN apt-get update && apt-get install -y --no-install-recommends \
+      ansible-core python3 python3-venv python3-uno python3-pikepdf qpdf \
+      libreoffice-writer-nogui libreoffice-calc-nogui libreoffice-impress-nogui \
+      gnupg pass git git-crypt restic borgbackup keepassxc-minimal ca-certificates \
+ && rm -rf /var/lib/apt/lists/*
+RUN python3 -m venv --system-site-packages /opt/venv \
+ && /opt/venv/bin/pip install --no-cache-dir msoffcrypto-tool pykeepass pycryptodome
+ENV PATH=/opt/venv/bin:$PATH
+CMD ["sh", "_script/container_build.sh"]

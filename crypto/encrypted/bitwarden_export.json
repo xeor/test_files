@@ -1,0 +1,110 @@
+{
+  "encrypted": false,
+  "folders": [
+    {
+      "id": "662a1bf8-18e1-514a-b523-5783cf1bad93",
+      "name": "test-files"
+    }
+  ],
+  "items": [
+    {
+      "id": "e545a4ec-033f-5630-89ea-c505e5f378ef",
+      "organizationId": null,
+      "folderId": "662a1bf8-18e1-514a-b523-5783cf1bad93",
+      "type": 1,
+      "reprompt": 0,
+      "name": "test-files.example",
+      "notes": "Fake login",
+      "favorite": false,
+      "login": {
+        "fido2Credentials": [],
+        "uris": [
+          {
+            "match": null,
+            "uri": "https://test-files.example/login"
+          }
+        ],
+        "username": "jane",
+        "password": "p4ssw0rd",
+        "totp": "otpauth://totp/test-files.example:jane?secret=GEZDGNBVGY3TQOJQGEZDGNBVGY3TQOJQ&issuer=test-files.example"
+      },
+      "collectionIds": null,
+      "revisionDate": "2013-06-24T00:00:00.000Z",
+      "creationDate": "2013-06-24T00:00:00.000Z",
+      "deletedDate": null,
+      "passwordHistory": null
+    },
+    {
+      "id": "71a47588-b7df-5fe7-a35e-6ad3bc50b208",
+      "organizationId": null,
+      "folderId": "662a1bf8-18e1-514a-b523-5783cf1bad93",
+      "type": 1,
+      "reprompt": 0,
+      "name": "Mail",
+      "notes": null,
+      "favorite": false,
+      "login": {
+        "fido2Credentials": [],
+        "uris": [
+          {
+            "match": null,
+            "uri": "https://mail.test-files.example/"
+          }
+        ],
+        "username": "jane@test-files.example",
+        "password": "FAKE-mail-0000",
+        "totp": null
+      },
+      "collectionIds": null,
+      "revisionDate": "2013-06-24T00:00:00.000Z",
+      "creationDate": "2013-06-24T00:00:00.000Z",
+      "deletedDate": null,
+      "passwordHistory": null
+    },
+    {
+      "id": "c3953c70-15ac-515f-bcd9-0afdfea10238",
+      "organizationId": null,
+      "folderId": "662a1bf8-18e1-514a-b523-5783cf1bad93",
+      "type": 1,
+      "reprompt": 0,
+      "name": "API key",
+      "notes": "Same fake value as _sourcefiles/secrets.yaml",
+      "favorite": false,
+      "login": {
+        "fido2Credentials": [],
+        "uris": [],
+        "username": "svc_api",
+        "password": "FAKE-0000-1111-2222-3333",
+        "totp": null
+      },
+      "collectionIds": null,
+      "revisionDate": "2013-06-24T00:00:00.000Z",
+      "creationDate": "2013-06-24T00:00:00.000Z",
+      "deletedDate": null,
+      "passwordHistory": null
+    },
+    {
+      "id": "04add1f8-cfb3-5035-a3a2-7827f4e290b2",
+      "organizationId": null,
+      "folderId": "662a1bf8-18e1-514a-b523-5783cf1bad93",
+      "type": 3,
+      "reprompt": 0,
+      "name": "Test card",
+      "notes": "Visa test number",
+      "favorite": false,
+      "card": {
+        "cardholderName": "Jane Doe",
+        "brand": "Visa",
+        "number": "4111111111111111",
+        "expMonth": "12",
+        "expYear": "2030",
+        "code": "123"
+      },
+      "collectionIds": null,
+      "revisionDate": "2013-06-24T00:00:00.000Z",
+      "creationDate": "2013-06-24T00:00:00.000Z",
+      "deletedDate": null,
+      "passwordHistory": null
+    }
+  ]
+}
