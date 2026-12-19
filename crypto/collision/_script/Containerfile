@@ -1,0 +1,17 @@
+# hashclash md5_fastcoll and the SHAttered PDFs (SHA-256 pinned) for crypto/collision. Run: _script/container.sh crypto/collision
+FROM docker.io/library/debian:trixie-slim
+RUN apt-get update && apt-get install -y --no-install-recommends \
+      g++ git ca-certificates curl python3 libboost-program-options-dev libboost-filesystem-dev \
+ && rm -rf /var/lib/apt/lists/*
+# configure fails on trixie's Boost.Serialization; md5_fastcoll does not need it, so build it alone
+RUN git init -q /opt/hashclash && cd /opt/hashclash \
+ && git fetch -q --depth 1 https://github.com/cr-marcstevens/hashclash 3fa10cbf8e9b69f312fc7a4dbf14ca3f1d3858db \
+ && git checkout -q FETCH_HEAD && touch lib/hashclash/config.h \
+ && g++ -O2 -DNOSERIALIZATION -Ilib -o /usr/local/bin/md5_fastcoll src/md5fastcoll/*.cpp lib/hashclash/timer.cpp \
+      -lboost_program_options -lboost_filesystem
+RUN mkdir /opt/shattered && cd /opt/shattered \
+ && curl -fsSLO https://shattered.io/static/shattered-1.pdf && curl -fsSLO https://shattered.io/static/shattered-2.pdf \
+ && printf '%s\n' \
+      '2bb787a73e37352f92383abe7e2902936d1059ad9f1ba6daaa9c1e58ee6970d0  shattered-1.pdf' \
+      'd4488775d29bdef7993367d541064dbdda50d383f89f0aa13a6ff2e0894ba5ff  shattered-2.pdf' | sha256sum -c
+CMD ["sh", "_script/container_build.sh"]
