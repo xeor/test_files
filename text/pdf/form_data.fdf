@@ -1,0 +1,8 @@
+%FDF-1.2
+%‚„œ”
+1 0 obj
+<< /FDF << /F (../edge_case/pdf_acroform_fields.pdf) /Fields [ << /T (name) /V (Kari Nordmann) >> << /T (consent) /V /Yes >> ] >> >>
+endobj
+trailer
+<< /Root 1 0 R >>
+%%EOF

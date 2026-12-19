@@ -1,0 +1,39 @@
+%PDF-1.7
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R /Annots [6 0 R] >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 203 >>
+stream
+BT /F1 12 Tf 16.8 TL 72 700 Td (GoToR: opens \\\\example.invalid\\test_files\\remote.pdf \(SMB, NTLM leak on Windows\)) Tj T* (Click the box to trigger the action.) Tj ET
+0 0 1 RG 2 w 66 640 480 90 re S
+
+endstream
+endobj
+6 0 obj
+<< /Type /Annot /Subtype /Link /Rect [66 640 546 730] /Border [0 0 0] /A << /S /GoToR /F << /Type /Filespec /F (\\\\example.invalid\\test_files\\remote.pdf) >> /D [0 /Fit] /NewWindow true >> >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000263 00000 n 
+0000000333 00000 n 
+0000000587 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+796
+%%EOF

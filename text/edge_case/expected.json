@@ -15,5 +15,94 @@
    "/etc/passwd in PDF": false,
    "first error": "! LaTeX Error: File `/etc/passwd.tex' not found."
   }
+ },
+ "text/edge_case/pdf_action_gotor_unc_path.pdf": {
+  "pikepdf 10.18.5 (libqpdf 12.4.2)": "opened, 1 page(s), 203 content bytes",
+  "pypdf": "opened, 1 page(s), 117 text characters"
+ },
+ "text/edge_case/pdf_action_submitform_url.pdf": {
+  "pikepdf 10.18.5 (libqpdf 12.4.2)": "opened, 1 page(s), 196 content bytes",
+  "pypdf": "opened, 1 page(s), 116 text characters"
+ },
+ "text/edge_case/pdf_action_importdata_unc_path.pdf": {
+  "pikepdf 10.18.5 (libqpdf 12.4.2)": "opened, 1 page(s), 191 content bytes",
+  "pypdf": "opened, 1 page(s), 107 text characters"
+ },
+ "text/edge_case/pdf_uri_file_scheme_unc_host.pdf": {
+  "pikepdf 10.18.5 (libqpdf 12.4.2)": "opened, 1 page(s), 192 content bytes",
+  "pypdf": "opened, 1 page(s), 110 text characters"
+ },
+ "text/edge_case/pdf_page_tree_cycle.pdf": {
+  "pikepdf 10.18.5 (libqpdf 12.4.2)": {
+   "error": "pikepdf._core.PdfError: text/edge_case/pdf_page_tree_cycle.pdf (object 2 0): Loop detected in /Pages structure (getAllPages)"
+  },
+  "pypdf": {
+   "error": "pypdf.errors.PdfReadError: Detected cyclic page references."
+  }
+ },
+ "text/edge_case/pdf_flate_bomb_content_100mib.pdf": {
+  "pikepdf 10.18.5 (libqpdf 12.4.2)": "opened, 1 page(s), 104857600 content bytes",
+  "pypdf": "opened, 1 page(s), 0 text characters"
+ },
+ "text/edge_case/pdf_stream_length_beyond_eof.pdf": {
+  "pikepdf 10.18.5 (libqpdf 12.4.2)": "opened, 1 page(s), 70 content bytes",
+  "pypdf": {
+   "error": "pypdf.errors.LimitReachedError: Declared stream length of 2147483647 exceeds maximum allowed length."
+  }
+ },
+ "text/pdf/image_filters_ccitt_jbig2_jpx_dct_flate.pdf": {
+  "black fraction": 0.4629,
+  "page points = pixels at 72 dpi; origin bottom left": {
+   "CCITTFaxDecode (G4)": {
+    "x": 72,
+    "y": 620,
+    "width": 200,
+    "height": 100
+   },
+   "JBIG2Decode (MMR)": {
+    "x": 332,
+    "y": 620,
+    "width": 200,
+    "height": 100
+   },
+   "JPXDecode": {
+    "x": 72,
+    "y": 460,
+    "width": 200,
+    "height": 100
+   },
+   "DCTDecode": {
+    "x": 332,
+    "y": 460,
+    "width": 200,
+    "height": 100
+   },
+   "FlateDecode": {
+    "x": 72,
+    "y": 300,
+    "width": 200,
+    "height": 100
+   }
+  }
+ },
+ "text/edge_case/pdf_signed_then_content_changed.pdf": {
+  "pyHanko 0.38.2 validate_pdf_signature": {
+   "intact": true,
+   "valid": true,
+   "coverage": "ENTIRE_REVISION",
+   "modification_level": "OTHER",
+   "docmdp_ok": false,
+   "bottom_line": false
+  }
+ },
+ "text/edge_case/pdf_shadow_attack_hide_and_replace.pdf": {
+  "pyHanko 0.38.2 validate_pdf_signature": {
+   "intact": true,
+   "valid": true,
+   "coverage": "ENTIRE_REVISION",
+   "modification_level": "OTHER",
+   "docmdp_ok": false,
+   "bottom_line": false
+  }
  }
 }

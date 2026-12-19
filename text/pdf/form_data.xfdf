@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xfdf xmlns="http://ns.adobe.com/xfdf/" xml:space="preserve">
+  <f href="../edge_case/pdf_acroform_fields.pdf"/>
+  <fields>
+    <field name="name"><value>Kari Nordmann</value></field>
+    <field name="consent"><value>Yes</value></field>
+  </fields>
+</xfdf>

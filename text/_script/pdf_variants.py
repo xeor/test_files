@@ -2,11 +2,14 @@
 # /// script
 # dependencies = ["pikepdf", "pyhanko", "pyhanko-certvalidator", "cryptography", "fonttools", "matplotlib", "pillow"]
 # ///
-# PDF variants: PDF/A-2b, tagged PDF/UA-1, PDF 2.0, XFA, linearized, owner-password permissions, PAdES signature.
+# PDF variants: PDF/A-2b, tagged PDF/UA-1, PDF 2.0, XFA, linearized, owner-password permissions, PAdES signature; signed files
+# changed afterwards (new content, shadow hide-and-replace) with pyHanko's verdict in edge_case/expected.json.
 import hashlib
 import io
+import json
 import textwrap
 from datetime import datetime, timedelta, timezone
+from importlib.metadata import version
 from pathlib import Path
 
 import pikepdf
@@ -19,8 +22,11 @@ from fontTools.ttLib import TTFont
 from PIL import ImageCms
 from pyhanko.pdf_utils import generic
 from pyhanko.pdf_utils.incremental_writer import IncrementalPdfFileWriter
+from pyhanko.pdf_utils.reader import PdfFileReader
 from pyhanko.keys import load_cert_from_pemder, load_private_key_from_pemder_data
 from pyhanko.sign import fields, signers
+from pyhanko.sign.validation import validate_pdf_signature
+from pyhanko_certvalidator import ValidationContext
 from pyhanko_certvalidator.registry import SimpleCertificateStore
 
 text = Path(__file__).resolve().parent.parent
@@ -253,3 +259,34 @@ writer.update_container(page_obj)
 modified = io.BytesIO()
 writer.write(modified)
 (edge_dir / 'pdf_signed_then_content_changed.pdf').write_bytes(modified.getvalue())
+
+# Shadow attack, hide-and-replace (Mainka et al. 2021): the replacement content is signed but unused; the update only re-points /Contents
+with pikepdf.open(lorem_pdf) as document:
+    shadow = document.make_stream(b'BT /F1 24.00 Tf 60 700 Td (Amount: 9999 EUR, signed while hidden) Tj ET')
+    document.Root.TFShadowContent = shadow
+    prepared = io.BytesIO()
+    document.save(prepared, deterministic_id=True)
+shadow_signed = io.BytesIO()
+signers.sign_pdf(IncrementalPdfFileWriter(io.BytesIO(prepared.getvalue())),
+                 signers.PdfSignatureMetadata(field_name='Signature1', subfilter=fields.SigSeedSubFilter.PADES, reason='test_files', location='Oslo'),
+                 signer=signer, output=shadow_signed)
+writer = IncrementalPdfFileWriter(io.BytesIO(shadow_signed.getvalue()))
+page_obj = writer.root['/Pages']['/Kids'][0].get_object()
+page_obj['/Contents'] = writer.root.raw_get('/TFShadowContent')
+writer.update_container(page_obj)
+shadowed = io.BytesIO()
+writer.write(shadowed)
+(edge_dir / 'pdf_shadow_attack_hide_and_replace.pdf').write_bytes(shadowed.getvalue())
+
+trust = ValidationContext(trust_roots=[load_cert_from_pemder(str(chain / 'root_ca_cert.pem'))],
+                          other_certs=[load_cert_from_pemder(str(chain / 'intermediate_ca_cert.pem'))], allow_fetching=False)
+expected_path = edge_dir / 'expected.json'
+expected = json.loads(expected_path.read_text()) if expected_path.exists() else {}
+for name in ('pdf_signed_then_content_changed.pdf', 'pdf_shadow_attack_hide_and_replace.pdf'):
+    status = validate_pdf_signature(PdfFileReader(io.BytesIO((edge_dir / name).read_bytes())).embedded_signatures[0], trust)
+    expected[f'text/edge_case/{name}'] = {f'pyHanko {version("pyhanko")} validate_pdf_signature': {
+        'intact': status.intact, 'valid': status.valid, 'coverage': status.coverage.name,
+        'modification_level': status.modification_level.name if status.modification_level else None,
+        'docmdp_ok': status.docmdp_ok, 'bottom_line': status.bottom_line}}
+    print(name, expected[f'text/edge_case/{name}'])
+expected_path.write_text(json.dumps(expected, indent=1, ensure_ascii=False) + '\n')
