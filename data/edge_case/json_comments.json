@@ -1,0 +1,4 @@
+{
+  // line comment
+  "country": "china" /* block */
+}

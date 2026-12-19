@@ -1,0 +1,12 @@
+defaults: &defaults
+  data_age: 2013-06-24
+  languages: [english]
+usa:
+  <<: *defaults
+  population: 316116000
+uk:
+  <<: *defaults
+  population: 63181775
+  languages: [english, welsh]
+alias_of_scalar: &n 5
+reuse: *n

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<c:countries xmlns:c="https://test-files.example/ns/country" xmlns="https://test-files.example/ns/default">
+  <c:country name="china"><population>135404000</population></c:country>
+  <c:country xmlns:c="https://test-files.example/ns/OTHER" name="india"><population>1210569573</population></c:country>
+  <country xmlns="" name="usa"><population>316116000</population></country>
+</c:countries>

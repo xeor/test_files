@@ -1,0 +1,997 @@
+{
+  "countryinfo_to_tsv.xsl": {
+    "input": "xml_xsd_valid.xml",
+    "lxml output": "india\t1210569573\nusa\t316116000\nindonesia\t237641326\nbrazil\t193946886\nchina\t135404000\n"
+  },
+  "csv_dialect_01_rfc4180_crlf.csv": {
+    "csv.Sniffer guess": {
+      "delimiter": ",",
+      "doublequote": true,
+      "quotechar": "\""
+    },
+    "dialect": {
+      "delimiter": ",",
+      "doublequote": true,
+      "lineterminator": "\r\n",
+      "quotechar": "\"",
+      "quoting": "MINIMAL"
+    },
+    "encoding": "utf-8",
+    "naive utf-8 + default csv.reader, first 2 rows": {
+      "ok": [
+        [
+          "country",
+          "population",
+          "note"
+        ],
+        [
+          "china",
+          "135404000",
+          "says \"ni hao\""
+        ]
+      ]
+    },
+    "rows": [
+      [
+        "country",
+        "population",
+        "note"
+      ],
+      [
+        "china",
+        "135404000",
+        "says \"ni hao\""
+      ],
+      [
+        "india",
+        "1210569573",
+        "hindi, english"
+      ],
+      [
+        "norway",
+        "5000000",
+        "æøå; line\nbreak"
+      ]
+    ]
+  },
+  "csv_dialect_02_excel_semicolon_sep_line.csv": {
+    "csv.Sniffer guess": {
+      "delimiter": ";",
+      "doublequote": true,
+      "quotechar": "\""
+    },
+    "dialect": {
+      "delimiter": ";",
+      "doublequote": true,
+      "lineterminator": "\r\n",
+      "quotechar": "\"",
+      "quoting": "MINIMAL"
+    },
+    "encoding": "cp1252",
+    "naive utf-8 + default csv.reader, first 2 rows": {
+      "ok": [
+        [
+          "sep=;"
+        ],
+        [
+          "country;population;note"
+        ]
+      ]
+    },
+    "prefix": "sep=;\r\n",
+    "rows": [
+      [
+        "country",
+        "population",
+        "note"
+      ],
+      [
+        "china",
+        "135404000",
+        "says \"ni hao\""
+      ],
+      [
+        "india",
+        "1210569573",
+        "hindi, english"
+      ],
+      [
+        "norway",
+        "5000000",
+        "æøå; line\nbreak"
+      ]
+    ]
+  },
+  "csv_dialect_03_excel_unicode_text_utf16le_tab.txt": {
+    "csv.Sniffer guess": {
+      "delimiter": "\t",
+      "doublequote": true,
+      "quotechar": "\""
+    },
+    "dialect": {
+      "delimiter": "\t",
+      "doublequote": true,
+      "lineterminator": "\r\n",
+      "quotechar": "\"",
+      "quoting": "MINIMAL"
+    },
+    "encoding": "utf-16",
+    "naive utf-8 + default csv.reader, first 2 rows": {
+      "ok": [
+        [
+          "��c\u0000o\u0000u\u0000n\u0000t\u0000r\u0000y\u0000\t\u0000p\u0000o\u0000p\u0000u\u0000l\u0000a\u0000t\u0000i\u0000o\u0000n\u0000\t\u0000n\u0000o\u0000t\u0000e\u0000"
+        ],
+        [
+          "\u0000"
+        ]
+      ]
+    },
+    "rows": [
+      [
+        "country",
+        "population",
+        "note"
+      ],
+      [
+        "china",
+        "135404000",
+        "says \"ni hao\""
+      ],
+      [
+        "india",
+        "1210569573",
+        "hindi, english"
+      ],
+      [
+        "norway",
+        "5000000",
+        "æøå; line\nbreak"
+      ]
+    ]
+  },
+  "csv_dialect_04_pipe.csv": {
+    "csv.Sniffer guess": {
+      "delimiter": "|",
+      "doublequote": true,
+      "quotechar": "\""
+    },
+    "dialect": {
+      "delimiter": "|",
+      "doublequote": true,
+      "lineterminator": "\n",
+      "quotechar": "\"",
+      "quoting": "MINIMAL"
+    },
+    "encoding": "utf-8",
+    "naive utf-8 + default csv.reader, first 2 rows": {
+      "ok": [
+        [
+          "country|population|note"
+        ],
+        [
+          "china|135404000|\"says \"\"ni hao\"\"\""
+        ]
+      ]
+    },
+    "rows": [
+      [
+        "country",
+        "population",
+        "note"
+      ],
+      [
+        "china",
+        "135404000",
+        "says \"ni hao\""
+      ],
+      [
+        "india",
+        "1210569573",
+        "hindi, english"
+      ],
+      [
+        "norway",
+        "5000000",
+        "æøå; line\nbreak"
+      ]
+    ]
+  },
+  "csv_dialect_05_single_quote.csv": {
+    "csv.Sniffer guess": {
+      "delimiter": ",",
+      "doublequote": false,
+      "quotechar": "'"
+    },
+    "dialect": {
+      "delimiter": ",",
+      "doublequote": true,
+      "lineterminator": "\n",
+      "quotechar": "'",
+      "quoting": "MINIMAL"
+    },
+    "encoding": "utf-8",
+    "naive utf-8 + default csv.reader, first 2 rows": {
+      "ok": [
+        [
+          "country",
+          "population",
+          "note"
+        ],
+        [
+          "china",
+          "135404000",
+          "says \"ni hao\""
+        ]
+      ]
+    },
+    "rows": [
+      [
+        "country",
+        "population",
+        "note"
+      ],
+      [
+        "china",
+        "135404000",
+        "says \"ni hao\""
+      ],
+      [
+        "india",
+        "1210569573",
+        "hindi, english"
+      ],
+      [
+        "norway",
+        "5000000",
+        "æøå; line\nbreak"
+      ]
+    ]
+  },
+  "csv_dialect_06_backslash_escape.csv": {
+    "csv.Sniffer guess": {
+      "delimiter": ",",
+      "doublequote": false,
+      "quotechar": "\""
+    },
+    "dialect": {
+      "delimiter": ",",
+      "doublequote": false,
+      "escapechar": "\\",
+      "lineterminator": "\n",
+      "quotechar": "\"",
+      "quoting": "MINIMAL"
+    },
+    "encoding": "utf-8",
+    "naive utf-8 + default csv.reader, first 2 rows": {
+      "ok": [
+        [
+          "country",
+          "population",
+          "note"
+        ],
+        [
+          "china",
+          "135404000",
+          "says \\\"ni hao\\\""
+        ]
+      ]
+    },
+    "rows": [
+      [
+        "country",
+        "population",
+        "note"
+      ],
+      [
+        "china",
+        "135404000",
+        "says \"ni hao\""
+      ],
+      [
+        "india",
+        "1210569573",
+        "hindi, english"
+      ],
+      [
+        "norway",
+        "5000000",
+        "æøå; line\nbreak"
+      ]
+    ]
+  },
+  "csv_dialect_07_quote_all_lf.csv": {
+    "csv.Sniffer guess": {
+      "delimiter": ",",
+      "doublequote": true,
+      "quotechar": "\""
+    },
+    "dialect": {
+      "delimiter": ",",
+      "doublequote": true,
+      "lineterminator": "\n",
+      "quotechar": "\"",
+      "quoting": "ALL"
+    },
+    "encoding": "utf-8",
+    "naive utf-8 + default csv.reader, first 2 rows": {
+      "ok": [
+        [
+          "country",
+          "population",
+          "note"
+        ],
+        [
+          "china",
+          "135404000",
+          "says \"ni hao\""
+        ]
+      ]
+    },
+    "rows": [
+      [
+        "country",
+        "population",
+        "note"
+      ],
+      [
+        "china",
+        "135404000",
+        "says \"ni hao\""
+      ],
+      [
+        "india",
+        "1210569573",
+        "hindi, english"
+      ],
+      [
+        "norway",
+        "5000000",
+        "æøå; line\nbreak"
+      ]
+    ]
+  },
+  "csv_dialect_08_space_after_delimiter.csv": {
+    "csv.Sniffer guess": {
+      "delimiter": ",",
+      "doublequote": true,
+      "quotechar": "\""
+    },
+    "dialect": {
+      "delimiter": ",",
+      "doublequote": true,
+      "lineterminator": "\n",
+      "quotechar": "\"",
+      "quoting": "ALL"
+    },
+    "encoding": "utf-8",
+    "naive utf-8 + default csv.reader, first 2 rows": {
+      "ok": [
+        [
+          "country",
+          " \"population\"",
+          " \"note\""
+        ],
+        [
+          "china",
+          " \"135404000\"",
+          " \"says \"\"ni hao\"\"\""
+        ]
+      ]
+    },
+    "rows": [
+      [
+        "country",
+        "population",
+        "note"
+      ],
+      [
+        "china",
+        "135404000",
+        "says \"ni hao\""
+      ],
+      [
+        "india",
+        "1210569573",
+        "hindi, english"
+      ],
+      [
+        "norway",
+        "5000000",
+        "æøå; line\nbreak"
+      ]
+    ],
+    "space": true
+  },
+  "csv_dialect_09_classic_mac_cr.csv": {
+    "csv.Sniffer guess": {
+      "delimiter": ",",
+      "doublequote": true,
+      "quotechar": "\""
+    },
+    "dialect": {
+      "delimiter": ",",
+      "doublequote": true,
+      "lineterminator": "\r",
+      "quotechar": "\"",
+      "quoting": "MINIMAL"
+    },
+    "encoding": "mac_roman",
+    "naive utf-8 + default csv.reader, first 2 rows": {
+      "ok": [
+        [
+          "country",
+          "population",
+          "note"
+        ],
+        [
+          "china",
+          "135404000",
+          "says \"ni hao\""
+        ]
+      ]
+    },
+    "rows": [
+      [
+        "country",
+        "population",
+        "note"
+      ],
+      [
+        "china",
+        "135404000",
+        "says \"ni hao\""
+      ],
+      [
+        "india",
+        "1210569573",
+        "hindi, english"
+      ],
+      [
+        "norway",
+        "5000000",
+        "æøå; line\nbreak"
+      ]
+    ]
+  },
+  "csv_dialect_10_latin1_semicolon_decimal_comma.csv": {
+    "csv.Sniffer guess": {
+      "delimiter": ";",
+      "doublequote": true,
+      "quotechar": "\""
+    },
+    "decimal_comma": true,
+    "dialect": {
+      "delimiter": ";",
+      "doublequote": true,
+      "lineterminator": "\n",
+      "quotechar": "\"",
+      "quoting": "MINIMAL"
+    },
+    "encoding": "latin-1",
+    "naive utf-8 + default csv.reader, first 2 rows": {
+      "ok": [
+        [
+          "country;population;note;share"
+        ],
+        [
+          "china;135404000;\"says \"\"ni hao\"\"\";17",
+          "6"
+        ]
+      ]
+    },
+    "rows": [
+      [
+        "country",
+        "population",
+        "note",
+        "share"
+      ],
+      [
+        "china",
+        "135404000",
+        "says \"ni hao\"",
+        "17,6"
+      ],
+      [
+        "india",
+        "1210569573",
+        "hindi, english",
+        "15,8"
+      ],
+      [
+        "norway",
+        "5000000",
+        "æøå; line\nbreak",
+        "0,1"
+      ]
+    ]
+  },
+  "ini_edge_cases.ini": {
+    "configparser strict (default)": {
+      "error": "MissingSectionHeaderError: File contains no section headers."
+    },
+    "configparser strict, utf-8-sig": {
+      "error": "DuplicateOptionError: While reading from PosixPath('data/edge_case/ini_edge_cases.ini') [line 12]: option 'key' in section 'China' already exists"
+    },
+    "configparser strict=False, utf-8-sig": {
+      "ok": {
+        "China": {
+          "base": "/srv",
+          "duplicate_section": "true",
+          "flag": null,
+          "key": "lower",
+          "languages": "chinese\nmongolian\ntibetan",
+          "path": "/srv/china",
+          "population": "135404000 ; inline comment?"
+        },
+        "china": {
+          "base": "/srv",
+          "section_case": "differs from [China]"
+        }
+      }
+    },
+    "note": "BOM, duplicate [China], keys are case-folded (KEY/key collide), continuation lines, %(base)s interpolation, no-value key"
+  },
+  "json_comments.json": {
+    "orjson": {
+      "error": "JSONDecodeError: unexpected character, expected a string key: line 2 column 3 (char 4)"
+    },
+    "python json.loads(bytes)": {
+      "error": "JSONDecodeError: Expecting property name enclosed in double quotes: line 2 column 3 (char 4)"
+    },
+    "python json.loads(str utf-8)": {
+      "error": "JSONDecodeError: Expecting property name enclosed in double quotes: line 2 column 3 (char 4)"
+    }
+  },
+  "json_control_char_in_string.json": {
+    "orjson": {
+      "error": "JSONDecodeError: unexpected control character in string: line 1 column 11 (char 10)"
+    },
+    "python json.loads(bytes)": {
+      "error": "JSONDecodeError: Invalid control character at: line 1 column 11 (char 10)"
+    },
+    "python json.loads(str utf-8)": {
+      "error": "JSONDecodeError: Invalid control character at: line 1 column 11 (char 10)"
+    }
+  },
+  "json_leading_zero_and_plus.json": {
+    "orjson": {
+      "error": "JSONDecodeError: number with leading zero is not allowed: line 1 column 7 (char 6)"
+    },
+    "python json.loads(bytes)": {
+      "error": "JSONDecodeError: Expecting ',' delimiter: line 1 column 8 (char 7)"
+    },
+    "python json.loads(str utf-8)": {
+      "error": "JSONDecodeError: Expecting ',' delimiter: line 1 column 8 (char 7)"
+    }
+  },
+  "json_nan_infinity.json": {
+    "orjson": {
+      "error": "JSONDecodeError: unexpected character, expected a JSON value: line 1 column 9 (char 8)"
+    },
+    "python json.loads(bytes)": {
+      "ok": {
+        "inf": "inf",
+        "nan": "nan",
+        "ninf": "-inf"
+      }
+    },
+    "python json.loads(str utf-8)": {
+      "ok": {
+        "inf": "inf",
+        "nan": "nan",
+        "ninf": "-inf"
+      }
+    }
+  },
+  "json_single_quotes.json": {
+    "orjson": {
+      "error": "JSONDecodeError: unexpected character, expected a string key: line 1 column 2 (char 1)"
+    },
+    "python json.loads(bytes)": {
+      "error": "JSONDecodeError: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)"
+    },
+    "python json.loads(str utf-8)": {
+      "error": "JSONDecodeError: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)"
+    }
+  },
+  "json_top_level_scalar.json": {
+    "orjson": {
+      "ok": "just a string"
+    },
+    "python json.loads(bytes)": {
+      "ok": "just a string"
+    },
+    "python json.loads(str utf-8)": {
+      "ok": "just a string"
+    }
+  },
+  "json_trailing_commas.json": {
+    "orjson": {
+      "error": "JSONDecodeError: trailing comma is not allowed: line 1 column 34 (char 33)"
+    },
+    "python json.loads(bytes)": {
+      "error": "JSONDecodeError: Illegal trailing comma before end of array: line 1 column 34 (char 33)"
+    },
+    "python json.loads(str utf-8)": {
+      "error": "JSONDecodeError: Illegal trailing comma before end of array: line 1 column 34 (char 33)"
+    }
+  },
+  "json_trailing_garbage.json": {
+    "orjson": {
+      "error": "JSONDecodeError: unexpected content after document: line 1 column 22 (char 21)"
+    },
+    "python json.loads(bytes)": {
+      "error": "JSONDecodeError: Extra data: line 1 column 22 (char 21)"
+    },
+    "python json.loads(str utf-8)": {
+      "error": "JSONDecodeError: Extra data: line 1 column 22 (char 21)"
+    }
+  },
+  "json_utf16le_bom.json": {
+    "orjson": {
+      "error": "JSONDecodeError: str is not valid UTF-8: surrogates not allowed: line 1 column 1 (char 0)"
+    },
+    "python json.loads(bytes)": {
+      "ok": {
+        "country": "china"
+      }
+    },
+    "python json.loads(str utf-8)": {
+      "error": "UnicodeDecodeError: 'utf-8' codec can't decode byte 0xff in position 0: invalid start byte"
+    }
+  },
+  "json_utf8_bom.json": {
+    "orjson": {
+      "error": "JSONDecodeError: UTF-8 byte order mark (BOM) is not supported: line 1 column 1 (char 0)"
+    },
+    "python json.loads(bytes)": {
+      "ok": {
+        "country": "china"
+      }
+    },
+    "python json.loads(str utf-8)": {
+      "error": "JSONDecodeError: Unexpected UTF-8 BOM (decode using utf-8-sig): line 1 column 1 (char 0)"
+    }
+  },
+  "parquet_broken_bad_trailing_magic.parquet": {
+    "pyarrow": {
+      "error": "ArrowInvalid: Could not open Parquet input source 'data/edge_case/parquet_broken_bad_trailing_magic.parquet': Parquet magic bytes not found in footer. Either the file is corrupted or this is not a parquet file."
+    }
+  },
+  "parquet_broken_footer_length_too_large.parquet": {
+    "pyarrow": {
+      "error": "ArrowInvalid: Could not open Parquet input source 'data/edge_case/parquet_broken_footer_length_too_large.parquet': Parquet file size is 2746 bytes, smaller than the size reported by footer's (5492bytes)"
+    }
+  },
+  "parquet_broken_no_footer.parquet": {
+    "pyarrow": {
+      "error": "ArrowInvalid: Could not open Parquet input source 'data/edge_case/parquet_broken_no_footer.parquet': Parquet magic bytes not found in footer. Either the file is corrupted or this is not a parquet file."
+    }
+  },
+  "parquet_broken_truncated_footer.parquet": {
+    "pyarrow": {
+      "error": "ArrowInvalid: Could not open Parquet input source 'data/edge_case/parquet_broken_truncated_footer.parquet': Parquet file size is 1815 bytes, smaller than the size reported by footer's (1863bytes)"
+    }
+  },
+  "parquet_codec_*.parquet": {
+    "pyarrow column compression": {
+      "parquet_codec_brotli.parquet": "BROTLI",
+      "parquet_codec_gzip.parquet": "GZIP",
+      "parquet_codec_lz4.parquet": "LZ4",
+      "parquet_codec_none.parquet": "UNCOMPRESSED",
+      "parquet_codec_snappy.parquet": "SNAPPY",
+      "parquet_codec_zstd.parquet": "ZSTD"
+    }
+  },
+  "parquet_encrypted_footer_and_column.parquet": {
+    "algorithm": "AES_GCM_V1",
+    "encrypted columns": [
+      "population"
+    ],
+    "key material": "stored in the file metadata, wrapped by XOR with footer_key=0123456789012345 / column_key=1234567890123450 (FakeKms in the script)",
+    "magic": "PARE (encrypted footer)"
+  },
+  "sqlite_broken_header_db_size_huge.sqlite": {
+    "python sqlite3 3.54.1": {
+      "error": "DatabaseError: database disk image is malformed"
+    }
+  },
+  "sqlite_broken_magic.sqlite": {
+    "python sqlite3 3.54.1": {
+      "error": "DatabaseError: file is not a database"
+    }
+  },
+  "sqlite_broken_page_size_1000.sqlite": {
+    "python sqlite3 3.54.1": {
+      "error": "DatabaseError: file is not a database"
+    }
+  },
+  "sqlite_broken_truncated.sqlite": {
+    "python sqlite3 3.54.1": {
+      "error": "DatabaseError: database disk image is malformed"
+    }
+  },
+  "sqlite_schema_triggers_and_hostile_views.sqlite": {
+    "triggers": {
+      "countryinfo_audit": "UPDATE writes a row to audit",
+      "countryinfo_no_delete": "DELETE aborts"
+    },
+    "views": {
+      "v_fts3_tokenizer": "fts3_tokenizer() leaks a pointer on old SQLite; blocked as unsafe in schema with trusted_schema=OFF",
+      "v_load_extension": "needs load_extension enabled and trusted_schema=ON; otherwise \"unsafe use of load_extension()\"",
+      "v_slow": "counts to 10^9: a reader that runs SELECT * on every view hangs",
+      "ѕqlite_master": "a view named sqlite_master with a Cyrillic ѕ (U+0455); SQLite reserves only ASCII sqlite_*"
+    }
+  },
+  "toml_dotted_key_extends_inline_table.toml": {
+    "tomllib": {
+      "error": "TOMLDecodeError: Cannot mutate immutable namespace ('china',) (at line 2, column 28)"
+    }
+  },
+  "toml_duplicate_key.toml": {
+    "tomllib": {
+      "error": "TOMLDecodeError: Cannot overwrite a value (at line 2, column 15)"
+    }
+  },
+  "toml_mixed_array_types.toml": {
+    "tomllib": {
+      "ok": {
+        "values": [
+          1,
+          "two",
+          3.0,
+          [
+            4
+          ],
+          {
+            "five": 5
+          }
+        ]
+      }
+    }
+  },
+  "toml_table_redefined.toml": {
+    "tomllib": {
+      "error": "TOMLDecodeError: Cannot declare ('china',) twice (at line 3, column 7)"
+    }
+  },
+  "toml_valid_edge_cases.toml": {
+    "tomllib": {
+      "ok": {
+        "bare-key": 1,
+        "bin": 13,
+        "country": [
+          {
+            "name": "china"
+          },
+          {
+            "name": "india"
+          }
+        ],
+        "dotted": {
+          "a": {
+            "b": "dotted keys"
+          }
+        },
+        "exp": 6.626e-34,
+        "hex": 3735928559,
+        "inf": "inf",
+        "inline": {
+          "x": 1,
+          "y": {
+            "z": 2
+          }
+        },
+        "literal": "C:\\Users\\no\\escape",
+        "local_date": "2013-06-24",
+        "local_datetime": "2013-06-24 12:00:00",
+        "local_time": "12:00:00",
+        "multiline": "first second",
+        "nan": "nan",
+        "oct": 493,
+        "offset_datetime": "2013-06-24 12:00:00.123000+02:00",
+        "quoted key": 2,
+        "underscore": 1000000,
+        "ünïcödé": 3
+      }
+    }
+  },
+  "xml_dtd_default_attributes.xml": {
+    "lxml with DTD defaults": [
+      {
+        "continent": "asia",
+        "id": "cn",
+        "name": "china"
+      },
+      {
+        "continent": "america",
+        "id": "us",
+        "name": "usa"
+      }
+    ],
+    "lxml without DTD processing": [
+      {
+        "id": "cn",
+        "name": "china"
+      },
+      {
+        "continent": "america",
+        "id": "us",
+        "name": "usa"
+      }
+    ],
+    "note": "continent=\"asia\" exists only for parsers that apply the DTD"
+  },
+  "xml_namespaces_redeclared_prefix.xml": {
+    "lxml element names": [
+      "{https://test-files.example/ns/country}country",
+      "{https://test-files.example/ns/OTHER}country",
+      "country"
+    ],
+    "note": "the same prefix c: means two namespaces; the third country is in no namespace"
+  },
+  "xml_xsd_invalid_negative_population.xml": {
+    "xsd countryinfo.xsd": "<string>:5:0:ERROR:SCHEMASV:SCHEMAV_CVC_DATATYPE_VALID_1_2_1: Element 'population': '-1' is not a valid value of the atomic type 'xs:positiveInteger'."
+  },
+  "xml_xsd_valid.xml": {
+    "xsd countryinfo.xsd": "valid"
+  },
+  "xslt_document_reads_local_file.xsl": {
+    "effect": "libxslt, Saxon, Xalan, .NET: reads /etc/passwd unless document() is disabled",
+    "input": "any XML, e.g. xml_xsd_valid.xml"
+  },
+  "xslt_exsl_document_writes_file.xsl": {
+    "effect": "libxslt (EXSLT) and XSLT 2 result-document: writes test_files_xslt_written.txt next to the output",
+    "input": "any XML, e.g. xml_xsd_valid.xml"
+  },
+  "xslt_msxsl_script_echo.xsl": {
+    "effect": ".NET XslCompiledTransform with EnableScript: runs echo",
+    "input": "any XML, e.g. xml_xsd_valid.xml"
+  },
+  "xslt_php_function_system_echo.xsl": {
+    "effect": "PHP XSLTProcessor with registerPHPFunctions(): runs echo",
+    "input": "any XML, e.g. xml_xsd_valid.xml"
+  },
+  "xslt_saxon_java_extension_exec_echo.xsl": {
+    "effect": "Saxon PE/EE (reflexive Java calls): runs echo",
+    "input": "any XML, e.g. xml_xsd_valid.xml"
+  },
+  "xslt_xalan_java_runtime_exec_echo.xsl": {
+    "effect": "Xalan-J with extensions enabled: runs echo",
+    "input": "any XML, e.g. xml_xsd_valid.xml"
+  },
+  "yaml_1.1_vs_1.2_scalars.yaml": {
+    "pyyaml_safe_load_all (YAML 1.1)": {
+      "ok": [
+        {
+          "True": false,
+          "float_dot": 0.5,
+          "null_tilde": null,
+          "octal_11": "0o17",
+          "octal_12_style": 15,
+          "sexagesimal": 80
+        }
+      ]
+    },
+    "ruamel.yaml safe (YAML 1.2)": {
+      "ok": [
+        {
+          "float_dot": 0.5,
+          "null_tilde": null,
+          "octal_11": 15,
+          "octal_12_style": 17,
+          "on": "off",
+          "sexagesimal": "1:20"
+        }
+      ]
+    }
+  },
+  "yaml_anchors_merge_keys.yaml": {
+    "pyyaml_safe_load_all (YAML 1.1)": {
+      "ok": [
+        {
+          "alias_of_scalar": 5,
+          "defaults": {
+            "data_age": "2013-06-24",
+            "languages": [
+              "english"
+            ]
+          },
+          "reuse": 5,
+          "uk": {
+            "data_age": "2013-06-24",
+            "languages": [
+              "english",
+              "welsh"
+            ],
+            "population": 63181775
+          },
+          "usa": {
+            "data_age": "2013-06-24",
+            "languages": [
+              "english"
+            ],
+            "population": 316116000
+          }
+        }
+      ]
+    },
+    "ruamel.yaml safe (YAML 1.2)": {
+      "ok": [
+        {
+          "alias_of_scalar": 5,
+          "defaults": {
+            "data_age": "2013-06-24",
+            "languages": [
+              "english"
+            ]
+          },
+          "reuse": 5,
+          "uk": {
+            "data_age": "2013-06-24",
+            "languages": [
+              "english",
+              "welsh"
+            ],
+            "population": 63181775
+          },
+          "usa": {
+            "data_age": "2013-06-24",
+            "languages": [
+              "english"
+            ],
+            "population": 316116000
+          }
+        }
+      ]
+    }
+  },
+  "yaml_duplicate_keys.yaml": {
+    "pyyaml_safe_load_all (YAML 1.1)": {
+      "ok": [
+        {
+          "country": "china",
+          "population": 2
+        }
+      ]
+    },
+    "ruamel.yaml safe (YAML 1.2)": {
+      "error": "DuplicateKeyError: while constructing a mapping"
+    }
+  },
+  "yaml_multi_document.yaml": {
+    "pyyaml_safe_load_all (YAML 1.1)": {
+      "ok": [
+        {
+          "country": "china"
+        },
+        {
+          "country": "india"
+        },
+        null,
+        null
+      ]
+    },
+    "ruamel.yaml safe (YAML 1.2)": {
+      "ok": [
+        {
+          "country": "china"
+        },
+        {
+          "country": "india"
+        },
+        null,
+        null
+      ]
+    }
+  },
+  "yaml_tab_indentation.yaml": {
+    "pyyaml_safe_load_all (YAML 1.1)": {
+      "error": "ScannerError: while scanning for the next token"
+    },
+    "ruamel.yaml safe (YAML 1.2)": {
+      "error": "ScannerError: while scanning for the next token"
+    }
+  }
+}

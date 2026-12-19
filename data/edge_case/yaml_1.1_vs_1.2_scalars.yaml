@@ -1,0 +1,6 @@
+on: off
+sexagesimal: 1:20
+octal_11: 0o17
+octal_12_style: 017
+null_tilde: ~
+float_dot: .5

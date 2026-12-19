@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE countries [
+  <!ELEMENT countries (country+)>
+  <!ELEMENT country EMPTY>
+  <!ATTLIST countries note CDATA #IMPLIED>
+  <!ATTLIST country name CDATA #REQUIRED continent CDATA "asia" id ID #IMPLIED>
+  <!ENTITY note "defined in the internal subset">
+]>
+<countries note="&note;">
+  <country name="china" id="cn"/>
+  <country name="usa" continent="america" id="us"/>
+</countries>

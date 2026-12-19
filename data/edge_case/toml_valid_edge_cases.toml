@@ -1,0 +1,25 @@
+# every value kind once
+bare-key = 1
+"quoted key" = 2
+"ünïcödé" = 3
+hex = 0xDEAD_BEEF
+oct = 0o755
+bin = 0b1101
+underscore = 1_000_000
+inf = inf
+nan = -nan
+exp = 6.626e-34
+offset_datetime = 2013-06-24T12:00:00.123+02:00
+local_datetime = 2013-06-24T12:00:00
+local_date = 2013-06-24
+local_time = 12:00:00
+multiline = """\
+  first \
+  second"""
+literal = 'C:\Users\no\escape'
+dotted.a.b = "dotted keys"
+inline = { x = 1, y = { z = 2 } }
+[[country]]
+name = "china"
+[[country]]
+name = "india"
