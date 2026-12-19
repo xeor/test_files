@@ -1,0 +1,911 @@
+{
+ "solid_red_1080p_1920x1080.png": {
+  "rgb": [
+   255,
+   0,
+   0
+  ],
+  "use": "dead/stuck pixel check"
+ },
+ "solid_green_1080p_1920x1080.png": {
+  "rgb": [
+   0,
+   255,
+   0
+  ],
+  "use": "dead/stuck pixel check"
+ },
+ "solid_blue_1080p_1920x1080.png": {
+  "rgb": [
+   0,
+   0,
+   255
+  ],
+  "use": "dead/stuck pixel check"
+ },
+ "solid_white_1080p_1920x1080.png": {
+  "rgb": [
+   255,
+   255,
+   255
+  ],
+  "use": "dead/stuck pixel check"
+ },
+ "solid_black_1080p_1920x1080.png": {
+  "rgb": [
+   0,
+   0,
+   0
+  ],
+  "use": "dead/stuck pixel check"
+ },
+ "solid_cyan_1080p_1920x1080.png": {
+  "rgb": [
+   0,
+   255,
+   255
+  ],
+  "use": "dead/stuck pixel check"
+ },
+ "solid_magenta_1080p_1920x1080.png": {
+  "rgb": [
+   255,
+   0,
+   255
+  ],
+  "use": "dead/stuck pixel check"
+ },
+ "solid_yellow_1080p_1920x1080.png": {
+  "rgb": [
+   255,
+   255,
+   0
+  ],
+  "use": "dead/stuck pixel check"
+ },
+ "uniformity_grey_05_percent_1080p_1920x1080.png": {
+  "level": 13,
+  "use": "backlight bleed, clouding, vignetting"
+ },
+ "uniformity_grey_10_percent_1080p_1920x1080.png": {
+  "level": 26,
+  "use": "backlight bleed, clouding, vignetting"
+ },
+ "uniformity_grey_25_percent_1080p_1920x1080.png": {
+  "level": 64,
+  "use": "backlight bleed, clouding, vignetting"
+ },
+ "uniformity_grey_50_percent_1080p_1920x1080.png": {
+  "level": 128,
+  "use": "backlight bleed, clouding, vignetting"
+ },
+ "solid_red_1440p_2560x1440.png": {
+  "rgb": [
+   255,
+   0,
+   0
+  ],
+  "use": "dead/stuck pixel check"
+ },
+ "solid_green_1440p_2560x1440.png": {
+  "rgb": [
+   0,
+   255,
+   0
+  ],
+  "use": "dead/stuck pixel check"
+ },
+ "solid_blue_1440p_2560x1440.png": {
+  "rgb": [
+   0,
+   0,
+   255
+  ],
+  "use": "dead/stuck pixel check"
+ },
+ "solid_white_1440p_2560x1440.png": {
+  "rgb": [
+   255,
+   255,
+   255
+  ],
+  "use": "dead/stuck pixel check"
+ },
+ "solid_black_1440p_2560x1440.png": {
+  "rgb": [
+   0,
+   0,
+   0
+  ],
+  "use": "dead/stuck pixel check"
+ },
+ "solid_cyan_1440p_2560x1440.png": {
+  "rgb": [
+   0,
+   255,
+   255
+  ],
+  "use": "dead/stuck pixel check"
+ },
+ "solid_magenta_1440p_2560x1440.png": {
+  "rgb": [
+   255,
+   0,
+   255
+  ],
+  "use": "dead/stuck pixel check"
+ },
+ "solid_yellow_1440p_2560x1440.png": {
+  "rgb": [
+   255,
+   255,
+   0
+  ],
+  "use": "dead/stuck pixel check"
+ },
+ "uniformity_grey_05_percent_1440p_2560x1440.png": {
+  "level": 13,
+  "use": "backlight bleed, clouding, vignetting"
+ },
+ "uniformity_grey_10_percent_1440p_2560x1440.png": {
+  "level": 26,
+  "use": "backlight bleed, clouding, vignetting"
+ },
+ "uniformity_grey_25_percent_1440p_2560x1440.png": {
+  "level": 64,
+  "use": "backlight bleed, clouding, vignetting"
+ },
+ "uniformity_grey_50_percent_1440p_2560x1440.png": {
+  "level": 128,
+  "use": "backlight bleed, clouding, vignetting"
+ },
+ "solid_red_2160p_3840x2160.png": {
+  "rgb": [
+   255,
+   0,
+   0
+  ],
+  "use": "dead/stuck pixel check"
+ },
+ "solid_green_2160p_3840x2160.png": {
+  "rgb": [
+   0,
+   255,
+   0
+  ],
+  "use": "dead/stuck pixel check"
+ },
+ "solid_blue_2160p_3840x2160.png": {
+  "rgb": [
+   0,
+   0,
+   255
+  ],
+  "use": "dead/stuck pixel check"
+ },
+ "solid_white_2160p_3840x2160.png": {
+  "rgb": [
+   255,
+   255,
+   255
+  ],
+  "use": "dead/stuck pixel check"
+ },
+ "solid_black_2160p_3840x2160.png": {
+  "rgb": [
+   0,
+   0,
+   0
+  ],
+  "use": "dead/stuck pixel check"
+ },
+ "solid_cyan_2160p_3840x2160.png": {
+  "rgb": [
+   0,
+   255,
+   255
+  ],
+  "use": "dead/stuck pixel check"
+ },
+ "solid_magenta_2160p_3840x2160.png": {
+  "rgb": [
+   255,
+   0,
+   255
+  ],
+  "use": "dead/stuck pixel check"
+ },
+ "solid_yellow_2160p_3840x2160.png": {
+  "rgb": [
+   255,
+   255,
+   0
+  ],
+  "use": "dead/stuck pixel check"
+ },
+ "uniformity_grey_05_percent_2160p_3840x2160.png": {
+  "level": 13,
+  "use": "backlight bleed, clouding, vignetting"
+ },
+ "uniformity_grey_10_percent_2160p_3840x2160.png": {
+  "level": 26,
+  "use": "backlight bleed, clouding, vignetting"
+ },
+ "uniformity_grey_25_percent_2160p_3840x2160.png": {
+  "level": 64,
+  "use": "backlight bleed, clouding, vignetting"
+ },
+ "uniformity_grey_50_percent_2160p_3840x2160.png": {
+  "level": 128,
+  "use": "backlight bleed, clouding, vignetting"
+ },
+ "solid_red_5k_5120x2880.png": {
+  "rgb": [
+   255,
+   0,
+   0
+  ],
+  "use": "dead/stuck pixel check"
+ },
+ "solid_green_5k_5120x2880.png": {
+  "rgb": [
+   0,
+   255,
+   0
+  ],
+  "use": "dead/stuck pixel check"
+ },
+ "solid_blue_5k_5120x2880.png": {
+  "rgb": [
+   0,
+   0,
+   255
+  ],
+  "use": "dead/stuck pixel check"
+ },
+ "solid_white_5k_5120x2880.png": {
+  "rgb": [
+   255,
+   255,
+   255
+  ],
+  "use": "dead/stuck pixel check"
+ },
+ "solid_black_5k_5120x2880.png": {
+  "rgb": [
+   0,
+   0,
+   0
+  ],
+  "use": "dead/stuck pixel check"
+ },
+ "solid_cyan_5k_5120x2880.png": {
+  "rgb": [
+   0,
+   255,
+   255
+  ],
+  "use": "dead/stuck pixel check"
+ },
+ "solid_magenta_5k_5120x2880.png": {
+  "rgb": [
+   255,
+   0,
+   255
+  ],
+  "use": "dead/stuck pixel check"
+ },
+ "solid_yellow_5k_5120x2880.png": {
+  "rgb": [
+   255,
+   255,
+   0
+  ],
+  "use": "dead/stuck pixel check"
+ },
+ "uniformity_grey_05_percent_5k_5120x2880.png": {
+  "level": 13,
+  "use": "backlight bleed, clouding, vignetting"
+ },
+ "uniformity_grey_10_percent_5k_5120x2880.png": {
+  "level": 26,
+  "use": "backlight bleed, clouding, vignetting"
+ },
+ "uniformity_grey_25_percent_5k_5120x2880.png": {
+  "level": 64,
+  "use": "backlight bleed, clouding, vignetting"
+ },
+ "uniformity_grey_50_percent_5k_5120x2880.png": {
+  "level": 128,
+  "use": "backlight bleed, clouding, vignetting"
+ },
+ "solid_red_phone_1080x2400_1080x2400.png": {
+  "rgb": [
+   255,
+   0,
+   0
+  ],
+  "use": "dead/stuck pixel check"
+ },
+ "solid_green_phone_1080x2400_1080x2400.png": {
+  "rgb": [
+   0,
+   255,
+   0
+  ],
+  "use": "dead/stuck pixel check"
+ },
+ "solid_blue_phone_1080x2400_1080x2400.png": {
+  "rgb": [
+   0,
+   0,
+   255
+  ],
+  "use": "dead/stuck pixel check"
+ },
+ "solid_white_phone_1080x2400_1080x2400.png": {
+  "rgb": [
+   255,
+   255,
+   255
+  ],
+  "use": "dead/stuck pixel check"
+ },
+ "solid_black_phone_1080x2400_1080x2400.png": {
+  "rgb": [
+   0,
+   0,
+   0
+  ],
+  "use": "dead/stuck pixel check"
+ },
+ "solid_cyan_phone_1080x2400_1080x2400.png": {
+  "rgb": [
+   0,
+   255,
+   255
+  ],
+  "use": "dead/stuck pixel check"
+ },
+ "solid_magenta_phone_1080x2400_1080x2400.png": {
+  "rgb": [
+   255,
+   0,
+   255
+  ],
+  "use": "dead/stuck pixel check"
+ },
+ "solid_yellow_phone_1080x2400_1080x2400.png": {
+  "rgb": [
+   255,
+   255,
+   0
+  ],
+  "use": "dead/stuck pixel check"
+ },
+ "uniformity_grey_05_percent_phone_1080x2400_1080x2400.png": {
+  "level": 13,
+  "use": "backlight bleed, clouding, vignetting"
+ },
+ "uniformity_grey_10_percent_phone_1080x2400_1080x2400.png": {
+  "level": 26,
+  "use": "backlight bleed, clouding, vignetting"
+ },
+ "uniformity_grey_25_percent_phone_1080x2400_1080x2400.png": {
+  "level": 64,
+  "use": "backlight bleed, clouding, vignetting"
+ },
+ "uniformity_grey_50_percent_phone_1080x2400_1080x2400.png": {
+  "level": 128,
+  "use": "backlight bleed, clouding, vignetting"
+ },
+ "solid_red_phone_1170x2532_1170x2532.png": {
+  "rgb": [
+   255,
+   0,
+   0
+  ],
+  "use": "dead/stuck pixel check"
+ },
+ "solid_green_phone_1170x2532_1170x2532.png": {
+  "rgb": [
+   0,
+   255,
+   0
+  ],
+  "use": "dead/stuck pixel check"
+ },
+ "solid_blue_phone_1170x2532_1170x2532.png": {
+  "rgb": [
+   0,
+   0,
+   255
+  ],
+  "use": "dead/stuck pixel check"
+ },
+ "solid_white_phone_1170x2532_1170x2532.png": {
+  "rgb": [
+   255,
+   255,
+   255
+  ],
+  "use": "dead/stuck pixel check"
+ },
+ "solid_black_phone_1170x2532_1170x2532.png": {
+  "rgb": [
+   0,
+   0,
+   0
+  ],
+  "use": "dead/stuck pixel check"
+ },
+ "solid_cyan_phone_1170x2532_1170x2532.png": {
+  "rgb": [
+   0,
+   255,
+   255
+  ],
+  "use": "dead/stuck pixel check"
+ },
+ "solid_magenta_phone_1170x2532_1170x2532.png": {
+  "rgb": [
+   255,
+   0,
+   255
+  ],
+  "use": "dead/stuck pixel check"
+ },
+ "solid_yellow_phone_1170x2532_1170x2532.png": {
+  "rgb": [
+   255,
+   255,
+   0
+  ],
+  "use": "dead/stuck pixel check"
+ },
+ "uniformity_grey_05_percent_phone_1170x2532_1170x2532.png": {
+  "level": 13,
+  "use": "backlight bleed, clouding, vignetting"
+ },
+ "uniformity_grey_10_percent_phone_1170x2532_1170x2532.png": {
+  "level": 26,
+  "use": "backlight bleed, clouding, vignetting"
+ },
+ "uniformity_grey_25_percent_phone_1170x2532_1170x2532.png": {
+  "level": 64,
+  "use": "backlight bleed, clouding, vignetting"
+ },
+ "uniformity_grey_50_percent_phone_1170x2532_1170x2532.png": {
+  "level": 128,
+  "use": "backlight bleed, clouding, vignetting"
+ },
+ "solid_red_phone_1290x2796_1290x2796.png": {
+  "rgb": [
+   255,
+   0,
+   0
+  ],
+  "use": "dead/stuck pixel check"
+ },
+ "solid_green_phone_1290x2796_1290x2796.png": {
+  "rgb": [
+   0,
+   255,
+   0
+  ],
+  "use": "dead/stuck pixel check"
+ },
+ "solid_blue_phone_1290x2796_1290x2796.png": {
+  "rgb": [
+   0,
+   0,
+   255
+  ],
+  "use": "dead/stuck pixel check"
+ },
+ "solid_white_phone_1290x2796_1290x2796.png": {
+  "rgb": [
+   255,
+   255,
+   255
+  ],
+  "use": "dead/stuck pixel check"
+ },
+ "solid_black_phone_1290x2796_1290x2796.png": {
+  "rgb": [
+   0,
+   0,
+   0
+  ],
+  "use": "dead/stuck pixel check"
+ },
+ "solid_cyan_phone_1290x2796_1290x2796.png": {
+  "rgb": [
+   0,
+   255,
+   255
+  ],
+  "use": "dead/stuck pixel check"
+ },
+ "solid_magenta_phone_1290x2796_1290x2796.png": {
+  "rgb": [
+   255,
+   0,
+   255
+  ],
+  "use": "dead/stuck pixel check"
+ },
+ "solid_yellow_phone_1290x2796_1290x2796.png": {
+  "rgb": [
+   255,
+   255,
+   0
+  ],
+  "use": "dead/stuck pixel check"
+ },
+ "uniformity_grey_05_percent_phone_1290x2796_1290x2796.png": {
+  "level": 13,
+  "use": "backlight bleed, clouding, vignetting"
+ },
+ "uniformity_grey_10_percent_phone_1290x2796_1290x2796.png": {
+  "level": 26,
+  "use": "backlight bleed, clouding, vignetting"
+ },
+ "uniformity_grey_25_percent_phone_1290x2796_1290x2796.png": {
+  "level": 64,
+  "use": "backlight bleed, clouding, vignetting"
+ },
+ "uniformity_grey_50_percent_phone_1290x2796_1290x2796.png": {
+  "level": 128,
+  "use": "backlight bleed, clouding, vignetting"
+ },
+ "black_level_steps_1_to_20_1920x1080.png": {
+  "background": 0,
+  "boxes x0 y0 x1 y1 per level": {
+   "1": [
+    160,
+    140,
+    440,
+    300
+   ],
+   "2": [
+    490,
+    140,
+    770,
+    300
+   ],
+   "3": [
+    820,
+    140,
+    1100,
+    300
+   ],
+   "4": [
+    1150,
+    140,
+    1430,
+    300
+   ],
+   "5": [
+    1480,
+    140,
+    1760,
+    300
+   ],
+   "6": [
+    160,
+    350,
+    440,
+    510
+   ],
+   "7": [
+    490,
+    350,
+    770,
+    510
+   ],
+   "8": [
+    820,
+    350,
+    1100,
+    510
+   ],
+   "9": [
+    1150,
+    350,
+    1430,
+    510
+   ],
+   "10": [
+    1480,
+    350,
+    1760,
+    510
+   ],
+   "11": [
+    160,
+    560,
+    440,
+    720
+   ],
+   "12": [
+    490,
+    560,
+    770,
+    720
+   ],
+   "13": [
+    820,
+    560,
+    1100,
+    720
+   ],
+   "14": [
+    1150,
+    560,
+    1430,
+    720
+   ],
+   "15": [
+    1480,
+    560,
+    1760,
+    720
+   ],
+   "16": [
+    160,
+    770,
+    440,
+    930
+   ],
+   "17": [
+    490,
+    770,
+    770,
+    930
+   ],
+   "18": [
+    820,
+    770,
+    1100,
+    930
+   ],
+   "19": [
+    1150,
+    770,
+    1430,
+    930
+   ],
+   "20": [
+    1480,
+    770,
+    1760,
+    930
+   ]
+  },
+  "reading": "every box distinct from the background = no crushed blacks / clipped whites"
+ },
+ "white_saturation_steps_235_to_254_1920x1080.png": {
+  "background": 255,
+  "boxes x0 y0 x1 y1 per level": {
+   "235": [
+    160,
+    140,
+    440,
+    300
+   ],
+   "236": [
+    490,
+    140,
+    770,
+    300
+   ],
+   "237": [
+    820,
+    140,
+    1100,
+    300
+   ],
+   "238": [
+    1150,
+    140,
+    1430,
+    300
+   ],
+   "239": [
+    1480,
+    140,
+    1760,
+    300
+   ],
+   "240": [
+    160,
+    350,
+    440,
+    510
+   ],
+   "241": [
+    490,
+    350,
+    770,
+    510
+   ],
+   "242": [
+    820,
+    350,
+    1100,
+    510
+   ],
+   "243": [
+    1150,
+    350,
+    1430,
+    510
+   ],
+   "244": [
+    1480,
+    350,
+    1760,
+    510
+   ],
+   "245": [
+    160,
+    560,
+    440,
+    720
+   ],
+   "246": [
+    490,
+    560,
+    770,
+    720
+   ],
+   "247": [
+    820,
+    560,
+    1100,
+    720
+   ],
+   "248": [
+    1150,
+    560,
+    1430,
+    720
+   ],
+   "249": [
+    1480,
+    560,
+    1760,
+    720
+   ],
+   "250": [
+    160,
+    770,
+    440,
+    930
+   ],
+   "251": [
+    490,
+    770,
+    770,
+    930
+   ],
+   "252": [
+    820,
+    770,
+    1100,
+    930
+   ],
+   "253": [
+    1150,
+    770,
+    1430,
+    930
+   ],
+   "254": [
+    1480,
+    770,
+    1760,
+    930
+   ]
+  },
+  "reading": "every box distinct from the background = no crushed blacks / clipped whites"
+ },
+ "ansi_contrast_checkerboard_4x4_1920x1080.png": {
+  "cells": "4x4, top left black",
+  "use": "ANSI contrast: mean of white cells / mean of black cells"
+ },
+ "checkerboard_1px_1920x1080.png": {
+  "use": "scaling: any resampling turns it grey or moir\u00e9"
+ },
+ "line_pairs_vertical_1px_1920x1080.png": {
+  "period px": 2
+ },
+ "line_pairs_horizontal_1px_1920x1080.png": {
+  "period px": 2
+ },
+ "line_pairs_vertical_2px_1920x1080.png": {
+  "period px": 4
+ },
+ "subpixel_order_rgb_top_bgr_bottom_1920x1080.png": {
+  "top half": "columns R,G,B repeating",
+  "bottom half": "columns B,G,R repeating",
+  "reading": "the half that looks like smoother white lines matches the panel order; neither on PenTile/WOLED"
+ },
+ "inversion_checker_rgb_on_grey_1920x1080.png": {
+  "thirds": [
+   "red",
+   "green",
+   "blue"
+  ],
+  "pattern": "1-px checker of full channel and 128 grey"
+ },
+ "overscan_border_safe_areas_1080p_1920x1080.png": {
+  "border": "1 px white on the outermost pixels",
+  "safe areas x0 y0 x1 y1": {
+   "action safe 93 %": [
+    67,
+    38,
+    1852,
+    1041
+   ],
+   "title safe 90 %": [
+    96,
+    54,
+    1823,
+    1025
+   ]
+  },
+  "reading": "the 1-px border must be fully visible; otherwise the display overscans or scales"
+ },
+ "overscan_border_safe_areas_2160p_3840x2160.png": {
+  "border": "1 px white on the outermost pixels",
+  "safe areas x0 y0 x1 y1": {
+   "action safe 93 %": [
+    134,
+    76,
+    3705,
+    2083
+   ],
+   "title safe 90 %": [
+    192,
+    108,
+    3647,
+    2051
+   ]
+  },
+  "reading": "the 1-px border must be fully visible; otherwise the display overscans or scales"
+ },
+ "aspect_ratio_4x3_1440x1080.png": {
+  "reading": "circles round and squares square = no stretching",
+  "circle radius": 520
+ },
+ "aspect_ratio_16x9_1920x1080.png": {
+  "reading": "circles round and squares square = no stretching",
+  "circle radius": 520
+ },
+ "aspect_ratio_21x9_2520x1080.png": {
+  "reading": "circles round and squares square = no stretching",
+  "circle radius": 520
+ },
+ "aspect_ratio_32x9_3840x1080.png": {
+  "reading": "circles round and squares square = no stretching",
+  "circle radius": 520
+ },
+ "aspect_ratio_1x1_1080x1080.png": {
+  "reading": "circles round and squares square = no stretching",
+  "circle radius": 520
+ },
+ "convergence_grid_1920x1080.png": {
+  "grid": "white 1-px lines every 60 px",
+  "crosses": "red horizontal, blue vertical, green centre every 240 px"
+ },
+ "geometric_test_card_1080p_1920x1080.png": {
+  "contents": "grid every 120 px (scaled), centre circle, colour bars W Y C G M R B K, grey ramp, bursts of period 8/6/4/3/2 px",
+  "note": "original layout, not a broadcast card"
+ },
+ "geometric_test_card_2160p_3840x2160.png": {
+  "contents": "grid every 120 px (scaled), centre circle, colour bars W Y C G M R B K, grey ramp, bursts of period 8/6/4/3/2 px",
+  "note": "original layout, not a broadcast card"
+ }
+}
