@@ -133,6 +133,7 @@ Folders starting with `_` hold metadata used to generate the files next to them:
     - JWT HS256 (secret `secret`), RS256, PS256, ES256, EdDSA; expired, not yet valid, wrong audience; JWE (RSA-OAEP-256, nested ECDH-ES); JWK/JWKS; PASETO v4 local/public
     - attacks: `alg: none`, RS256/HS256 confusion, `kid` traversal/SQLi, `jku`, embedded `jwk` (CVE-2018-0114), tampered payload, malformed
     - SAML 2.0 Response: unsigned, signed assertion (ECDSA), tampered, XML signature wrapping (signature still verifies)
+  - `vpn/` - WireGuard server/client (PSK), OpenVPN client with inline `chain/` CA/cert/key, tls-crypt key and `auth-user-pass`, strongSwan `swanctl.conf` (PSK, cert, EAP, IKEv1 aggressive 3DES); up/down hooks echo `test-files-code-execution`
 - `data/` - the same data as JSON, JSON5, JSONC, NDJSON, YAML, TOML, INI, HCL, EDN, Java properties, CSV, XML, plist (XML, binary), MessagePack, CBOR, BSON, protobuf (`cloud_native/api/countryinfo.proto`), Avro, Parquet, ORC, Arrow (file, stream), Feather, HDF5, SQLite, XLSX, XLS (BIFF8), Apple Numbers, ODS, Python pickle, SPSS (`.sav`, `.por`), Stata, SAS transport (`.xpt`), R (`.rds`, `.RData`), NumPy (`.npy`, `.npz`), Jupyter notebook, DuckDB, dBase III, fixed width, Delta Lake table, PostgreSQL and MySQL dumps, Redis RDB, plus invalid JSON/YAML
   - `ml/` - tiny linear model (2x2 weight, bias) as safetensors, ONNX (runs in onnxruntime), GGUF, PyTorch state dict
   - `edge_case/`

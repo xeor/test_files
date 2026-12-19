@@ -65,6 +65,7 @@ CATEGORIES = {
     'crypto/key': 'Private and public keys',
     'crypto/openpgp': 'OpenPGP keys, signatures and encrypted messages',
     'crypto/ssh': 'OpenSSH and PuTTY keys, certificates, client config',
+    'crypto/vpn': 'WireGuard, OpenVPN and strongSwan configs with inline test secrets and up/down hooks',
     'crypto/token': 'JWT, JWE, JWK, PASETO, SAML incl. attack variants',
     'data': 'The same data (data/countryinfo) in many serialisation formats',
     'data/ml': 'Tiny ML model and tensor files',
@@ -304,6 +305,7 @@ RULES = [
     ('crypto/signature/minisign.key', {'tags': ['private_key']}),
     ('crypto/signature/signify.sec', {'tags': ['private_key']}),
     ('crypto/hash/*', {'password': DEFAULT_PASSWORD}),
+    ('crypto/vpn/*', {'tags': ['fake_secret', 'private_key']}),
 ]
 
 

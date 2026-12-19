@@ -52,6 +52,7 @@
   "crypto/key": "Private and public keys",
   "crypto/openpgp": "OpenPGP keys, signatures and encrypted messages",
   "crypto/ssh": "OpenSSH and PuTTY keys, certificates, client config",
+  "crypto/vpn": "WireGuard, OpenVPN and strongSwan configs with inline test secrets and up/down hooks",
   "crypto/token": "JWT, JWE, JWK, PASETO, SAML incl. attack variants",
   "data": "The same data (data/countryinfo) in many serialisation formats",
   "data/ml": "Tiny ML model and tensor files",
@@ -13414,6 +13415,74 @@
    "extension": "xml",
    "generator": [
     "crypto/token/_script/tokens.py"
+   ]
+  },
+  "crypto/vpn/openvpn_client_inline.ovpn": {
+   "category": "crypto/vpn",
+   "description": "openvpn client inline",
+   "expect": "valid",
+   "tags": [
+    "fake_secret",
+    "private_key"
+   ],
+   "size": 3271,
+   "sha256": "4700c6be889595b28b007e5271a547424be74e248be1dbec364fee8d1f7ba12e",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "ovpn",
+   "generator": [
+    "crypto/vpn/_script/vpn.py"
+   ]
+  },
+  "crypto/vpn/strongswan_swanctl.conf": {
+   "category": "crypto/vpn",
+   "description": "strongswan swanctl",
+   "expect": "valid",
+   "tags": [
+    "fake_secret",
+    "private_key"
+   ],
+   "size": 1823,
+   "sha256": "ea154a561dbb48dc7a0a97ab18dcef36bf8028c3824b29f1e9d56777110fb266",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "conf",
+   "generator": [
+    "crypto/vpn/_script/vpn.py"
+   ]
+  },
+  "crypto/vpn/wireguard_laptop_client.conf": {
+   "category": "crypto/vpn",
+   "description": "wireguard laptop client",
+   "expect": "valid",
+   "tags": [
+    "fake_secret",
+    "private_key"
+   ],
+   "size": 372,
+   "sha256": "cbd38f412701a0dd57e58641f316f976d641ae48d80a9b5e58493cf97d5209d0",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "conf",
+   "generator": [
+    "crypto/vpn/_script/vpn.py"
+   ]
+  },
+  "crypto/vpn/wireguard_wg0_server.conf": {
+   "category": "crypto/vpn",
+   "description": "wireguard wg0 server",
+   "expect": "valid",
+   "tags": [
+    "fake_secret",
+    "private_key"
+   ],
+   "size": 497,
+   "sha256": "894f0362d415e25a243c3ea1031b1862d047dd00674649cbacd5cf38ad10011b",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "conf",
+   "generator": [
+    "crypto/vpn/_script/vpn.py"
    ]
   },
   "data/countryinfo.RData": {
