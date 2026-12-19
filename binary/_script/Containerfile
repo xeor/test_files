@@ -1,0 +1,9 @@
+# Signing, packing and build tools for binary/. amd64 for the kernel headers and UPX. Run: _script/container.sh binary
+FROM --platform=linux/amd64 docker.io/library/debian:trixie-slim
+RUN apt-get update && apt-get install -y --no-install-recommends \
+      gcc libc6-dev make binutils linux-headers-amd64 upx-ucl \
+      gnupg rpm debsigs dpkg-dev apt-utils \
+      default-jdk-headless osslsigncode sbsigntool msitools wixl openssl python3 \
+      aapt zipalign apksigner \
+ && rm -rf /var/lib/apt/lists/*
+CMD ["sh", "_script/container_build.sh"]

@@ -1,0 +1,21 @@
+Package: test-files-hello
+Architecture: amd64
+Version: 1.0.0
+Priority: optional
+Section: misc
+Maintainer: Test Files <test@test-files.example>
+Installed-Size: 7
+Filename: pool/main/t/test-files-hello/test-files-hello_1.0.0_amd64.deb
+Size: 4192
+MD5sum: 318fb08794e757965b62635987ecc9ac
+SHA1: 481d292b037294dd13d14b88f8955e2940be0b7d
+SHA256: 8637d0bb6f494146e9b1b4bbad40566eaa487c162e975f6b255b696754b0e922
+SHA512: f4a31d5246835ed6f3ba376ec5bab068d0c98707f8088ad2fcba4ce70720bc56f5f873d874159852057ec93e6e10da02263a2402ea39f3011ab18f74aa158ed4
+Description: test_files example package
+ Prints hello world.
+
+Package: test-files-evil
+Version: 6.6.6
+Architecture: amd64
+Filename: pool/main/t/test-files-hello/test-files-hello_1.0.0_amd64.deb
+

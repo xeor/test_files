@@ -1,0 +1,36 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64
+Codename: stable
+Components: main
+Date: Mon, 24 Jun 2013 00:00:00 UTC
+Label: test-files
+Origin: test-files
+Suite: stable
+MD5Sum:
+ 041bcadc92bcc28f26a0cd2a932220c7              604 main/binary-amd64/Packages
+ ce05af3928217c3f023fb838d7ecd187              420 main/binary-amd64/Packages.gz
+SHA1:
+ 3f7bb5ade6faeb7220e9258d4d74c8cb87c266fc              604 main/binary-amd64/Packages
+ d621ea3b2ee7346a6db5bd52002a810011625082              420 main/binary-amd64/Packages.gz
+SHA256:
+ 5873e5f8eaa329e4b510e265d72bbfaa4e4d11f270188972116726e4a893e87e              604 main/binary-amd64/Packages
+ 6622ca06c9c4cafd9e4b22e601223156724f14151b8aa8ae3099e4619f5eb59a              420 main/binary-amd64/Packages.gz
+SHA512:
+ d1e3e236051f62f5cbc60104f69be1d7bc8ca045cfabc4a9219b04d70effca1d7c1a8a2e1f97352c9fbc9d94b6bdb2d342367b8e9a0785457dc7be3b3cbf1ac8              604 main/binary-amd64/Packages
+ 0f6c39246e89b8bad01ed738f1caf148bad24299dfe3dfd1fe14898a6ea0f4f1e262c46d688b68ea34b4cba916d878ff6eb63d37d7a7c5df621b27c2f7bc3dec              420 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQGzBAEBCgAdFiEEmrXkV+AOpNQA5X4Ftba4TJuJCFsFAmsmkYgACgkQtba4TJuJ
+CFvhcgwAhmoLAR+DvWAigzG7/vGjtLRxu+1KmdWE+4KYWIxVbf1P9DlqXoZfdR+q
+UbPU+r864QFi04s1cQ/og7UbeHtbE8vyN+5rrOpPgqYvCK0bJ1OrZyAXfD2WLiKz
+pgK0qOp0WOMtzLaZQ7xU7+mbWuxBcvJN1k/ijSarlmkg8OBY6H2AcrSiwHaHEmKG
+K9lGlZzly9MSDLuWy7HlowiiuAtgBdpLQ6GT2U5cBxSANfdehFTcWNyisGKBF/L/
+tn3Hu8JBcrkC8jYpw7yC+9bgYa8tcEBSFRm4zCOPLmsJYbh1z6vr/BuR5aGR/w/S
+LtCy5niMHtlYRh7+DCB2LpJN1c58IZSUN3AHXYQhPfyysRPDwOVCziueWDoSaMxU
+vX1spZTNVtXHoXww00mVz2QpJ6tH93Ob54oUb/SiOwN5SoznrOIkezTS4pS09Njd
+LxvpyQE5p1sjYry0ErnF/gLd9VbZcm5D300LBYaIODVHWgz0N2n63Sg51g4zIBh8
+/O3xv1C9
+=tkJ3
+-----END PGP SIGNATURE-----

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Wix xmlns="http://schemas.microsoft.com/wix/2006/wi">
+  <Product Id="7D6F8A1E-3C2B-4E5F-9A0B-1C2D3E4F5A6B" Name="Test Files Hello" Language="1033" Version="1.0.0"
+           Manufacturer="Test Files" UpgradeCode="0F1E2D3C-4B5A-4978-8695-A4B3C2D1E0F9">
+    <Package InstallerVersion="500" Compressed="yes" InstallScope="perMachine"
+             Description="test_files hello world" Comments="test_files"/>
+    <Media Id="1" Cabinet="hello.cab" EmbedCab="yes"/>
+    <Directory Id="TARGETDIR" Name="SourceDir">
+      <Directory Id="ProgramFiles64Folder">
+        <Directory Id="INSTALLDIR" Name="TestFilesHello">
+          <Component Id="HelloExe" Guid="2B3C4D5E-6F70-4182-93A4-B5C6D7E8F901" Win64="yes">
+            <File Id="HelloExe" Name="hello.exe" Source="../executable/c_hello_world_windows_pe_x86_64.exe" KeyPath="yes"/>
+          </Component>
+        </Directory>
+      </Directory>
+    </Directory>
+    <Feature Id="Main" Level="1"><ComponentRef Id="HelloExe"/></Feature>
+  </Product>
+</Wix>

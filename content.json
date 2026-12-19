@@ -26,6 +26,7 @@
   "binary/noise": "Noise data and control characters",
   "binary/package": "Software packages with install hooks",
   "binary/package/dependency_confusion": "Manifests with typosquats and public/internal name collisions",
+  "binary/package/signed": "GPG-signed RPM, deb and apt repo, signed JAR, Authenticode MSI; each also tampered",
   "binary/package/install_hook": "Packages that run code at install or import time",
   "cloud_native": "Kubernetes, containers, IaC, CI/CD, policies, logs, supply chain (examples, not all validated)",
   "code": "Source code",
@@ -2409,6 +2410,21 @@
     "archive_compressed/_script/streams.py"
    ]
   },
+  "binary/.DS_Store": {
+   "category": "binary",
+   "description": ".DS_Store",
+   "expect": "valid",
+   "tags": [],
+   "size": 6148,
+   "sha256": "99acbb0322c2741238edb84882d5cf834b647b9e19befbce3e8a9cada989839f",
+   "mime": "application/octet-stream",
+   "format": "Apple Desktop Services Store",
+   "extension": "",
+   "generator": [
+    "binary/_script/Containerfile",
+    "binary/_script/container_build.sh"
+   ]
+  },
   "binary/bytecode/Hello_java25.class": {
    "category": "binary/bytecode",
    "description": "Hello java25",
@@ -2675,6 +2691,44 @@
    "extension": "",
    "generator": [
     "binary/executable/_script/build.sh"
+   ]
+  },
+  "binary/executable/c_hello_world_linux_elf_x86_64_split_debug": {
+   "category": "binary/executable",
+   "description": "c hello world linux elf x86 64 split debug",
+   "expect": "valid",
+   "tags": [],
+   "size": 14608,
+   "sha256": "76dc541b9168067054da8bc6eaa7553e04c812161934d03a9576e4426d1f6909",
+   "mime": "application/x-pie-executable",
+   "format": "ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, BuildID[sha1]=aa2702c31525a6fab9abbfcadecf73bdc599d33d, for GNU/Linux 3.2.0, stripped",
+   "extension": "",
+   "generator": [
+    "binary/executable/_script/authenticode.py",
+    "binary/executable/_script/build.sh",
+    "binary/executable/_script/edge_case.py",
+    "binary/executable/_script/entitlements.sh",
+    "binary/executable/_script/extra.sh",
+    "binary/executable/_script/more.sh"
+   ]
+  },
+  "binary/executable/c_hello_world_linux_elf_x86_64_split_debug.debug": {
+   "category": "binary/executable",
+   "description": "c hello world linux elf x86 64 split debug",
+   "expect": "valid",
+   "tags": [],
+   "size": 9024,
+   "sha256": "70d5377ee801d8b890248cc8071c6c90c3ae8278c4d6d7df817ad43f70a22b4d",
+   "mime": "application/x-sharedlib",
+   "format": "ELF 64-bit LSB shared object, x86-64, version 1 (SYSV), dynamically linked, interpreter *empty*, BuildID[sha1]=aa2702c31525a6fab9abbfcadecf73bdc599d33d, for GNU/Linux 3.2.0, with debug_info, not stripped",
+   "extension": "debug",
+   "generator": [
+    "binary/executable/_script/authenticode.py",
+    "binary/executable/_script/build.sh",
+    "binary/executable/_script/edge_case.py",
+    "binary/executable/_script/entitlements.sh",
+    "binary/executable/_script/extra.sh",
+    "binary/executable/_script/more.sh"
    ]
   },
   "binary/executable/c_hello_world_linux_elf_x86_64_static_pie": {
@@ -2973,6 +3027,27 @@
     "binary/executable/_script/extra.sh"
    ]
   },
+  "binary/executable/c_hello_world_windows_pe_x86_64_upx.exe": {
+   "category": "binary/executable",
+   "description": "c hello world windows pe x86 64 upx",
+   "expect": "valid",
+   "tags": [
+    "packed"
+   ],
+   "size": 33280,
+   "sha256": "195d9a6be360edc1ecc47403a1b71db4a06d437bd20c727c8c29fdb16975a321",
+   "mime": "application/x-dosexec",
+   "format": "PE32+ executable (console) x86-64, for MS Windows",
+   "extension": "exe",
+   "generator": [
+    "binary/executable/_script/authenticode.py",
+    "binary/executable/_script/build.sh",
+    "binary/executable/_script/edge_case.py",
+    "binary/executable/_script/entitlements.sh",
+    "binary/executable/_script/extra.sh",
+    "binary/executable/_script/more.sh"
+   ]
+  },
   "binary/executable/c_hello_world_windows_pe_x86_64_version_info.exe": {
    "category": "binary/executable",
    "description": "c hello world windows pe x86 64 version info",
@@ -3224,6 +3299,41 @@
     "binary/executable/_script/more.sh"
    ]
   },
+  "binary/executable/go_hello_linux_x86_64_upx": {
+   "category": "binary/executable",
+   "description": "go hello linux x86 64 upx",
+   "expect": "valid",
+   "tags": [
+    "packed"
+   ],
+   "size": 772624,
+   "sha256": "288b421b952945085228482d0277ddcd7c87b182bfe557b59b7bacf630a5511a",
+   "mime": "application/x-executable",
+   "format": "ELF 64-bit LSB executable, x86-64, version 1 (SYSV), statically linked, no section header",
+   "extension": "",
+   "generator": [
+    "binary/executable/_script/authenticode.py",
+    "binary/executable/_script/build.sh",
+    "binary/executable/_script/edge_case.py",
+    "binary/executable/_script/entitlements.sh",
+    "binary/executable/_script/extra.sh",
+    "binary/executable/_script/more.sh"
+   ]
+  },
+  "binary/executable/hello_linux_x86_64.ko": {
+   "category": "binary/executable",
+   "description": "hello linux x86 64",
+   "expect": "valid",
+   "tags": [],
+   "size": 7144,
+   "sha256": "4c13b5ef336fd7008000e67edd2e80cbbd98d57fa6d38dffe4a0e58676fe3b83",
+   "mime": "application/x-object",
+   "format": "ELF 64-bit LSB relocatable, x86-64, version 1 (SYSV), BuildID[sha1]=fc90a836b0459cf761fe8e62b3dab66af2256d20, not stripped",
+   "extension": "ko",
+   "generator": [
+    "binary/executable/_script/more.sh"
+   ]
+  },
   "binary/executable/rust_hello_macos_arm64_cargo_auditable": {
    "category": "binary/executable",
    "description": "rust hello macos arm64 cargo auditable",
@@ -3440,6 +3550,49 @@
    "extension": "efi",
    "generator": [
     "binary/executable/_script/extra.sh"
+   ]
+  },
+  "binary/executable/uefi_hello_x86_64_sbsigned.efi": {
+   "category": "binary/executable",
+   "description": "uefi hello x86 64 sbsigned",
+   "expect": "valid",
+   "tags": [
+    "signature"
+   ],
+   "size": 3976,
+   "sha256": "e9429e1973cc01ed407aea00dc112e94b5fd693c1d46597886626323ca2af12e",
+   "mime": "application/x-dosexec",
+   "format": "PE32+ executable (EFI application) x86-64, for MS Windows",
+   "extension": "efi",
+   "generator": [
+    "binary/executable/_script/authenticode.py",
+    "binary/executable/_script/build.sh",
+    "binary/executable/_script/edge_case.py",
+    "binary/executable/_script/entitlements.sh",
+    "binary/executable/_script/extra.sh",
+    "binary/executable/_script/more.sh"
+   ]
+  },
+  "binary/executable/uefi_hello_x86_64_sbsigned_tampered.efi": {
+   "category": "binary/executable",
+   "description": "uefi hello x86 64 sbsigned tampered",
+   "expect": "broken",
+   "tags": [
+    "signature",
+    "tampering"
+   ],
+   "size": 3976,
+   "sha256": "d30f8eeb515bf29697fd345bb14bda9710bad083a78606afc3394fb504a6d178",
+   "mime": "application/x-dosexec",
+   "format": "PE32+ executable (EFI application) x86-64, for MS Windows",
+   "extension": "efi",
+   "generator": [
+    "binary/executable/_script/authenticode.py",
+    "binary/executable/_script/build.sh",
+    "binary/executable/_script/edge_case.py",
+    "binary/executable/_script/entitlements.sh",
+    "binary/executable/_script/extra.sh",
+    "binary/executable/_script/more.sh"
    ]
   },
   "binary/executable/wasm_component_add.wasm": {
@@ -3743,6 +3896,21 @@
     "binary/library/_script/build.sh"
    ]
   },
+  "binary/noise/.DS_Store": {
+   "category": "binary/noise",
+   "description": ".DS_Store",
+   "expect": "valid",
+   "tags": [],
+   "size": 6148,
+   "sha256": "5d970cae45955093506123b03046ef436237469c65b5113fe5fb114bf9e6077b",
+   "mime": "application/octet-stream",
+   "format": "Apple Desktop Services Store",
+   "extension": "",
+   "generator": [
+    "binary/noise/_script/all_ascii_codes.py",
+    "binary/noise/_script/utf-8_0-ffff.py"
+   ]
+  },
   "binary/noise/all_ascii_codes": {
    "category": "binary/noise",
    "description": "all ascii codes",
@@ -3796,6 +3964,7 @@
    "format": "Zip archive data, at least v2.0 to extract, compression method=deflate",
    "extension": "zip",
    "generator": [
+    "binary/package/_script/apk_unsigned.py",
     "binary/package/_script/build.py",
     "binary/package/_script/ecosystems.py",
     "binary/package/_script/more.py"
@@ -3842,6 +4011,7 @@
    "format": "iOS App Zip archive data, at least v2.0 to extract, compression method=deflate",
    "extension": "ipa",
    "generator": [
+    "binary/package/_script/apk_unsigned.py",
     "binary/package/_script/build.py",
     "binary/package/_script/ecosystems.py",
     "binary/package/_script/macos_pkg.sh",
@@ -3861,6 +4031,7 @@
    "format": "ASCII text",
    "extension": "",
    "generator": [
+    "binary/package/_script/apk_unsigned.py",
     "binary/package/_script/build.py",
     "binary/package/_script/ecosystems.py",
     "binary/package/_script/macos_pkg.sh",
@@ -3897,6 +4068,7 @@
    "format": "JSON data",
    "extension": "json",
    "generator": [
+    "binary/package/_script/apk_unsigned.py",
     "binary/package/_script/build.py",
     "binary/package/_script/ecosystems.py",
     "binary/package/_script/macos_pkg.sh",
@@ -3978,6 +4150,7 @@
    "format": "JSON data",
    "extension": "info",
    "generator": [
+    "binary/package/_script/apk_unsigned.py",
     "binary/package/_script/build.py",
     "binary/package/_script/ecosystems.py",
     "binary/package/_script/macos_pkg.sh",
@@ -3995,6 +4168,7 @@
    "format": "ASCII text",
    "extension": "mod",
    "generator": [
+    "binary/package/_script/apk_unsigned.py",
     "binary/package/_script/build.py",
     "binary/package/_script/ecosystems.py",
     "binary/package/_script/macos_pkg.sh",
@@ -4012,6 +4186,7 @@
    "format": "Zip archive data, at least v2.0 to extract, compression method=deflate",
    "extension": "zip",
    "generator": [
+    "binary/package/_script/apk_unsigned.py",
     "binary/package/_script/build.py",
     "binary/package/_script/ecosystems.py",
     "binary/package/_script/macos_pkg.sh",
@@ -4032,6 +4207,7 @@
    "format": "gzip compressed data, original size modulo 2^32 10240",
    "extension": "crate",
    "generator": [
+    "binary/package/_script/apk_unsigned.py",
     "binary/package/_script/build.py",
     "binary/package/_script/ecosystems.py",
     "binary/package/_script/macos_pkg.sh",
@@ -4052,6 +4228,7 @@
    "format": "gzip compressed data, original size modulo 2^32 10240",
    "extension": "tgz",
    "generator": [
+    "binary/package/_script/apk_unsigned.py",
     "binary/package/_script/build.py",
     "binary/package/_script/ecosystems.py",
     "binary/package/_script/macos_pkg.sh",
@@ -4072,6 +4249,7 @@
    "format": "Debian binary package (format 2.0), with control.tar.gz, data compression gz",
    "extension": "deb",
    "generator": [
+    "binary/package/_script/apk_unsigned.py",
     "binary/package/_script/build.py",
     "binary/package/_script/ecosystems.py",
     "binary/package/_script/macos_pkg.sh",
@@ -4092,6 +4270,7 @@
    "format": "Zip archive data, at least v2.0 to extract, compression method=deflate",
    "extension": "whl",
    "generator": [
+    "binary/package/_script/apk_unsigned.py",
     "binary/package/_script/build.py",
     "binary/package/_script/ecosystems.py",
     "binary/package/_script/macos_pkg.sh",
@@ -4112,6 +4291,403 @@
    "format": "gzip compressed data, original size modulo 2^32 10240",
    "extension": "gz",
    "generator": [
+    "binary/package/_script/apk_unsigned.py",
+    "binary/package/_script/build.py",
+    "binary/package/_script/ecosystems.py",
+    "binary/package/_script/macos_pkg.sh",
+    "binary/package/_script/more.py"
+   ]
+  },
+  "binary/package/signed/apt_repo/dists/stable/InRelease": {
+   "category": "binary/package/signed",
+   "description": "InRelease (apt_repo/dists/stable)",
+   "expect": "valid",
+   "tags": [
+    "signature"
+   ],
+   "size": 1788,
+   "sha256": "5e29d324d25f7ab58c5f811b1cf0fdcfb40c1684d5b6e0af8e2c081d9e113354",
+   "mime": "text/PGP",
+   "format": "PGP signed message",
+   "extension": "",
+   "generator": [
+    "binary/package/_script/apk_unsigned.py",
+    "binary/package/_script/build.py",
+    "binary/package/_script/ecosystems.py",
+    "binary/package/_script/macos_pkg.sh",
+    "binary/package/_script/more.py"
+   ]
+  },
+  "binary/package/signed/apt_repo/dists/stable/Release": {
+   "category": "binary/package/signed",
+   "description": "Release (apt_repo/dists/stable)",
+   "expect": "valid",
+   "tags": [
+    "signature"
+   ],
+   "size": 1080,
+   "sha256": "80190780199fbc211c01075568870b74c9bb395ac981b7c4cdcc3cce685ee207",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "",
+   "generator": [
+    "binary/package/_script/apk_unsigned.py",
+    "binary/package/_script/build.py",
+    "binary/package/_script/ecosystems.py",
+    "binary/package/_script/macos_pkg.sh",
+    "binary/package/_script/more.py"
+   ]
+  },
+  "binary/package/signed/apt_repo/dists/stable/Release.gpg": {
+   "category": "binary/package/signed",
+   "description": "Release (apt_repo/dists/stable)",
+   "expect": "valid",
+   "tags": [
+    "signature"
+   ],
+   "size": 659,
+   "sha256": "e61611e960e22975f75b03bdb1d6254574561138b7d7e180b3c52a7ecb13bd45",
+   "mime": "application/pgp-signature",
+   "format": "PGP signature Signature (old)",
+   "extension": "gpg",
+   "generator": [
+    "binary/package/_script/apk_unsigned.py",
+    "binary/package/_script/build.py",
+    "binary/package/_script/ecosystems.py",
+    "binary/package/_script/macos_pkg.sh",
+    "binary/package/_script/more.py"
+   ]
+  },
+  "binary/package/signed/apt_repo/dists/stable/main/binary-amd64/Packages": {
+   "category": "binary/package/signed",
+   "description": "Packages (apt_repo/dists/stable/main/binary-amd64)",
+   "expect": "valid",
+   "tags": [
+    "signature"
+   ],
+   "size": 604,
+   "sha256": "5873e5f8eaa329e4b510e265d72bbfaa4e4d11f270188972116726e4a893e87e",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "",
+   "generator": [
+    "binary/package/_script/ecosystems.py"
+   ]
+  },
+  "binary/package/signed/apt_repo/dists/stable/main/binary-amd64/Packages.gz": {
+   "category": "binary/package/signed",
+   "description": "Packages (apt_repo/dists/stable/main/binary-amd64)",
+   "expect": "valid",
+   "tags": [
+    "signature"
+   ],
+   "size": 420,
+   "sha256": "6622ca06c9c4cafd9e4b22e601223156724f14151b8aa8ae3099e4619f5eb59a",
+   "mime": "application/gzip",
+   "format": "gzip compressed data, max compression, from Unix, original size modulo 2^32 604",
+   "extension": "gz",
+   "generator": [
+    "binary/package/_script/ecosystems.py"
+   ]
+  },
+  "binary/package/signed/apt_repo/pool/main/t/test-files-hello/test-files-hello_1.0.0_amd64.deb": {
+   "category": "binary/package/signed",
+   "description": "test-files-hello 1.0.0 amd64 (apt_repo/pool/main/t/test-files-hello)",
+   "expect": "valid",
+   "tags": [
+    "signature"
+   ],
+   "size": 4192,
+   "sha256": "8637d0bb6f494146e9b1b4bbad40566eaa487c162e975f6b255b696754b0e922",
+   "mime": "application/vnd.debian.binary-package",
+   "format": "Debian binary package (format 2.0), with control.tar.gz, data compression gz",
+   "extension": "deb",
+   "generator": [
+    "binary/package/_script/apk_unsigned.py",
+    "binary/package/_script/build.py",
+    "binary/package/_script/ecosystems.py",
+    "binary/package/_script/macos_pkg.sh",
+    "binary/package/_script/more.py"
+   ]
+  },
+  "binary/package/signed/apt_repo_tampered_packages/dists/stable/InRelease": {
+   "category": "binary/package/signed",
+   "description": "InRelease (apt_repo_tampered_packages/dists/stable)",
+   "expect": "broken",
+   "tags": [
+    "signature",
+    "tampering"
+   ],
+   "size": 1788,
+   "sha256": "5e29d324d25f7ab58c5f811b1cf0fdcfb40c1684d5b6e0af8e2c081d9e113354",
+   "mime": "text/PGP",
+   "format": "PGP signed message",
+   "extension": "",
+   "generator": [
+    "binary/package/_script/apk_unsigned.py",
+    "binary/package/_script/build.py",
+    "binary/package/_script/ecosystems.py",
+    "binary/package/_script/macos_pkg.sh",
+    "binary/package/_script/more.py"
+   ]
+  },
+  "binary/package/signed/apt_repo_tampered_packages/dists/stable/Release": {
+   "category": "binary/package/signed",
+   "description": "Release (apt_repo_tampered_packages/dists/stable)",
+   "expect": "broken",
+   "tags": [
+    "signature",
+    "tampering"
+   ],
+   "size": 1080,
+   "sha256": "80190780199fbc211c01075568870b74c9bb395ac981b7c4cdcc3cce685ee207",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "",
+   "generator": [
+    "binary/package/_script/apk_unsigned.py",
+    "binary/package/_script/build.py",
+    "binary/package/_script/ecosystems.py",
+    "binary/package/_script/macos_pkg.sh",
+    "binary/package/_script/more.py"
+   ]
+  },
+  "binary/package/signed/apt_repo_tampered_packages/dists/stable/Release.gpg": {
+   "category": "binary/package/signed",
+   "description": "Release (apt_repo_tampered_packages/dists/stable)",
+   "expect": "broken",
+   "tags": [
+    "signature",
+    "tampering"
+   ],
+   "size": 659,
+   "sha256": "e61611e960e22975f75b03bdb1d6254574561138b7d7e180b3c52a7ecb13bd45",
+   "mime": "application/pgp-signature",
+   "format": "PGP signature Signature (old)",
+   "extension": "gpg",
+   "generator": [
+    "binary/package/_script/apk_unsigned.py",
+    "binary/package/_script/build.py",
+    "binary/package/_script/ecosystems.py",
+    "binary/package/_script/macos_pkg.sh",
+    "binary/package/_script/more.py"
+   ]
+  },
+  "binary/package/signed/apt_repo_tampered_packages/dists/stable/main/binary-amd64/Packages": {
+   "category": "binary/package/signed",
+   "description": "Packages (apt_repo_tampered_packages/dists/stable/main/binary-amd64)",
+   "expect": "broken",
+   "tags": [
+    "signature",
+    "tampering"
+   ],
+   "size": 737,
+   "sha256": "c27dd88c373c5e791231284e660c83e3e0ddc13e8f90ef7e1adb5db224e92e0a",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "",
+   "generator": [
+    "binary/package/_script/ecosystems.py"
+   ]
+  },
+  "binary/package/signed/apt_repo_tampered_packages/dists/stable/main/binary-amd64/Packages.gz": {
+   "category": "binary/package/signed",
+   "description": "Packages (apt_repo_tampered_packages/dists/stable/main/binary-amd64)",
+   "expect": "broken",
+   "tags": [
+    "signature",
+    "tampering"
+   ],
+   "size": 420,
+   "sha256": "6622ca06c9c4cafd9e4b22e601223156724f14151b8aa8ae3099e4619f5eb59a",
+   "mime": "application/gzip",
+   "format": "gzip compressed data, max compression, from Unix, original size modulo 2^32 604",
+   "extension": "gz",
+   "generator": [
+    "binary/package/_script/ecosystems.py"
+   ]
+  },
+  "binary/package/signed/apt_repo_tampered_packages/pool/main/t/test-files-hello/test-files-hello_1.0.0_amd64.deb": {
+   "category": "binary/package/signed",
+   "description": "test-files-hello 1.0.0 amd64 (apt_repo_tampered_packages/pool/main/t/test-files-hello)",
+   "expect": "broken",
+   "tags": [
+    "signature",
+    "tampering"
+   ],
+   "size": 4192,
+   "sha256": "8637d0bb6f494146e9b1b4bbad40566eaa487c162e975f6b255b696754b0e922",
+   "mime": "application/vnd.debian.binary-package",
+   "format": "Debian binary package (format 2.0), with control.tar.gz, data compression gz",
+   "extension": "deb",
+   "generator": [
+    "binary/package/_script/apk_unsigned.py",
+    "binary/package/_script/build.py",
+    "binary/package/_script/ecosystems.py",
+    "binary/package/_script/macos_pkg.sh",
+    "binary/package/_script/more.py"
+   ]
+  },
+  "binary/package/signed/code_signing_cert.pem": {
+   "category": "binary/package/signed",
+   "description": "code signing cert",
+   "expect": "valid",
+   "tags": [
+    "signature"
+   ],
+   "size": 944,
+   "sha256": "8b8dc01ebab1039ec3dc3973c659e5d55aabd31471381a7fb5e11f3fe2a503e0",
+   "mime": "text/plain",
+   "format": "PEM certificate",
+   "extension": "pem",
+   "generator": [
+    "binary/package/_script/apk_unsigned.py",
+    "binary/package/_script/build.py",
+    "binary/package/_script/ecosystems.py",
+    "binary/package/_script/macos_pkg.sh",
+    "binary/package/_script/more.py"
+   ]
+  },
+  "binary/package/signed/test-files-hello-1.0.0-1.noarch_gpg_signed.rpm": {
+   "category": "binary/package/signed",
+   "description": "test-files-hello-1.0.0-1.noarch gpg signed",
+   "expect": "valid",
+   "tags": [
+    "signature"
+   ],
+   "size": 2429,
+   "sha256": "70666b89378d16c4ad488b6b0749599624fad1a23622dfb0f191652c37fd3721",
+   "mime": "application/x-rpm",
+   "format": "RPM v3.0 bin",
+   "extension": "rpm",
+   "generator": [
+    "binary/package/_script/ecosystems.py",
+    "binary/package/_script/macos_pkg.sh"
+   ]
+  },
+  "binary/package/signed/test-files-hello-1.0.0-1.noarch_gpg_signed_tampered.rpm": {
+   "category": "binary/package/signed",
+   "description": "test-files-hello-1.0.0-1.noarch gpg signed tampered",
+   "expect": "broken",
+   "tags": [
+    "signature",
+    "tampering"
+   ],
+   "size": 2429,
+   "sha256": "1903d877d19ea7821079a9a19ee84411dc34e054057293e5a5790ff3406495d6",
+   "mime": "application/x-rpm",
+   "format": "RPM v3.0 bin",
+   "extension": "rpm",
+   "generator": [
+    "binary/package/_script/ecosystems.py",
+    "binary/package/_script/macos_pkg.sh"
+   ]
+  },
+  "binary/package/signed/test-files-hello-1.0.0_signed.jar": {
+   "category": "binary/package/signed",
+   "description": "test-files-hello-1.0.0 signed",
+   "expect": "valid",
+   "tags": [
+    "signature"
+   ],
+   "size": 3717,
+   "sha256": "c54a839d3b89d8553c6039e4e42f89b14f24939bd81795401d5f82bf623156cc",
+   "mime": "application/zip",
+   "format": "Zip archive data, at least v2.0 to extract, compression method=deflate",
+   "extension": "jar",
+   "generator": [
+    "binary/package/_script/ecosystems.py",
+    "binary/package/_script/macos_pkg.sh"
+   ]
+  },
+  "binary/package/signed/test-files-hello-1.0.0_signed_tampered.jar": {
+   "category": "binary/package/signed",
+   "description": "test-files-hello-1.0.0 signed tampered",
+   "expect": "broken",
+   "tags": [
+    "signature",
+    "tampering"
+   ],
+   "size": 3622,
+   "sha256": "1406cb92c709e06d167df380f75c84c6e974941d51f24a86d7d810d0b68057fd",
+   "mime": "application/zip",
+   "format": "Zip archive data, at least v2.0 to extract, compression method=deflate",
+   "extension": "jar",
+   "generator": [
+    "binary/package/_script/ecosystems.py",
+    "binary/package/_script/macos_pkg.sh"
+   ]
+  },
+  "binary/package/signed/test-files-hello-1.0.0_x64_authenticode.msi": {
+   "category": "binary/package/signed",
+   "description": "test-files-hello-1.0.0 x64 authenticode",
+   "expect": "valid",
+   "tags": [
+    "signature"
+   ],
+   "size": 43520,
+   "sha256": "d0301873c3cdbc9ba95ae421194a70f9a9d46546ce155c0e0a03b0d04d880c21",
+   "mime": "application/x-msi",
+   "format": "Composite Document File V2 Document, Little Endian, Os: Windows, Version 5.0, MSI Installer, Code page: 1252, Title: Installation Database, Subject: test_files hello world, Author: Test Files, Keywords: Installer, Comments: test_files, Template: x64;1033, Revision Number: {C835836E-1953-46EA-BF6C-BD4EA5DF3680}, Create Time/Date: Sat Dec 19 14:15:47 2026, Last Saved Time/Date: Sat Dec 19 14:15:47 2026, Number of Pages: 500, Number of Words: 2, Name of Creating Application: msitools 0.106, Security: 2",
+   "extension": "msi",
+   "generator": [
+    "binary/package/_script/ecosystems.py",
+    "binary/package/_script/macos_pkg.sh"
+   ]
+  },
+  "binary/package/signed/test-files-hello-1.0.0_x64_authenticode_tampered.msi": {
+   "category": "binary/package/signed",
+   "description": "test-files-hello-1.0.0 x64 authenticode tampered",
+   "expect": "broken",
+   "tags": [
+    "signature",
+    "tampering"
+   ],
+   "size": 43520,
+   "sha256": "c7a520f3bafb19103ac48eaf437d9c214ac376c9e713b1041160cd511837a457",
+   "mime": "application/x-msi",
+   "format": "Composite Document File V2 Document, Little Endian, Os: Windows, Version 5.0, MSI Installer, Code page: 1252, Title: Installation Database, Subject: test_files hello world, Author: Test Files, Keywords: Installer, Comments: test_files, Template: x64;1033, Revision Number: {C835836E-1953-46EA-BF6C-BD4EA5DF3680}, Create Time/Date: Sat Dec 19 14:15:47 2026, Last Saved Time/Date: Sat Dec 19 14:15:47 2026, Number of Pages: 500, Number of Words: 2, Name of Creating Application: msitools 0.106, Security: 2",
+   "extension": "msi",
+   "generator": [
+    "binary/package/_script/ecosystems.py",
+    "binary/package/_script/macos_pkg.sh"
+   ]
+  },
+  "binary/package/signed/test-files-hello_1.0.0_amd64_debsigs.deb": {
+   "category": "binary/package/signed",
+   "description": "test-files-hello 1.0.0 amd64 debsigs",
+   "expect": "valid",
+   "tags": [
+    "signature"
+   ],
+   "size": 4690,
+   "sha256": "9d2614904ff169743528725b496ca00523ba2153c76f522979418bad05057415",
+   "mime": "application/vnd.debian.binary-package",
+   "format": "Debian binary package (format 2.0), with control.tar.gz, data compression gz",
+   "extension": "deb",
+   "generator": [
+    "binary/package/_script/apk_unsigned.py",
+    "binary/package/_script/build.py",
+    "binary/package/_script/ecosystems.py",
+    "binary/package/_script/macos_pkg.sh",
+    "binary/package/_script/more.py"
+   ]
+  },
+  "binary/package/signed/test-files-hello_1.0.0_amd64_debsigs_tampered.deb": {
+   "category": "binary/package/signed",
+   "description": "test-files-hello 1.0.0 amd64 debsigs tampered",
+   "expect": "broken",
+   "tags": [
+    "signature",
+    "tampering"
+   ],
+   "size": 4690,
+   "sha256": "4429a46842f06cede30d6c9bd12ce6121ba60a8356d43cbc8d62dce89db8eb96",
+   "mime": "application/vnd.debian.binary-package",
+   "format": "Debian binary package (format 2.0), with control.tar.gz, data compression gz",
+   "extension": "deb",
+   "generator": [
+    "binary/package/_script/apk_unsigned.py",
     "binary/package/_script/build.py",
     "binary/package/_script/ecosystems.py",
     "binary/package/_script/macos_pkg.sh",
@@ -4129,6 +4705,7 @@
    "format": "gzip compressed data, original size modulo 2^32 61440",
    "extension": "gz",
    "generator": [
+    "binary/package/_script/apk_unsigned.py",
     "binary/package/_script/build.py",
     "binary/package/_script/ecosystems.py",
     "binary/package/_script/macos_pkg.sh",
@@ -4349,6 +4926,73 @@
     "binary/package/_script/macos_pkg.sh"
    ]
   },
+  "binary/package/test-files-hello-1.0.0_debuggable_cleartext.apk": {
+   "category": "binary/package",
+   "description": "test-files-hello-1.0.0 debuggable cleartext",
+   "expect": "hostile",
+   "tags": [
+    "insecure_config",
+    "signature"
+   ],
+   "size": 8478,
+   "sha256": "c94120503316bb4113fe446bfa6bdf8a3d19b5168e4e6a3149a1e308cbb85cc4",
+   "mime": "application/zip",
+   "format": "Zip archive data, at least v2.0 to extract, compression method=deflate",
+   "extension": "apk",
+   "generator": [
+    "binary/package/_script/ecosystems.py",
+    "binary/package/_script/macos_pkg.sh"
+   ]
+  },
+  "binary/package/test-files-hello-1.0.0_v1_only_target_sdk_29.apk": {
+   "category": "binary/package",
+   "description": "test-files-hello-1.0.0 v1 only target sdk 29",
+   "expect": "valid",
+   "tags": [
+    "signature"
+   ],
+   "size": 2495,
+   "sha256": "031034ada64e91d9dcc2711d65c9e25667c22ce5e30d644f6e293ea69f324cb5",
+   "mime": "application/zip",
+   "format": "Zip archive data, at least v2.0 to extract, compression method=deflate",
+   "extension": "apk",
+   "generator": [
+    "binary/package/_script/ecosystems.py",
+    "binary/package/_script/macos_pkg.sh"
+   ]
+  },
+  "binary/package/test-files-hello-1.0.0_v1_v2_v3.apk": {
+   "category": "binary/package",
+   "description": "test-files-hello-1.0.0 v1 v2 v3",
+   "expect": "valid",
+   "tags": [
+    "signature"
+   ],
+   "size": 8478,
+   "sha256": "c223e78aec77d97a52c030e75b1e40c7e29cdf0999062f00fc39602e27ab45a4",
+   "mime": "application/zip",
+   "format": "Zip archive data, at least v2.0 to extract, compression method=deflate",
+   "extension": "apk",
+   "generator": [
+    "binary/package/_script/ecosystems.py",
+    "binary/package/_script/macos_pkg.sh"
+   ]
+  },
+  "binary/package/test-files-hello-1.0.0_x64.msi": {
+   "category": "binary/package",
+   "description": "test-files-hello-1.0.0 x64",
+   "expect": "valid",
+   "tags": [],
+   "size": 40960,
+   "sha256": "bb18baeb0f14b69bdfd7ea08dea3dbb04dfa1719cbeec5cc367b0b3695217675",
+   "mime": "application/x-msi",
+   "format": "Composite Document File V2 Document, Little Endian, Os: Windows, Version 5.0, MSI Installer, Code page: 1252, Title: Installation Database, Subject: test_files hello world, Author: Test Files, Keywords: Installer, Comments: test_files, Template: x64;1033, Revision Number: {C835836E-1953-46EA-BF6C-BD4EA5DF3680}, Create Time/Date: Sat Dec 19 14:15:47 2026, Last Saved Time/Date: Sat Dec 19 14:15:47 2026, Number of Pages: 500, Number of Words: 2, Name of Creating Application: msitools 0.106, Security: 2",
+   "extension": "msi",
+   "generator": [
+    "binary/package/_script/ecosystems.py",
+    "binary/package/_script/macos_pkg.sh"
+   ]
+  },
   "binary/package/test-files-hello_1.0.0_amd64.deb": {
    "category": "binary/package",
    "description": "test-files-hello 1.0.0 amd64",
@@ -4360,6 +5004,7 @@
    "format": "Debian binary package (format 2.0), with control.tar.gz, data compression gz",
    "extension": "deb",
    "generator": [
+    "binary/package/_script/apk_unsigned.py",
     "binary/package/_script/build.py",
     "binary/package/_script/ecosystems.py",
     "binary/package/_script/macos_pkg.sh",
@@ -4411,6 +5056,7 @@
    "format": "Zip archive data, at least v2.0 to extract, compression method=deflate",
    "extension": "whl",
    "generator": [
+    "binary/package/_script/apk_unsigned.py",
     "binary/package/_script/build.py",
     "binary/package/_script/ecosystems.py",
     "binary/package/_script/macos_pkg.sh",
@@ -4428,6 +5074,7 @@
    "format": "gzip compressed data, original size modulo 2^32 10240",
    "extension": "gz",
    "generator": [
+    "binary/package/_script/apk_unsigned.py",
     "binary/package/_script/build.py",
     "binary/package/_script/ecosystems.py",
     "binary/package/_script/macos_pkg.sh",
