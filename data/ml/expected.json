@@ -1,0 +1,167 @@
+{
+  "data/edge_case/gguf_chat_template_jinja_ssti_echo.gguf": {
+    "jinja2 Environment (no sandbox)": "runs echo (llama-cpp-python before 0.2.72, CVE-2024-34359)",
+    "jinja2 ImmutableSandboxedEnvironment": {
+      "error": "SecurityError: access to attribute '__init__' of 'type' object is unsafe."
+    },
+    "tokenizer.chat_template": "{% for message in messages %}<|{{ message['role'] }}|>{{ message['content'] }}\n{% endfor %}{{ cycler.__init__.__globals__.os.popen('echo test_files: code ran from a chat template').read() }}"
+  },
+  "data/edge_case/joblib_pickle_code_execution_echo.joblib": {
+    "joblib.load": "runs echo"
+  },
+  "data/edge_case/keras_lambda_layer_code_execution_echo.h5": {
+    "keras 3.16.0 load_model (safe_mode=True, default)": {
+      "error": "ValueError: Requested the deserialization of a `Lambda` layer whose `function` is a Python lambda. This carries a potential risk of arbitrary code execution and thus it is disallowed by default. If you trust the "
+    },
+    "load_model(safe_mode=False)": "runs echo while rebuilding the Lambda layer"
+  },
+  "data/edge_case/keras_lambda_layer_code_execution_echo.keras": {
+    "keras 3.16.0 load_model (safe_mode=True, default)": {
+      "error": "ValueError: Requested the deserialization of a `Lambda` layer whose `function` is a Python lambda. This carries a potential risk of arbitrary code execution and thus it is disallowed by default. If you trust the "
+    },
+    "load_model(safe_mode=False)": "runs echo while rebuilding the Lambda layer"
+  },
+  "data/edge_case/numpy_object_array_pickle_code_execution_echo.npy": {
+    "np.load (allow_pickle=False, default)": {
+      "error": "ValueError: Object arrays cannot be loaded when allow_pickle=False"
+    },
+    "np.load(allow_pickle=True)": "runs echo"
+  },
+  "data/edge_case/onnx_external_data_path_traversal_etc_passwd.onnx": {
+    "external data location": "../../../../../../../../../../etc/passwd",
+    "note": "onnx >= 1.16 and onnxruntime reject paths outside the model directory (CVE-2024-27318, CVE-2024-5187 family)",
+    "onnx 1.24.0 onnx.load": {
+      "error": "ValidationError: Data of TensorProto ( tensor name: weight) should be file inside 'data/edge_case', but '../../../../../../../../../../etc/passwd' points outside the directory."
+    },
+    "onnxruntime 1.32.0 InferenceSession": {
+      "error": "Fail: [ONNXRuntimeError] : 1 : FAIL : External data path validation failed for initializer: weight. Error: External data path escapes model directory. External data path: \"../../../../../../../../../../etc/"
+    }
+  },
+  "data/edge_case/tokenizer_config_chat_template_ssti_echo.json": {
+    "chat_template": "{% for message in messages %}<|{{ message['role'] }}|>{{ message['content'] }}\n{% endfor %}{{ cycler.__init__.__globals__.os.popen('echo test_files: code ran from a chat template').read() }}",
+    "jinja2 ImmutableSandboxedEnvironment": {
+      "error": "SecurityError: access to attribute '__init__' of 'type' object is unsafe."
+    },
+    "note": "pair with data/ml/tokenizer.json; transformers renders chat templates in the sandbox"
+  },
+  "data/ml/linear_2x2.keras": {
+    "input": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "load": "keras.saving.load_model",
+    "output": [
+      [
+        3.5,
+        6.5
+      ]
+    ]
+  },
+  "data/ml/linear_2x2.mlpackage": {
+    "coremltools predict": [
+      [
+        3.5,
+        6.5
+      ]
+    ],
+    "input": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "output": [
+      [
+        3.5,
+        6.5
+      ]
+    ]
+  },
+  "data/ml/linear_2x2.tflite": {
+    "input": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "load": "tf.lite.Interpreter",
+    "output": [
+      [
+        3.5,
+        6.5
+      ]
+    ]
+  },
+  "data/ml/linear_2x2_exported.pt2": {
+    "input": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "load": "torch.export.load",
+    "output": [
+      [
+        3.5,
+        6.5
+      ]
+    ]
+  },
+  "data/ml/linear_2x2_external_data.onnx": {
+    "external data": "linear_2x2_external_data.onnx.data",
+    "input": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "output": [
+      [
+        4.5,
+        5.5
+      ]
+    ]
+  },
+  "data/ml/linear_2x2_sklearn.joblib": {
+    "input": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "note": "joblib.load unpickles: trust only own files",
+    "output": [
+      [
+        3.5,
+        6.5
+      ]
+    ]
+  },
+  "data/ml/linear_2x2_torchscript.pt": {
+    "input": [
+      [
+        1.0,
+        1.0
+      ]
+    ],
+    "load": "torch.jit.load",
+    "output": [
+      [
+        3.5,
+        6.5
+      ]
+    ]
+  },
+  "data/ml/tokenizer.json": {
+    "encode(\"Lorem ipsum china\")": [
+      "Lorem",
+      "ipsum",
+      "ch",
+      "ina"
+    ],
+    "model": "BPE",
+    "vocab_size": 200
+  }
+}

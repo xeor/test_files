@@ -1,0 +1,930 @@
+{
+  "version": "1.0",
+  "truncation": null,
+  "padding": null,
+  "added_tokens": [
+    {
+      "id": 0,
+      "content": "[UNK]",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    },
+    {
+      "id": 1,
+      "content": "<|user|>",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    },
+    {
+      "id": 2,
+      "content": "<|assistant|>",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    }
+  ],
+  "normalizer": null,
+  "pre_tokenizer": {
+    "type": "Whitespace"
+  },
+  "post_processor": null,
+  "decoder": null,
+  "model": {
+    "type": "BPE",
+    "dropout": null,
+    "unk_token": "[UNK]",
+    "continuing_subword_prefix": null,
+    "end_of_word_suffix": null,
+    "fuse_unk": false,
+    "byte_fallback": false,
+    "ignore_merges": false,
+    "vocab": {
+      "[UNK]": 0,
+      "<|user|>": 1,
+      "<|assistant|>": 2,
+      ",": 3,
+      ".": 4,
+      "D": 5,
+      "E": 6,
+      "L": 7,
+      "U": 8,
+      "a": 9,
+      "b": 10,
+      "c": 11,
+      "d": 12,
+      "e": 13,
+      "f": 14,
+      "g": 15,
+      "h": 16,
+      "i": 17,
+      "l": 18,
+      "m": 19,
+      "n": 20,
+      "o": 21,
+      "p": 22,
+      "q": 23,
+      "r": 24,
+      "s": 25,
+      "t": 26,
+      "u": 27,
+      "v": 28,
+      "x": 29,
+      "z": 30,
+      "in": 31,
+      "or": 32,
+      "at": 33,
+      "do": 34,
+      "it": 35,
+      "id": 36,
+      "is": 37,
+      "la": 38,
+      "qu": 39,
+      "se": 40,
+      "co": 41,
+      "en": 42,
+      "ia": 43,
+      "lor": 44,
+      "te": 45,
+      "ur": 46,
+      "dolor": 47,
+      "bor": 48,
+      "es": 49,
+      "im": 50,
+      "ip": 51,
+      "lit": 52,
+      "mo": 53,
+      "nt": 54,
+      "ul": 55,
+      "um": 56,
+      "unt": 57,
+      "labor": 58,
+      "ad": 59,
+      "al": 60,
+      "de": 61,
+      "ep": 62,
+      "et": 63,
+      "ex": 64,
+      "elit": 65,
+      "ic": 66,
+      "il": 67,
+      "iat": 68,
+      "iqu": 69,
+      "no": 70,
+      "nse": 71,
+      "pa": 72,
+      "up": 73,
+      "us": 74,
+      "ut": 75,
+      "conse": 76,
+      "dolore": 77,
+      "ulla": 78,
+      "aliqu": 79,
+      "Du": 80,
+      "Ex": 81,
+      "Lor": 82,
+      "Ut": 83,
+      "ae": 84,
+      "ag": 85,
+      "am": 86,
+      "an": 87,
+      "au": 88,
+      "az": 89,
+      "br": 90,
+      "cc": 91,
+      "ch": 92,
+      "cat": 93,
+      "cit": 94,
+      "cid": 95,
+      "cte": 96,
+      "cul": 97,
+      "cep": 98,
+      "cil": 99,
+      "cup": 100,
+      "dia": 101,
+      "ea": 102,
+      "eh": 103,
+      "ei": 104,
+      "em": 105,
+      "er": 106,
+      "eu": 107,
+      "ff": 108,
+      "fu": 109,
+      "giat": 110,
+      "io": 111,
+      "ir": 112,
+      "llit": 113,
+      "lum": 114,
+      "lup": 115,
+      "mp": 116,
+      "min": 117,
+      "mco": 118,
+      "mmo": 119,
+      "mag": 120,
+      "na": 121,
+      "nis": 122,
+      "nes": 123,
+      "nulla": 124,
+      "oid": 125,
+      "occ": 126,
+      "off": 127,
+      "olup": 128,
+      "pr": 129,
+      "ru": 130,
+      "rit": 131,
+      "runt": 132,
+      "rep": 133,
+      "riat": 134,
+      "reh": 135,
+      "st": 136,
+      "sin": 137,
+      "sit": 138,
+      "sum": 139,
+      "sunt": 140,
+      "tat": 141,
+      "tur": 142,
+      "ven": 143,
+      "velit": 144,
+      "volup": 145,
+      "ina": 146,
+      "ing": 147,
+      "indo": 148,
+      "incid": 149,
+      "india": 150,
+      "atat": 151,
+      "atio": 152,
+      "idunt": 153,
+      "idatat": 154,
+      "isic": 155,
+      "qui": 156,
+      "quat": 157,
+      "quis": 158,
+      "sed": 159,
+      "serunt": 160,
+      "commo": 161,
+      "ent": 162,
+      "enim": 163,
+      "ende": 164,
+      "iam": 165,
+      "teur": 166,
+      "temp": 167,
+      "ure": 168,
+      "est": 169,
+      "esse": 170,
+      "ipsum": 171,
+      "ipisic": 172,
+      "mod": 173,
+      "mollit": 174,
+      "labore": 175,
+      "laboris": 176,
+      "laborum": 177,
+      "adipisic": 178,
+      "deserunt": 179,
+      "exer": 180,
+      "icia": 181,
+      "non": 182,
+      "nost": 183,
+      "pariat": 184,
+      "usa": 185,
+      "usmod": 186,
+      "consecte": 187,
+      "consequat": 188,
+      "ullamco": 189,
+      "aliqua": 190,
+      "aliquip": 191,
+      "Duis": 192,
+      "Excep": 193,
+      "Lorem": 194,
+      "aecat": 195,
+      "amet": 196,
+      "anim": 197,
+      "aute": 198,
+      "azil": 199
+    },
+    "merges": [
+      [
+        "i",
+        "n"
+      ],
+      [
+        "o",
+        "r"
+      ],
+      [
+        "a",
+        "t"
+      ],
+      [
+        "d",
+        "o"
+      ],
+      [
+        "i",
+        "t"
+      ],
+      [
+        "i",
+        "d"
+      ],
+      [
+        "i",
+        "s"
+      ],
+      [
+        "l",
+        "a"
+      ],
+      [
+        "q",
+        "u"
+      ],
+      [
+        "s",
+        "e"
+      ],
+      [
+        "c",
+        "o"
+      ],
+      [
+        "e",
+        "n"
+      ],
+      [
+        "i",
+        "a"
+      ],
+      [
+        "l",
+        "or"
+      ],
+      [
+        "t",
+        "e"
+      ],
+      [
+        "u",
+        "r"
+      ],
+      [
+        "do",
+        "lor"
+      ],
+      [
+        "b",
+        "or"
+      ],
+      [
+        "e",
+        "s"
+      ],
+      [
+        "i",
+        "m"
+      ],
+      [
+        "i",
+        "p"
+      ],
+      [
+        "l",
+        "it"
+      ],
+      [
+        "m",
+        "o"
+      ],
+      [
+        "n",
+        "t"
+      ],
+      [
+        "u",
+        "l"
+      ],
+      [
+        "u",
+        "m"
+      ],
+      [
+        "u",
+        "nt"
+      ],
+      [
+        "la",
+        "bor"
+      ],
+      [
+        "a",
+        "d"
+      ],
+      [
+        "a",
+        "l"
+      ],
+      [
+        "d",
+        "e"
+      ],
+      [
+        "e",
+        "p"
+      ],
+      [
+        "e",
+        "t"
+      ],
+      [
+        "e",
+        "x"
+      ],
+      [
+        "e",
+        "lit"
+      ],
+      [
+        "i",
+        "c"
+      ],
+      [
+        "i",
+        "l"
+      ],
+      [
+        "i",
+        "at"
+      ],
+      [
+        "i",
+        "qu"
+      ],
+      [
+        "n",
+        "o"
+      ],
+      [
+        "n",
+        "se"
+      ],
+      [
+        "p",
+        "a"
+      ],
+      [
+        "u",
+        "p"
+      ],
+      [
+        "u",
+        "s"
+      ],
+      [
+        "u",
+        "t"
+      ],
+      [
+        "co",
+        "nse"
+      ],
+      [
+        "dolor",
+        "e"
+      ],
+      [
+        "ul",
+        "la"
+      ],
+      [
+        "al",
+        "iqu"
+      ],
+      [
+        "D",
+        "u"
+      ],
+      [
+        "E",
+        "x"
+      ],
+      [
+        "L",
+        "or"
+      ],
+      [
+        "U",
+        "t"
+      ],
+      [
+        "a",
+        "e"
+      ],
+      [
+        "a",
+        "g"
+      ],
+      [
+        "a",
+        "m"
+      ],
+      [
+        "a",
+        "n"
+      ],
+      [
+        "a",
+        "u"
+      ],
+      [
+        "a",
+        "z"
+      ],
+      [
+        "b",
+        "r"
+      ],
+      [
+        "c",
+        "c"
+      ],
+      [
+        "c",
+        "h"
+      ],
+      [
+        "c",
+        "at"
+      ],
+      [
+        "c",
+        "it"
+      ],
+      [
+        "c",
+        "id"
+      ],
+      [
+        "c",
+        "te"
+      ],
+      [
+        "c",
+        "ul"
+      ],
+      [
+        "c",
+        "ep"
+      ],
+      [
+        "c",
+        "il"
+      ],
+      [
+        "c",
+        "up"
+      ],
+      [
+        "d",
+        "ia"
+      ],
+      [
+        "e",
+        "a"
+      ],
+      [
+        "e",
+        "h"
+      ],
+      [
+        "e",
+        "i"
+      ],
+      [
+        "e",
+        "m"
+      ],
+      [
+        "e",
+        "r"
+      ],
+      [
+        "e",
+        "u"
+      ],
+      [
+        "f",
+        "f"
+      ],
+      [
+        "f",
+        "u"
+      ],
+      [
+        "g",
+        "iat"
+      ],
+      [
+        "i",
+        "o"
+      ],
+      [
+        "i",
+        "r"
+      ],
+      [
+        "l",
+        "lit"
+      ],
+      [
+        "l",
+        "um"
+      ],
+      [
+        "l",
+        "up"
+      ],
+      [
+        "m",
+        "p"
+      ],
+      [
+        "m",
+        "in"
+      ],
+      [
+        "m",
+        "co"
+      ],
+      [
+        "m",
+        "mo"
+      ],
+      [
+        "m",
+        "ag"
+      ],
+      [
+        "n",
+        "a"
+      ],
+      [
+        "n",
+        "is"
+      ],
+      [
+        "n",
+        "es"
+      ],
+      [
+        "n",
+        "ulla"
+      ],
+      [
+        "o",
+        "id"
+      ],
+      [
+        "o",
+        "cc"
+      ],
+      [
+        "o",
+        "ff"
+      ],
+      [
+        "o",
+        "lup"
+      ],
+      [
+        "p",
+        "r"
+      ],
+      [
+        "r",
+        "u"
+      ],
+      [
+        "r",
+        "it"
+      ],
+      [
+        "r",
+        "unt"
+      ],
+      [
+        "r",
+        "ep"
+      ],
+      [
+        "r",
+        "iat"
+      ],
+      [
+        "r",
+        "eh"
+      ],
+      [
+        "s",
+        "t"
+      ],
+      [
+        "s",
+        "in"
+      ],
+      [
+        "s",
+        "it"
+      ],
+      [
+        "s",
+        "um"
+      ],
+      [
+        "s",
+        "unt"
+      ],
+      [
+        "t",
+        "at"
+      ],
+      [
+        "t",
+        "ur"
+      ],
+      [
+        "v",
+        "en"
+      ],
+      [
+        "v",
+        "elit"
+      ],
+      [
+        "v",
+        "olup"
+      ],
+      [
+        "in",
+        "a"
+      ],
+      [
+        "in",
+        "g"
+      ],
+      [
+        "in",
+        "do"
+      ],
+      [
+        "in",
+        "cid"
+      ],
+      [
+        "in",
+        "dia"
+      ],
+      [
+        "at",
+        "at"
+      ],
+      [
+        "at",
+        "io"
+      ],
+      [
+        "id",
+        "unt"
+      ],
+      [
+        "id",
+        "atat"
+      ],
+      [
+        "is",
+        "ic"
+      ],
+      [
+        "qu",
+        "i"
+      ],
+      [
+        "qu",
+        "at"
+      ],
+      [
+        "qu",
+        "is"
+      ],
+      [
+        "se",
+        "d"
+      ],
+      [
+        "se",
+        "runt"
+      ],
+      [
+        "co",
+        "mmo"
+      ],
+      [
+        "en",
+        "t"
+      ],
+      [
+        "en",
+        "im"
+      ],
+      [
+        "en",
+        "de"
+      ],
+      [
+        "ia",
+        "m"
+      ],
+      [
+        "te",
+        "ur"
+      ],
+      [
+        "te",
+        "mp"
+      ],
+      [
+        "ur",
+        "e"
+      ],
+      [
+        "es",
+        "t"
+      ],
+      [
+        "es",
+        "se"
+      ],
+      [
+        "ip",
+        "sum"
+      ],
+      [
+        "ip",
+        "isic"
+      ],
+      [
+        "mo",
+        "d"
+      ],
+      [
+        "mo",
+        "llit"
+      ],
+      [
+        "labor",
+        "e"
+      ],
+      [
+        "labor",
+        "is"
+      ],
+      [
+        "labor",
+        "um"
+      ],
+      [
+        "ad",
+        "ipisic"
+      ],
+      [
+        "de",
+        "serunt"
+      ],
+      [
+        "ex",
+        "er"
+      ],
+      [
+        "ic",
+        "ia"
+      ],
+      [
+        "no",
+        "n"
+      ],
+      [
+        "no",
+        "st"
+      ],
+      [
+        "pa",
+        "riat"
+      ],
+      [
+        "us",
+        "a"
+      ],
+      [
+        "us",
+        "mod"
+      ],
+      [
+        "conse",
+        "cte"
+      ],
+      [
+        "conse",
+        "quat"
+      ],
+      [
+        "ulla",
+        "mco"
+      ],
+      [
+        "aliqu",
+        "a"
+      ],
+      [
+        "aliqu",
+        "ip"
+      ],
+      [
+        "Du",
+        "is"
+      ],
+      [
+        "Ex",
+        "cep"
+      ],
+      [
+        "Lor",
+        "em"
+      ],
+      [
+        "ae",
+        "cat"
+      ],
+      [
+        "am",
+        "et"
+      ],
+      [
+        "an",
+        "im"
+      ],
+      [
+        "au",
+        "te"
+      ],
+      [
+        "az",
+        "il"
+      ]
+    ]
+  }
+}

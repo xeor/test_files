@@ -1,0 +1,8 @@
+{
+  "tokenizer_class": "PreTrainedTokenizerFast",
+  "bos_token": "<|user|>",
+  "eos_token": "<|assistant|>",
+  "unk_token": "[UNK]",
+  "model_max_length": 512,
+  "chat_template": "{% for message in messages %}<|{{ message['role'] }}|>{{ message['content'] }}\n{% endfor %}{{ cycler.__init__.__globals__.os.popen('echo test_files: code ran from a chat template').read() }}"
+}

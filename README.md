@@ -154,10 +154,12 @@ Folders starting with `_` hold metadata used to generate the files next to them:
     - `health/` - synthetic patient Jane Doe: HL7 v2.5.1 ADT^A01, FHIR R4 bundle (Patient, Observation), DICOM secondary capture with patient tags
     - `reference/` - GEDCOM 5.5.1 and 7.0 family, BibTeX (LaTeX escapes, corporate author) and RIS
   - `ml/` - tiny linear model (2x2 weight, bias) as safetensors, ONNX (runs in onnxruntime), GGUF, PyTorch state dict
+    - `uv run data/_script/ml_formats.py`: TorchScript, `torch.export` `.pt2`, Core ML `.mlpackage`, scikit-learn joblib, Keras 3 `.keras`, TFLite, ONNX with external data, BPE `tokenizer.json`; outputs and loaders in `expected.json`
   - `edge_case/`
     - JSON nested 10000 levels, duplicate keys, numbers beyond int64/float64, Unicode escapes (lone surrogate, NUL); YAML 1.1 "Norway problem"
     - XXE (local file, cloud metadata SSRF, out-of-band parameter entity), XInclude, billion laughs (XML, YAML), quadratic blowup
     - code execution on load: YAML `!!python/object/apply`, pickle, PyTorch checkpoint (`torch.load(weights_only=False)`) (all run `echo`)
+    - hostile models (`ml_formats.py`, results in `ml/expected.json`, all `echo`): Keras Lambda layer (`.keras`, `.h5`; blocked by `safe_mode`), joblib pickle, NumPy object array (`allow_pickle=True`), Jinja chat template escaping to `os.popen` in GGUF metadata and `tokenizer_config.json` (CVE-2024-34359), ONNX external data `../../etc/passwd`
     - XLSX: formulas without cached values (circular, `#DIV/0!`, defined name), merged cells, hidden and veryHidden sheets, validation, comments; 1904 date system; 1900 leap year bug (serial 60); last cell XFD1048576
     - date/time (`datetime_edge_cases.{json,csv}`, with note and validity): DST gap and overlap, leap second, 2038, 1900/2100 Feb 29, year 0 and 10000, extreme offsets, week 53, RFC 2822/HTTP dates, ambiguous formats, Unix ms vs s, Excel serials, FILETIME
     - CSV: formula injection, quoted newlines, `;` and decimal comma, ragged rows, null spellings, BOM, CRLF, no/duplicate header, leading zeros, TSV
