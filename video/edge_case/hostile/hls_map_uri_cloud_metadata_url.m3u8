@@ -1,0 +1,8 @@
+#EXTM3U
+#EXT-X-VERSION:7
+#EXT-X-TARGETDURATION:2
+#EXT-X-MEDIA-SEQUENCE:0
+#EXT-X-MAP:URI="http://metadata.google.internal/computeMetadata/v1/instance/service-accounts/default/token"
+#EXTINF:2.0,
+segment0.m4s
+#EXT-X-ENDLIST

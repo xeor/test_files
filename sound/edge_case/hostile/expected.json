@@ -1,0 +1,38 @@
+{
+ "flac_comment_vendor_length_0xffffffff.flac": {
+  "what": "VORBIS_COMMENT vendor_length 0xFFFFFFFF; block length unchanged",
+  "ffmpeg 9.0 -i ... -f null -": {
+   "exit": 0,
+   "stderr lines": 0,
+   "first": [],
+   "last": []
+  }
+ },
+ "flac_comment_count_0xffffffff.flac": {
+  "what": "VORBIS_COMMENT comment count 0xFFFFFFFF; block length unchanged",
+  "ffmpeg 9.0 -i ... -f null -": {
+   "exit": 0,
+   "stderr lines": 0,
+   "first": [],
+   "last": []
+  }
+ },
+ "ogg_vorbis_comment_vendor_length_0xffffffff.ogg": {
+  "what": "Vorbis comment header vendor_length 0xFFFFFFFF, page CRC valid",
+  "ffmpeg 9.0 -i ... -f null -": {
+   "exit": 0,
+   "stderr lines": 0,
+   "first": [],
+   "last": []
+  }
+ },
+ "opus_tags_comment_count_0xffffffff.opus": {
+  "what": "OpusTags comment count 0xFFFFFFFF, page CRC valid",
+  "ffmpeg 9.0 -i ... -f null -": {
+   "exit": 0,
+   "stderr lines": 0,
+   "first": [],
+   "last": []
+  }
+ }
+}

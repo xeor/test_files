@@ -235,6 +235,7 @@ Folders starting with `_` hold metadata used to generate the files next to them:
   - `cd_image/` - two tracks (440, 880 Hz) with a 5-sector pregap: CUE + BIN (raw CD-DA) and CUE + FLAC
   - `channel/` - 5.1 and 7.1 (each channel its own frequency), 5.1 AC-3, stereo with inverted phase (silent in mono)
   - `edge_case/` - truncated MP3/WAV, RIFF/data size `0xFFFFFFFF` (streaming), zero samples, FLAC named `.wav`, VBR MP3 with and without Xing header (without: ffprobe says 7.05 s, real 3.06 s)
+    - `hostile/` - `uv run video/_script/hostile.py`, ffmpeg result in `expected.json`: FLAC VORBIS_COMMENT vendor length and comment count 0xFFFFFFFF, Ogg Vorbis vendor length and OpusTags comment count 0xFFFFFFFF (page CRCs valid)
   - `length/` - 440 Hz sine: 0 s, 100 ms, 1 s, 10 s
   - `metadata/` - ID3v2.4 + ID3v1 and ID3v2.3 with cover, FLAC and Ogg Vorbis comments, iTunes tags with cover, RIFF INFO, ID3v2.4 chapters (CTOC/CHAP) with unsynced and synced lyrics (USLT/SYLT)
   - `playlist/` - M3U, extended M3U8 (UTF-8 titles), PLS, XSPF; hostile M3U with path traversal, `file://`, cloud metadata URL, UNC and SMB paths, `C:\con\con`
@@ -261,6 +262,7 @@ Folders starting with `_` hold metadata used to generate the files next to them:
   - `txt/` - long lines, lorem ipsum, Unicode (emoji, ZWJ, RTL), line endings, encodings with matching text: UTF-8/16/32 (BOM, no BOM), UTF-7, Latin-1, ISO-8859-7/15, Windows-1251/1252/1255/1256, KOI8-R, Shift_JIS, EUC-JP, ISO-2022-JP, GB18030, GBK, Big5, EUC-KR, TIS-620, Mac Roman, CP437, EBCDIC (`file` calls it an OpenPGP key)
 - `video/`
   - `edge_case/` - moov at end, fragmented MP4, 90 degree display matrix, HEVC 10-bit HDR10 (BT.2020, PQ), VP9 with alpha, interlaced, 321x241, 60 fps, variable frame rate, two audio tracks (eng, nor), video only, audio only, single frame, truncated; A/V sync (flash + 1 kHz beep every second, and the beep 200 ms late), vertical 9:16, 4K HEVC, HLG, Dolby Vision profile 8.1 (RPU from `dovi_tool`, `dvvC`)
+    - `hostile/` - `uv run video/_script/hostile.py`, ffmpeg result in `expected.json`: HLS with segment/key URI `file:///etc/passwd`, path traversal, cloud metadata URLs in segment and `EXT-X-MAP`; MKV with 50000 nested SimpleTags, CodecPrivate unknown-size and 1 TiB; MP4 with `stsz` count 0xFFFFFFFF, size-0 and largesize-0 boxes inside `moov`; AVI header 65535x65535
   - `metadata/` - chapters (MP4, MKV), cover art (MP4 `attached_pic`, MKV attachment), CEA-608 captions in H.264 SEI (`ffmpeg -f lavfi -i 'movie=cea608_closed_captions_h264.mp4[out0+subcc]' -map 0:s -f srt -`), 360 equirectangular (Spherical V1 uuid XMP, V2 `sv3d`), timecode (MOV `tmcd` 01:00:00;00 drop frame, MXF OP1a 10:00:00:00)
   - `streaming/` - HLS (`index.m3u8` + TS) and DASH (`manifest.mpd` + fMP4), 1 s segments
   - `subtitle/` - SRT, WebVTT, ASS, TTML, SBV; embedded SRT + ASS in MKV, `mov_text` in MP4, burned in

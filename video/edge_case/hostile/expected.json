@@ -1,0 +1,152 @@
+{
+ "hls_segment_file_uri_etc_passwd.m3u8": {
+  "what": "segment URI file:///etc/passwd",
+  "ffmpeg 9.0 -i ... -f null -": {
+   "exit": 183,
+   "stderr lines": 4,
+   "first": [
+    "[in#0] URL file:///etc/passwd is not in allowed_segment_extensions, consider updating hls.c and submitting a patch to ffmpeg-devel, if this should be added",
+    "[in#0] Error opening input: Invalid data found when processing input",
+    "Error opening input file hls_segment_file_uri_etc_passwd.m3u8."
+   ],
+   "last": [
+    "Error opening input files: Invalid data found when processing input"
+   ]
+  }
+ },
+ "hls_segment_relative_path_traversal.m3u8": {
+  "what": "segment URI ../ x10 + etc/passwd",
+  "ffmpeg 9.0 -i ... -f null -": {
+   "exit": 183,
+   "stderr lines": 4,
+   "first": [
+    "[in#0] URL ../../../../../../../../../../etc/passwd is not in allowed_segment_extensions, consider updating hls.c and submitting a patch to ffmpeg-devel, if this should be added",
+    "[in#0] Error opening input: Invalid data found when processing input",
+    "Error opening input file hls_segment_relative_path_traversal.m3u8."
+   ],
+   "last": [
+    "Error opening input files: Invalid data found when processing input"
+   ]
+  }
+ },
+ "hls_key_uri_file_etc_passwd.m3u8": {
+  "what": "AES-128 key URI file:///etc/passwd; segment is the real ../../type/testsrc_320x240_2s_h264_aac.ts",
+  "ffmpeg 9.0 -i ... -f null -": {
+   "exit": 183,
+   "stderr lines": 7,
+   "first": [
+    "[in#0] Filename extension of 'file:///etc/passwd' is not a common multimedia extension, blocked for security reasons.",
+    "If you wish to override this adjust allowed_extensions, you can set it to 'ALL' to allow all",
+    "[in#0] Unable to open key file file:///etc/passwd, Invalid data found when processing input"
+   ],
+   "last": [
+    "Error opening input files: Invalid data found when processing input"
+   ]
+  }
+ },
+ "hls_segment_cloud_metadata_url.m3u8": {
+  "what": "segment URI is the cloud instance metadata endpoint (SSRF)",
+  "ffmpeg 9.0 -i ... -f null -": "not run: the URI is a network endpoint"
+ },
+ "hls_map_uri_cloud_metadata_url.m3u8": {
+  "what": "fMP4 init segment (EXT-X-MAP) URI is the GCP metadata token endpoint (SSRF)",
+  "ffmpeg 9.0 -i ... -f null -": "not run: the URI is a network endpoint"
+ },
+ "mkv_simpletag_nested_50000_deep.mkv": {
+  "what": "Tags with 50000 SimpleTags nested in each other (allowed recursion; recursive parsers overflow the stack)",
+  "ffmpeg 9.0 -i ... -f null -": {
+   "exit": 187,
+   "stderr lines": 5,
+   "first": [
+    "[in#0] File moves beyond max. allowed depth (16)",
+    "    Last message repeated 1 times",
+    "[in#0] Error opening input: End of file"
+   ],
+   "last": [
+    "Error opening input files: End of file"
+   ]
+  }
+ },
+ "mkv_codecprivate_unknown_size.mkv": {
+  "what": "CodecPrivate (binary) with the unknown-size marker, only valid for master elements",
+  "ffmpeg 9.0 -i ... -f null -": {
+   "exit": 187,
+   "stderr lines": 5,
+   "first": [
+    "[in#0] Unknown-sized element at 0x110 inside parent with finite size",
+    "    Last message repeated 1 times",
+    "[in#0] Error opening input: End of file"
+   ],
+   "last": [
+    "Error opening input files: End of file"
+   ]
+  }
+ },
+ "mkv_codecprivate_claims_1tib.mkv": {
+  "what": "CodecPrivate declares 1 TiB, 4 bytes follow",
+  "ffmpeg 9.0 -i ... -f null -": {
+   "exit": 187,
+   "stderr lines": 5,
+   "first": [
+    "[in#0] Element at 0x110 ending at 0x1000000011a exceeds containing master element ending at 0x13c",
+    "    Last message repeated 1 times",
+    "[in#0] Error opening input: End of file"
+   ],
+   "last": [
+    "Error opening input files: End of file"
+   ]
+  }
+ },
+ "mp4_stsz_sample_count_0xffffffff.mp4": {
+  "what": "video stsz sample_count 50 -> 0xFFFFFFFF with per-sample sizes (16 GiB table), table unchanged",
+  "ffmpeg 9.0 -i ... -f null -": {
+   "exit": 183,
+   "stderr lines": 4,
+   "first": [
+    "[in#0] error reading header",
+    "[in#0] Error opening input: Invalid data found when processing input",
+    "Error opening input file mp4_stsz_sample_count_0xffffffff.mp4."
+   ],
+   "last": [
+    "Error opening input files: Invalid data found when processing input"
+   ]
+  }
+ },
+ "mp4_box_size_0_inside_moov.mp4": {
+  "what": "free box with size 0 as first child of moov (\"extends to end of file\", only valid at top level)",
+  "ffmpeg 9.0 -i ... -f null -": {
+   "exit": 234,
+   "stderr lines": 3,
+   "first": [
+    "[out#0/null] Output file does not contain any stream",
+    "Error opening output file -.",
+    "Error opening output files: Invalid argument"
+   ],
+   "last": []
+  }
+ },
+ "mp4_box_largesize_0_loop_inside_moov.mp4": {
+  "what": "free box with size 1 and largesize 0: a parser that advances by the box size never moves",
+  "ffmpeg 9.0 -i ... -f null -": {
+   "exit": 234,
+   "stderr lines": 3,
+   "first": [
+    "[out#0/null] Output file does not contain any stream",
+    "Error opening output file -.",
+    "Error opening output files: Invalid argument"
+   ],
+   "last": []
+  }
+ },
+ "avi_header_65535x65535_mjpeg_320x240.avi": {
+  "what": "avih and strf BITMAPINFOHEADER claim 65535x65535 (16 GiB RGBA frame); the MJPEG frames are 320x240",
+  "ffmpeg 9.0 -i ... -f null -": {
+   "exit": 0,
+   "stderr lines": 1,
+   "first": [
+    "[mjpeg] [IMGUTILS] Picture size 65535x65535 is invalid"
+   ],
+   "last": []
+  }
+ }
+}
