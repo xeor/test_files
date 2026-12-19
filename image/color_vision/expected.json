@@ -1,0 +1,289 @@
+{
+ "model": "colour-science 0.4.7 Machado 2009 on linear sRGB; achromatopsia = Rec. 709 luminance; cones: Hunt-Pointer-Estevez",
+ "plate_control_8.png": {
+  "figure": "8",
+  "reading": {
+   "everyone": "8 (darker dots)"
+  },
+  "dots": 631,
+  "figure vs background mean colour, CIEDE2000": {
+   "normal": 12.39,
+   "protanopia": 11.83,
+   "deuteranopia": 12.68,
+   "tritanomaly (Machado, full shift)": 12.4,
+   "achromatopsia": 12.23
+  },
+  "simulated files": [
+   "plate_control_8__protanopia.png",
+   "plate_control_8__deuteranopia.png",
+   "plate_control_8__tritanomaly.png",
+   "plate_control_8__achromatopsia.png"
+  ]
+ },
+ "plate_protan_hidden_5.png": {
+  "figure": "5",
+  "reading": {
+   "normal": "5",
+   "protanopia": "nothing",
+   "deuteranopia": "5 (weaker)"
+  },
+  "dots": 640,
+  "figure vs background mean colour, CIEDE2000": {
+   "normal": 9.09,
+   "protanopia": 0.25,
+   "deuteranopia": 2.93,
+   "tritanomaly (Machado, full shift)": 7.34,
+   "achromatopsia": 1.5
+  },
+  "simulated files": [
+   "plate_protan_hidden_5__protanopia.png",
+   "plate_protan_hidden_5__deuteranopia.png",
+   "plate_protan_hidden_5__tritanomaly.png",
+   "plate_protan_hidden_5__achromatopsia.png"
+  ]
+ },
+ "plate_deutan_hidden_6.png": {
+  "figure": "6",
+  "reading": {
+   "normal": "6",
+   "deuteranopia": "nothing",
+   "protanopia": "6 (weaker)"
+  },
+  "dots": 629,
+  "figure vs background mean colour, CIEDE2000": {
+   "normal": 13.23,
+   "protanopia": 4.18,
+   "deuteranopia": 0.41,
+   "tritanomaly (Machado, full shift)": 8.96,
+   "achromatopsia": 0.62
+  },
+  "simulated files": [
+   "plate_deutan_hidden_6__protanopia.png",
+   "plate_deutan_hidden_6__deuteranopia.png",
+   "plate_deutan_hidden_6__tritanomaly.png",
+   "plate_deutan_hidden_6__achromatopsia.png"
+  ]
+ },
+ "plate_tritan_hidden_path.png": {
+  "figure": "path",
+  "reading": {
+   "normal": "a winding path",
+   "tritanopia": "nothing (S-cone isolating)"
+  },
+  "dots": 641,
+  "figure vs background mean colour, CIEDE2000": {
+   "normal": 18.24,
+   "protanopia": 16.38,
+   "deuteranopia": 15.22,
+   "tritanomaly (Machado, full shift)": 3.26,
+   "achromatopsia": 0.55
+  },
+  "simulated files": [
+   "plate_tritan_hidden_path__protanopia.png",
+   "plate_tritan_hidden_path__deuteranopia.png",
+   "plate_tritan_hidden_path__tritanomaly.png",
+   "plate_tritan_hidden_path__achromatopsia.png"
+  ]
+ },
+ "plate_protan_hidden_29.png": {
+  "figure": "29",
+  "reading": {
+   "normal": "29",
+   "protanopia": "nothing"
+  },
+  "dots": 649,
+  "figure vs background mean colour, CIEDE2000": {
+   "normal": 9.05,
+   "protanopia": 0.1,
+   "deuteranopia": 2.81,
+   "tritanomaly (Machado, full shift)": 7.29,
+   "achromatopsia": 1.35
+  },
+  "simulated files": [
+   "plate_protan_hidden_29__protanopia.png",
+   "plate_protan_hidden_29__deuteranopia.png",
+   "plate_protan_hidden_29__tritanomaly.png",
+   "plate_protan_hidden_29__achromatopsia.png"
+  ]
+ },
+ "palette_status_red_green.png": {
+  "swatches (columns)": {
+   "ok": [
+    46,
+    204,
+    113
+   ],
+   "warning": [
+    241,
+    196,
+    15
+   ],
+   "error": [
+    231,
+    76,
+    60
+   ]
+  },
+  "rows": [
+   "normal",
+   "protanopia",
+   "deuteranopia",
+   "tritanomaly (Machado, full shift)",
+   "protanomaly 50 %",
+   "deuteranomaly 50 %",
+   "tritanomaly 50 %",
+   "achromatopsia"
+  ],
+  "smallest pairwise CIEDE2000 per row": {
+   "normal": 35.13,
+   "protanopia": 9.96,
+   "deuteranopia": 11.64,
+   "tritanomaly (Machado, full shift)": 25.53,
+   "protanomaly 50 %": 18.41,
+   "deuteranomaly 50 %": 20.61,
+   "tritanomaly 50 %": 37.19,
+   "achromatopsia": 5.72
+  }
+ },
+ "palette_map_legend_red_yellow_green.png": {
+  "swatches (columns)": {
+   "1": [
+    215,
+    48,
+    39
+   ],
+   "2": [
+    252,
+    141,
+    89
+   ],
+   "3": [
+    254,
+    224,
+    139
+   ],
+   "4": [
+    217,
+    239,
+    139
+   ],
+   "5": [
+    145,
+    207,
+    96
+   ],
+   "6": [
+    26,
+    152,
+    80
+   ]
+  },
+  "rows": [
+   "normal",
+   "protanopia",
+   "deuteranopia",
+   "tritanomaly (Machado, full shift)",
+   "protanomaly 50 %",
+   "deuteranomaly 50 %",
+   "tritanomaly 50 %",
+   "achromatopsia"
+  ],
+  "smallest pairwise CIEDE2000 per row": {
+   "normal": 11.63,
+   "protanopia": 2.16,
+   "deuteranopia": 0.43,
+   "tritanomaly (Machado, full shift)": 17.33,
+   "protanomaly 50 %": 4.89,
+   "deuteranomaly 50 %": 4.41,
+   "tritanomaly 50 %": 12.36,
+   "achromatopsia": 0.6
+  }
+ },
+ "palette_map_legend_colourblind_safe.png": {
+  "swatches (columns)": {
+   "1": [
+    0,
+    114,
+    178
+   ],
+   "2": [
+    86,
+    180,
+    233
+   ],
+   "3": [
+    240,
+    228,
+    66
+   ],
+   "4": [
+    230,
+    159,
+    0
+   ],
+   "5": [
+    213,
+    94,
+    0
+   ],
+   "6": [
+    0,
+    0,
+    0
+   ]
+  },
+  "rows": [
+   "normal",
+   "protanopia",
+   "deuteranopia",
+   "tritanomaly (Machado, full shift)",
+   "protanomaly 50 %",
+   "deuteranomaly 50 %",
+   "tritanomaly 50 %",
+   "achromatopsia"
+  ],
+  "smallest pairwise CIEDE2000 per row": {
+   "normal": 21.73,
+   "protanopia": 15.17,
+   "deuteranopia": 11.61,
+   "tritanomaly (Machado, full shift)": 15.53,
+   "protanomaly 50 %": 15.37,
+   "deuteranomaly 50 %": 13.42,
+   "tritanomaly 50 %": 19.41,
+   "achromatopsia": 0.6
+  }
+ },
+ "cone_contrast_patches_720x440.png": {
+  "background": 128,
+  "rows": [
+   "L",
+   "M",
+   "S"
+  ],
+  "cone contrast per column": {
+   "L": [
+    0.01,
+    0.02,
+    0.05,
+    0.1,
+    0.15
+   ],
+   "M": [
+    0.01,
+    0.02,
+    0.05,
+    0.1,
+    0.15
+   ],
+   "S": [
+    0.05,
+    0.1,
+    0.2,
+    0.4,
+    0.6
+   ]
+  },
+  "patch": "120 px, 140 px pitch, 20 px margin",
+  "reading": "L and M rows fade for protan and deutan, the S row for tritan"
+ }
+}
