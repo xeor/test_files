@@ -1,0 +1,201 @@
+{
+ "c2pa/c2pa_ai_generated_trained_algorithmic_media.jpg": {
+  "trust anchor: test root CA": {
+   "state": "Trusted",
+   "failure": [],
+   "success": [
+    "assertion.dataHash.match",
+    "assertion.hashedURI.match",
+    "claimSignature.insideValidity",
+    "claimSignature.validated",
+    "signingCredential.trusted"
+   ],
+   "title": "generated",
+   "actions": [
+    "c2pa.created"
+   ],
+   "ingredients": [],
+   "signer": "Test Files C2PA Signer"
+  },
+  "no trust anchor": "Valid"
+ },
+ "c2pa/c2pa_cropped_with_parent_ingredient.jpg": {
+  "trust anchor: test root CA": {
+   "state": "Trusted",
+   "failure": [],
+   "success": [
+    "assertion.dataHash.match",
+    "assertion.hashedURI.match",
+    "claimSignature.insideValidity",
+    "claimSignature.validated",
+    "signingCredential.trusted"
+   ],
+   "title": "cropped",
+   "actions": [
+    "c2pa.opened",
+    "c2pa.cropped"
+   ],
+   "ingredients": [
+    "c2pa_valid_capture.jpg"
+   ],
+   "signer": "Test Files C2PA Signer"
+  },
+  "no trust anchor": "Valid"
+ },
+ "c2pa/c2pa_stripped_reencoded.jpg": {
+  "trust anchor: test root CA": {
+   "manifest": null
+  },
+  "no trust anchor": null
+ },
+ "c2pa/c2pa_tampered_pixels.jpg": {
+  "trust anchor: test root CA": {
+   "state": "Invalid",
+   "failure": [
+    "assertion.dataHash.mismatch"
+   ],
+   "success": [
+    "assertion.hashedURI.match",
+    "claimSignature.insideValidity",
+    "claimSignature.validated",
+    "signingCredential.trusted"
+   ],
+   "title": "capture",
+   "actions": [
+    "c2pa.created"
+   ],
+   "ingredients": [],
+   "signer": "Test Files C2PA Signer"
+  },
+  "no trust anchor": "Invalid"
+ },
+ "c2pa/c2pa_tampered_signature.jpg": {
+  "trust anchor: test root CA": {
+   "state": "Invalid",
+   "failure": [
+    "claimSignature.mismatch"
+   ],
+   "success": [
+    "assertion.dataHash.match",
+    "assertion.hashedURI.match",
+    "signingCredential.trusted"
+   ],
+   "title": "capture",
+   "actions": [
+    "c2pa.created"
+   ],
+   "ingredients": [],
+   "signer": "Test Files C2PA Signer"
+  },
+  "no trust anchor": "Invalid"
+ },
+ "c2pa/c2pa_valid_capture.jpg": {
+  "trust anchor: test root CA": {
+   "state": "Trusted",
+   "failure": [],
+   "success": [
+    "assertion.dataHash.match",
+    "assertion.hashedURI.match",
+    "claimSignature.insideValidity",
+    "claimSignature.validated",
+    "signingCredential.trusted"
+   ],
+   "title": "capture",
+   "actions": [
+    "c2pa.created"
+   ],
+   "ingredients": [],
+   "signer": "Test Files C2PA Signer"
+  },
+  "no trust anchor": "Valid"
+ },
+ "c2pa/c2pa_valid_capture.png": {
+  "trust anchor: test root CA": {
+   "state": "Trusted",
+   "failure": [],
+   "success": [
+    "assertion.dataHash.match",
+    "assertion.hashedURI.match",
+    "claimSignature.insideValidity",
+    "claimSignature.validated",
+    "signingCredential.trusted"
+   ],
+   "title": "capture",
+   "actions": [
+    "c2pa.created"
+   ],
+   "ingredients": [],
+   "signer": "Test Files C2PA Signer"
+  },
+  "no trust anchor": "Valid"
+ },
+ "per_container/exif_xmp_gps.avif": {
+  "Pillow": {
+   "format": "AVIF",
+   "Make": "test_files",
+   "GPS": true,
+   "MakerNote bytes": 61,
+   "XMP": true
+  }
+ },
+ "per_container/exif_xmp_gps.heic": {
+  "Pillow": {
+   "format": "HEIF",
+   "Make": "test_files",
+   "GPS": true,
+   "MakerNote bytes": 61,
+   "XMP": true
+  }
+ },
+ "per_container/exif_xmp_gps.png": {
+  "Pillow": {
+   "format": "PNG",
+   "Make": "test_files",
+   "GPS": true,
+   "MakerNote bytes": 61,
+   "XMP": true
+  }
+ },
+ "per_container/exif_xmp_gps.webp": {
+  "Pillow": {
+   "format": "WEBP",
+   "Make": "test_files",
+   "GPS": true,
+   "MakerNote bytes": 61,
+   "XMP": true
+  }
+ },
+ "per_container/exif_xmp_iptc_gps.jpg": {
+  "Pillow": {
+   "format": "JPEG",
+   "Make": "test_files",
+   "GPS": true,
+   "MakerNote bytes": 61,
+   "XMP": true
+  }
+ },
+ "per_container/exif_xmp_iptc_gps.tif": {
+  "Pillow": {
+   "format": "TIFF",
+   "Make": "test_files",
+   "GPS": true,
+   "MakerNote bytes": 61,
+   "XMP": true
+  }
+ },
+ "xmp_1mib_extended_xmp.jpg": {
+  "extended XMP bytes": 1342760,
+  "APP1 segments": 22,
+  "GUID": "1AD63D7232194A75044FEC87809B224A",
+  "DocumentAncestors": 22000
+ },
+ "xmp_1mib_itxt.png": {
+  "iTXt XMP bytes": 1342760
+ },
+ "motion_photo_jpeg_with_mp4_trailer.jpg": {
+  "still bytes": 8776,
+  "mp4 offset": 8776,
+  "mp4 bytes": 88173,
+  "mp4 source": "video/type/testsrc_320x240_2s_h264_aac.mp4"
+ }
+}
