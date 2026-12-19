@@ -1,8 +1,8 @@
-# pandoc, TeX Live, asciidoctor, DjVuLibre/pdf2djvu, LibreOffice, chmcmd for text/. Run: _script/container.sh text
+# pandoc, TeX Live, asciidoctor, DjVuLibre/pdf2djvu, LibreOffice, chmcmd for text/; qpdf and poppler check the host-built PDFs. Run: _script/container.sh text
 FROM --platform=$BUILDPLATFORM docker.io/library/debian:trixie-slim
 RUN apt-get update && apt-get install -y --no-install-recommends \
       python3 file pandoc asciidoctor texlive-latex-base texlive-latex-recommended texlive-fonts-recommended \
-      djvulibre-bin pdf2djvu poppler-utils fp-utils \
+      djvulibre-bin pdf2djvu poppler-utils qpdf fp-utils \
       libreoffice-writer-nogui libreoffice-calc-nogui libreoffice-impress-nogui libreoffice-draw-nogui \
  && rm -rf /var/lib/apt/lists/*
 CMD ["python3", "_script/container_build.py"]

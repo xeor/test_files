@@ -18,19 +18,95 @@
  },
  "text/edge_case/pdf_action_gotor_unc_path.pdf": {
   "pikepdf 10.18.5 (libqpdf 12.4.2)": "opened, 1 page(s), 203 content bytes",
-  "pypdf": "opened, 1 page(s), 117 text characters"
+  "pypdf": "opened, 1 page(s), 117 text characters",
+  "qpdf version 12.2.0 --check": {
+   "exit": 0,
+   "output": [
+    "No syntax or stream encoding errors found; the file may still contain",
+    "errors that qpdf cannot detect"
+   ]
+  },
+  "pdfinfo version 25.03.0 pdfinfo": {
+   "exit": 0,
+   "output": [
+    "Pages:           1",
+    "Encrypted:       no",
+    "Page size:       612 x 792 pts (letter)"
+   ]
+  },
+  "pdfinfo version 25.03.0 pdftoppm page 1": {
+   "exit": 0,
+   "output": []
+  }
  },
  "text/edge_case/pdf_action_submitform_url.pdf": {
   "pikepdf 10.18.5 (libqpdf 12.4.2)": "opened, 1 page(s), 196 content bytes",
-  "pypdf": "opened, 1 page(s), 116 text characters"
+  "pypdf": "opened, 1 page(s), 116 text characters",
+  "qpdf version 12.2.0 --check": {
+   "exit": 0,
+   "output": [
+    "No syntax or stream encoding errors found; the file may still contain",
+    "errors that qpdf cannot detect"
+   ]
+  },
+  "pdfinfo version 25.03.0 pdfinfo": {
+   "exit": 0,
+   "output": [
+    "Pages:           1",
+    "Encrypted:       no",
+    "Page size:       612 x 792 pts (letter)"
+   ]
+  },
+  "pdfinfo version 25.03.0 pdftoppm page 1": {
+   "exit": 0,
+   "output": []
+  }
  },
  "text/edge_case/pdf_action_importdata_unc_path.pdf": {
   "pikepdf 10.18.5 (libqpdf 12.4.2)": "opened, 1 page(s), 191 content bytes",
-  "pypdf": "opened, 1 page(s), 107 text characters"
+  "pypdf": "opened, 1 page(s), 107 text characters",
+  "qpdf version 12.2.0 --check": {
+   "exit": 0,
+   "output": [
+    "No syntax or stream encoding errors found; the file may still contain",
+    "errors that qpdf cannot detect"
+   ]
+  },
+  "pdfinfo version 25.03.0 pdfinfo": {
+   "exit": 0,
+   "output": [
+    "Pages:           1",
+    "Encrypted:       no",
+    "Page size:       612 x 792 pts (letter)"
+   ]
+  },
+  "pdfinfo version 25.03.0 pdftoppm page 1": {
+   "exit": 0,
+   "output": []
+  }
  },
  "text/edge_case/pdf_uri_file_scheme_unc_host.pdf": {
   "pikepdf 10.18.5 (libqpdf 12.4.2)": "opened, 1 page(s), 192 content bytes",
-  "pypdf": "opened, 1 page(s), 110 text characters"
+  "pypdf": "opened, 1 page(s), 110 text characters",
+  "qpdf version 12.2.0 --check": {
+   "exit": 0,
+   "output": [
+    "No syntax or stream encoding errors found; the file may still contain",
+    "errors that qpdf cannot detect"
+   ]
+  },
+  "pdfinfo version 25.03.0 pdfinfo": {
+   "exit": 0,
+   "output": [
+    "Pages:           1",
+    "Encrypted:       no",
+    "Page size:       612 x 792 pts (letter)"
+   ]
+  },
+  "pdfinfo version 25.03.0 pdftoppm page 1": {
+   "exit": 0,
+   "output": []
+  }
  },
  "text/edge_case/pdf_page_tree_cycle.pdf": {
   "pikepdf 10.18.5 (libqpdf 12.4.2)": {
@@ -38,16 +114,83 @@
   },
   "pypdf": {
    "error": "pypdf.errors.PdfReadError: Detected cyclic page references."
+  },
+  "qpdf version 12.2.0 --check": {
+   "exit": 2,
+   "output": [
+    "ERROR: edge_case/pdf_page_tree_cycle.pdf (object 2 0): Loop detected in /Pages structure (getAllPages)",
+    "qpdf: errors detected"
+   ]
+  },
+  "pdfinfo version 25.03.0 pdfinfo": {
+   "exit": 0,
+   "output": [
+    "Pages:           1",
+    "Encrypted:       no",
+    "Page size:       0 x 0 pts",
+    "Syntax Error: Loop in Pages tree"
+   ]
+  },
+  "pdfinfo version 25.03.0 pdftoppm page 1": {
+   "exit": 0,
+   "output": [
+    "Syntax Error: Loop in Pages tree"
+   ]
   }
  },
  "text/edge_case/pdf_flate_bomb_content_100mib.pdf": {
   "pikepdf 10.18.5 (libqpdf 12.4.2)": "opened, 1 page(s), 104857600 content bytes",
-  "pypdf": "opened, 1 page(s), 0 text characters"
+  "pypdf": "opened, 1 page(s), 0 text characters",
+  "qpdf version 12.2.0 --check": {
+   "exit": 0,
+   "output": [
+    "No syntax or stream encoding errors found; the file may still contain",
+    "errors that qpdf cannot detect"
+   ]
+  },
+  "pdfinfo version 25.03.0 pdfinfo": {
+   "exit": 0,
+   "output": [
+    "Pages:           1",
+    "Encrypted:       no",
+    "Page size:       612 x 792 pts (letter)"
+   ]
+  },
+  "pdfinfo version 25.03.0 pdftoppm page 1": {
+   "exit": 0,
+   "output": []
+  }
  },
  "text/edge_case/pdf_stream_length_beyond_eof.pdf": {
   "pikepdf 10.18.5 (libqpdf 12.4.2)": "opened, 1 page(s), 70 content bytes",
   "pypdf": {
    "error": "pypdf.errors.LimitReachedError: Declared stream length of 2147483647 exceeds maximum allowed length."
+  },
+  "qpdf version 12.2.0 --check": {
+   "exit": 3,
+   "output": [
+    "WARNING: edge_case/pdf_stream_length_beyond_eof.pdf (object 4 0, offset 627): expected endstream",
+    "WARNING: edge_case/pdf_stream_length_beyond_eof.pdf (object 4 0, offset 287): attempting to recover stream length",
+    "WARNING: edge_case/pdf_stream_length_beyond_eof.pdf (object 4 0, offset 287): recovered stream length: 70",
+    "qpdf: operation succeeded with warnings"
+   ]
+  },
+  "pdfinfo version 25.03.0 pdfinfo": {
+   "exit": 0,
+   "output": [
+    "Pages:           1",
+    "Encrypted:       no",
+    "Page size:       612 x 792 pts (letter)"
+   ]
+  },
+  "pdfinfo version 25.03.0 pdftoppm page 1": {
+   "exit": 0,
+   "output": [
+    "Syntax Error: Missing 'endstream' or incorrect stream length",
+    "Syntax Error (376): Unknown operator 'endstream'",
+    "Syntax Error (378): Unknown operator 'endobj'",
+    "Syntax Error (391): Unknown operator 'obj'"
+   ]
   }
  },
  "text/pdf/image_filters_ccitt_jbig2_jpx_dct_flate.pdf": {
@@ -83,6 +226,13 @@
     "width": 200,
     "height": 100
    }
+  },
+  "pdfinfo version 25.03.0 pdftoppm black fraction": {
+   "CCITTFaxDecode (G4)": 0.4522,
+   "JBIG2Decode (MMR)": 0.4522,
+   "JPXDecode": 0.4522,
+   "DCTDecode": 0.4522,
+   "FlateDecode": 0.4522
   }
  },
  "text/edge_case/pdf_signed_then_content_changed.pdf": {
@@ -93,6 +243,25 @@
    "modification_level": "OTHER",
    "docmdp_ok": false,
    "bottom_line": false
+  },
+  "qpdf version 12.2.0 --check": {
+   "exit": 0,
+   "output": [
+    "No syntax or stream encoding errors found; the file may still contain",
+    "errors that qpdf cannot detect"
+   ]
+  },
+  "pdfinfo version 25.03.0 pdfinfo": {
+   "exit": 0,
+   "output": [
+    "Pages:           1",
+    "Encrypted:       no",
+    "Page size:       595.28 x 841.89 pts (A4)"
+   ]
+  },
+  "pdfinfo version 25.03.0 pdftoppm page 1": {
+   "exit": 0,
+   "output": []
   }
  },
  "text/edge_case/pdf_shadow_attack_hide_and_replace.pdf": {
@@ -103,6 +272,128 @@
    "modification_level": "OTHER",
    "docmdp_ok": false,
    "bottom_line": false
+  },
+  "qpdf version 12.2.0 --check": {
+   "exit": 3,
+   "output": [
+    "WARNING: edge_case/pdf_shadow_attack_hide_and_replace.pdf: reported number of objects (17) is not one plus the highest object number (15)",
+    "qpdf: operation succeeded with warnings"
+   ]
+  },
+  "pdfinfo version 25.03.0 pdfinfo": {
+   "exit": 0,
+   "output": [
+    "Pages:           1",
+    "Encrypted:       no",
+    "Page size:       595.28 x 841.89 pts (A4)"
+   ]
+  },
+  "pdfinfo version 25.03.0 pdftoppm page 1": {
+   "exit": 0,
+   "output": []
+  }
+ },
+ "text/pdf/optional_content_layers.pdf": {
+  "qpdf version 12.2.0 --check": {
+   "exit": 0,
+   "output": [
+    "No syntax or stream encoding errors found; the file may still contain",
+    "errors that qpdf cannot detect"
+   ]
+  },
+  "pdfinfo version 25.03.0 pdfinfo": {
+   "exit": 0,
+   "output": [
+    "Pages:           1",
+    "Encrypted:       no",
+    "Page size:       612 x 792 pts (letter)"
+   ]
+  },
+  "pdfinfo version 25.03.0 pdftoppm page 1": {
+   "exit": 0,
+   "output": []
+  }
+ },
+ "text/pdf/portfolio_collection.pdf": {
+  "qpdf version 12.2.0 --check": {
+   "exit": 0,
+   "output": [
+    "No syntax or stream encoding errors found; the file may still contain",
+    "errors that qpdf cannot detect"
+   ]
+  },
+  "pdfinfo version 25.03.0 pdfinfo": {
+   "exit": 0,
+   "output": [
+    "Pages:           1",
+    "Encrypted:       no",
+    "Page size:       612 x 792 pts (letter)"
+   ]
+  },
+  "pdfinfo version 25.03.0 pdftoppm page 1": {
+   "exit": 0,
+   "output": []
+  }
+ },
+ "text/pdf/object_streams_xref_stream.pdf": {
+  "qpdf version 12.2.0 --check": {
+   "exit": 0,
+   "output": [
+    "No syntax or stream encoding errors found; the file may still contain",
+    "errors that qpdf cannot detect"
+   ]
+  },
+  "pdfinfo version 25.03.0 pdfinfo": {
+   "exit": 0,
+   "output": [
+    "Pages:           1",
+    "Encrypted:       no",
+    "Page size:       595.28 x 841.89 pts (A4)"
+   ]
+  },
+  "pdfinfo version 25.03.0 pdftoppm page 1": {
+   "exit": 0,
+   "output": []
+  }
+ },
+ "text/pdf/encrypted_public_key_rsa_recipient.pdf": {
+  "qpdf version 12.2.0 --check": {
+   "exit": 2,
+   "output": [
+    "qpdf: pdf/encrypted_public_key_rsa_recipient.pdf (encryption dictionary, offset 2634): unsupported encryption filter"
+   ]
+  },
+  "pdfinfo version 25.03.0 pdfinfo": {
+   "exit": 1,
+   "output": [
+    "Syntax Error: Couldn't find the 'Adobe.PubSec' security handler"
+   ]
+  },
+  "pdfinfo version 25.03.0 pdftoppm page 1": {
+   "exit": 1,
+   "output": [
+    "Syntax Error: Couldn't find the 'Adobe.PubSec' security handler"
+   ]
+  }
+ },
+ "text/pdf/encrypted_public_key_ecdh_recipient.pdf": {
+  "qpdf version 12.2.0 --check": {
+   "exit": 2,
+   "output": [
+    "qpdf: pdf/encrypted_public_key_ecdh_recipient.pdf (encryption dictionary, offset 2444): unsupported encryption filter"
+   ]
+  },
+  "pdfinfo version 25.03.0 pdfinfo": {
+   "exit": 1,
+   "output": [
+    "Syntax Error: Couldn't find the 'Adobe.PubSec' security handler"
+   ]
+  },
+  "pdfinfo version 25.03.0 pdftoppm page 1": {
+   "exit": 1,
+   "output": [
+    "Syntax Error: Couldn't find the 'Adobe.PubSec' security handler"
+   ]
   }
  }
 }
