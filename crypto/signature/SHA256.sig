@@ -1,0 +1,3 @@
+untrusted comment: verify with signify.pub
+RWSkQkGe3N42WFqbYKqldT+8DduPIUM75ui8vw7/u0yN9Fu7qD3oOz5QRmgxRZd4xwKIPXDvLUztDcJUHKDJ7BWSrGFDqRs52wY=
+SHA256 (test-files-1.0.0.tar.gz) = 3eaef548a1496044e5d9cfde273c2f08aa6a57822cdc41e3c7fcf623cc62ff44

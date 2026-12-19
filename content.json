@@ -43,7 +43,7 @@
   "crypto/certificate/chain": "Root -> intermediate -> leaf chain for test-files.example",
   "crypto/certificate/invalid": "Certificates that must fail validation",
   "crypto/signature": "Release artefact with checksum files and detached signatures; tampered copy fails all",
-  "crypto/keystore": "PKCS#12 variants, encrypted PKCS#8, JKS, PKCS#11 URIs",
+  "crypto/keystore": "PKCS#12 variants, encrypted PKCS#8, JKS, JCEKS, BKS, PKCS#11 URIs",
   "crypto/certificate/pki": "CRL, OCSP, RFC 3161 timestamp, CMS, Certificate Transparency, cross-signing, attribute certificate",
   "crypto/certificate/pqc": "Post-quantum certificates (ML-DSA, SLH-DSA, ML-KEM)",
   "crypto/certificate/variants": "Valid but unusual certificates",
@@ -51,7 +51,7 @@
   "crypto/hash": "Password hashes of p4ssw0rd",
   "crypto/key": "Private and public keys",
   "crypto/openpgp": "OpenPGP keys, signatures and encrypted messages",
-  "crypto/ssh": "OpenSSH keys and certificates",
+  "crypto/ssh": "OpenSSH and PuTTY keys, certificates, client config",
   "crypto/token": "JWT, JWE, JWK, PASETO, SAML incl. attack variants",
   "data": "The same data (data/countryinfo) in many serialisation formats",
   "data/ml": "Tiny ML model and tensor files",
@@ -11907,6 +11907,23 @@
     "crypto/keystore/_script/keystores.py"
    ]
   },
+  "crypto/keystore/leaf_keytool_p4ssw0rd.p12": {
+   "category": "crypto/keystore",
+   "description": "leaf keytool p4ssw0rd",
+   "expect": "valid",
+   "tags": [
+    "password"
+   ],
+   "size": 2321,
+   "sha256": "2680816262be96663983921c463ac29793b1c4ed47a1850d465c21d2b406f0d4",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "p12",
+   "password": "p4ssw0rd",
+   "generator": [
+    "crypto/keystore/_script/keystores.py"
+   ]
+  },
   "crypto/keystore/leaf_legacy_rc2_40_3des_p4ssw0rd.p12": {
    "category": "crypto/keystore",
    "description": "leaf legacy rc2 40 3des p4ssw0rd",
@@ -11934,6 +11951,40 @@
    "mime": "application/octet-stream",
    "format": "data",
    "extension": "p12",
+   "generator": [
+    "crypto/keystore/_script/keystores.py"
+   ]
+  },
+  "crypto/keystore/leaf_p4ssw0rd.bks": {
+   "category": "crypto/keystore",
+   "description": "leaf p4ssw0rd",
+   "expect": "valid",
+   "tags": [
+    "password"
+   ],
+   "size": 1644,
+   "sha256": "a3cffe268b3fb7551fc4f324c321290d2370b94ad3ff2250fac278ac4d3f5f67",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "bks",
+   "password": "p4ssw0rd",
+   "generator": [
+    "crypto/keystore/_script/keystores.py"
+   ]
+  },
+  "crypto/keystore/leaf_p4ssw0rd.jceks": {
+   "category": "crypto/keystore",
+   "description": "leaf p4ssw0rd",
+   "expect": "valid",
+   "tags": [
+    "password"
+   ],
+   "size": 1618,
+   "sha256": "bb3af187441d2d668a02065c629c6617c22c55267c08e1dd3f777bfe64975b31",
+   "mime": "application/x-java-jce-keystore",
+   "format": "Java JCE KeyStore",
+   "extension": "jceks",
+   "password": "p4ssw0rd",
    "generator": [
     "crypto/keystore/_script/keystores.py"
    ]
@@ -12238,6 +12289,20 @@
     "crypto/signature/_script/signatures.py"
    ]
   },
+  "crypto/signature/SHA256.sig": {
+   "category": "crypto/signature",
+   "description": "SHA256",
+   "expect": "valid",
+   "tags": [],
+   "size": 244,
+   "sha256": "5caf79659202b62682c178606e160cea10533fa8e5885768218024493feb4461",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "sig",
+   "generator": [
+    "crypto/signature/_script/signatures.py"
+   ]
+  },
   "crypto/signature/SHA256SUMS": {
    "category": "crypto/signature",
    "description": "SHA256SUMS",
@@ -12248,6 +12313,20 @@
    "mime": "text/plain",
    "format": "ASCII text",
    "extension": "",
+   "generator": [
+    "crypto/signature/_script/signatures.py"
+   ]
+  },
+  "crypto/signature/SHA256SUMS.asc": {
+   "category": "crypto/signature",
+   "description": "SHA256SUMS",
+   "expect": "valid",
+   "tags": [],
+   "size": 838,
+   "sha256": "63c0cffb1fddf373bf28296e095e69e572195f0eb1af83bad4e372af88d5dd44",
+   "mime": "text/PGP",
+   "format": "PGP signed message",
+   "extension": "asc",
    "generator": [
     "crypto/signature/_script/signatures.py"
    ]
@@ -12352,6 +12431,66 @@
     "crypto/signature/_script/signatures.py"
    ]
   },
+  "crypto/signature/minisign.key": {
+   "category": "crypto/signature",
+   "description": "minisign",
+   "expect": "valid",
+   "tags": [
+    "private_key"
+   ],
+   "size": 262,
+   "sha256": "8ba32b443c6624565e03ea1b420c95f0a4c053e75e377759bbb4294f347251a9",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "key",
+   "generator": [
+    "crypto/signature/_script/signatures.py"
+   ]
+  },
+  "crypto/signature/minisign.pub": {
+   "category": "crypto/signature",
+   "description": "minisign",
+   "expect": "valid",
+   "tags": [],
+   "size": 113,
+   "sha256": "1379047f829c9759571ddf2316af033aa9def8ac0fa2c19dbb21f9b9590b12e0",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "pub",
+   "generator": [
+    "crypto/signature/_script/signatures.py"
+   ]
+  },
+  "crypto/signature/signify.pub": {
+   "category": "crypto/signature",
+   "description": "signify",
+   "expect": "valid",
+   "tags": [],
+   "size": 110,
+   "sha256": "a74f689daed3023e467ca55a23418bd205369e1cf6f62257c51d08b20abc6e30",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "pub",
+   "generator": [
+    "crypto/signature/_script/signatures.py"
+   ]
+  },
+  "crypto/signature/signify.sec": {
+   "category": "crypto/signature",
+   "description": "signify",
+   "expect": "valid",
+   "tags": [
+    "private_key"
+   ],
+   "size": 194,
+   "sha256": "ca078aed83ca5615e982c2cf80b017fec8dd0cf86e8af91d005e834edf3142a5",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "sec",
+   "generator": [
+    "crypto/signature/_script/signatures.py"
+   ]
+  },
   "crypto/signature/test-files-1.0.0.tar.gz": {
    "category": "crypto/signature",
    "description": "test-files-1",
@@ -12362,6 +12501,48 @@
    "mime": "application/gzip",
    "format": "gzip compressed data, original size modulo 2^32 10240",
    "extension": "gz",
+   "generator": [
+    "crypto/signature/_script/signatures.py"
+   ]
+  },
+  "crypto/signature/test-files-1.0.0.tar.gz.asc": {
+   "category": "crypto/signature",
+   "description": "test-files-1",
+   "expect": "valid",
+   "tags": [],
+   "size": 699,
+   "sha256": "d6a3f4764d4822f9edaf30bc2861ddb70b678b83b737104f564de2e7ff31422f",
+   "mime": "application/pgp-signature",
+   "format": "PGP signature Signature (old)",
+   "extension": "asc",
+   "generator": [
+    "crypto/signature/_script/signatures.py"
+   ]
+  },
+  "crypto/signature/test-files-1.0.0.tar.gz.minisig": {
+   "category": "crypto/signature",
+   "description": "test-files-1.0.0.tar.gz.minisig",
+   "expect": "valid",
+   "tags": [],
+   "size": 283,
+   "sha256": "a27911ce7fa66b7a708b3e0ab24d68b0e089e9b902a165deeb3429491780e5f1",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "minisig",
+   "generator": [
+    "crypto/signature/_script/signatures.py"
+   ]
+  },
+  "crypto/signature/test-files-1.0.0.tar.gz.signify.sig": {
+   "category": "crypto/signature",
+   "description": "test-files-1.0.0.tar.gz.signify",
+   "expect": "valid",
+   "tags": [],
+   "size": 144,
+   "sha256": "cd1a6c44f8fa315631a3ff82e29a2f66ff6d065d311c7c0117f8b18d5849fdb1",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "sig",
    "generator": [
     "crypto/signature/_script/signatures.py"
    ]
@@ -12569,6 +12750,42 @@
     "crypto/ssh/_script/ssh.sh"
    ]
   },
+  "crypto/ssh/id_ed25519_ppk_v3.ppk": {
+   "category": "crypto/ssh",
+   "description": "id ed25519 ppk v3",
+   "expect": "valid",
+   "tags": [
+    "private_key"
+   ],
+   "size": 310,
+   "sha256": "a7c61cb80a006f36a0e357e709fe31012093625c2df5b1c2387230e140a6a13c",
+   "mime": "application/x-putty-private-key",
+   "format": "PuTTY Private Key File, version 3, algorithm ssh-ed25519, Encryption none \"test-files@example\"",
+   "extension": "ppk",
+   "generator": [
+    "crypto/ssh/_script/extra.py",
+    "crypto/ssh/_script/ssh.sh"
+   ]
+  },
+  "crypto/ssh/id_ed25519_ppk_v3_argon2id_p4ssw0rd.ppk": {
+   "category": "crypto/ssh",
+   "description": "id ed25519 ppk v3 argon2id p4ssw0rd",
+   "expect": "valid",
+   "tags": [
+    "password",
+    "private_key"
+   ],
+   "size": 462,
+   "sha256": "7772d310dd5316c18ce65e2eecf6c28732c007c28c44a4292db70b6394bfd601",
+   "mime": "application/x-putty-private-key",
+   "format": "PuTTY Private Key File, version 3, algorithm ssh-ed25519, Encryption aes256-cbc \"test-files@example\"",
+   "extension": "ppk",
+   "password": "p4ssw0rd",
+   "generator": [
+    "crypto/ssh/_script/extra.py",
+    "crypto/ssh/_script/ssh.sh"
+   ]
+  },
   "crypto/ssh/id_ed25519_sk": {
    "category": "crypto/ssh",
    "description": "id ed25519 sk",
@@ -12673,6 +12890,42 @@
    "format": "OpenSSH RSA public key",
    "extension": "pub",
    "generator": [
+    "crypto/ssh/_script/ssh.sh"
+   ]
+  },
+  "crypto/ssh/id_rsa_3072_ppk_v2.ppk": {
+   "category": "crypto/ssh",
+   "description": "id rsa 3072 ppk v2",
+   "expect": "valid",
+   "tags": [
+    "private_key"
+   ],
+   "size": 2046,
+   "sha256": "2617f627336a7881bf6c8775b4b60d1bcce9a3c0106ef75a37cca9c76b665447",
+   "mime": "application/x-putty-private-key",
+   "format": "PuTTY Private Key File, version 2, algorithm ssh-rsa",
+   "extension": "ppk",
+   "generator": [
+    "crypto/ssh/_script/extra.py",
+    "crypto/ssh/_script/ssh.sh"
+   ]
+  },
+  "crypto/ssh/id_rsa_3072_ppk_v2_p4ssw0rd.ppk": {
+   "category": "crypto/ssh",
+   "description": "id rsa 3072 ppk v2 p4ssw0rd",
+   "expect": "valid",
+   "tags": [
+    "password",
+    "private_key"
+   ],
+   "size": 2068,
+   "sha256": "ed899997e98f2495facfd88cf75dccc1140171c05fbfa5eb35e0c6861dc5e2aa",
+   "mime": "application/x-putty-private-key",
+   "format": "PuTTY Private Key File, version 2, algorithm ssh-rsa",
+   "extension": "ppk",
+   "password": "p4ssw0rd",
+   "generator": [
+    "crypto/ssh/_script/extra.py",
     "crypto/ssh/_script/ssh.sh"
    ]
   },

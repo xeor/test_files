@@ -56,7 +56,7 @@ CATEGORIES = {
     'crypto/certificate/chain': 'Root -> intermediate -> leaf chain for test-files.example',
     'crypto/certificate/invalid': 'Certificates that must fail validation',
     'crypto/signature': 'Release artefact with checksum files and detached signatures; tampered copy fails all',
-    'crypto/keystore': 'PKCS#12 variants, encrypted PKCS#8, JKS, PKCS#11 URIs',
+    'crypto/keystore': 'PKCS#12 variants, encrypted PKCS#8, JKS, JCEKS, BKS, PKCS#11 URIs',
     'crypto/certificate/pki': 'CRL, OCSP, RFC 3161 timestamp, CMS, Certificate Transparency, cross-signing, attribute certificate',
     'crypto/certificate/pqc': 'Post-quantum certificates (ML-DSA, SLH-DSA, ML-KEM)',
     'crypto/certificate/variants': 'Valid but unusual certificates',
@@ -64,7 +64,7 @@ CATEGORIES = {
     'crypto/hash': 'Password hashes of p4ssw0rd',
     'crypto/key': 'Private and public keys',
     'crypto/openpgp': 'OpenPGP keys, signatures and encrypted messages',
-    'crypto/ssh': 'OpenSSH keys and certificates',
+    'crypto/ssh': 'OpenSSH and PuTTY keys, certificates, client config',
     'crypto/token': 'JWT, JWE, JWK, PASETO, SAML incl. attack variants',
     'data': 'The same data (data/countryinfo) in many serialisation formats',
     'data/ml': 'Tiny ML model and tensor files',
@@ -301,6 +301,8 @@ RULES = [
     ('crypto/*private*', {'tags': ['private_key']}),
     ('crypto/*_key.pem', {'tags': ['private_key']}),
     ('crypto/ssh/id_*[!b]', {'tags': ['private_key']}),
+    ('crypto/signature/minisign.key', {'tags': ['private_key']}),
+    ('crypto/signature/signify.sec', {'tags': ['private_key']}),
     ('crypto/hash/*', {'password': DEFAULT_PASSWORD}),
 ]
 

@@ -1,0 +1,6 @@
+# minisign, signify, gpg, puttygen and keytool (+ Bouncy Castle) for crypto/. Run: _script/container.sh crypto
+FROM docker.io/library/debian:trixie-slim
+RUN apt-get update && apt-get install -y --no-install-recommends \
+      minisign signify-openbsd gnupg putty-tools default-jre-headless libbcprov-java \
+ && rm -rf /var/lib/apt/lists/*
+CMD ["sh", "_script/container_build.sh"]
