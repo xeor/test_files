@@ -1702,5 +1702,269 @@
    "chroma_test_avif_444.avif": 0.79,
    "chroma_test_avif_420.avif": 5.32
   }
+ },
+ "patches_cmyk_fogra39.jpg": {
+  "profile": "FOGRA39L_coated.icc (colord-data, ArgyllCMS-built from FOGRA39 data)",
+  "source": "patches_untagged.png as sRGB",
+  "intent": "relative colorimetric",
+  "Pillow mode": "CMYK",
+  "CMYK per patch (Pillow)": {
+   "red": [
+    0,
+    241,
+    254,
+    0
+   ],
+   "green": [
+    164,
+    0,
+    253,
+    0
+   ],
+   "blue": [
+    253,
+    188,
+    0,
+    0
+   ],
+   "cyan": [
+    102,
+    0,
+    43,
+    0
+   ],
+   "magenta": [
+    87,
+    180,
+    0,
+    0
+   ],
+   "yellow": [
+    10,
+    0,
+    249,
+    0
+   ],
+   "red 75 %": [
+    0,
+    246,
+    252,
+    41
+   ],
+   "green 75 %": [
+    184,
+    0,
+    255,
+    0
+   ],
+   "blue 75 %": [
+    253,
+    216,
+    0,
+    0
+   ],
+   "grey 50 %": [
+    130,
+    106,
+    105,
+    47
+   ],
+   "white": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "ImageMagick first patch": "cmyk(0,241,254,0)",
+  "back to sRGB (out of gamut clips)": {
+   "red": [
+    229,
+    47,
+    37
+   ],
+   "green": [
+    107,
+    181,
+    57
+   ],
+   "blue": [
+    23,
+    80,
+    157
+   ],
+   "cyan": [
+    166,
+    216,
+    219
+   ],
+   "magenta": [
+    180,
+    103,
+    166
+   ],
+   "yellow": [
+    252,
+    234,
+    2
+   ],
+   "red 75 %": [
+    201,
+    44,
+    36
+   ],
+   "green 75 %": [
+    79,
+    174,
+    60
+   ],
+   "blue 75 %": [
+    44,
+    67,
+    146
+   ],
+   "grey 50 %": [
+    128,
+    128,
+    128
+   ],
+   "white": [
+    255,
+    255,
+    255
+   ]
+  }
+ },
+ "patches_cmyk_fogra39.tif": {
+  "profile": "FOGRA39L_coated.icc (colord-data, ArgyllCMS-built from FOGRA39 data)",
+  "source": "patches_untagged.png as sRGB",
+  "intent": "relative colorimetric",
+  "Pillow mode": "CMYK",
+  "CMYK per patch (Pillow)": {
+   "red": [
+    0,
+    241,
+    254,
+    0
+   ],
+   "green": [
+    164,
+    0,
+    253,
+    0
+   ],
+   "blue": [
+    253,
+    188,
+    0,
+    0
+   ],
+   "cyan": [
+    102,
+    0,
+    43,
+    0
+   ],
+   "magenta": [
+    87,
+    180,
+    0,
+    0
+   ],
+   "yellow": [
+    10,
+    0,
+    249,
+    0
+   ],
+   "red 75 %": [
+    0,
+    246,
+    252,
+    41
+   ],
+   "green 75 %": [
+    184,
+    0,
+    255,
+    0
+   ],
+   "blue 75 %": [
+    253,
+    216,
+    0,
+    0
+   ],
+   "grey 50 %": [
+    130,
+    106,
+    105,
+    47
+   ],
+   "white": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "ImageMagick first patch": "cmyk(0,241,254,0)",
+  "back to sRGB (out of gamut clips)": {
+   "red": [
+    229,
+    47,
+    37
+   ],
+   "green": [
+    107,
+    181,
+    57
+   ],
+   "blue": [
+    23,
+    80,
+    157
+   ],
+   "cyan": [
+    166,
+    216,
+    219
+   ],
+   "magenta": [
+    180,
+    103,
+    166
+   ],
+   "yellow": [
+    252,
+    234,
+    2
+   ],
+   "red 75 %": [
+    201,
+    44,
+    36
+   ],
+   "green 75 %": [
+    79,
+    174,
+    60
+   ],
+   "blue 75 %": [
+    44,
+    67,
+    146
+   ],
+   "grey 50 %": [
+    128,
+    128,
+    128
+   ],
+   "white": [
+    255,
+    255,
+    255
+   ]
+  }
  }
 }
