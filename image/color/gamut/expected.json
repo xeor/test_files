@@ -1,0 +1,1706 @@
+{
+ "patches_srgb_icc_v4.png": {
+  "pixel values (columns, 100 px each)": {
+   "red": [
+    255,
+    0,
+    0
+   ],
+   "green": [
+    0,
+    255,
+    0
+   ],
+   "blue": [
+    0,
+    0,
+    255
+   ],
+   "cyan": [
+    0,
+    255,
+    255
+   ],
+   "magenta": [
+    255,
+    0,
+    255
+   ],
+   "yellow": [
+    255,
+    255,
+    0
+   ],
+   "red 75 %": [
+    191,
+    0,
+    0
+   ],
+   "green 75 %": [
+    0,
+    191,
+    0
+   ],
+   "blue 75 %": [
+    0,
+    0,
+    191
+   ],
+   "grey 50 %": [
+    128,
+    128,
+    128
+   ],
+   "white": [
+    255,
+    255,
+    255
+   ]
+  },
+  "sRGB rendering (LittleCMS, relative colorimetric, clipped)": {
+   "red": [
+    255,
+    0,
+    0
+   ],
+   "green": [
+    0,
+    255,
+    0
+   ],
+   "blue": [
+    0,
+    0,
+    255
+   ],
+   "cyan": [
+    0,
+    255,
+    255
+   ],
+   "magenta": [
+    255,
+    0,
+    255
+   ],
+   "yellow": [
+    255,
+    255,
+    0
+   ],
+   "red 75 %": [
+    191,
+    0,
+    0
+   ],
+   "green 75 %": [
+    0,
+    191,
+    0
+   ],
+   "blue 75 %": [
+    0,
+    0,
+    191
+   ],
+   "grey 50 %": [
+    128,
+    128,
+    128
+   ],
+   "white": [
+    255,
+    255,
+    255
+   ]
+  },
+  "max difference LittleCMS vs colour-science": 0
+ },
+ "patches_srgb_icc_v2.png": {
+  "pixel values (columns, 100 px each)": {
+   "red": [
+    255,
+    0,
+    0
+   ],
+   "green": [
+    0,
+    255,
+    0
+   ],
+   "blue": [
+    0,
+    0,
+    255
+   ],
+   "cyan": [
+    0,
+    255,
+    255
+   ],
+   "magenta": [
+    255,
+    0,
+    255
+   ],
+   "yellow": [
+    255,
+    255,
+    0
+   ],
+   "red 75 %": [
+    191,
+    0,
+    0
+   ],
+   "green 75 %": [
+    0,
+    191,
+    0
+   ],
+   "blue 75 %": [
+    0,
+    0,
+    191
+   ],
+   "grey 50 %": [
+    128,
+    128,
+    128
+   ],
+   "white": [
+    255,
+    255,
+    255
+   ]
+  },
+  "sRGB rendering (LittleCMS, relative colorimetric, clipped)": {
+   "red": [
+    255,
+    0,
+    0
+   ],
+   "green": [
+    0,
+    255,
+    0
+   ],
+   "blue": [
+    0,
+    0,
+    255
+   ],
+   "cyan": [
+    0,
+    255,
+    255
+   ],
+   "magenta": [
+    255,
+    0,
+    255
+   ],
+   "yellow": [
+    255,
+    255,
+    0
+   ],
+   "red 75 %": [
+    191,
+    0,
+    0
+   ],
+   "green 75 %": [
+    0,
+    191,
+    0
+   ],
+   "blue 75 %": [
+    0,
+    0,
+    191
+   ],
+   "grey 50 %": [
+    128,
+    128,
+    128
+   ],
+   "white": [
+    255,
+    255,
+    255
+   ]
+  },
+  "max difference LittleCMS vs colour-science": 0
+ },
+ "patches_srgb_icc_v4.jpg": {
+  "same as": "patches_srgb_icc_v4.png",
+  "note": "JPEG 4:4:4 q95, ICC in APP2"
+ },
+ "patches_display_p3_icc_v4.png": {
+  "pixel values (columns, 100 px each)": {
+   "red": [
+    255,
+    0,
+    0
+   ],
+   "green": [
+    0,
+    255,
+    0
+   ],
+   "blue": [
+    0,
+    0,
+    255
+   ],
+   "cyan": [
+    0,
+    255,
+    255
+   ],
+   "magenta": [
+    255,
+    0,
+    255
+   ],
+   "yellow": [
+    255,
+    255,
+    0
+   ],
+   "red 75 %": [
+    191,
+    0,
+    0
+   ],
+   "green 75 %": [
+    0,
+    191,
+    0
+   ],
+   "blue 75 %": [
+    0,
+    0,
+    191
+   ],
+   "grey 50 %": [
+    128,
+    128,
+    128
+   ],
+   "white": [
+    255,
+    255,
+    255
+   ]
+  },
+  "sRGB rendering (LittleCMS, relative colorimetric, clipped)": {
+   "red": [
+    255,
+    0,
+    0
+   ],
+   "green": [
+    0,
+    255,
+    0
+   ],
+   "blue": [
+    0,
+    0,
+    255
+   ],
+   "cyan": [
+    0,
+    255,
+    255
+   ],
+   "magenta": [
+    255,
+    0,
+    255
+   ],
+   "yellow": [
+    255,
+    255,
+    0
+   ],
+   "red 75 %": [
+    209,
+    0,
+    0
+   ],
+   "green 75 %": [
+    0,
+    195,
+    0
+   ],
+   "blue 75 %": [
+    0,
+    0,
+    199
+   ],
+   "grey 50 %": [
+    128,
+    128,
+    128
+   ],
+   "white": [
+    255,
+    255,
+    255
+   ]
+  },
+  "max difference LittleCMS vs colour-science": 0
+ },
+ "patches_display_p3_icc_v2.png": {
+  "pixel values (columns, 100 px each)": {
+   "red": [
+    255,
+    0,
+    0
+   ],
+   "green": [
+    0,
+    255,
+    0
+   ],
+   "blue": [
+    0,
+    0,
+    255
+   ],
+   "cyan": [
+    0,
+    255,
+    255
+   ],
+   "magenta": [
+    255,
+    0,
+    255
+   ],
+   "yellow": [
+    255,
+    255,
+    0
+   ],
+   "red 75 %": [
+    191,
+    0,
+    0
+   ],
+   "green 75 %": [
+    0,
+    191,
+    0
+   ],
+   "blue 75 %": [
+    0,
+    0,
+    191
+   ],
+   "grey 50 %": [
+    128,
+    128,
+    128
+   ],
+   "white": [
+    255,
+    255,
+    255
+   ]
+  },
+  "sRGB rendering (LittleCMS, relative colorimetric, clipped)": {
+   "red": [
+    255,
+    0,
+    0
+   ],
+   "green": [
+    0,
+    255,
+    0
+   ],
+   "blue": [
+    0,
+    0,
+    255
+   ],
+   "cyan": [
+    0,
+    255,
+    255
+   ],
+   "magenta": [
+    255,
+    0,
+    255
+   ],
+   "yellow": [
+    255,
+    255,
+    0
+   ],
+   "red 75 %": [
+    209,
+    0,
+    0
+   ],
+   "green 75 %": [
+    0,
+    195,
+    0
+   ],
+   "blue 75 %": [
+    0,
+    0,
+    199
+   ],
+   "grey 50 %": [
+    128,
+    128,
+    128
+   ],
+   "white": [
+    255,
+    255,
+    255
+   ]
+  },
+  "max difference LittleCMS vs colour-science": 0
+ },
+ "patches_display_p3_icc_v4.jpg": {
+  "same as": "patches_display_p3_icc_v4.png",
+  "note": "JPEG 4:4:4 q95, ICC in APP2"
+ },
+ "patches_rec2020_icc_v4.png": {
+  "pixel values (columns, 100 px each)": {
+   "red": [
+    255,
+    0,
+    0
+   ],
+   "green": [
+    0,
+    255,
+    0
+   ],
+   "blue": [
+    0,
+    0,
+    255
+   ],
+   "cyan": [
+    0,
+    255,
+    255
+   ],
+   "magenta": [
+    255,
+    0,
+    255
+   ],
+   "yellow": [
+    255,
+    255,
+    0
+   ],
+   "red 75 %": [
+    191,
+    0,
+    0
+   ],
+   "green 75 %": [
+    0,
+    191,
+    0
+   ],
+   "blue 75 %": [
+    0,
+    0,
+    191
+   ],
+   "grey 50 %": [
+    128,
+    128,
+    128
+   ],
+   "white": [
+    255,
+    255,
+    255
+   ]
+  },
+  "sRGB rendering (LittleCMS, relative colorimetric, clipped)": {
+   "red": [
+    255,
+    0,
+    0
+   ],
+   "green": [
+    0,
+    255,
+    0
+   ],
+   "blue": [
+    0,
+    0,
+    255
+   ],
+   "cyan": [
+    0,
+    255,
+    255
+   ],
+   "magenta": [
+    255,
+    0,
+    255
+   ],
+   "yellow": [
+    255,
+    255,
+    0
+   ],
+   "red 75 %": [
+    247,
+    0,
+    0
+   ],
+   "green 75 %": [
+    0,
+    209,
+    0
+   ],
+   "blue 75 %": [
+    0,
+    0,
+    208
+   ],
+   "grey 50 %": [
+    140,
+    140,
+    140
+   ],
+   "white": [
+    255,
+    255,
+    255
+   ]
+  },
+  "max difference LittleCMS vs colour-science": 0
+ },
+ "patches_rec2020_icc_v2.png": {
+  "pixel values (columns, 100 px each)": {
+   "red": [
+    255,
+    0,
+    0
+   ],
+   "green": [
+    0,
+    255,
+    0
+   ],
+   "blue": [
+    0,
+    0,
+    255
+   ],
+   "cyan": [
+    0,
+    255,
+    255
+   ],
+   "magenta": [
+    255,
+    0,
+    255
+   ],
+   "yellow": [
+    255,
+    255,
+    0
+   ],
+   "red 75 %": [
+    191,
+    0,
+    0
+   ],
+   "green 75 %": [
+    0,
+    191,
+    0
+   ],
+   "blue 75 %": [
+    0,
+    0,
+    191
+   ],
+   "grey 50 %": [
+    128,
+    128,
+    128
+   ],
+   "white": [
+    255,
+    255,
+    255
+   ]
+  },
+  "sRGB rendering (LittleCMS, relative colorimetric, clipped)": {
+   "red": [
+    255,
+    0,
+    0
+   ],
+   "green": [
+    0,
+    255,
+    0
+   ],
+   "blue": [
+    0,
+    0,
+    255
+   ],
+   "cyan": [
+    0,
+    255,
+    255
+   ],
+   "magenta": [
+    255,
+    0,
+    255
+   ],
+   "yellow": [
+    255,
+    255,
+    0
+   ],
+   "red 75 %": [
+    247,
+    0,
+    0
+   ],
+   "green 75 %": [
+    0,
+    209,
+    0
+   ],
+   "blue 75 %": [
+    0,
+    0,
+    208
+   ],
+   "grey 50 %": [
+    140,
+    140,
+    140
+   ],
+   "white": [
+    255,
+    255,
+    255
+   ]
+  },
+  "max difference LittleCMS vs colour-science": 0
+ },
+ "patches_rec2020_icc_v4.jpg": {
+  "same as": "patches_rec2020_icc_v4.png",
+  "note": "JPEG 4:4:4 q95, ICC in APP2"
+ },
+ "patches_adobe_rgb_icc_v4.png": {
+  "pixel values (columns, 100 px each)": {
+   "red": [
+    255,
+    0,
+    0
+   ],
+   "green": [
+    0,
+    255,
+    0
+   ],
+   "blue": [
+    0,
+    0,
+    255
+   ],
+   "cyan": [
+    0,
+    255,
+    255
+   ],
+   "magenta": [
+    255,
+    0,
+    255
+   ],
+   "yellow": [
+    255,
+    255,
+    0
+   ],
+   "red 75 %": [
+    191,
+    0,
+    0
+   ],
+   "green 75 %": [
+    0,
+    191,
+    0
+   ],
+   "blue 75 %": [
+    0,
+    0,
+    191
+   ],
+   "grey 50 %": [
+    128,
+    128,
+    128
+   ],
+   "white": [
+    255,
+    255,
+    255
+   ]
+  },
+  "sRGB rendering (LittleCMS, relative colorimetric, clipped)": {
+   "red": [
+    255,
+    0,
+    0
+   ],
+   "green": [
+    0,
+    255,
+    0
+   ],
+   "blue": [
+    0,
+    0,
+    255
+   ],
+   "cyan": [
+    0,
+    255,
+    255
+   ],
+   "magenta": [
+    255,
+    0,
+    255
+   ],
+   "yellow": [
+    255,
+    255,
+    0
+   ],
+   "red 75 %": [
+    223,
+    0,
+    0
+   ],
+   "green 75 %": [
+    0,
+    192,
+    0
+   ],
+   "blue 75 %": [
+    0,
+    0,
+    196
+   ],
+   "grey 50 %": [
+    129,
+    129,
+    129
+   ],
+   "white": [
+    255,
+    255,
+    255
+   ]
+  },
+  "max difference LittleCMS vs colour-science": 0
+ },
+ "patches_adobe_rgb_icc_v2.png": {
+  "pixel values (columns, 100 px each)": {
+   "red": [
+    255,
+    0,
+    0
+   ],
+   "green": [
+    0,
+    255,
+    0
+   ],
+   "blue": [
+    0,
+    0,
+    255
+   ],
+   "cyan": [
+    0,
+    255,
+    255
+   ],
+   "magenta": [
+    255,
+    0,
+    255
+   ],
+   "yellow": [
+    255,
+    255,
+    0
+   ],
+   "red 75 %": [
+    191,
+    0,
+    0
+   ],
+   "green 75 %": [
+    0,
+    191,
+    0
+   ],
+   "blue 75 %": [
+    0,
+    0,
+    191
+   ],
+   "grey 50 %": [
+    128,
+    128,
+    128
+   ],
+   "white": [
+    255,
+    255,
+    255
+   ]
+  },
+  "sRGB rendering (LittleCMS, relative colorimetric, clipped)": {
+   "red": [
+    255,
+    0,
+    0
+   ],
+   "green": [
+    0,
+    255,
+    0
+   ],
+   "blue": [
+    0,
+    0,
+    255
+   ],
+   "cyan": [
+    0,
+    255,
+    255
+   ],
+   "magenta": [
+    255,
+    0,
+    255
+   ],
+   "yellow": [
+    255,
+    255,
+    0
+   ],
+   "red 75 %": [
+    223,
+    0,
+    0
+   ],
+   "green 75 %": [
+    0,
+    192,
+    0
+   ],
+   "blue 75 %": [
+    0,
+    0,
+    196
+   ],
+   "grey 50 %": [
+    129,
+    129,
+    129
+   ],
+   "white": [
+    255,
+    255,
+    255
+   ]
+  },
+  "max difference LittleCMS vs colour-science": 0
+ },
+ "patches_adobe_rgb_icc_v4.jpg": {
+  "same as": "patches_adobe_rgb_icc_v4.png",
+  "note": "JPEG 4:4:4 q95, ICC in APP2"
+ },
+ "patches_prophoto_icc_v4.png": {
+  "pixel values (columns, 100 px each)": {
+   "red": [
+    255,
+    0,
+    0
+   ],
+   "green": [
+    0,
+    255,
+    0
+   ],
+   "blue": [
+    0,
+    0,
+    255
+   ],
+   "cyan": [
+    0,
+    255,
+    255
+   ],
+   "magenta": [
+    255,
+    0,
+    255
+   ],
+   "yellow": [
+    255,
+    255,
+    0
+   ],
+   "red 75 %": [
+    191,
+    0,
+    0
+   ],
+   "green 75 %": [
+    0,
+    191,
+    0
+   ],
+   "blue 75 %": [
+    0,
+    0,
+    191
+   ],
+   "grey 50 %": [
+    128,
+    128,
+    128
+   ],
+   "white": [
+    255,
+    255,
+    255
+   ]
+  },
+  "sRGB rendering (LittleCMS, relative colorimetric, clipped)": {
+   "red": [
+    255,
+    0,
+    0
+   ],
+   "green": [
+    0,
+    255,
+    0
+   ],
+   "blue": [
+    0,
+    0,
+    255
+   ],
+   "cyan": [
+    0,
+    255,
+    255
+   ],
+   "magenta": [
+    255,
+    0,
+    255
+   ],
+   "yellow": [
+    255,
+    255,
+    0
+   ],
+   "red 75 %": [
+    255,
+    0,
+    0
+   ],
+   "green 75 %": [
+    0,
+    222,
+    0
+   ],
+   "blue 75 %": [
+    0,
+    0,
+    217
+   ],
+   "grey 50 %": [
+    146,
+    146,
+    146
+   ],
+   "white": [
+    255,
+    255,
+    255
+   ]
+  },
+  "max difference LittleCMS vs colour-science": 0
+ },
+ "patches_prophoto_icc_v2.png": {
+  "pixel values (columns, 100 px each)": {
+   "red": [
+    255,
+    0,
+    0
+   ],
+   "green": [
+    0,
+    255,
+    0
+   ],
+   "blue": [
+    0,
+    0,
+    255
+   ],
+   "cyan": [
+    0,
+    255,
+    255
+   ],
+   "magenta": [
+    255,
+    0,
+    255
+   ],
+   "yellow": [
+    255,
+    255,
+    0
+   ],
+   "red 75 %": [
+    191,
+    0,
+    0
+   ],
+   "green 75 %": [
+    0,
+    191,
+    0
+   ],
+   "blue 75 %": [
+    0,
+    0,
+    191
+   ],
+   "grey 50 %": [
+    128,
+    128,
+    128
+   ],
+   "white": [
+    255,
+    255,
+    255
+   ]
+  },
+  "sRGB rendering (LittleCMS, relative colorimetric, clipped)": {
+   "red": [
+    255,
+    0,
+    0
+   ],
+   "green": [
+    0,
+    255,
+    0
+   ],
+   "blue": [
+    0,
+    0,
+    255
+   ],
+   "cyan": [
+    0,
+    255,
+    255
+   ],
+   "magenta": [
+    255,
+    0,
+    255
+   ],
+   "yellow": [
+    255,
+    255,
+    0
+   ],
+   "red 75 %": [
+    255,
+    0,
+    0
+   ],
+   "green 75 %": [
+    0,
+    222,
+    0
+   ],
+   "blue 75 %": [
+    0,
+    0,
+    217
+   ],
+   "grey 50 %": [
+    146,
+    146,
+    146
+   ],
+   "white": [
+    255,
+    255,
+    255
+   ]
+  },
+  "max difference LittleCMS vs colour-science": 0
+ },
+ "patches_prophoto_icc_v4.jpg": {
+  "same as": "patches_prophoto_icc_v4.png",
+  "note": "JPEG 4:4:4 q95, ICC in APP2"
+ },
+ "patches_untagged.png": {
+  "note": "no profile: viewers assume sRGB"
+ },
+ "grey_ramp_icc_grey_gamma_2.2.png": {
+  "profile": "GRAY, kTRC gamma 2.2",
+  "sRGB rendering of levels 0, 64, 128, 192, 255": [
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    62,
+    62,
+    62
+   ],
+   [
+    129,
+    129,
+    129
+   ],
+   [
+    193,
+    193,
+    193
+   ],
+   [
+    255,
+    255,
+    255
+   ]
+  ]
+ },
+ "patches_icc_broken.png": {
+  "profile": "sRGB v4 with the rXYZ tag offset past the end of the profile",
+  "Pillow 13.0.0 ImageCms": "PyCMSError: cannot build transform"
+ },
+ "display_p3_logo_clips_away_in_srgb.png": {
+  "background P3": [
+   255,
+   0,
+   0
+  ],
+  "logo P3": [
+   236,
+   0,
+   0
+  ],
+  "sRGB rendering of both": [
+   255,
+   0,
+   0
+  ],
+  "reading": "logo visible on a P3 display with colour management; gone on sRGB displays (both clip to the same red)"
+ },
+ "rgb_cube_16_slices_1024.png": {
+  "tiles": "4x4 of 256x256, red = 17 * tile index (row-major)",
+  "within a tile": "x = blue, y = green"
+ },
+ "all_16777216_colours_4096.png": {
+  "mapping": "R = (y // 256) * 16 + x // 256, G = y % 256, B = x % 256",
+  "unique colours": 16777216
+ },
+ "cie_1931_xy_gamut_triangles_800.png": {
+  "primaries (R, G, B)": {
+   "sRGB": [
+    [
+     0.64,
+     0.33
+    ],
+    [
+     0.3,
+     0.6
+    ],
+    [
+     0.15,
+     0.06
+    ]
+   ],
+   "Display P3": [
+    [
+     0.68,
+     0.32
+    ],
+    [
+     0.265,
+     0.69
+    ],
+    [
+     0.15,
+     0.06
+    ]
+   ],
+   "Rec.2020": [
+    [
+     0.708,
+     0.292
+    ],
+    [
+     0.17,
+     0.797
+    ],
+    [
+     0.131,
+     0.046
+    ]
+   ],
+   "Adobe RGB": [
+    [
+     0.64,
+     0.33
+    ],
+    [
+     0.21,
+     0.71
+    ],
+    [
+     0.15,
+     0.06
+    ]
+   ]
+  },
+  "axes": "0..0.8 x 0..0.9, margin 40 px",
+  "fill": "illustrative: each chromaticity normalised into sRGB"
+ },
+ "cie_1976_uv_gamut_triangles_800.png": {
+  "primaries (R, G, B)": {
+   "sRGB": [
+    [
+     0.4507,
+     0.5229
+    ],
+    [
+     0.125,
+     0.5625
+    ],
+    [
+     0.1754,
+     0.1579
+    ]
+   ],
+   "Display P3": [
+    [
+     0.4964,
+     0.5255
+    ],
+    [
+     0.0986,
+     0.5777
+    ],
+    [
+     0.1754,
+     0.1579
+    ]
+   ],
+   "Rec.2020": [
+    [
+     0.5566,
+     0.5165
+    ],
+    [
+     0.0556,
+     0.5868
+    ],
+    [
+     0.1593,
+     0.1258
+    ]
+   ],
+   "Adobe RGB": [
+    [
+     0.4507,
+     0.5229
+    ],
+    [
+     0.0757,
+     0.5757
+    ],
+    [
+     0.1754,
+     0.1579
+    ]
+   ]
+  },
+  "axes": "0..0.65 x 0..0.6, margin 40 px",
+  "fill": "illustrative: each chromaticity normalised into sRGB"
+ },
+ "saturation_sweeps_lch_512x336.png": {
+  "rows (48 px)": [
+   "LCh hue 0 deg",
+   "LCh hue 30 deg",
+   "LCh hue 60 deg",
+   "LCh hue 120 deg",
+   "LCh hue 180 deg",
+   "LCh hue 240 deg",
+   "LCh hue 300 deg"
+  ],
+  "columns": "chroma 0..100 at L 60, clipped to sRGB"
+ },
+ "skin_tone_ramp_10_800x80.png": {
+  "LCh": "L 25..85, C 22, h 55 deg (original ramp, not a published scale)",
+  "sRGB": [
+   [
+    84,
+    51,
+    33
+   ],
+   [
+    101,
+    66,
+    47
+   ],
+   [
+    119,
+    82,
+    62
+   ],
+   [
+    136,
+    98,
+    77
+   ],
+   [
+    154,
+    115,
+    93
+   ],
+   [
+    172,
+    132,
+    109
+   ],
+   [
+    191,
+    149,
+    126
+   ],
+   [
+    210,
+    167,
+    143
+   ],
+   [
+    229,
+    185,
+    161
+   ],
+   [
+    248,
+    203,
+    179
+   ]
+  ]
+ },
+ "colorchecker_24_display_p3.png": {
+  "source": "colour-science ColorChecker24 - After November 2014 (D50 xyY), Bradford",
+  "patches (row-major, 60 px, 70 px pitch, 10 px margin)": {
+   "dark skin": [
+    110,
+    81,
+    67
+   ],
+   "light skin": [
+    189,
+    146,
+    130
+   ],
+   "blue sky": [
+    97,
+    119,
+    152
+   ],
+   "foliage": [
+    95,
+    108,
+    69
+   ],
+   "blue flower": [
+    130,
+    127,
+    171
+   ],
+   "bluish green": [
+    119,
+    187,
+    172
+   ],
+   "orange": [
+    211,
+    129,
+    66
+   ],
+   "purplish blue": [
+    73,
+    89,
+    162
+   ],
+   "moderate red": [
+    183,
+    87,
+    97
+   ],
+   "purple": [
+    88,
+    59,
+    101
+   ],
+   "yellow green": [
+    162,
+    186,
+    80
+   ],
+   "orange yellow": [
+    218,
+    164,
+    68
+   ],
+   "blue": [
+    44,
+    61,
+    140
+   ],
+   "green": [
+    84,
+    145,
+    79
+   ],
+   "red": [
+    164,
+    63,
+    61
+   ],
+   "yellow": [
+    230,
+    201,
+    69
+   ],
+   "magenta": [
+    178,
+    86,
+    144
+   ],
+   "cyan": [
+    16,
+    130,
+    162
+   ],
+   "white 9.5 (.05 D)": [
+    241,
+    242,
+    236
+   ],
+   "neutral 8 (.23 D)": [
+    201,
+    202,
+    201
+   ],
+   "neutral 6.5 (.44 D)": [
+    162,
+    163,
+    163
+   ],
+   "neutral 5 (.70 D)": [
+    121,
+    121,
+    121
+   ],
+   "neutral 3.5 (1.05 D)": [
+    83,
+    84,
+    84
+   ],
+   "black 2 (1.5 D)": [
+    50,
+    50,
+    50
+   ]
+  }
+ },
+ "colorchecker_24_rec2020.png": {
+  "source": "colour-science ColorChecker24 - After November 2014 (D50 xyY), Bradford",
+  "patches (row-major, 60 px, 70 px pitch, 10 px margin)": {
+   "dark skin": [
+    89,
+    67,
+    52
+   ],
+   "light skin": [
+    171,
+    137,
+    117
+   ],
+   "blue sky": [
+    91,
+    106,
+    141
+   ],
+   "foliage": [
+    82,
+    93,
+    54
+   ],
+   "blue flower": [
+    120,
+    115,
+    161
+   ],
+   "bluish green": [
+    127,
+    176,
+    163
+   ],
+   "orange": [
+    186,
+    122,
+    52
+   ],
+   "purplish blue": [
+    68,
+    75,
+    151
+   ],
+   "moderate red": [
+    157,
+    80,
+    82
+   ],
+   "purple": [
+    69,
+    46,
+    86
+   ],
+   "yellow green": [
+    155,
+    176,
+    68
+   ],
+   "orange yellow": [
+    198,
+    157,
+    55
+   ],
+   "blue": [
+    41,
+    46,
+    127
+   ],
+   "green": [
+    86,
+    131,
+    65
+   ],
+   "red": [
+    136,
+    57,
+    45
+   ],
+   "yellow": [
+    216,
+    195,
+    59
+   ],
+   "magenta": [
+    153,
+    79,
+    131
+   ],
+   "cyan": [
+    57,
+    115,
+    151
+   ],
+   "white 9.5 (.05 D)": [
+    239,
+    240,
+    234
+   ],
+   "neutral 8 (.23 D)": [
+    195,
+    196,
+    195
+   ],
+   "neutral 6.5 (.44 D)": [
+    152,
+    153,
+    153
+   ],
+   "neutral 5 (.70 D)": [
+    108,
+    108,
+    107
+   ],
+   "neutral 3.5 (1.05 D)": [
+    68,
+    69,
+    69
+   ],
+   "black 2 (1.5 D)": [
+    34,
+    34,
+    34
+   ]
+  }
+ },
+ "chroma_test_source.png": {
+  "mean abs error after encoding (lower = sharper colour)": {
+   "chroma_test_jpeg_444.jpg": 0.58,
+   "chroma_test_jpeg_420.jpg": 5.01,
+   "chroma_test_webp_lossy_420.webp": 5.14,
+   "chroma_test_webp_lossless.webp": 0.0,
+   "chroma_test_avif_444.avif": 0.79,
+   "chroma_test_avif_420.avif": 5.32
+  }
+ }
+}
