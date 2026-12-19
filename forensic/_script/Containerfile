@@ -1,5 +1,5 @@
 # Binary systemd journal and an ELF core dump. Run: _script/container.sh forensic
-FROM docker.io/library/debian:trixie-slim
+FROM --platform=$BUILDPLATFORM docker.io/library/debian:trixie-slim
 RUN apt-get update && apt-get install -y --no-install-recommends systemd-journal-remote gcc libc6-dev gdb \
     python3 util-linux \
  && rm -rf /var/lib/apt/lists/*

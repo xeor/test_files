@@ -1,5 +1,5 @@
 # hashclash md5_fastcoll and the SHAttered PDFs (SHA-256 pinned) for crypto/collision. Run: _script/container.sh crypto/collision
-FROM docker.io/library/debian:trixie-slim
+FROM --platform=$BUILDPLATFORM docker.io/library/debian:trixie-slim
 RUN apt-get update && apt-get install -y --no-install-recommends \
       g++ git ca-certificates curl python3 libboost-program-options-dev libboost-filesystem-dev \
  && rm -rf /var/lib/apt/lists/*

@@ -1,5 +1,5 @@
 # GnuPG 2.5 for LibrePGP Kyber keys; distros ship 2.4. Run: _script/container.sh crypto/openpgp
-FROM docker.io/library/debian:trixie-slim AS build
+FROM --platform=$BUILDPLATFORM docker.io/library/debian:trixie-slim AS build
 RUN apt-get update && apt-get install -y --no-install-recommends build-essential bzip2 ca-certificates curl zlib1g-dev \
  && rm -rf /var/lib/apt/lists/*
 WORKDIR /src
@@ -30,7 +30,7 @@ RUN set -eu; \
     make -j"$(nproc)"; \
     make install
 
-FROM docker.io/library/debian:trixie-slim
+FROM --platform=$BUILDPLATFORM docker.io/library/debian:trixie-slim
 COPY --from=build /usr/local /usr/local
 RUN ldconfig && gpg --version | head -1
 CMD ["sh", "_script/openpgp.sh"]
