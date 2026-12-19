@@ -23864,8 +23864,8 @@
     "attack_traffic",
     "fake_secret"
    ],
-   "size": 4072,
-   "sha256": "8e851dd4170c4e4c66e3b9a9dad008970ea264cf758a93d007b73c79208082a1",
+   "size": 4011,
+   "sha256": "de2bc76c68eb0286ac1251136d56d6af308994389c46e0a7285eb161abea9f3b",
    "mime": "application/vnd.tcpdump.pcap",
    "format": "pcap capture file, microsecond ts (little-endian) - version 2.4 (Ethernet, capture length 65535)",
    "extension": "pcap",
@@ -23963,7 +23963,7 @@
     "fake_secret"
    ],
    "size": 3078,
-   "sha256": "774e6370b43a1b19f7ad9fdd2a5168a1ecb936a2cbbb446d4f0a04e3d3c45137",
+   "sha256": "8f10bcf174a67305aeab62e11bc260844c3e41f99d1e3e9afb22f175b2363ea2",
    "mime": "application/vnd.tcpdump.pcap",
    "format": "pcap capture file, microsecond ts (little-endian) - version 2.4 (Ethernet, capture length 65535)",
    "extension": "pcap",

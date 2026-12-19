@@ -5,8 +5,10 @@
 # Windows authentication captures with real cryptography (password p4ssw0rd everywhere):
 # - SMB 3.0.2 negotiate, session setup with SPNEGO/NTLMv2 (verified by the server side), tree connect, logoff
 # - Kerberos AS/TGS exchanges, see the section below
+import random
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+from unittest import mock
 
 from scapy.asn1.asn1 import ASN1_BOOLEAN, ASN1_GENERAL_STRING, ASN1_GENERALIZED_TIME, ASN1_INTEGER, ASN1_STRING
 from scapy.layers.inet import IP, TCP, UDP
@@ -76,22 +78,24 @@ def smb(from_client, command, body, status=STATUS_SUCCESS, session_id=0, tree_id
 smb(True, NEGOTIATE, SMB2_Negotiate_Protocol_Request(Dialects=[0x0202, 0x0210, 0x0300, 0x0302], SecurityMode=1,
                                                        ClientGUID=b'test_files-cli\0\0'))
 smb(False, NEGOTIATE, SMB2_Negotiate_Protocol_Response(DialectRevision=0x0302, SecurityMode=1, GUID=b'test_files-srv\0\0',
-                                                         ServerTime=FILETIME_2013_06_24, MaxTransactionSize=65536,
+                                                         ServerTime=FILETIME_2013_06_24, ServerStartTime=FILETIME_2013_06_24, MaxTransactionSize=65536,
                                                          MaxReadSize=65536, MaxWriteSize=65536))
-client_context = server_context = server_token = None
-session_id = 0
-while True:
-    mid += 1
-    client_context, client_token, client_status = client_ssp.GSS_Init_sec_context(client_context, server_token)
-    if client_token is None:
-        break
-    smb(True, SESSION_SETUP, SMB2_Session_Setup_Request(SecurityMode=1, Buffer=[('SecurityBlob', client_token)]), session_id=session_id)
-    server_context, server_token, server_status = server_ssp.GSS_Accept_sec_context(server_context, client_token)
-    session_id = SESSION_ID
-    status = STATUS_SUCCESS if server_status == GSS_S_COMPLETE else STATUS_MORE_PROCESSING_REQUIRED
-    smb(False, SESSION_SETUP, SMB2_Session_Setup_Response(Buffer=[('Security', server_token)]), status=status, session_id=session_id)
-    if server_status == GSS_S_COMPLETE:
-        break
+# scapy's NTLM takes challenges, MachineID and session key from os.urandom and timestamps from time.time.
+with mock.patch('os.urandom', random.Random(130624).randbytes), mock.patch('time.time', lambda: START):
+    client_context = server_context = server_token = None
+    session_id = 0
+    while True:
+        mid += 1
+        client_context, client_token, client_status = client_ssp.GSS_Init_sec_context(client_context, server_token)
+        if client_token is None:
+            break
+        smb(True, SESSION_SETUP, SMB2_Session_Setup_Request(SecurityMode=1, Buffer=[('SecurityBlob', client_token)]), session_id=session_id)
+        server_context, server_token, server_status = server_ssp.GSS_Accept_sec_context(server_context, client_token)
+        session_id = SESSION_ID
+        status = STATUS_SUCCESS if server_status == GSS_S_COMPLETE else STATUS_MORE_PROCESSING_REQUIRED
+        smb(False, SESSION_SETUP, SMB2_Session_Setup_Response(Buffer=[('Security', server_token)]), status=status, session_id=session_id)
+        if server_status == GSS_S_COMPLETE:
+            break
 if server_status != GSS_S_COMPLETE:
     raise RuntimeError('NTLM authentication was not accepted by the server side')
 mid += 1
@@ -110,6 +114,7 @@ KDC = '192.0.2.88'
 KDC_MAC = '02:00:00:00:00:88'
 AUTHTIME = datetime(2013, 6, 24, 12, 0, 0, tzinfo=timezone.utc)
 ENDTIME = AUTHTIME + timedelta(hours=10)
+RENEW_TILL = AUTHTIME + timedelta(days=7)
 AES256, RC4 = EncryptionType.AES256_CTS_HMAC_SHA1_96, EncryptionType.RC4_HMAC
 KEY_USAGE = {'pa_enc_timestamp': 1, 'ticket': 2, 'as_rep': 3, 'tgs_authenticator': 7, 'tgs_rep': 8}
 
@@ -136,7 +141,7 @@ def ticket(sname, server_key, session_key, client, confounder):
     part = EncTicketPart(flags='forwardable+renewable+initial+pre-authent', key=EncryptionKey(keytype=session_key.etype, keyvalue=session_key.key),
                          crealm=ASN1_GENERAL_STRING(REALM), cname=principal(client),
                          transited=TransitedEncoding(trType=ASN1_INTEGER(1), contents=ASN1_STRING(b'')),
-                         authtime=gtime(AUTHTIME), starttime=gtime(AUTHTIME), endtime=gtime(ENDTIME))
+                         authtime=gtime(AUTHTIME), starttime=gtime(AUTHTIME), endtime=gtime(ENDTIME), renewTill=gtime(RENEW_TILL))
     return KRB_Ticket(realm=ASN1_GENERAL_STRING(REALM), sname=sname, encPart=encrypted(server_key, part, KEY_USAGE['ticket'], confounder))
 
 
@@ -144,13 +149,13 @@ def kdc_rep_part(cls, session_key, nonce, sname):
     return cls(key=EncryptionKey(keytype=session_key.etype, keyvalue=session_key.key),
                lastReq=[LastReqItem(lrType=ASN1_INTEGER(0), lrValue=gtime(AUTHTIME))], nonce=ASN1_INTEGER(nonce),
                flags='forwardable+renewable+initial+pre-authent', authtime=gtime(AUTHTIME), starttime=gtime(AUTHTIME),
-               endtime=gtime(ENDTIME), srealm=ASN1_GENERAL_STRING(REALM), sname=sname)
+               endtime=gtime(ENDTIME), renewTill=gtime(RENEW_TILL), keyExpiration=None, srealm=ASN1_GENERAL_STRING(REALM), sname=sname)
 
 
 def as_req(client, nonce, etypes, padata=()):
     body = KRB_KDC_REQ_BODY(kdcOptions='forwardable+renewable+canonicalize+renewable-ok', cname=principal(client),
                             realm=ASN1_GENERAL_STRING(REALM), sname=principal('krbtgt', REALM, name_type=2),
-                            till=gtime(ENDTIME), rtime=gtime(ENDTIME), nonce=ASN1_INTEGER(nonce), etype=[ASN1_INTEGER(e) for e in etypes])
+                            till=gtime(ENDTIME), rtime=gtime(RENEW_TILL), nonce=ASN1_INTEGER(nonce), etype=[ASN1_INTEGER(e) for e in etypes])
     pac_request = PADATA(padataType=ASN1_INTEGER(128), padataValue=PA_PAC_REQUEST(includePac=ASN1_BOOLEAN(-1)))
     return Kerberos(root=KRB_AS_REQ(padata=[*padata, pac_request], reqBody=body))
 
@@ -193,7 +198,7 @@ udp(False, Kerberos(root=KRB_AS_REP(crealm=ASN1_GENERAL_STRING(REALM), cname=pri
 authenticator = KRB_Authenticator(crealm=ASN1_GENERAL_STRING(REALM), cname=principal('jane'), cusec=ASN1_INTEGER(0), ctime=gtime(AUTHTIME))
 ap_req = KRB_AP_REQ(apOptions='', ticket=tgt, authenticator=encrypted(tgt_session, authenticator, KEY_USAGE['tgs_authenticator'], b'\x04' * 16))
 tgs_body = KRB_KDC_REQ_BODY(kdcOptions='forwardable+renewable+canonicalize', realm=ASN1_GENERAL_STRING(REALM), sname=spn,
-                            till=gtime(ENDTIME), nonce=ASN1_INTEGER(130624003), etype=[ASN1_INTEGER(RC4)])
+                            till=gtime(ENDTIME), rtime=gtime(RENEW_TILL), nonce=ASN1_INTEGER(130624003), etype=[ASN1_INTEGER(RC4)])
 udp(True, Kerberos(root=KRB_TGS_REQ(padata=[PADATA(padataType=ASN1_INTEGER(1), padataValue=ap_req)], reqBody=tgs_body)), 51003)
 service_ticket = ticket(spn, svc_sql_key, service_session, 'jane', b'\x05' * 8)
 udp(False, Kerberos(root=KRB_TGS_REP(msgType=ASN1_INTEGER(13), crealm=ASN1_GENERAL_STRING(REALM), cname=principal('jane'), ticket=service_ticket,
