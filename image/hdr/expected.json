@@ -1,0 +1,114 @@
+{
+ "hdr_pq_nit_steps_ramp_clipping_1280x720_16bit_cicp.png": {
+  "size": [
+   1280,
+   720
+  ],
+  "top third": "16 patches, nits [0.005, 0.01, 0.05, 0.1, 0.5, 1, 5, 10, 50, 100, 203, 400, 1000, 2000, 4000, 10000]",
+  "middle third": "ramp linear in PQ signal 0-1 (0-10000 nits)",
+  "bottom third": "clipping bars, nits [800, 840, 880, 920, 960, 1000, 1040, 1080, 1120, 1160, 1200, 1240, 1280, 1320, 1360, 1400] then [3000, 3200, 3400, 3600, 3800, 4000, 4200, 4400, 4600, 4800, 5000, 5200, 5400, 5600, 5800, 6000]",
+  "cICP": [
+   9,
+   16,
+   0,
+   1
+  ],
+  "peak (HLG, nominal)": null
+ },
+ "hdr_pq_nit_steps_ramp_clipping_1280x720_12bit.avif": {
+  "cicp": "9/16/9",
+  "bits": 12,
+  "avifdec mean abs diff in 16-bit code": 9.187
+ },
+ "hdr_pq_nit_steps_ramp_clipping_1280x720.jxl": {
+  "color_space": "RGB_D65_202_Rel_PeQ",
+  "jxlinfo": [
+   "JPEG XL image, 1280x720, lossy, 16-bit RGB",
+   "intensity_target: 10000.000000 nits",
+   "min_nits: 0.000000",
+   "relative_to_max_display: 0"
+  ]
+ },
+ "hdr_pq_nit_steps_ramp_clipping_1280x720_10bit.heic": {
+  "nclx": "9/16/9 full range",
+  "bits": 10,
+  "heif-info": [
+   "colorspace: YCbCr, 4:2:0",
+   "color profile: nclx",
+   "colour primaries: 9 (BT.2020 / BT.2100)"
+  ]
+ },
+ "hdr_hlg_nit_steps_ramp_clipping_1280x720_16bit_cicp.png": {
+  "size": [
+   1280,
+   720
+  ],
+  "top third": "16 patches, nits [0.005, 0.01, 0.05, 0.1, 0.5, 1, 5, 10, 50, 100, 203, 400, 1000, 2000, 4000, 10000]",
+  "middle third": "ramp linear in PQ signal 0-1 (0-10000 nits)",
+  "bottom third": "clipping bars, nits [800, 840, 880, 920, 960, 1000, 1040, 1080, 1120, 1160, 1200, 1240, 1280, 1320, 1360, 1400] then [3000, 3200, 3400, 3600, 3800, 4000, 4200, 4400, 4600, 4800, 5000, 5200, 5400, 5600, 5800, 6000]",
+  "cICP": [
+   9,
+   18,
+   0,
+   1
+  ],
+  "peak (HLG, nominal)": 1000
+ },
+ "hdr_hlg_nit_steps_ramp_clipping_1280x720_12bit.avif": {
+  "cicp": "9/18/9",
+  "bits": 12,
+  "avifdec mean abs diff in 16-bit code": 10.899
+ },
+ "hdr_hlg_nit_steps_ramp_clipping_1280x720.jxl": {
+  "color_space": "RGB_D65_202_Rel_HLG",
+  "jxlinfo": [
+   "JPEG XL image, 1280x720, lossy, 16-bit RGB",
+   "intensity_target: 1000.000000 nits",
+   "min_nits: 0.000000",
+   "relative_to_max_display: 0"
+  ]
+ },
+ "hdr_hlg_nit_steps_ramp_clipping_1280x720_10bit.heic": {
+  "nclx": "9/18/9 full range",
+  "bits": 10,
+  "heif-info": [
+   "colorspace: YCbCr, 4:2:0",
+   "color profile: nclx",
+   "colour primaries: 9 (BT.2020 / BT.2100)"
+  ]
+ },
+ "ultra_hdr_gain_map_pq_sdr_base_labelled_1280x720.jpg": {
+  "size": [
+   1280,
+   720
+  ],
+  "top third": "16 patches, nits [0.005, 0.01, 0.05, 0.1, 0.5, 1, 5, 10, 50, 100, 203, 400, 1000, 2000, 4000, 10000]",
+  "middle third": "ramp linear in PQ signal 0-1 (0-10000 nits)",
+  "bottom third": "clipping bars, nits [800, 840, 880, 920, 960, 1000, 1040, 1080, 1120, 1160, 1200, 1240, 1280, 1320, 1360, 1400] then [3000, 3200, 3400, 3600, 3800, 4000, 4200, 4400, 4600, 4800, 5000, 5200, 5400, 5600, 5800, 6000]",
+  "HDR intent": "PQ, BT.2100, 10-bit",
+  "SDR intent": "sRGB, clipped at 203 nits, orange \"SDR BASE\" label at [40, 280, 640, 440] (left, top, right, bottom)",
+  "SDR base vs SDR intent, mean abs diff": 0.065,
+  "HDR decode (PQ 10-bit) vs HDR intent, mean abs diff outside label": 2.707,
+  "HDR decode vs HDR intent, mean abs diff inside label": 24.365,
+  "ISO 21496-1 metadata (APP2 URN)": true,
+  "exiftool": [
+   "[MPImage1]      MPImageType                     : Baseline MP Primary Image",
+   "[MPImage2]      MPImageType                     : Undefined",
+   "[File]          Comment                         : Source: google libuhdr v1.4.0, Coder: libjpeg v62, Attrib: GainMap Image"
+  ]
+ },
+ "hdr_linear_ramp_0_to_16_half_float_1024x64.exr": {
+  "linear values": "0 at the left to 16.0 at the right, R=G=B",
+  "oiiotool --stats": [
+   "Stats Min: 0.000000 0.000000 0.000000 (float)",
+   "Stats Max: 16.000000 16.000000 16.000000 (float)"
+  ]
+ },
+ "hdr_linear_ramp_0_to_16_1024x64.hdr": {
+  "linear values": "0 at the left to 16.0 at the right, R=G=B",
+  "oiiotool --stats": [
+   "Stats Min: 0.000000 0.000000 0.000000 (float)",
+   "Stats Max: 16.000000 16.000000 16.000000 (float)"
+  ]
+ }
+}
