@@ -1,0 +1,234 @@
+{
+ "parsers": {
+  "cmark-gfm": "2025.10.22",
+  "markdown-it-py": "4.4.0",
+  "Python-Markdown": "3.11.4",
+  "mistune": "3.4.0"
+ },
+ "gfm_table.md": {
+  "cmark-gfm CommonMark (safe, default)": "<p>| country | population |\n|:--------|-----------:|\n| brazil | 193946886 |\n| usa | canada | 316116000 |\n| <code>a|b</code> | <strong>1</strong> |</p>\n",
+  "cmark-gfm CommonMark --unsafe": "<p>| country | population |\n|:--------|-----------:|\n| brazil | 193946886 |\n| usa | canada | 316116000 |\n| <code>a|b</code> | <strong>1</strong> |</p>\n",
+  "cmark-gfm GFM --unsafe (footnotes, tagfilter; GitHub sanitises afterwards)": "<table>\n<thead>\n<tr>\n<th align=\"left\">country</th>\n<th align=\"right\">population</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td align=\"left\">brazil</td>\n<td align=\"right\">193946886</td>\n</tr>\n<tr>\n<td align=\"left\">usa | canada</td>\n<td align=\"right\">316116000</td>\n</tr>\n<tr>\n<td align=\"left\">`a</td>\n<td align=\"right\">b`</td>\n</tr>\n</tbody>\n</table>\n",
+  "markdown-it-py commonmark": "<p>| country | population |\n|:--------|-----------:|\n| brazil | 193946886 |\n| usa | canada | 316116000 |\n| <code>a|b</code> | <strong>1</strong> |</p>\n",
+  "Python-Markdown": "<p>| country | population |\n|:--------|-----------:|\n| brazil | 193946886 |\n| usa \\| canada | 316116000 |\n| <code>a|b</code> | <strong>1</strong> |</p>",
+  "mistune": "<p>| country | population |\n|:--------|-----------:|\n| brazil | 193946886 |\n| usa | canada | 316116000 |\n| <code>a|b</code> | <strong>1</strong> |</p>\n"
+ },
+ "gfm_strikethrough_tasklist_autolink.md": {
+  "cmark-gfm CommonMark (safe, default)": "<p>~~struck~~ and ~single tilde~</p>\n<ul>\n<li>[ ] open task</li>\n<li>[x] done task</li>\n</ul>\n<p>www.test-files.example and https://test-files.example/path and user@test-files.example</p>\n",
+  "cmark-gfm CommonMark --unsafe": "<p>~~struck~~ and ~single tilde~</p>\n<ul>\n<li>[ ] open task</li>\n<li>[x] done task</li>\n</ul>\n<p>www.test-files.example and https://test-files.example/path and user@test-files.example</p>\n",
+  "cmark-gfm GFM --unsafe (footnotes, tagfilter; GitHub sanitises afterwards)": "<p><del>struck</del> and <del>single tilde</del></p>\n<ul>\n<li><input type=\"checkbox\" disabled=\"\" /> open task</li>\n<li><input type=\"checkbox\" checked=\"\" disabled=\"\" /> done task</li>\n</ul>\n<p><a href=\"http://www.test-files.example\">www.test-files.example</a> and <a href=\"https://test-files.example/path\">https://test-files.example/path</a> and <a href=\"mailto:user@test-files.example\">user@test-files.example</a></p>\n",
+  "markdown-it-py commonmark": "<p>~~struck~~ and ~single tilde~</p>\n<ul>\n<li>[ ] open task</li>\n<li>[x] done task</li>\n</ul>\n<p>www.test-files.example and https://test-files.example/path and user@test-files.example</p>\n",
+  "Python-Markdown": "<p>~~struck~~ and ~single tilde~</p>\n<ul>\n<li>[ ] open task</li>\n<li>[x] done task</li>\n</ul>\n<p>www.test-files.example and https://test-files.example/path and user@test-files.example</p>",
+  "mistune": "<p><del>struck</del> and ~single tilde~</p>\n<ul>\n<li>[ ] open task</li>\n<li>[x] done task</li>\n</ul>\n<p>www.test-files.example and https://test-files.example/path and user@test-files.example</p>\n"
+ },
+ "gfm_tagfilter_raw_html.md": {
+  "cmark-gfm CommonMark (safe, default)": "<!-- raw HTML omitted -->\n<!-- raw HTML omitted -->\n<!-- raw HTML omitted -->\n<!-- raw HTML omitted -->\n<!-- raw HTML omitted -->\n<p><!-- raw HTML omitted -->rest</p>\n",
+  "cmark-gfm CommonMark --unsafe": "<title>title</title>\n<textarea>textarea</textarea>\n<style>p { color: red }</style>\n<script>alert('test_files')</script>\n<iframe src=\"https://example.invalid/\"></iframe>\n<p><plaintext>rest</p>\n",
+  "cmark-gfm GFM --unsafe (footnotes, tagfilter; GitHub sanitises afterwards)": "&lt;title>title&lt;/title>\n&lt;textarea>textarea&lt;/textarea>\n&lt;style>p { color: red }&lt;/style>\n&lt;script>alert('test_files')&lt;/script>\n&lt;iframe src=\"https://example.invalid/\">&lt;/iframe>\n<p>&lt;plaintext>rest</p>\n",
+  "markdown-it-py commonmark": "<title>title</title>\n<textarea>textarea</textarea>\n<style>p { color: red }</style>\n<script>alert('test_files')</script>\n<iframe src=\"https://example.invalid/\"></iframe>\n<p><plaintext>rest</p>\n",
+  "Python-Markdown": "<p><title>title</title></p>\n<textarea>textarea</textarea>\n\n<style>p { color: red }</style>\n\n<script>alert('test_files')</script>\n\n<iframe src=\"https://example.invalid/\"></iframe>\n\n<p><plaintext>rest</p>",
+  "mistune": "<title>title</title>\n\n<textarea>textarea</textarea>\n\n<style>p { color: red }</style>\n\n<script>alert('test_files')</script>\n\n<iframe src=\"https://example.invalid/\"></iframe>\n\n<p><plaintext>rest</p>\n"
+ },
+ "raw_html_and_script_links.md": {
+  "cmark-gfm CommonMark (safe, default)": "<!-- raw HTML omitted -->\n<p><a href=\"\">javascript link</a></p>\n<p><a href=\"\">mixed case</a></p>\n<p><a href=\"\">entity encoded</a></p>\n<p><a href=\"javascript%3Aalert(&#x27;test_files&#x27;)\">percent encoded</a></p>\n<p><a href=\"\">vbscript</a></p>\n<p><a href=\"\">data html</a></p>\n<p><img src=\"\" alt=\"image\" /></p>\n<p><a href=\"\">javascript:alert('test_files')</a></p>\n<p><a href=\"\">reference</a></p>\n<p><!-- raw HTML omitted -->raw anchor<!-- raw HTML omitted --></p>\n<!-- raw HTML omitted -->\n<p><em>markdown inside a raw div</em></p>\n<!-- raw HTML omitted -->\n",
+  "cmark-gfm CommonMark --unsafe": "<img src=\"x\" onerror=\"alert('test_files')\">\n<p><a href=\"javascript:alert(&#x27;test_files&#x27;)\">javascript link</a></p>\n<p><a href=\"JaVaScRiPt:alert(&#x27;test_files&#x27;)\">mixed case</a></p>\n<p><a href=\"javascript:alert(&#x27;test_files&#x27;)\">entity encoded</a></p>\n<p><a href=\"javascript%3Aalert(&#x27;test_files&#x27;)\">percent encoded</a></p>\n<p><a href=\"vbscript:msgbox(%22test_files%22)\">vbscript</a></p>\n<p><a href=\"data:text/html;base64,PHNjcmlwdD5hbGVydCgndGVzdF9maWxlcycpPC9zY3JpcHQ+\">data html</a></p>\n<p><img src=\"javascript:alert(&#x27;test_files&#x27;)\" alt=\"image\" /></p>\n<p><a href=\"javascript:alert(&#x27;test_files&#x27;)\">javascript:alert('test_files')</a></p>\n<p><a href=\"javascript:alert(&#x27;test_files&#x27;)\">reference</a></p>\n<p><a href=\"javascript:alert('test_files')\">raw anchor</a></p>\n<div onclick=\"alert('test_files')\">\n<p><em>markdown inside a raw div</em></p>\n</div>\n",
+  "cmark-gfm GFM --unsafe (footnotes, tagfilter; GitHub sanitises afterwards)": "<img src=\"x\" onerror=\"alert('test_files')\">\n<p><a href=\"javascript:alert(&#x27;test_files&#x27;)\">javascript link</a></p>\n<p><a href=\"JaVaScRiPt:alert(&#x27;test_files&#x27;)\">mixed case</a></p>\n<p><a href=\"javascript:alert(&#x27;test_files&#x27;)\">entity encoded</a></p>\n<p><a href=\"javascript%3Aalert(&#x27;test_files&#x27;)\">percent encoded</a></p>\n<p><a href=\"vbscript:msgbox(%22test_files%22)\">vbscript</a></p>\n<p><a href=\"data:text/html;base64,PHNjcmlwdD5hbGVydCgndGVzdF9maWxlcycpPC9zY3JpcHQ+\">data html</a></p>\n<p><img src=\"javascript:alert(&#x27;test_files&#x27;)\" alt=\"image\" /></p>\n<p><a href=\"javascript:alert(&#x27;test_files&#x27;)\">javascript:alert('test_files')</a></p>\n<p><a href=\"javascript:alert(&#x27;test_files&#x27;)\">reference</a></p>\n<p><a href=\"javascript:alert('test_files')\">raw anchor</a></p>\n<div onclick=\"alert('test_files')\">\n<p><em>markdown inside a raw div</em></p>\n</div>\n",
+  "markdown-it-py commonmark": "<img src=\"x\" onerror=\"alert('test_files')\">\n<p>[javascript link](javascript:alert('test_files'))</p>\n<p>[mixed case](JaVaScRiPt:alert('test_files'))</p>\n<p>[entity encoded](javascript:alert('test_files'))</p>\n<p><a href=\"javascript%3Aalert('test_files')\">percent encoded</a></p>\n<p>[vbscript](vbscript:msgbox(&quot;test_files&quot;))</p>\n<p>[data html](data:text/html;base64,PHNjcmlwdD5hbGVydCgndGVzdF9maWxlcycpPC9zY3JpcHQ+)</p>\n<p>![image](javascript:alert('test_files'))</p>\n<p>&lt;javascript:alert('test_files')&gt;</p>\n<p>[reference][ref]</p>\n<p>[ref]: javascript:alert('test_files')</p>\n<p><a href=\"javascript:alert('test_files')\">raw anchor</a></p>\n<div onclick=\"alert('test_files')\">\n<p><em>markdown inside a raw div</em></p>\n</div>\n",
+  "Python-Markdown": "<p><img src=\"x\" onerror=\"alert('test_files')\"></p>\n<p><a href=\"javascript:alert(\" title=\"test_files\">javascript link</a>)</p>\n<p><a href=\"JaVaScRiPt:alert(\" title=\"test_files\">mixed case</a>)</p>\n<p><a href=\"&#106;avascript:alert(\" title=\"test_files\">entity encoded</a>)</p>\n<p><a href=\"javascript%3Aalert(\" title=\"test_files\">percent encoded</a>)</p>\n<p><a href=\"vbscript:msgbox(\" title=\"test_files\">vbscript</a>)</p>\n<p><a href=\"data:text/html;base64,PHNjcmlwdD5hbGVydCgndGVzdF9maWxlcycpPC9zY3JpcHQ+\">data html</a></p>\n<p><img alt=\"image\" src=\"javascript:alert(\" title=\"test_files\" />)</p>\n<p>&lt;javascript:alert('test_files')&gt;</p>\n<p><a href=\"javascript:alert('test_files')\">reference</a></p>\n<p><a href=\"javascript:alert('test_files')\">raw anchor</a></p>\n<div onclick=\"alert('test_files')\">\n\n*markdown inside a raw div*\n\n</div>",
+  "mistune": "<img src=\"x\" onerror=\"alert('test_files')\">\n\n<p><a href=\"#harmful-link\">javascript link</a></p>\n<p><a href=\"#harmful-link\">mixed case</a></p>\n<p><a href=\"#harmful-link\">entity encoded</a></p>\n<p><a href=\"#harmful-link\">percent encoded</a></p>\n<p><a href=\"#harmful-link\">vbscript</a></p>\n<p><a href=\"#harmful-link\">data html</a></p>\n<p><img src=\"#harmful-link\" alt=\"image\" /></p>\n<p><a href=\"#harmful-link\">javascript:alert('test_files')</a></p>\n<p><a href=\"#harmful-link\">reference</a></p>\n<p><a href=\"javascript:alert('test_files')\">raw anchor</a></p>\n<div onclick=\"alert('test_files')\">\n\n<p><em>markdown inside a raw div</em></p>\n</div>\n\n"
+ },
+ "front_matter_yaml.md": {
+  "cmark-gfm CommonMark (safe, default)": "<hr />\n<h2>title: Lorem ipsum\ntags: [test, files]</h2>\n<h1>Body</h1>\n<p>CommonMark sees a thematic break and a setext heading above.</p>\n",
+  "cmark-gfm CommonMark --unsafe": "<hr />\n<h2>title: Lorem ipsum\ntags: [test, files]</h2>\n<h1>Body</h1>\n<p>CommonMark sees a thematic break and a setext heading above.</p>\n",
+  "cmark-gfm GFM --unsafe (footnotes, tagfilter; GitHub sanitises afterwards)": "<hr />\n<h2>title: Lorem ipsum\ntags: [test, files]</h2>\n<h1>Body</h1>\n<p>CommonMark sees a thematic break and a setext heading above.</p>\n",
+  "markdown-it-py commonmark": "<hr />\n<h2>title: Lorem ipsum\ntags: [test, files]</h2>\n<h1>Body</h1>\n<p>CommonMark sees a thematic break and a setext heading above.</p>\n",
+  "Python-Markdown": "<hr />\n<p>title: Lorem ipsum\ntags: [test, files]</p>\n<hr />\n<h1>Body</h1>\n<p>CommonMark sees a thematic break and a setext heading above.</p>",
+  "mistune": "<hr />\n<h2>title: Lorem ipsum\ntags: [test, files]</h2>\n<h1>Body</h1>\n<p>CommonMark sees a thematic break and a setext heading above.</p>\n"
+ },
+ "front_matter_toml.md": {
+  "cmark-gfm CommonMark (safe, default)": "<p>+++\ntitle = &quot;Lorem ipsum&quot;\n+++</p>\n<h1>Body</h1>\n",
+  "cmark-gfm CommonMark --unsafe": "<p>+++\ntitle = &quot;Lorem ipsum&quot;\n+++</p>\n<h1>Body</h1>\n",
+  "cmark-gfm GFM --unsafe (footnotes, tagfilter; GitHub sanitises afterwards)": "<p>+++\ntitle = &quot;Lorem ipsum&quot;\n+++</p>\n<h1>Body</h1>\n",
+  "markdown-it-py commonmark": "<p>+++\ntitle = &quot;Lorem ipsum&quot;\n+++</p>\n<h1>Body</h1>\n",
+  "Python-Markdown": "<p>+++\ntitle = \"Lorem ipsum\"\n+++</p>\n<h1>Body</h1>",
+  "mistune": "<p>+++\ntitle = &quot;Lorem ipsum&quot;\n+++</p>\n<h1>Body</h1>\n"
+ },
+ "footnotes.md": {
+  "cmark-gfm CommonMark (safe, default)": "<p>Text with a footnote[^1] and a named one[^note].</p>\n<p>[^1]: The first footnote.\n[^note]: Named, with <strong>markup</strong>.</p>\n",
+  "cmark-gfm CommonMark --unsafe": "<p>Text with a footnote[^1] and a named one[^note].</p>\n<p>[^1]: The first footnote.\n[^note]: Named, with <strong>markup</strong>.</p>\n",
+  "cmark-gfm GFM --unsafe (footnotes, tagfilter; GitHub sanitises afterwards)": "<p>Text with a footnote<sup class=\"footnote-ref\"><a href=\"#fn-1\" id=\"fnref-1\" data-footnote-ref>1</a></sup> and a named one<sup class=\"footnote-ref\"><a href=\"#fn-note\" id=\"fnref-note\" data-footnote-ref>2</a></sup>.</p>\n<section class=\"footnotes\" data-footnotes>\n<ol>\n<li id=\"fn-1\">\n<p>The first footnote. <a href=\"#fnref-1\" class=\"footnote-backref\" data-footnote-backref data-footnote-backref-idx=\"1\" aria-label=\"Back to reference 1\">↩</a></p>\n</li>\n<li id=\"fn-note\">\n<p>Named, with <strong>markup</strong>. <a href=\"#fnref-note\" class=\"footnote-backref\" data-footnote-backref data-footnote-backref-idx=\"2\" aria-label=\"Back to reference 2\">↩</a></p>\n</li>\n</ol>\n</section>\n",
+  "markdown-it-py commonmark": "<p>Text with a footnote[^1] and a named one[^note].</p>\n<p>[^1]: The first footnote.\n[^note]: Named, with <strong>markup</strong>.</p>\n",
+  "Python-Markdown": "<p>Text with a footnote[^1] and a named one[^note].</p>\n<p>[^1]: The first footnote.\n[^note]: Named, with <strong>markup</strong>.</p>",
+  "mistune": "<p>Text with a footnote<sup class=\"footnote-ref\" id=\"fnref-1\"><a href=\"#fn-1\">1</a></sup> and a named one<sup class=\"footnote-ref\" id=\"fnref-2\"><a href=\"#fn-2\">2</a></sup>.</p>\n<section class=\"footnotes\">\n<ol>\n<li id=\"fn-1\"><p>The first footnote.<a href=\"#fnref-1\" class=\"footnote\">&#8617;</a></p></li>\n<li id=\"fn-2\"><p>Named, with <strong>markup</strong>.<a href=\"#fnref-2\" class=\"footnote\">&#8617;</a></p></li>\n</ol>\n</section>\n"
+ },
+ "mermaid_block.md": {
+  "cmark-gfm CommonMark (safe, default)": "<pre><code class=\"language-mermaid\">flowchart LR\n  country --&gt; language\n  click country &quot;javascript:alert('test_files')&quot;\n</code></pre>\n",
+  "cmark-gfm CommonMark --unsafe": "<pre><code class=\"language-mermaid\">flowchart LR\n  country --&gt; language\n  click country &quot;javascript:alert('test_files')&quot;\n</code></pre>\n",
+  "cmark-gfm GFM --unsafe (footnotes, tagfilter; GitHub sanitises afterwards)": "<pre lang=\"mermaid\"><code>flowchart LR\n  country --&gt; language\n  click country &quot;javascript:alert('test_files')&quot;\n</code></pre>\n",
+  "markdown-it-py commonmark": "<pre><code class=\"language-mermaid\">flowchart LR\n  country --&gt; language\n  click country &quot;javascript:alert('test_files')&quot;\n</code></pre>\n",
+  "Python-Markdown": "<p><code>mermaid\nflowchart LR\n  country --&gt; language\n  click country \"javascript:alert('test_files')\"</code></p>",
+  "mistune": "<pre><code class=\"language-mermaid\">flowchart LR\n  country --&gt; language\n  click country &quot;javascript:alert('test_files')&quot;\n</code></pre>\n"
+ },
+ "setext_vs_list_lazy_continuation.md": {
+  "cmark-gfm CommonMark (safe, default)": "<p>Line</p>\n<ul>\n<li>not a list in Python-Markdown</li>\n</ul>\n<ol>\n<li>paren list</li>\n<li>second</li>\n</ol>\n<ul>\n<li>two-space indent\nnested?</li>\n</ul>\n",
+  "cmark-gfm CommonMark --unsafe": "<p>Line</p>\n<ul>\n<li>not a list in Python-Markdown</li>\n</ul>\n<ol>\n<li>paren list</li>\n<li>second</li>\n</ol>\n<ul>\n<li>two-space indent\nnested?</li>\n</ul>\n",
+  "cmark-gfm GFM --unsafe (footnotes, tagfilter; GitHub sanitises afterwards)": "<p>Line</p>\n<ul>\n<li>not a list in Python-Markdown</li>\n</ul>\n<ol>\n<li>paren list</li>\n<li>second</li>\n</ol>\n<ul>\n<li>two-space indent\nnested?</li>\n</ul>\n",
+  "markdown-it-py commonmark": "<p>Line</p>\n<ul>\n<li>not a list in Python-Markdown</li>\n</ul>\n<ol>\n<li>paren list</li>\n<li>second</li>\n</ol>\n<ul>\n<li>two-space indent\nnested?</li>\n</ul>\n",
+  "Python-Markdown": "<p>Line\n- not a list in Python-Markdown</p>\n<p>1) paren list\n2) second</p>\n<ul>\n<li>two-space indent\n    nested?</li>\n</ul>",
+  "mistune": "<p>Line</p>\n<ul>\n<li>not a list in Python-Markdown</li>\n</ul>\n<ol>\n<li>paren list</li>\n<li>second</li>\n</ol>\n<ul>\n<li>two-space indent\nnested?</li>\n</ul>\n"
+ },
+ "html_block_ends_on_blank_line.md": {
+  "cmark-gfm CommonMark (safe, default)": "<!-- raw HTML omitted -->\n<p><em>emphasis</em></p>\n<!-- raw HTML omitted -->\n",
+  "cmark-gfm CommonMark --unsafe": "<div>\n*not emphasis*\n<p><em>emphasis</em></p>\n</div>\n",
+  "cmark-gfm GFM --unsafe (footnotes, tagfilter; GitHub sanitises afterwards)": "<div>\n*not emphasis*\n<p><em>emphasis</em></p>\n</div>\n",
+  "markdown-it-py commonmark": "<div>\n*not emphasis*\n<p><em>emphasis</em></p>\n</div>\n",
+  "Python-Markdown": "<div>\n*not emphasis*\n\n*emphasis*\n</div>",
+  "mistune": "<div>\n*not emphasis*\n\n<p><em>emphasis</em></p>\n</div>\n\n"
+ },
+ "pathological_nested_blockquote_20000.md": {
+  "cmark-gfm CommonMark (safe, default)": {
+   "length": 540012,
+   "sha256": "485d8faba318db851c2e39e88b93d025d4c980f1ef3e8ce087f9b2fab95326ff"
+  },
+  "cmark-gfm CommonMark --unsafe": {
+   "length": 540012,
+   "sha256": "485d8faba318db851c2e39e88b93d025d4c980f1ef3e8ce087f9b2fab95326ff"
+  },
+  "cmark-gfm GFM --unsafe (footnotes, tagfilter; GitHub sanitises afterwards)": {
+   "length": 540012,
+   "sha256": "485d8faba318db851c2e39e88b93d025d4c980f1ef3e8ce087f9b2fab95326ff"
+  },
+  "markdown-it-py commonmark": "<blockquote>\n<blockquote>\n<blockquote>\n<blockquote>\n<blockquote>\n<blockquote>\n<blockquote>\n<blockquote>\n<blockquote>\n<blockquote>\n<blockquote>\n<blockquote>\n<blockquote>\n<blockquote>\n<blockquote>\n<blockquote>\n<blockquote>\n<blockquote>\n<blockquote>\n<blockquote></blockquote>\n</blockquote>\n</blockquote>\n</blockquote>\n</blockquote>\n</blockquote>\n</blockquote>\n</blockquote>\n</blockquote>\n</blockquote>\n</blockquote>\n</blockquote>\n</blockquote>\n</blockquote>\n</blockquote>\n</blockquote>\n</blockquote>\n</blockquote>\n</blockquote>\n</blockquote>\n",
+  "Python-Markdown": {
+   "length": 86866,
+   "sha256": "2575d7a1c4ac05d1721705070b71ef2ba3e34fe8d1670783e0eb8f7c545c84d4"
+  },
+  "mistune": {
+   "length": 80473,
+   "sha256": "cbb151d1549136386c6eee571960618889fda3246565a6368f2900f84acc2755"
+  }
+ },
+ "pathological_nested_brackets_20000.md": {
+  "cmark-gfm CommonMark (safe, default)": {
+   "length": 40009,
+   "sha256": "b22b6f9f3d75b5ef01628fb2a9cd8c7a66f2bce092aa900317d6813fdc0960c1"
+  },
+  "cmark-gfm CommonMark --unsafe": {
+   "length": 40009,
+   "sha256": "b22b6f9f3d75b5ef01628fb2a9cd8c7a66f2bce092aa900317d6813fdc0960c1"
+  },
+  "cmark-gfm GFM --unsafe (footnotes, tagfilter; GitHub sanitises afterwards)": {
+   "length": 40009,
+   "sha256": "b22b6f9f3d75b5ef01628fb2a9cd8c7a66f2bce092aa900317d6813fdc0960c1"
+  },
+  "markdown-it-py commonmark": {
+   "length": 40009,
+   "sha256": "b22b6f9f3d75b5ef01628fb2a9cd8c7a66f2bce092aa900317d6813fdc0960c1"
+  },
+  "Python-Markdown": {
+   "length": 40008,
+   "sha256": "33d3711b6f4789550013a854649faf7bd317508449a0b75283c8cac9e6f4f40d"
+  },
+  "mistune": {
+   "length": 40009,
+   "sha256": "b22b6f9f3d75b5ef01628fb2a9cd8c7a66f2bce092aa900317d6813fdc0960c1"
+  }
+ },
+ "pathological_backtick_runs_500.md": {
+  "cmark-gfm CommonMark (safe, default)": {
+   "length": 125256,
+   "sha256": "d0b4cdbc2cccd458d0e48dab9990fcf3c8b1df23002826dc9813dadd1aefd672"
+  },
+  "cmark-gfm CommonMark --unsafe": {
+   "length": 125256,
+   "sha256": "d0b4cdbc2cccd458d0e48dab9990fcf3c8b1df23002826dc9813dadd1aefd672"
+  },
+  "cmark-gfm GFM --unsafe (footnotes, tagfilter; GitHub sanitises afterwards)": {
+   "length": 125256,
+   "sha256": "d0b4cdbc2cccd458d0e48dab9990fcf3c8b1df23002826dc9813dadd1aefd672"
+  },
+  "markdown-it-py commonmark": {
+   "length": 125256,
+   "sha256": "d0b4cdbc2cccd458d0e48dab9990fcf3c8b1df23002826dc9813dadd1aefd672"
+  },
+  "Python-Markdown": {
+   "length": 125255,
+   "sha256": "78906731bcf23fa3e6eb1597253ec9a3d196e46db6945d2c3746e925a2dda80e"
+  },
+  "mistune": {
+   "length": 125256,
+   "sha256": "d0b4cdbc2cccd458d0e48dab9990fcf3c8b1df23002826dc9813dadd1aefd672"
+  }
+ },
+ "pathological_emphasis_closers_20000.md": {
+  "cmark-gfm CommonMark (safe, default)": {
+   "length": 60007,
+   "sha256": "9be24437970331bf81d975114d42f53045979a81e8392fd7f8dc2fa1ff649f25"
+  },
+  "cmark-gfm CommonMark --unsafe": {
+   "length": 60007,
+   "sha256": "9be24437970331bf81d975114d42f53045979a81e8392fd7f8dc2fa1ff649f25"
+  },
+  "cmark-gfm GFM --unsafe (footnotes, tagfilter; GitHub sanitises afterwards)": {
+   "length": 60007,
+   "sha256": "9be24437970331bf81d975114d42f53045979a81e8392fd7f8dc2fa1ff649f25"
+  },
+  "markdown-it-py commonmark": {
+   "length": 60007,
+   "sha256": "9be24437970331bf81d975114d42f53045979a81e8392fd7f8dc2fa1ff649f25"
+  },
+  "Python-Markdown": {
+   "length": 60007,
+   "sha256": "f63997446bcd4993f1a51184bf89e0f18905266d904f408a92d281295b1095b4"
+  },
+  "mistune": {
+   "length": 60007,
+   "sha256": "9be24437970331bf81d975114d42f53045979a81e8392fd7f8dc2fa1ff649f25"
+  }
+ },
+ "pathological_unclosed_links_20000.md": {
+  "cmark-gfm CommonMark (safe, default)": {
+   "length": 180008,
+   "sha256": "774911a834ba82179f4f43da9f548e5ea741882d0d13eeda2fcff1471390fee9"
+  },
+  "cmark-gfm CommonMark --unsafe": {
+   "length": 180008,
+   "sha256": "774911a834ba82179f4f43da9f548e5ea741882d0d13eeda2fcff1471390fee9"
+  },
+  "cmark-gfm GFM --unsafe (footnotes, tagfilter; GitHub sanitises afterwards)": {
+   "length": 180008,
+   "sha256": "774911a834ba82179f4f43da9f548e5ea741882d0d13eeda2fcff1471390fee9"
+  },
+  "markdown-it-py commonmark": {
+   "length": 180008,
+   "sha256": "774911a834ba82179f4f43da9f548e5ea741882d0d13eeda2fcff1471390fee9"
+  },
+  "Python-Markdown": {
+   "timeout": "> 20 s"
+  },
+  "mistune": {
+   "length": 180008,
+   "sha256": "774911a834ba82179f4f43da9f548e5ea741882d0d13eeda2fcff1471390fee9"
+  }
+ },
+ "pathological_nested_list_250.md": {
+  "cmark-gfm CommonMark (safe, default)": {
+   "length": 5749,
+   "sha256": "da6be45fa5eec2d76e0670f4cda055e60b3ebcccbfce3e34c8f0c10dde939f01"
+  },
+  "cmark-gfm CommonMark --unsafe": {
+   "length": 5749,
+   "sha256": "da6be45fa5eec2d76e0670f4cda055e60b3ebcccbfce3e34c8f0c10dde939f01"
+  },
+  "cmark-gfm GFM --unsafe (footnotes, tagfilter; GitHub sanitises afterwards)": {
+   "length": 5749,
+   "sha256": "da6be45fa5eec2d76e0670f4cda055e60b3ebcccbfce3e34c8f0c10dde939f01"
+  },
+  "markdown-it-py commonmark": "<ul>\n<li>a\n<ul>\n<li>a\n<ul>\n<li>a\n<ul>\n<li>a\n<ul>\n<li>a\n<ul>\n<li>a\n<ul>\n<li>a\n<ul>\n<li>a\n<ul>\n<li>a\n<ul>\n<li></li>\n</ul>\n</li>\n</ul>\n</li>\n</ul>\n</li>\n</ul>\n</li>\n</ul>\n</li>\n</ul>\n</li>\n</ul>\n</li>\n</ul>\n</li>\n</ul>\n</li>\n</ul>\n",
+  "Python-Markdown": {
+   "length": 4124,
+   "sha256": "a52d030e325e8e8551aefb8d92948985975721a1f3ca0aff8df6a6dd9eb3de3a"
+  },
+  "mistune": "<ul>\n<li>a<ul>\n<li>a<ul>\n<li>a<ul>\n<li>a<ul>\n<li>a<ul>\n<li>a<ul>\n<li>a<ul>\n<li>a<ul>\n<li>a<ul>\n<li>a<ul>\n<li>a<ul>\n<li>a<ul>\n<li>a<ul>\n<li>a<ul>\n<li>a<ul>\n<li>a<ul>\n<li>a<ul>\n<li>a<ul>\n<li>a<ul>\n<li>a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a\n- a</li>\n</ul>\n</li>\n</ul>\n</li>\n</ul>\n</li>\n</ul>\n</li>\n</ul>\n</li>\n</ul>\n</li>\n</ul>\n</li>\n</ul>\n</li>\n</ul>\n</li>\n</ul>\n</li>\n</ul>\n</li>\n</ul>\n</li>\n</ul>\n</li>\n</ul>\n</li>\n</ul>\n</li>\n</ul>\n</li>\n</ul>\n</li>\n</ul>\n</li>\n</ul>\n</li>\n</ul>\n"
+ }
+}
