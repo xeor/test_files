@@ -1,0 +1,20 @@
+# Smile and Access (Java: Jackson, Jackcess), LevelDB, RocksDB, LMDB, Iceberg, SQLCipher; flatc, capnp, openssl and
+# mdbtools check the files. Run: _script/container.sh data
+FROM --platform=$BUILDPLATFORM docker.io/library/debian:trixie-slim
+RUN apt-get update && apt-get install -y --no-install-recommends \
+      default-jdk-headless curl ca-certificates python3 python3-venv python3-plyvel python3-lmdb \
+      sqlcipher mdbtools flatbuffers-compiler capnproto openssl \
+ && rm -rf /var/lib/apt/lists/*
+RUN python3 -m venv --system-site-packages /opt/venv \
+ && /opt/venv/bin/pip install --no-cache-dir rocksdict 'pyiceberg[sql-sqlite,pyarrow]'
+RUN mkdir /opt/jars && cd /opt/jars \
+ && for p in com/healthmarketscience/jackcess/jackcess/5.0.4/jackcess-5.0.4.jar \
+             com/fasterxml/jackson/core/jackson-core/2.23.1/jackson-core-2.23.1.jar \
+             com/fasterxml/jackson/dataformat/jackson-dataformat-smile/2.23.1/jackson-dataformat-smile-2.23.1.jar; do \
+      curl -fsSLO "https://repo1.maven.org/maven2/$p"; done \
+ && printf '%s\n' \
+      '19a7494a56f439a57fda85c059b019b665802085cec5ae8186d1e028cc1bdfbc  jackcess-5.0.4.jar' \
+      '1c12e69c46a89eef0d503b7e34bf9c9571e7e1d1b01e700b64bfea6f09c9b0c2  jackson-core-2.23.1.jar' \
+      '7956ad60eb1bf3ec24460e3d95787d41c6fd98fab7bb1d2936d826ca7d108190  jackson-dataformat-smile-2.23.1.jar' | sha256sum -c
+ENV PATH=/opt/venv/bin:$PATH
+CMD ["sh", "_script/container_build.sh"]

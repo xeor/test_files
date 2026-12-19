@@ -1,0 +1,12 @@
+CountryInfo DEFINITIONS AUTOMATIC TAGS ::= BEGIN
+
+Country ::= SEQUENCE {
+  name       UTF8String,
+  population INTEGER,
+  dataAge    IA5String (SIZE (10)),
+  languages  SEQUENCE OF UTF8String
+}
+
+CountryList ::= SEQUENCE OF Country
+
+END

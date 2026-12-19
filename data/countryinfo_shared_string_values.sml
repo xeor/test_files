@@ -1,0 +1,2 @@
+:)
+ú„chinaú‰population$!O€‡data_ageI2012-12-31ˆlanguagesøFchineseHmongolianFtibetanEuyghurEzhuangùû„indiaúA$}ŠBI2011-03-01CøDhindiFenglishùû‚usaúA$Zxa€BI2013-06-25Cø	ùûˆindonesiaúA$E!sœBI2010-05-01CøIindonesianùû…brazilúA$qv(ŒBI2012-07-01CøIportugueseùûû

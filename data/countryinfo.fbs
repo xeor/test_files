@@ -1,0 +1,16 @@
+namespace TestFiles;
+
+table Country {
+  name: string;
+  population: long;
+  data_age: string;
+  languages: [string];
+}
+
+table CountryList {
+  countries: [Country];
+}
+
+root_type CountryList;
+file_identifier "CNTY";
+file_extension "fbbin";

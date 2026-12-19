@@ -1,0 +1,21 @@
+{
+  "torrent_info_hashes": {
+    "countryinfo.json_v1.torrent": {
+      "btih": "99f70576928d4965688a9cc80eb1be96d647cf7a"
+    },
+    "countryinfo.json_hybrid.torrent": {
+      "btih": "532cfd6c64245b1f67c6f7ad9c1870f77c151a4e",
+      "btmh": "122009810967061aa00ec8eacfb4c4473577935a26cd26546bfd1f71e92b439b927e"
+    }
+  },
+  "countryinfo_uncheckpointed_wal.sqlite": {
+    "rows_without_wal": 5,
+    "rows_with_wal": 6,
+    "with_wal": "norway added, usa population 0 (committed in the WAL, not checkpointed)"
+  },
+  "countryinfo_hot_journal.sqlite": {
+    "sum_population_ignoring_journal": 0,
+    "sum_population_after_rollback": 2093677785,
+    "note": "opened read-write next to its -journal, SQLite rolls the uncommitted transaction back and deletes the journal"
+  }
+}
