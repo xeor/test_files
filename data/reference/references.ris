@@ -1,0 +1,32 @@
+TY  - JOUR
+AU  - Nordmann, Kari
+AU  - Doe, Jane
+TI  - Test Files for Parsers: A Survey
+JO  - Journal of Fictional Testing
+PY  - 2013
+VL  - 7
+IS  - 2
+SP  - 101
+EP  - 120
+DO  - 10.5555/test-files.2013.001
+ER  -
+
+TY  - BOOK
+AU  - Public, John Q.
+TI  - Lorem Ipsum and Other Placeholder Texts
+PB  - Example Press
+CY  - Springfield
+PY  - 2010
+SN  - 978-0-306-40615-7
+ER  -
+
+TY  - CPAPER
+AU  - Nordmann, Åse
+AU  - Müller, Jörg
+TI  - Unicode, LaTeX Escapes and α in Titles
+T2  - Proceedings of the Workshop on Odd Inputs
+PY  - 2012
+SP  - 1
+EP  - 8
+UR  - https://test-files.example/papers/unicode.pdf
+ER  -

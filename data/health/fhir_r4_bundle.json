@@ -1,0 +1,84 @@
+{
+  "resourceType": "Bundle",
+  "id": "tf-bundle-1",
+  "type": "collection",
+  "timestamp": "2013-06-24T12:00:00+00:00",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:3f1b0c52-6a1e-4a54-8b7e-7465737466a1",
+      "resource": {
+        "resourceType": "Patient",
+        "id": "tf-0001",
+        "identifier": [
+          {
+            "system": "https://test-files.example/patients",
+            "value": "TF-0001"
+          }
+        ],
+        "name": [
+          {
+            "family": "Doe",
+            "given": [
+              "Jane"
+            ]
+          }
+        ],
+        "gender": "female",
+        "birthDate": "1980-01-01",
+        "telecom": [
+          {
+            "system": "phone",
+            "value": "+44 7700 900123"
+          }
+        ],
+        "address": [
+          {
+            "line": [
+              "1 Example Street"
+            ],
+            "city": "London",
+            "postalCode": "EC1A 1AA",
+            "country": "GB"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:3f1b0c52-6a1e-4a54-8b7e-7465737466a2",
+      "resource": {
+        "resourceType": "Observation",
+        "id": "tf-weight-1",
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "vital-signs"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "29463-7",
+              "display": "Body weight"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "urn:uuid:3f1b0c52-6a1e-4a54-8b7e-7465737466a1"
+        },
+        "effectiveDateTime": "2013-06-24T12:00:00+00:00",
+        "valueQuantity": {
+          "value": 65,
+          "unit": "kg",
+          "system": "http://unitsofmeasure.org",
+          "code": "kg"
+        }
+      }
+    }
+  ]
+}

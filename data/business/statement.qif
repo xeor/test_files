@@ -1,0 +1,13 @@
+!Type:Bank
+D07/24/2013
+T2500.00
+PExample Buyer AS
+MKID 10017 TF-1001
+LSales
+^
+D07/25/2013
+T-125.00
+PBank fee
+MMonthly fee
+LFees
+^

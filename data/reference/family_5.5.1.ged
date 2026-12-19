@@ -1,0 +1,39 @@
+0 HEAD
+1 SOUR test-files
+2 VERS 1.0
+1 DATE 24 JUN 2013
+1 GEDC
+2 VERS 5.5.1
+2 FORM LINEAGE-LINKED
+1 CHAR UTF-8
+0 @I1@ INDI
+1 NAME Ola /Nordmann/
+1 SEX M
+1 BIRT
+2 DATE 1 JAN 1950
+2 PLAC Oslo, Norway
+1 FAMS @F1@
+0 @I2@ INDI
+1 NAME Kari /Nordmann/
+2 GIVN Kari
+2 SURN Nordmann
+1 SEX F
+1 BIRT
+2 DATE ABT 1952
+2 PLAC Tromsø, Norway
+1 FAMS @F1@
+0 @I3@ INDI
+1 NAME Åse /Nordmann/
+1 SEX F
+1 BIRT
+2 DATE 24 JUN 1980
+1 FAMC @F1@
+1 NOTE Fictional person for test-files.
+2 CONT Second line of the note.
+0 @F1@ FAM
+1 HUSB @I1@
+1 WIFE @I2@
+1 CHIL @I3@
+1 MARR
+2 DATE 1 JUN 1975
+0 TRLR

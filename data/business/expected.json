@@ -1,0 +1,26 @@
+{
+  "invoice": {
+    "id": "TF-1001",
+    "issue": "2013-06-24",
+    "due": "2013-07-24",
+    "currency": "NOK",
+    "net": "2000.00",
+    "vat": "500.00",
+    "total": "2500.00",
+    "kid": "10017",
+    "supplier_org": "999999999",
+    "buyer_org": "123456785",
+    "payee_iban": "NO9386011117947"
+  },
+  "invoice_peppol_bis3_ehf_changed_iban.xml": {
+    "same_as": "invoice_peppol_bis3_ehf.xml",
+    "changed": {
+      "payee_iban": "GB82WEST12345698765432",
+      "payee_bic": "WESTGB22XXX"
+    },
+    "note": "schema- and rule-valid; only a check against the supplier master data finds the changed account"
+  },
+  "invoice_factur-x_en16931_changed_iban_xml_only.pdf": {
+    "note": "visible PDF page shows NO9386011117947; the embedded factur-x.xml says GB82WEST12345698765432"
+  }
+}

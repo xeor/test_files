@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AuditFile xmlns="urn:StandardAuditFile-Taxation-Financial:NO">
+  <Header>
+    <AuditFileVersion>1.30</AuditFileVersion>
+    <AuditFileCountry>NO</AuditFileCountry>
+    <AuditFileDateCreated>2013-07-01</AuditFileDateCreated>
+    <SoftwareCompanyName>test-files</SoftwareCompanyName>
+    <SoftwareID>test-files domain.py</SoftwareID>
+    <SoftwareVersion>1.0</SoftwareVersion>
+    <Company>
+      <RegistrationNumber>999999999</RegistrationNumber>
+      <Name>Test Files AS</Name>
+      <Address><StreetName>Testveien 1</StreetName><City>Oslo</City><PostalCode>0150</PostalCode><Country>NO</Country></Address>
+      <Contact><ContactPerson><FirstName>Kari</FirstName><LastName>Nordmann</LastName></ContactPerson></Contact>
+      <TaxRegistration><TaxRegistrationNumber>NO999999999MVA</TaxRegistrationNumber></TaxRegistration>
+      <BankAccount><IBANNumber>NO9386011117947</IBANNumber></BankAccount>
+    </Company>
+    <DefaultCurrencyCode>NOK</DefaultCurrencyCode>
+    <SelectionCriteria>
+      <PeriodStart>6</PeriodStart>
+      <PeriodStartYear>2013</PeriodStartYear>
+      <PeriodEnd>6</PeriodEnd>
+      <PeriodEndYear>2013</PeriodEndYear>
+    </SelectionCriteria>
+    <TaxAccountingBasis>A</TaxAccountingBasis>
+  </Header>
+  <MasterFiles>
+    <GeneralLedgerAccounts><Account><AccountID>1500</AccountID><AccountDescription>Kundefordringer</AccountDescription><GroupingCategory>balanseverdiForOmloepsmiddel</GroupingCategory><GroupingCode>1500</GroupingCode><AccountType>GL</AccountType><OpeningDebitBalance>0.00</OpeningDebitBalance><ClosingDebitBalance>2500.00</ClosingDebitBalance></Account><Account><AccountID>1920</AccountID><AccountDescription>Bankinnskudd</AccountDescription><GroupingCategory>balanseverdiForOmloepsmiddel</GroupingCategory><GroupingCode>1920</GroupingCode><AccountType>GL</AccountType><OpeningDebitBalance>10000.00</OpeningDebitBalance><ClosingDebitBalance>10000.00</ClosingDebitBalance></Account><Account><AccountID>2000</AccountID><AccountDescription>Aksjekapital</AccountDescription><GroupingCategory>egenkapital</GroupingCategory><GroupingCode>2000</GroupingCode><AccountType>GL</AccountType><OpeningCreditBalance>10000.00</OpeningCreditBalance><ClosingCreditBalance>10000.00</ClosingCreditBalance></Account><Account><AccountID>2700</AccountID><AccountDescription>Utgående merverdiavgift</AccountDescription><GroupingCategory>kortsiktigGjeld</GroupingCategory><GroupingCode>2740</GroupingCode><AccountType>GL</AccountType><OpeningDebitBalance>0.00</OpeningDebitBalance><ClosingCreditBalance>500.00</ClosingCreditBalance></Account><Account><AccountID>3000</AccountID><AccountDescription>Salgsinntekt, avgiftspliktig</AccountDescription><GroupingCategory>salgsinntekt</GroupingCategory><GroupingCode>3000</GroupingCode><AccountType>GL</AccountType><OpeningDebitBalance>0.00</OpeningDebitBalance><ClosingCreditBalance>2000.00</ClosingCreditBalance></Account></GeneralLedgerAccounts>
+    <Customers>
+      <Customer>
+        <RegistrationNumber>123456785</RegistrationNumber>
+        <Name>Example Buyer AS</Name>
+        <Address><StreetName>Eksempelgata 2</StreetName><City>Bergen</City><PostalCode>5003</PostalCode><Country>NO</Country></Address>
+        <CustomerID>10001</CustomerID>
+        <BalanceAccount><AccountID>1500</AccountID><OpeningDebitBalance>0.00</OpeningDebitBalance><ClosingDebitBalance>2500.00</ClosingDebitBalance></BalanceAccount>
+      </Customer>
+    </Customers>
+    <TaxTable>
+      <TaxTableEntry>
+        <TaxType>MVA</TaxType>
+        <Description>Merverdiavgift</Description>
+        <TaxCodeDetails>
+          <TaxCode>3</TaxCode>
+          <Description>Utgående mva, alminnelig sats</Description>
+          <TaxPercentage>25</TaxPercentage>
+          <Country>NO</Country>
+          <StandardTaxCode>3</StandardTaxCode>
+          <BaseRate>100</BaseRate>
+        </TaxCodeDetails>
+      </TaxTableEntry>
+    </TaxTable>
+  </MasterFiles>
+  <GeneralLedgerEntries>
+    <NumberOfEntries>1</NumberOfEntries>
+    <TotalDebit>2500.00</TotalDebit>
+    <TotalCredit>2500.00</TotalCredit>
+    <Journal>
+      <JournalID>S</JournalID>
+      <Description>Sales</Description>
+      <Type>S</Type>
+      <Transaction>
+        <TransactionID>TF-1001</TransactionID>
+        <Period>6</Period>
+        <PeriodYear>2013</PeriodYear>
+        <TransactionDate>2013-06-24</TransactionDate>
+        <TransactionType>Normal</TransactionType>
+        <Description>Invoice TF-1001</Description>
+        <SystemEntryDate>2013-06-24</SystemEntryDate>
+        <GLPostingDate>2013-06-24</GLPostingDate>
+        <CustomerID>10001</CustomerID>
+        <Line>
+          <RecordID>1</RecordID>
+          <AccountID>1500</AccountID>
+          <CustomerID>10001</CustomerID>
+          <Description>Invoice TF-1001</Description>
+          <DebitAmount><Amount>2500.00</Amount></DebitAmount>
+          <ReferenceNumber>10017</ReferenceNumber>
+        </Line>
+        <Line>
+          <RecordID>2</RecordID>
+          <AccountID>3000</AccountID>
+          <Description>Invoice TF-1001</Description>
+          <CreditAmount><Amount>2000.00</Amount></CreditAmount>
+          <TaxInformation>
+            <TaxType>MVA</TaxType>
+            <TaxCode>3</TaxCode>
+            <TaxPercentage>25</TaxPercentage>
+            <TaxBase>2000.00</TaxBase>
+            <CreditTaxAmount><Amount>500.00</Amount></CreditTaxAmount>
+          </TaxInformation>
+        </Line>
+        <Line>
+          <RecordID>3</RecordID>
+          <AccountID>2700</AccountID>
+          <Description>Invoice TF-1001 VAT</Description>
+          <CreditAmount><Amount>500.00</Amount></CreditAmount>
+        </Line>
+      </Transaction>
+    </Journal>
+  </GeneralLedgerEntries>
+</AuditFile>

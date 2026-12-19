@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:pain.001.001.09">
+  <CstmrCdtTrfInitn>
+    <GrpHdr>
+      <MsgId>EB-PAY-20130724-1</MsgId>
+      <CreDtTm>2013-07-23T09:00:00</CreDtTm>
+      <NbOfTxs>1</NbOfTxs>
+      <CtrlSum>2500.00</CtrlSum>
+      <InitgPty><Nm>Example Buyer AS</Nm></InitgPty>
+    </GrpHdr>
+    <PmtInf>
+      <PmtInfId>EB-PAY-20130724-1-1</PmtInfId>
+      <PmtMtd>TRF</PmtMtd>
+      <NbOfTxs>1</NbOfTxs>
+      <CtrlSum>2500.00</CtrlSum>
+      <ReqdExctnDt><Dt>2013-07-24</Dt></ReqdExctnDt>
+      <Dbtr><Nm>Example Buyer AS</Nm></Dbtr>
+      <DbtrAcct><Id><IBAN>DE89370400440532013000</IBAN></Id></DbtrAcct>
+      <DbtrAgt><FinInstnId><BICFI>COBADEFFXXX</BICFI></FinInstnId></DbtrAgt>
+      <CdtTrfTxInf>
+        <PmtId><EndToEndId>TF-1001</EndToEndId></PmtId>
+        <Amt><InstdAmt Ccy="NOK">2500.00</InstdAmt></Amt>
+        <CdtrAgt><FinInstnId><BICFI>TSTFNOKKXXX</BICFI></FinInstnId></CdtrAgt>
+        <Cdtr><Nm>Test Files AS</Nm></Cdtr>
+        <CdtrAcct><Id><IBAN>NO9386011117947</IBAN></Id></CdtrAcct>
+        <RmtInf>
+          <Strd>
+            <CdtrRefInf>
+              <Tp><CdOrPrtry><Cd>SCOR</Cd></CdOrPrtry></Tp>
+              <Ref>10017</Ref>
+            </CdtrRefInf>
+          </Strd>
+        </RmtInf>
+      </CdtTrfTxInf>
+    </PmtInf>
+  </CstmrCdtTrfInitn>
+</Document>
