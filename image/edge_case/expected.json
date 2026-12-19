@@ -1,0 +1,80 @@
+{
+ "png_bad_crc_idat.png": {
+  "what": "IDAT CRC inverted; strict decoders reject, browsers usually ignore",
+  "Pillow 13.0.0 open + load": "PNG 200x200 RGB, frames 1"
+ },
+ "png_text_before_ihdr.png": {
+  "what": "tEXt before IHDR (IHDR must be first)",
+  "Pillow 13.0.0 open + load": "PNG 200x200 RGB, frames 1"
+ },
+ "png_plte_after_idat.png": {
+  "what": "palette image with PLTE after IDAT (must come before)",
+  "Pillow 13.0.0 open + load": "PNG 64x64 P, frames 1"
+ },
+ "png_iccp_profile_32mib_zlib_bomb.png": {
+  "what": "iCCP whose compressed profile inflates to 32 MiB of zeros",
+  "Pillow 13.0.0 open + load": {
+   "error": "ValueError: Decompressed data too large for PngImagePlugin.MAX_TEXT_CHUNK"
+  }
+ },
+ "png_ztxt_128mib_zlib_bomb.png": {
+  "what": "zTXt that inflates to 128 MiB",
+  "Pillow 13.0.0 open + load": {
+   "error": "ValueError: Decompressed data too large for PngImagePlugin.MAX_TEXT_CHUNK"
+  }
+ },
+ "jpeg_pixel_flood_65500x65500.jpg": {
+  "what": "8x8 JPEG whose SOF0 claims 65500x65500 (12.9 GB RGB)",
+  "Pillow 13.0.0 open + load": {
+   "error": "PIL.Image.DecompressionBombError: Image size (4290250000 pixels) exceeds limit of 178956970 pixels, could be decompression bomb DOS attack."
+  }
+ },
+ "gif_10000_frames_1x1.gif": {
+  "what": "10000 frames of 1x1, 20 ms each",
+  "Pillow 13.0.0 open + load": "GIF 1x1 P, frames 10000"
+ },
+ "gif_frame_offset_outside_screen.gif": {
+  "what": "screen 10x10; frame 2 at (65000, 65000), frame 3 is 65535x65535 at (5, 5) with 1 pixel of data",
+  "Pillow 13.0.0 open + load": "GIF 10x10 P, frames 3"
+ },
+ "tiff_tile_65520x65520_for_1x1_image.tif": {
+  "what": "1x1 grey image stored as one 65520x65520 tile (4 GiB tile buffer)",
+  "Pillow 13.0.0 open + load": "TIFF 1x1 L, frames 1"
+ },
+ "tiff_ifd_loop.tif": {
+  "what": "IFD0 next-IFD offset points back to IFD0 (infinite page list)",
+  "Pillow 13.0.0 open + load": "TIFF 1x1 L, frames 1"
+ },
+ "webp_vp8x_canvas_4000x4000_bitstream_200x200.webp": {
+  "what": "VP8X canvas 4000x4000, VP8L bitstream 200x200",
+  "Pillow 13.0.0 open + load": {
+   "error": "OSError: could not create decoder object"
+  }
+ },
+ "avif_ispe_4000x4000_av1_200x200.avif": {
+  "what": "ispe property 4000x4000, AV1 sequence header 200x200",
+  "Pillow 13.0.0 open + load": "AVIF 4000x4000 RGB, frames 1"
+ },
+ "ico_declares_65535_entries.ico": {
+  "what": "ICONDIR count 65535, one real entry (16x16 PNG); a parser trusting the count reads 1 MiB of entries past EOF",
+  "Pillow 13.0.0 open + load": {
+   "error": "PIL.UnidentifiedImageError: cannot identify image file 'ico_declares_65535_entries.ico'"
+  }
+ },
+ "bmp_negative_height_top_down_4x2.bmp": {
+  "what": "valid top-down BMP: height -2, top row red, bottom row blue",
+  "Pillow 13.0.0 open + load": "BMP 4x2 RGB, frames 1"
+ },
+ "bmp_height_int_min.bmp": {
+  "what": "height -2147483648 (abs() overflows)",
+  "Pillow 13.0.0 open + load": {
+   "error": "PIL.Image.DecompressionBombError: Image size (8589934592 pixels) exceeds limit of 178956970 pixels, could be decompression bomb DOS attack."
+  }
+ },
+ "bmp_8bit_palette_2_31_colours.bmp": {
+  "what": "biClrUsed 2147483648 for an 8-bit image (palette of 8 GiB)",
+  "Pillow 13.0.0 open + load": {
+   "error": "OSError: Unsupported BMP Palette size (2147483648)"
+  }
+ }
+}
