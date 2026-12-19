@@ -49,6 +49,7 @@
   "crypto/certificate/variants": "Valid but unusual certificates",
   "crypto/encrypted": "Encrypted files (gpg, age, sops, KeePass, openssl enc)",
   "crypto/hash": "Password hashes of p4ssw0rd",
+  "crypto/kerberos": "Keytab, ccache and krb5.conf for the principals in the Kerberos capture",
   "crypto/key": "Private and public keys",
   "crypto/openpgp": "OpenPGP keys, signatures and encrypted messages",
   "crypto/ssh": "OpenSSH and PuTTY keys, certificates, client config",
@@ -11264,6 +11265,56 @@
    "password": "p4ssw0rd",
    "generator": [
     "crypto/hash/_script/hashes.py"
+   ]
+  },
+  "crypto/kerberos/krb5.conf": {
+   "category": "crypto/kerberos",
+   "description": "krb5",
+   "expect": "valid",
+   "tags": [],
+   "size": 398,
+   "sha256": "c814c8b7e2d183b185d60d531533892c2625b636c1fe70da93940abdf3522837",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "conf",
+   "generator": [
+    "crypto/kerberos/_script/kerberos.py"
+   ]
+  },
+  "crypto/kerberos/krb5cc_jane": {
+   "category": "crypto/kerberos",
+   "description": "krb5cc jane",
+   "expect": "valid",
+   "tags": [
+    "credential",
+    "expired",
+    "kerberos"
+   ],
+   "size": 1016,
+   "sha256": "13a6f35a5b82979fd3cde9889efe559132cf2205a771ffbb94c29e8bb5a1078b",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "",
+   "generator": [
+    "crypto/kerberos/_script/kerberos.py"
+   ]
+  },
+  "crypto/kerberos/test_files_example.keytab": {
+   "category": "crypto/kerberos",
+   "description": "test files example.keytab",
+   "expect": "valid",
+   "tags": [
+    "kerberos",
+    "private_key"
+   ],
+   "size": 749,
+   "sha256": "5fa993439d0b99b696386e37d6b2adaff16d22171ba72a138a8021b802a2bd22",
+   "mime": "application/octet-stream",
+   "format": "Kerberos Keytab file, realm=TEST-FILES.EXAMPLE, principal=jane/, type=86471, date=Mon Jun  6 07:21:36 2044, kvno=18",
+   "extension": "keytab",
+   "password": "p4ssw0rd",
+   "generator": [
+    "crypto/kerberos/_script/kerberos.py"
    ]
   },
   "crypto/key/ec_p256_private.pem": {

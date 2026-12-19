@@ -62,6 +62,7 @@ CATEGORIES = {
     'crypto/certificate/variants': 'Valid but unusual certificates',
     'crypto/encrypted': 'Encrypted files (gpg, age, sops, KeePass, openssl enc)',
     'crypto/hash': 'Password hashes of p4ssw0rd',
+    'crypto/kerberos': 'Keytab, ccache and krb5.conf for the principals in the Kerberos capture',
     'crypto/key': 'Private and public keys',
     'crypto/openpgp': 'OpenPGP keys, signatures and encrypted messages',
     'crypto/ssh': 'OpenSSH and PuTTY keys, certificates, client config',
@@ -305,6 +306,8 @@ RULES = [
     ('crypto/signature/minisign.key', {'tags': ['private_key']}),
     ('crypto/signature/signify.sec', {'tags': ['private_key']}),
     ('crypto/hash/*', {'password': DEFAULT_PASSWORD}),
+    ('crypto/kerberos/*.keytab', {'password': DEFAULT_PASSWORD, 'tags': ['private_key', 'kerberos']}),
+    ('crypto/kerberos/krb5cc_*', {'tags': ['credential', 'kerberos', 'expired']}),
     ('crypto/vpn/*', {'tags': ['fake_secret', 'private_key']}),
 ]
 
