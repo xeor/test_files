@@ -1,0 +1,6 @@
+dn: uid=x,dc=test-files,dc=example
+changetype: modify
+replace: cn
+cn: a
+add: sn
+sn: b

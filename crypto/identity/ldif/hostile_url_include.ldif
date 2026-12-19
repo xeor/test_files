@@ -1,0 +1,10 @@
+version: 1
+
+# RFC 2849 URL value: an importer that follows it reads local files into the directory
+dn: uid=include,ou=people,dc=test-files,dc=example
+objectClass: inetOrgPerson
+uid: include
+cn: include
+sn:< file:///etc/passwd
+jpegPhoto:< file:///proc/self/environ
+description:< http://test-files.example/ldif-ssrf

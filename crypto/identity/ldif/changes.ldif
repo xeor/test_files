@@ -1,0 +1,29 @@
+version: 1
+
+dn: uid=newuser,ou=people,dc=test-files,dc=example
+changetype: add
+objectClass: inetOrgPerson
+uid: newuser
+cn: New User
+sn: User
+
+dn: uid=jane,ou=people,dc=test-files,dc=example
+changetype: modify
+replace: mail
+mail: jane@test-files.example
+-
+add: telephoneNumber
+telephoneNumber: +1 555 0101
+-
+delete: description
+-
+
+dn: uid=newuser,ou=people,dc=test-files,dc=example
+changetype: modrdn
+newrdn: uid=renamed
+deleteoldrdn: 1
+newsuperior: ou=groups,dc=test-files,dc=example
+
+dn: uid=renamed,ou=groups,dc=test-files,dc=example
+control: 1.2.840.113556.1.4.805 true
+changetype: delete

@@ -1,0 +1,3 @@
+dn: uid=x,dc=test-files,dc=example
+objectClass: top
+cn:: not*valid*base64!

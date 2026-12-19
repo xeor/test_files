@@ -1,0 +1,2 @@
+ dn: uid=x,dc=test-files,dc=example
+objectClass: top

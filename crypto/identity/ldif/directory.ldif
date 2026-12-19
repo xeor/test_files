@@ -1,0 +1,57 @@
+version: 1
+
+# Test Files directory
+dn: dc=test-files,dc=example
+objectClass: top
+objectClass: dcObject
+objectClass: organization
+o: Test Files
+dc: test-files
+
+dn: ou=people,dc=test-files,dc=example
+objectClass: organizationalUnit
+ou: people
+
+dn: ou=groups,dc=test-files,dc=example
+objectClass: organizationalUnit
+ou: groups
+
+dn: uid=jane,ou=people,dc=test-files,dc=example
+objectClass: inetOrgPerson
+objectClass: posixAccount
+uid: jane
+cn:: SsOlbmUgRMO4ZQ==
+sn:: RMO4ZQ==
+givenName:: SsOlbmU=
+displayName:: SsOlbmUgRMO4ZSDinJM=
+mail: jane@test-files.example
+mail: jane.doe@test-files.example
+description: Test user for test-files. Test user for test-files. Test user f
+ or test-files. Test user for test-files. Test user for test-files. Test use
+ r for test-files.
+telephoneNumber: +1 555 0100
+uidNumber: 1000
+gidNumber: 1000
+homeDirectory: /home/jane
+loginShell: /bin/bash
+userPassword: {SSHA}+Snw7FpRRm21X89znRv8mjOaoRZ0ZXN0X2ZpbA==
+jpegPhoto:: /9j/4AAQSkZJRgABAQAAAQABAAD/2Q==
+
+dn: uid=leading.space,ou=people,dc=test-files,dc=example
+objectClass: inetOrgPerson
+uid: leading.space
+cn:: IGxlYWRpbmcgc3BhY2UgYW5kIHRyYWlsaW5nIA==
+sn:: OmNvbG9uIGZpcnN0
+description:: bGluZSBvbmUKbGluZSB0d28=
+
+dn:: dWlkPWrDuHJnZW4sb3U9cGVvcGxlLGRjPXRlc3QtZmlsZXMsZGM9ZXhhbXBsZQ==
+objectClass: inetOrgPerson
+uid:: asO4cmdlbg==
+cn:: SsO4cmdlbiDDhnLDuA==
+sn:: w4Zyw7g=
+
+dn: cn=admins,ou=groups,dc=test-files,dc=example
+objectClass: groupOfNames
+cn: admins
+member: uid=jane,ou=people,dc=test-files,dc=example
+member:: dWlkPWrDuHJnZW4sb3U9cGVvcGxlLGRjPXRlc3QtZmlsZXMsZGM9ZXhhbXBsZQ==

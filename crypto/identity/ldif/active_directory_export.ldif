@@ -1,0 +1,47 @@
+dn: CN=Jane Doe,CN=Users,DC=test-files,DC=example
+changetype: add
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: user
+cn: Jane Doe
+sAMAccountName: jane
+userPrincipalName: jane@test-files.example
+userAccountControl: 512
+objectSid:: AQUAAAAAAAUVAAAA3PTcO4M9K0aCi6YoUAQAAA==
+objectGUID:: ee5GrFeDB1qjpxG0trGHVg==
+pwdLastSet: 130165488000000000
+memberOf: CN=Domain Users,CN=Users,DC=test-files,DC=example
+
+dn: CN=SQL Service,CN=Users,DC=test-files,DC=example
+changetype: add
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: user
+cn: SQL Service
+sAMAccountName: svc_sql
+userPrincipalName: svc_sql@test-files.example
+userAccountControl: 66048
+objectSid:: AQUAAAAAAAUVAAAA3PTcO4M9K0aCi6YoUQQAAA==
+objectGUID:: g8ylDBY0aFi18K0sM4ekYw==
+pwdLastSet: 130165488000000000
+memberOf: CN=Domain Users,CN=Users,DC=test-files,DC=example
+servicePrincipalName: MSSQLSvc/db.test-files.example:1433
+servicePrincipalName: MSSQLSvc/db.test-files.example
+
+dn: CN=Legacy App,CN=Users,DC=test-files,DC=example
+changetype: add
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: user
+cn: Legacy App
+sAMAccountName: legacy_app
+userPrincipalName: legacy_app@test-files.example
+userAccountControl: 4260352
+objectSid:: AQUAAAAAAAUVAAAA3PTcO4M9K0aCi6YoUgQAAA==
+objectGUID:: dDuyP4XZJlSJIDcKkLQ2KQ==
+pwdLastSet: 130165488000000000
+memberOf: CN=Domain Users,CN=Users,DC=test-files,DC=example
+

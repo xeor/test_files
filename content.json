@@ -51,6 +51,7 @@
   "crypto/hash": "Password hashes of p4ssw0rd",
   "crypto/identity": "Identity and authentication objects",
   "crypto/identity/otp": "HOTP/TOTP test vectors (RFC 4226, RFC 6238, otpauth QR secret) in expected.json",
+  "crypto/identity/ldif": "LDIF: directory, Active Directory export, change records, file:// include, broken",
   "crypto/kerberos": "Keytab, ccache and krb5.conf for the principals in the Kerberos capture",
   "crypto/key": "Private and public keys",
   "crypto/openpgp": "OpenPGP keys, signatures and encrypted messages",
@@ -11267,6 +11268,136 @@
    "password": "p4ssw0rd",
    "generator": [
     "crypto/hash/_script/hashes.py"
+   ]
+  },
+  "crypto/identity/ldif/active_directory_export.ldif": {
+   "category": "crypto/identity/ldif",
+   "description": "active directory export",
+   "expect": "valid",
+   "tags": [
+    "ldap"
+   ],
+   "size": 1462,
+   "sha256": "adadf7c0b6656416dcf62461b1744152b8e7b256a8490da16943fef97c3e637a",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "ldif",
+   "generator": [
+    "crypto/identity/_script/ldap_ldif.py"
+   ]
+  },
+  "crypto/identity/ldif/broken_continuation_first_line.ldif": {
+   "category": "crypto/identity/ldif",
+   "description": "broken continuation first line",
+   "expect": "broken",
+   "tags": [
+    "ldap"
+   ],
+   "size": 53,
+   "sha256": "e7559870c6e7f1d1f527827dde6d5db03b7a29cd600fae4854a23fd2b9777f4f",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "ldif",
+   "generator": [
+    "crypto/identity/_script/ldap_ldif.py"
+   ]
+  },
+  "crypto/identity/ldif/broken_invalid_base64.ldif": {
+   "category": "crypto/identity/ldif",
+   "description": "broken invalid base64",
+   "expect": "broken",
+   "tags": [
+    "ldap"
+   ],
+   "size": 75,
+   "sha256": "dce6177b810e01b2e663e4b132359ed59a047bf4e8e25dcc001fad466a9c14e6",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "ldif",
+   "generator": [
+    "crypto/identity/_script/ldap_ldif.py"
+   ]
+  },
+  "crypto/identity/ldif/broken_missing_dn.ldif": {
+   "category": "crypto/identity/ldif",
+   "description": "broken missing dn",
+   "expect": "broken",
+   "tags": [
+    "ldap"
+   ],
+   "size": 27,
+   "sha256": "d7b55615527cb7aa518247e559ec566234f3f347f8f9d2950ad3a4715fadeede",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "ldif",
+   "generator": [
+    "crypto/identity/_script/ldap_ldif.py"
+   ]
+  },
+  "crypto/identity/ldif/broken_modify_missing_separator.ldif": {
+   "category": "crypto/identity/ldif",
+   "description": "broken modify missing separator",
+   "expect": "broken",
+   "tags": [
+    "ldap"
+   ],
+   "size": 86,
+   "sha256": "c05ba6f516bc342a5ed1fb1807f3ccba7716a6521852e28686953caee0014b19",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "ldif",
+   "generator": [
+    "crypto/identity/_script/ldap_ldif.py"
+   ]
+  },
+  "crypto/identity/ldif/changes.ldif": {
+   "category": "crypto/identity/ldif",
+   "description": "changes",
+   "expect": "valid",
+   "tags": [
+    "ldap"
+   ],
+   "size": 592,
+   "sha256": "caf807133c7f325d584c3d0255ad217be641e87ef5ca35ed4756a470cc615f4c",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "ldif",
+   "generator": [
+    "crypto/identity/_script/ldap_ldif.py"
+   ]
+  },
+  "crypto/identity/ldif/directory.ldif": {
+   "category": "crypto/identity/ldif",
+   "description": "directory",
+   "expect": "valid",
+   "tags": [
+    "ldap"
+   ],
+   "size": 1561,
+   "sha256": "3db1930b9e58adf41dba3c605e4ad8962f446a51e10f1e7e5e04e3cb0bcc0369",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "ldif",
+   "generator": [
+    "crypto/identity/_script/ldap_ldif.py"
+   ]
+  },
+  "crypto/identity/ldif/hostile_url_include.ldif": {
+   "category": "crypto/identity/ldif",
+   "description": "hostile url include",
+   "expect": "hostile",
+   "tags": [
+    "file_inclusion",
+    "ldap",
+    "ssrf"
+   ],
+   "size": 314,
+   "sha256": "f684cc12325937161153f428557bc9b235ed53cfefbcb1af9b75a5ad3220261e",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "ldif",
+   "generator": [
+    "crypto/identity/_script/ldap_ldif.py"
    ]
   },
   "crypto/identity/otp/expected.json": {
