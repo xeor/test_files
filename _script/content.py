@@ -67,6 +67,7 @@ CATEGORIES = {
     'crypto/identity/ldif': 'LDIF: directory, Active Directory export, change records, file:// include, broken',
     'crypto/identity/did': 'DID documents (did:web, did:key, did:jwk) for crypto/key keys',
     'crypto/identity/cose': 'COSE keys and CWTs (ES256, EdDSA, HMAC MAC0) from crypto/key, with attack variants',
+    'crypto/identity/webauthn': 'WebAuthn registration (none, packed, fido-u2f) and authentication responses, see expected.json',
     'crypto/kerberos': 'Keytab, ccache and krb5.conf for the principals in the Kerberos capture',
     'crypto/key': 'Private and public keys',
     'crypto/openpgp': 'OpenPGP keys, signatures and encrypted messages',
@@ -323,6 +324,9 @@ RULES = [
     ('crypto/identity/cose/*_alg_unprotected*', {'expect': 'broken', 'tags': ['token_attack']}),
     ('crypto/identity/cose/cose_key_*private*', {'tags': ['private_key']}),
     ('crypto/identity/cose/cose_key_symmetric*', {'tags': ['private_key']}),
+    ('crypto/identity/webauthn/*bad_signature*', {'expect': 'broken', 'tags': ['signature']}),
+    ('crypto/identity/webauthn/*wrong_origin*', {'expect': 'hostile', 'tags': ['phishing']}),
+    ('crypto/identity/webauthn/*counter_rollback*', {'expect': 'hostile', 'tags': ['replay']}),
     ('crypto/identity/ldif/*', {'tags': ['ldap']}),
     ('crypto/vpn/*', {'tags': ['fake_secret', 'private_key']}),
 ]

@@ -1,0 +1,49 @@
+{
+  "rp": {
+    "id": "test-files.example",
+    "origin": "https://test-files.example"
+  },
+  "registration_challenge": "yDbLXHCZbyURAITbxj_H4jYjycmw2cNSOWOommduG9k",
+  "authentication_challenge": "cEngvuTmZbXKNw4Kd98BkoZUh0kEVwMvm_BOor7Vmn8",
+  "credential": {
+    "id": "afMOKB_WXzbY9bvqygfX7KP2V5aoF2W5lfChr_bJK4o",
+    "public_key": "crypto/key/ec_p256_public.pem",
+    "aaguid": "7e57f11e000000000000000000000000",
+    "stored_sign_count": 4
+  },
+  "attestation_trust_anchor": "crypto/certificate/chain/root_ca_cert.pem",
+  "files": {
+    "registration_none.json": {
+      "expect": "valid",
+      "note": "fmt none"
+    },
+    "registration_packed_self.json": {
+      "expect": "valid",
+      "note": "packed self attestation"
+    },
+    "registration_packed_x5c.json": {
+      "expect": "valid",
+      "note": "packed with x5c, chains to certificate/chain/root_ca_cert.pem"
+    },
+    "registration_fido_u2f.json": {
+      "expect": "valid",
+      "note": "fido-u2f, x5c is only attestation_cert.pem: anchor certificate/chain/intermediate_ca_cert.pem"
+    },
+    "authentication.json": {
+      "expect": "valid",
+      "note": "sign count 5"
+    },
+    "authentication_bad_signature.json": {
+      "expect": "broken",
+      "note": "last signature byte flipped"
+    },
+    "authentication_wrong_origin.json": {
+      "expect": "hostile",
+      "note": "phishing origin, valid signature"
+    },
+    "authentication_counter_rollback.json": {
+      "expect": "hostile",
+      "note": "sign count 3 <= stored 4: cloned authenticator"
+    }
+  }
+}

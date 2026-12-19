@@ -54,6 +54,7 @@
   "crypto/identity/ldif": "LDIF: directory, Active Directory export, change records, file:// include, broken",
   "crypto/identity/did": "DID documents (did:web, did:key, did:jwk) for crypto/key keys",
   "crypto/identity/cose": "COSE keys and CWTs (ES256, EdDSA, HMAC MAC0) from crypto/key, with attack variants",
+  "crypto/identity/webauthn": "WebAuthn registration (none, packed, fido-u2f) and authentication responses, see expected.json",
   "crypto/kerberos": "Keytab, ccache and krb5.conf for the principals in the Kerberos capture",
   "crypto/key": "Private and public keys",
   "crypto/openpgp": "OpenPGP keys, signatures and encrypted messages",
@@ -11663,7 +11664,157 @@
    "format": "JSON data",
    "extension": "json",
    "generator": [
-    "crypto/identity/_script/otp.py"
+    "crypto/identity/_script/otp.py",
+    "crypto/identity/_script/webauthn.py"
+   ]
+  },
+  "crypto/identity/webauthn/attestation_cert.pem": {
+   "category": "crypto/identity/webauthn",
+   "description": "attestation cert",
+   "expect": "valid",
+   "tags": [],
+   "size": 652,
+   "sha256": "90bc1cb0c6e4997150e6b319e20e6592171991c14e3e9bb34ce08df405ffb194",
+   "mime": "text/plain",
+   "format": "PEM certificate",
+   "extension": "pem",
+   "generator": [
+    "crypto/identity/_script/webauthn.py"
+   ]
+  },
+  "crypto/identity/webauthn/authentication.json": {
+   "category": "crypto/identity/webauthn",
+   "description": "authentication",
+   "expect": "valid",
+   "tags": [],
+   "size": 675,
+   "sha256": "3b8221772d2f17595e7e0da591070b0f779a7893de8ddb23cc0899d7705ed472",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "crypto/identity/_script/did.py",
+    "crypto/identity/_script/ldap_ldif.py",
+    "crypto/identity/_script/webauthn.py"
+   ]
+  },
+  "crypto/identity/webauthn/authentication_bad_signature.json": {
+   "category": "crypto/identity/webauthn",
+   "description": "authentication bad signature",
+   "expect": "broken",
+   "tags": [
+    "signature"
+   ],
+   "size": 675,
+   "sha256": "f89f01292e3065b4dc523370a1d5efec1babfed596eff115ff86a674a6a65991",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "crypto/identity/_script/webauthn.py"
+   ]
+  },
+  "crypto/identity/webauthn/authentication_counter_rollback.json": {
+   "category": "crypto/identity/webauthn",
+   "description": "authentication counter rollback",
+   "expect": "hostile",
+   "tags": [
+    "replay"
+   ],
+   "size": 675,
+   "sha256": "cd2b593cbd6bf56771270638c63b48120f5b607c9c68a4270d2860b02afc7677",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "crypto/identity/_script/webauthn.py"
+   ]
+  },
+  "crypto/identity/webauthn/authentication_wrong_origin.json": {
+   "category": "crypto/identity/webauthn",
+   "description": "authentication wrong origin",
+   "expect": "hostile",
+   "tags": [
+    "phishing"
+   ],
+   "size": 695,
+   "sha256": "0ee9e6107a5e07c67b667690d78c2fb1c2c3104203a8f640c6a5de9d8a764055",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "crypto/identity/_script/webauthn.py"
+   ]
+  },
+  "crypto/identity/webauthn/expected.json": {
+   "category": "crypto/identity/webauthn",
+   "description": "expected",
+   "expect": "valid",
+   "tags": [],
+   "size": 1549,
+   "sha256": "27268b3e6354c65b44d3db096721b8c8f77dffc6565be3ab2492ff4cbcaf8931",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "crypto/identity/_script/otp.py",
+    "crypto/identity/_script/webauthn.py"
+   ]
+  },
+  "crypto/identity/webauthn/registration_fido_u2f.json": {
+   "category": "crypto/identity/webauthn",
+   "description": "registration fido u2f",
+   "expect": "valid",
+   "tags": [],
+   "size": 1489,
+   "sha256": "8b8abdbdd2cbffb67ca1d0bc72ccbafea1a4b00a78690263dbbc6e0deffc6749",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "crypto/identity/_script/webauthn.py"
+   ]
+  },
+  "crypto/identity/webauthn/registration_none.json": {
+   "category": "crypto/identity/webauthn",
+   "description": "registration none",
+   "expect": "valid",
+   "tags": [],
+   "size": 782,
+   "sha256": "94bc59edd6c5c9beda63d06f988442c3169e8c0681978eb783485a3d89ed85cd",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "crypto/identity/_script/webauthn.py"
+   ]
+  },
+  "crypto/identity/webauthn/registration_packed_self.json": {
+   "category": "crypto/identity/webauthn",
+   "description": "registration packed self",
+   "expect": "valid",
+   "tags": [],
+   "size": 893,
+   "sha256": "b8ca56f2b8ab030afb19b36c5a7c5f47ec8a9b9de45373e935b9b407fdb03299",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "crypto/identity/_script/webauthn.py"
+   ]
+  },
+  "crypto/identity/webauthn/registration_packed_x5c.json": {
+   "category": "crypto/identity/webauthn",
+   "description": "registration packed x5c",
+   "expect": "valid",
+   "tags": [],
+   "size": 2117,
+   "sha256": "edee773e157d570769db888b317c65e8fbe63aef32fabb5ecbd8f1780d4ba44f",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "crypto/identity/_script/webauthn.py"
    ]
   },
   "crypto/kerberos/krb5.conf": {

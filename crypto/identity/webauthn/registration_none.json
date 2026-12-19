@@ -1,0 +1,14 @@
+{
+  "id": "afMOKB_WXzbY9bvqygfX7KP2V5aoF2W5lfChr_bJK4o",
+  "rawId": "afMOKB_WXzbY9bvqygfX7KP2V5aoF2W5lfChr_bJK4o",
+  "type": "public-key",
+  "authenticatorAttachment": "cross-platform",
+  "clientExtensionResults": {},
+  "response": {
+    "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uY3JlYXRlIiwiY2hhbGxlbmdlIjoieURiTFhIQ1pieVVSQUlUYnhqX0g0allqeWNtdzJjTlNPV09vbW1kdUc5ayIsIm9yaWdpbiI6Imh0dHBzOi8vdGVzdC1maWxlcy5leGFtcGxlIiwiY3Jvc3NPcmlnaW4iOmZhbHNlfQ",
+    "attestationObject": "o2NmbXRkbm9uZWdhdHRTdG10oGhhdXRoRGF0YVik6GkQJR8TWk5fg-7Bp8oFAA9lXCyuUZN_cni0SIUnRSlFAAAAAH5X8R4AAAAAAAAAAAAAAAAAIGnzDigf1l822PW76soH1-yj9leWqBdluZXwoa_2ySuKpQECAyYgASFYIBbeSW9OVPYTP-za0RMyAzYj37nny8mD48LU_gSdCnkXIlggteDwqz1P7YF4YsQUHxiUrJ1ewzEIaJ1tRTNy7LJh81w",
+    "transports": [
+      "usb"
+    ]
+  }
+}

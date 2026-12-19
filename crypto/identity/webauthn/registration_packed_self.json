@@ -1,0 +1,14 @@
+{
+  "id": "afMOKB_WXzbY9bvqygfX7KP2V5aoF2W5lfChr_bJK4o",
+  "rawId": "afMOKB_WXzbY9bvqygfX7KP2V5aoF2W5lfChr_bJK4o",
+  "type": "public-key",
+  "authenticatorAttachment": "cross-platform",
+  "clientExtensionResults": {},
+  "response": {
+    "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uY3JlYXRlIiwiY2hhbGxlbmdlIjoieURiTFhIQ1pieVVSQUlUYnhqX0g0allqeWNtdzJjTlNPV09vbW1kdUc5ayIsIm9yaWdpbiI6Imh0dHBzOi8vdGVzdC1maWxlcy5leGFtcGxlIiwiY3Jvc3NPcmlnaW4iOmZhbHNlfQ",
+    "attestationObject": "o2NmbXRmcGFja2VkZ2F0dFN0bXSiY2FsZyZjc2lnWEYwRAIgOwgiFSpDqPe0Q68RbFuL204jnyH2zIN9Xw3wdG-KpVwCIFpfNxkSn7KlqvcuV-zjq2qCdfo-xak_PuDHCeS9HTI9aGF1dGhEYXRhWKToaRAlHxNaTl-D7sGnygUAD2VcLK5Rk39yeLRIhSdFKUUAAAAAflfxHgAAAAAAAAAAAAAAAAAgafMOKB_WXzbY9bvqygfX7KP2V5aoF2W5lfChr_bJK4qlAQIDJiABIVggFt5Jb05U9hM_7NrREzIDNiPfuefLyYPjwtT-BJ0KeRciWCC14PCrPU_tgXhixBQfGJSsnV7DMQhonW1FM3LssmHzXA",
+    "transports": [
+      "usb"
+    ]
+  }
+}
