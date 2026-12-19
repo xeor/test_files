@@ -232,10 +232,12 @@ Folders starting with `_` hold metadata used to generate the files next to them:
   - `type/` - WAV, AIFF, FLAC, MP3, MP2, Ogg Vorbis, Opus, AAC and ALAC (M4A), AC-3, E-AC-3, WMA, AU, CAF, W64, TTA, WavPack, MKA, raw s16le, MIDI, iLBC in CAF (Core Audio only, ffmpeg refuses it), DSD64 as DSF and DSDIFF (0.1 s), C major scale as MOD, XM and IT (one looped sine sample), SoundFont 2 (`sine.sf2`)
 - `text/`
   - `doc/` - DOCX, DOC (Word 97, via textutil), ODT, PPTX, ODP, RTF, HTML, Markdown, PostScript, EPS, XPS, VSDX (minimal, untested in Visio)
+    - `_script/container.sh text`: LaTeX + BibTeX (`lorem.tex`, `lorem.bib`, `lorem_latex.pdf`), reStructuredText, AsciiDoc, Org, man page (`lorem.1`), DjVu with text layer, PPT, PPS, DOT, DOTX, ODG, Flat ODF (`.fodt`, `.fodp`), OOXML Strict DOCX (by hand), CHM
   - `edge_case/`
     - PDF: JavaScript on open, Launch action, link text differs from URI, embedded file, AcroForm fields, hidden white text (prompt injection), incremental update that changes the amount, content changed after a PAdES signature, broken xref, no `%%EOF`, 1000 pages
     - text: invalid UTF-8 (overlong, surrogates, truncated), CESU-8, mojibake (once and twice), NFC/NFD/NFKC/NFKD, Zalgo, 10k-character word, `naughty_strings.txt` (reserved words, numbers, whitespace, Unicode, control characters, injection)
     - macros (harmless MsgBox/alert): `.docm` (AutoOpen, Document_Open) and `.xlsm` (Workbook_Open, Auto_Open) with a hand-built `vbaProject.bin` (olevba-verified, untested in Office), ODT with LibreOffice Basic on open, SYLK Excel 4.0 `Auto_Open`, `.iqy` web query
+    - LaTeX: `\write18` shell escape (`echo`) and `\input{/etc/passwd}`; pdflatex results per `shell_escape`/`openin_any` in `expected.json` (default `openin_any=a` reads it)
     - external content (targets `example.invalid`): DOCX remote template injection, DDEAUTO field (`cmd /k echo`), INCLUDEPICTURE external image, XLSX external workbook link
   - `i18n/` - English -> Norwegian strings with plural and placeholder: gettext `.po`/`.mo`, XLIFF 1.2 and 2.0, Android `strings.xml`, Apple `.strings` and `.xcstrings`, Flutter ARB, Qt `.ts`
   - `pdf/` - PDF/A-2b and tagged PDF/UA-1 (embedded font, not veraPDF-validated), PDF 2.0, dynamic XFA form, linearized, owner password `p4ssw0rd` only (no print/copy), PAdES signature (signer cert from `crypto/certificate/chain` intermediate), scanned page without text layer (OCR)

@@ -1,0 +1,19 @@
+{
+ "text/edge_case/latex_write18_shell_escape_echo.tex": {
+  "tex": "pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian)",
+  "pdflatex default (shell_escape=p, restricted)": "disabled (restricted)",
+  "pdflatex -no-shell-escape": "disabled",
+  "pdflatex -shell-escape": "executed"
+ },
+ "text/edge_case/latex_input_etc_passwd.tex": {
+  "tex": "pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian)",
+  "pdflatex default (openin_any=a)": {
+   "/etc/passwd in PDF": true,
+   "first error": null
+  },
+  "pdflatex openin_any=p": {
+   "/etc/passwd in PDF": false,
+   "first error": "! LaTeX Error: File `/etc/passwd.tex' not found."
+  }
+ }
+}
