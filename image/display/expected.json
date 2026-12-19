@@ -816,7 +816,7 @@
   "use": "ANSI contrast: mean of white cells / mean of black cells"
  },
  "checkerboard_1px_1920x1080.png": {
-  "use": "scaling: any resampling turns it grey or moir\u00e9"
+  "use": "scaling: any resampling turns it grey or moiré"
  },
  "line_pairs_vertical_1px_1920x1080.png": {
   "period px": 2
@@ -907,5 +907,38 @@
  "geometric_test_card_2160p_3840x2160.png": {
   "contents": "grid every 120 px (scaled), centre circle, colour bars W Y C G M R B K, grey ramp, bursts of period 8/6/4/3/2 px",
   "note": "original layout, not a broadcast card"
+ },
+ "motion_frame_skip_60hz_1280x720.mp4": {
+  "ffprobe r_frame_rate,frames": "60/1,120",
+  "bar": "32 px white bar moving 960 px/s (16 px/frame at 60 Hz, 8 at 120, 6.67 at 144) over a 40 px ruler",
+  "frame cells": "one cell per frame of a second; the current one is yellow. A photo with a long exposure shows a contiguous run; a gap or a double-bright cell is a skipped or repeated frame",
+  "duration": "2 s, loops"
+ },
+ "motion_frame_skip_120hz_1280x720.mp4": {
+  "ffprobe r_frame_rate,frames": "120/1,240",
+  "bar": "32 px white bar moving 960 px/s (16 px/frame at 60 Hz, 8 at 120, 6.67 at 144) over a 40 px ruler",
+  "frame cells": "one cell per frame of a second; the current one is yellow. A photo with a long exposure shows a contiguous run; a gap or a double-bright cell is a skipped or repeated frame",
+  "duration": "2 s, loops"
+ },
+ "motion_frame_skip_144hz_1280x720.mp4": {
+  "ffprobe r_frame_rate,frames": "144/1,288",
+  "bar": "32 px white bar moving 960 px/s (16 px/frame at 60 Hz, 8 at 120, 6.67 at 144) over a 40 px ruler",
+  "frame cells": "one cell per frame of a second; the current one is yellow. A photo with a long exposure shows a contiguous run; a gap or a double-bright cell is a skipped or repeated frame",
+  "duration": "2 s, loops"
+ },
+ "motion_frame_skip_60hz_1280x720.png": {
+  "bar": "32 px white bar moving 960 px/s (16 px/frame at 60 Hz, 8 at 120, 6.67 at 144) over a 40 px ruler",
+  "frame cells": "one cell per frame of a second; the current one is yellow. A photo with a long exposure shows a contiguous run; a gap or a double-bright cell is a skipped or repeated frame",
+  "duration": "2 s, loops",
+  "fcTL delay": "1/60 s exactly",
+  "frames": 120
+ },
+ "motion_frame_skip_60hz_1280x720.webp": {
+  "bar": "32 px white bar moving 960 px/s (16 px/frame at 60 Hz, 8 at 120, 6.67 at 144) over a 40 px ruler",
+  "frame cells": "one cell per frame of a second; the current one is yellow. A photo with a long exposure shows a contiguous run; a gap or a double-bright cell is a skipped or repeated frame",
+  "duration": "2 s, loops",
+  "delay": "17 ms (WebP has integer ms delays)",
+  "frames": 120,
+  "note": "browsers clamp short delays; only the MP4s test refresh rates reliably"
  }
 }
