@@ -42,6 +42,7 @@
   "crypto/certificate": "X.509 certificates",
   "crypto/certificate/chain": "Root -> intermediate -> leaf chain for test-files.example",
   "crypto/certificate/invalid": "Certificates that must fail validation",
+  "crypto/signature": "Release artefact with checksum files and detached signatures; tampered copy fails all",
   "crypto/keystore": "PKCS#12 variants, encrypted PKCS#8, JKS, PKCS#11 URIs",
   "crypto/certificate/pki": "CRL, OCSP, RFC 3161 timestamp, CMS, Certificate Transparency, cross-signing, attribute certificate",
   "crypto/certificate/pqc": "Post-quantum certificates (ML-DSA, SLH-DSA, ML-KEM)",
@@ -12221,6 +12222,193 @@
    "generator": [
     "crypto/openpgp/_script/Containerfile",
     "crypto/openpgp/_script/openpgp.sh"
+   ]
+  },
+  "crypto/signature/B2SUMS": {
+   "category": "crypto/signature",
+   "description": "B2SUMS",
+   "expect": "valid",
+   "tags": [],
+   "size": 154,
+   "sha256": "759a581c1e55bbe93ec31a2f052b0faa5925b0a37eda71d0cc617d932f992440",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "",
+   "generator": [
+    "crypto/signature/_script/signatures.py"
+   ]
+  },
+  "crypto/signature/SHA256SUMS": {
+   "category": "crypto/signature",
+   "description": "SHA256SUMS",
+   "expect": "valid",
+   "tags": [],
+   "size": 90,
+   "sha256": "e35da53945cd34a3c66180ad84653385ff077fa81e239ab453a1c04d081471d9",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "",
+   "generator": [
+    "crypto/signature/_script/signatures.py"
+   ]
+  },
+  "crypto/signature/SHA256SUMS_binary_mode": {
+   "category": "crypto/signature",
+   "description": "SHA256SUMS binary mode",
+   "expect": "valid",
+   "tags": [],
+   "size": 90,
+   "sha256": "d4b8434ca47a3533c4c3a30cd6bf8504a2aa0bec6f9b364e60582ccffa8cbffb",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "",
+   "generator": [
+    "crypto/signature/_script/signatures.py"
+   ]
+  },
+  "crypto/signature/SHA256SUMS_bsd_tag": {
+   "category": "crypto/signature",
+   "description": "SHA256SUMS bsd tag",
+   "expect": "valid",
+   "tags": [],
+   "size": 100,
+   "sha256": "c4175e0d6aaa0247e3778bd53b242e6ac8692d1be303328dc8ff01903913a94a",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "",
+   "generator": [
+    "crypto/signature/_script/signatures.py"
+   ]
+  },
+  "crypto/signature/SHA256SUMS_mismatch": {
+   "category": "crypto/signature",
+   "description": "SHA256SUMS mismatch",
+   "expect": "broken",
+   "tags": [
+    "checksum"
+   ],
+   "size": 90,
+   "sha256": "03f57cf345a2ea25a4190d801d5a01c5f34ef02c857eb63caf6df6e6e7dbbd23",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "",
+   "generator": [
+    "crypto/signature/_script/signatures.py"
+   ]
+  },
+  "crypto/signature/SHA512SUMS": {
+   "category": "crypto/signature",
+   "description": "SHA512SUMS",
+   "expect": "valid",
+   "tags": [],
+   "size": 154,
+   "sha256": "41360beccc3c50031ea3cf9e73074ec2bab42e75d74e5caf59fda1274ec58929",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "",
+   "generator": [
+    "crypto/signature/_script/signatures.py"
+   ]
+  },
+  "crypto/signature/SRI.txt": {
+   "category": "crypto/signature",
+   "description": "SRI",
+   "expect": "valid",
+   "tags": [],
+   "size": 168,
+   "sha256": "25a68547a47d8f601685e9ee0d20a3da652bf55cf9261e6afea19bd13889caf1",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "txt",
+   "generator": [
+    "crypto/signature/_script/signatures.py"
+   ]
+  },
+  "crypto/signature/allowed_signers": {
+   "category": "crypto/signature",
+   "description": "allowed signers",
+   "expect": "valid",
+   "tags": [],
+   "size": 118,
+   "sha256": "1f5543a4354f1b0a6c11702ea4fa41672ab9906af5e230ea56b4e49f517fe796",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "",
+   "generator": [
+    "crypto/signature/_script/signatures.py"
+   ]
+  },
+  "crypto/signature/cosign.pub": {
+   "category": "crypto/signature",
+   "description": "cosign",
+   "expect": "valid",
+   "tags": [],
+   "size": 178,
+   "sha256": "56d47cdd19bd7f542b3392184989287ab25a7409ecc89107881af24a4ed7963f",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "pub",
+   "generator": [
+    "crypto/signature/_script/signatures.py"
+   ]
+  },
+  "crypto/signature/test-files-1.0.0.tar.gz": {
+   "category": "crypto/signature",
+   "description": "test-files-1",
+   "expect": "valid",
+   "tags": [],
+   "size": 410,
+   "sha256": "3eaef548a1496044e5d9cfde273c2f08aa6a57822cdc41e3c7fcf623cc62ff44",
+   "mime": "application/gzip",
+   "format": "gzip compressed data, original size modulo 2^32 10240",
+   "extension": "gz",
+   "generator": [
+    "crypto/signature/_script/signatures.py"
+   ]
+  },
+  "crypto/signature/test-files-1.0.0.tar.gz.sigstore.json": {
+   "category": "crypto/signature",
+   "description": "test-files-1.0.0.tar.gz.sigstore",
+   "expect": "valid",
+   "tags": [],
+   "size": 383,
+   "sha256": "af55600c3ce8b0805f651c12ab5d187c63bd2fad874a7912340208a15e8c210a",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "crypto/signature/_script/signatures.py"
+   ]
+  },
+  "crypto/signature/test-files-1.0.0.tar.gz.sshsig": {
+   "category": "crypto/signature",
+   "description": "test-files-1.0.0.tar.gz.sshsig",
+   "expect": "valid",
+   "tags": [],
+   "size": 294,
+   "sha256": "ed64b36b7931759124847b2611ce43623abcbdfa8a7a8c5c46e5c5550dc38f8f",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "sshsig",
+   "generator": [
+    "crypto/signature/_script/signatures.py"
+   ]
+  },
+  "crypto/signature/test-files-1.0.0_tampered.tar.gz": {
+   "category": "crypto/signature",
+   "description": "test-files-1.0.0 tampered",
+   "expect": "broken",
+   "tags": [
+    "signature",
+    "tampering"
+   ],
+   "size": 410,
+   "sha256": "5e6069477cff6444cc3c1368f50f0a0599dcd18d34a32d2e7d6055f939782ddf",
+   "mime": "application/gzip",
+   "format": "gzip compressed data, original size modulo 2^32 10240",
+   "extension": "gz",
+   "generator": [
+    "crypto/signature/_script/signatures.py"
    ]
   },
   "crypto/ssh/authorized_keys": {
