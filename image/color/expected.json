@@ -1,0 +1,174 @@
+{
+ "near_black_steps_0_20_1344x64.png": {
+  "levels left to right": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20
+  ],
+  "patch width": 64
+ },
+ "near_white_steps_235_255_1344x64.png": {
+  "levels left to right": [
+   235,
+   236,
+   237,
+   238,
+   239,
+   240,
+   241,
+   242,
+   243,
+   244,
+   245,
+   246,
+   247,
+   248,
+   249,
+   250,
+   251,
+   252,
+   253,
+   254,
+   255
+  ],
+  "patch width": 64
+ },
+ "pluge_bt814_limited_range_640x480.png": {
+  "background": 16,
+  "bars x 120-180, 220-280, 320-380": [
+   12,
+   20,
+   24
+  ],
+  "white x 460-580 y 80-200": 235,
+  "note": "limited-range code values stored as full-range PNG; a viewer must not expand them"
+ },
+ "gradient_gray_10bit_sbit_1024x64.png": {
+  "significant bits": 10,
+  "columns": 1024,
+  "stored": "level << 6 in 16 bit",
+  "step per column": 1.0
+ },
+ "gradient_gray_10bit_1024x64.tif": {
+  "significant bits": 10,
+  "columns": 1024,
+  "stored": "level << 6 in 16 bit",
+  "step per column": 1.0
+ },
+ "gradient_gray_12bit_sbit_4096x64.png": {
+  "significant bits": 12,
+  "columns": 4096,
+  "stored": "level << 4 in 16 bit",
+  "step per column": 1.0
+ },
+ "gradient_gray_12bit_4096x64.tif": {
+  "significant bits": 12,
+  "columns": 4096,
+  "stored": "level << 4 in 16 bit",
+  "step per column": 1.0
+ },
+ "gradient_gray_16bit_sbit_4096x64.png": {
+  "significant bits": 16,
+  "columns": 4096,
+  "stored": "level << 0 in 16 bit",
+  "step per column": 16.003663003663004
+ },
+ "gradient_gray_16bit_4096x64.tif": {
+  "significant bits": 16,
+  "columns": 4096,
+  "stored": "level << 0 in 16 bit",
+  "step per column": 16.003663003663004
+ },
+ "ramp_100_110_undithered_1024x128.png": {
+  "levels": "100..110, rounded",
+  "bands": 11
+ },
+ "ramp_100_110_dithered_1024x128.png": {
+  "levels": "100..110",
+  "dither": "floor(x + uniform[0,1)), numpy seed 2013"
+ },
+ "ramp_0_255_half_level_noise_1024x128.png": {
+  "levels": "0..255",
+  "noise": "uniform +-0.5 level, numpy seed 2013"
+ },
+ "gamma_per_channel_480x384.png": {
+  "rows (96 px)": [
+   "red",
+   "green",
+   "blue",
+   "grey"
+  ],
+  "column 0": "1-px lines 0/255 (50 % linear)",
+  "columns 1-4 solid value": {
+   "1.8": 174,
+   "2.2": 186,
+   "2.4": 191,
+   "sRGB": 188
+  },
+  "reading": "the matching solid is the display/viewer gamma"
+ },
+ "ramp_linear_light_gama_1.0_1024x64.png": {
+  "content": "linear light 0..1, 16 bit",
+  "gAMA": 1.0,
+  "reading": "looks like the sRGB ramp only if the viewer honours gAMA; otherwise too dark"
+ },
+ "ramp_srgb_encoded_srgb_chunk_1024x64.png": {
+  "content": "same light, sRGB encoded, 16 bit",
+  "sRGB rendering intent": "perceptual"
+ },
+ "grey_card_18_percent_512x512.png": {
+  "linear": 0.18,
+  "sRGB 8 bit": 118
+ },
+ "grey_card_18_percent_16bit_512x512.png": {
+  "linear": 0.18,
+  "sRGB 16 bit": 30235
+ },
+ "zone_system_11_steps_704x64.png": {
+  "zones 0-X sRGB 8 bit": [
+   0,
+   27,
+   41,
+   60,
+   85,
+   118,
+   162,
+   221,
+   255,
+   255,
+   255
+  ],
+  "linear": [
+   0.0,
+   0.01125,
+   0.0225,
+   0.045,
+   0.09,
+   0.18,
+   0.36,
+   0.72,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "note": "zone IX and above clip at 1.0"
+ }
+}
