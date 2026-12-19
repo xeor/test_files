@@ -49,6 +49,8 @@
   "crypto/certificate/variants": "Valid but unusual certificates",
   "crypto/encrypted": "Encrypted files (gpg, age, sops, KeePass, openssl enc)",
   "crypto/hash": "Password hashes of p4ssw0rd",
+  "crypto/identity": "Identity and authentication objects",
+  "crypto/identity/otp": "HOTP/TOTP test vectors (RFC 4226, RFC 6238, otpauth QR secret) in expected.json",
   "crypto/kerberos": "Keytab, ccache and krb5.conf for the principals in the Kerberos capture",
   "crypto/key": "Private and public keys",
   "crypto/openpgp": "OpenPGP keys, signatures and encrypted messages",
@@ -11265,6 +11267,20 @@
    "password": "p4ssw0rd",
    "generator": [
     "crypto/hash/_script/hashes.py"
+   ]
+  },
+  "crypto/identity/otp/expected.json": {
+   "category": "crypto/identity/otp",
+   "description": "expected",
+   "expect": "valid",
+   "tags": [],
+   "size": 6249,
+   "sha256": "0f2850021d363accf64e89a71cdc0f23da318fdc086cabbf79346065fffaeea1",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "crypto/identity/_script/otp.py"
    ]
   },
   "crypto/kerberos/krb5.conf": {

@@ -62,6 +62,8 @@ CATEGORIES = {
     'crypto/certificate/variants': 'Valid but unusual certificates',
     'crypto/encrypted': 'Encrypted files (gpg, age, sops, KeePass, openssl enc)',
     'crypto/hash': 'Password hashes of p4ssw0rd',
+    'crypto/identity': 'Identity and authentication objects',
+    'crypto/identity/otp': 'HOTP/TOTP test vectors (RFC 4226, RFC 6238, otpauth QR secret) in expected.json',
     'crypto/kerberos': 'Keytab, ccache and krb5.conf for the principals in the Kerberos capture',
     'crypto/key': 'Private and public keys',
     'crypto/openpgp': 'OpenPGP keys, signatures and encrypted messages',
