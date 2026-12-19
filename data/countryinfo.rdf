@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:ex="https://test-files.example/countryinfo/"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:schema="https://schema.org/"
+>
+  <rdf:Description rdf:about="https://test-files.example/countryinfo/language/portuguese">
+    <rdf:type rdf:resource="https://schema.org/Language"/>
+    <schema:name>portuguese</schema:name>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://test-files.example/countryinfo/language/zhuang">
+    <rdf:type rdf:resource="https://schema.org/Language"/>
+    <schema:name>zhuang</schema:name>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://test-files.example/countryinfo/country/india">
+    <rdf:type rdf:resource="https://schema.org/Country"/>
+    <schema:name>india</schema:name>
+    <ex:population rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1210569573</ex:population>
+    <ex:dataAge rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2011-03-01</ex:dataAge>
+    <schema:knowsLanguage rdf:resource="https://test-files.example/countryinfo/language/hindi"/>
+    <schema:knowsLanguage rdf:resource="https://test-files.example/countryinfo/language/english"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://test-files.example/countryinfo/language/hindi">
+    <rdf:type rdf:resource="https://schema.org/Language"/>
+    <schema:name>hindi</schema:name>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://test-files.example/countryinfo/country/indonesia">
+    <rdf:type rdf:resource="https://schema.org/Country"/>
+    <schema:name>indonesia</schema:name>
+    <ex:population rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">237641326</ex:population>
+    <ex:dataAge rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2010-05-01</ex:dataAge>
+    <schema:knowsLanguage rdf:resource="https://test-files.example/countryinfo/language/indonesian"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://test-files.example/countryinfo/language/chinese">
+    <rdf:type rdf:resource="https://schema.org/Language"/>
+    <schema:name>chinese</schema:name>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://test-files.example/countryinfo/country/usa">
+    <rdf:type rdf:resource="https://schema.org/Country"/>
+    <schema:name>usa</schema:name>
+    <ex:population rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">316116000</ex:population>
+    <ex:dataAge rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2013-06-25</ex:dataAge>
+    <schema:knowsLanguage rdf:resource="https://test-files.example/countryinfo/language/english"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://test-files.example/countryinfo/country/brazil">
+    <rdf:type rdf:resource="https://schema.org/Country"/>
+    <schema:name>brazil</schema:name>
+    <ex:population rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">193946886</ex:population>
+    <ex:dataAge rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2012-07-01</ex:dataAge>
+    <schema:knowsLanguage rdf:resource="https://test-files.example/countryinfo/language/portuguese"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://test-files.example/countryinfo/language/indonesian">
+    <rdf:type rdf:resource="https://schema.org/Language"/>
+    <schema:name>indonesian</schema:name>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://test-files.example/countryinfo/language/uyghur">
+    <rdf:type rdf:resource="https://schema.org/Language"/>
+    <schema:name>uyghur</schema:name>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://test-files.example/countryinfo/country/china">
+    <rdf:type rdf:resource="https://schema.org/Country"/>
+    <schema:name>china</schema:name>
+    <ex:population rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">135404000</ex:population>
+    <ex:dataAge rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2012-12-31</ex:dataAge>
+    <schema:knowsLanguage rdf:resource="https://test-files.example/countryinfo/language/chinese"/>
+    <schema:knowsLanguage rdf:resource="https://test-files.example/countryinfo/language/mongolian"/>
+    <schema:knowsLanguage rdf:resource="https://test-files.example/countryinfo/language/tibetan"/>
+    <schema:knowsLanguage rdf:resource="https://test-files.example/countryinfo/language/uyghur"/>
+    <schema:knowsLanguage rdf:resource="https://test-files.example/countryinfo/language/zhuang"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://test-files.example/countryinfo/language/mongolian">
+    <rdf:type rdf:resource="https://schema.org/Language"/>
+    <schema:name>mongolian</schema:name>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://test-files.example/countryinfo/language/english">
+    <rdf:type rdf:resource="https://schema.org/Language"/>
+    <schema:name>english</schema:name>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://test-files.example/countryinfo/language/tibetan">
+    <rdf:type rdf:resource="https://schema.org/Language"/>
+    <schema:name>tibetan</schema:name>
+  </rdf:Description>
+</rdf:RDF>

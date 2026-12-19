@@ -1,0 +1,28 @@
+digraph countryinfo {
+  rankdir=LR;
+  node [shape=box];
+  "china" [kind=country, population=135404000, data_age="2012-12-31"];
+  "india" [kind=country, population=1210569573, data_age="2011-03-01"];
+  "usa" [kind=country, population=316116000, data_age="2013-06-25"];
+  "indonesia" [kind=country, population=237641326, data_age="2010-05-01"];
+  "brazil" [kind=country, population=193946886, data_age="2012-07-01"];
+  "chinese" [kind=language, shape=ellipse];
+  "english" [kind=language, shape=ellipse];
+  "hindi" [kind=language, shape=ellipse];
+  "indonesian" [kind=language, shape=ellipse];
+  "mongolian" [kind=language, shape=ellipse];
+  "portuguese" [kind=language, shape=ellipse];
+  "tibetan" [kind=language, shape=ellipse];
+  "uyghur" [kind=language, shape=ellipse];
+  "zhuang" [kind=language, shape=ellipse];
+  "china" -> "chinese" [relation=speaks];
+  "china" -> "mongolian" [relation=speaks];
+  "china" -> "tibetan" [relation=speaks];
+  "china" -> "uyghur" [relation=speaks];
+  "china" -> "zhuang" [relation=speaks];
+  "india" -> "hindi" [relation=speaks];
+  "india" -> "english" [relation=speaks];
+  "usa" -> "english" [relation=speaks];
+  "indonesia" -> "indonesian" [relation=speaks];
+  "brazil" -> "portuguese" [relation=speaks];
+}

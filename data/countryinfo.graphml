@@ -1,0 +1,90 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d4" for="edge" attr.name="relation" attr.type="string"/>
+<key id="d3" for="node" attr.name="data_age" attr.type="string"/>
+<key id="d2" for="node" attr.name="population" attr.type="long"/>
+<key id="d1" for="node" attr.name="kind" attr.type="string"/>
+<key id="d0" for="graph" attr.name="name" attr.type="string"/>
+<graph edgedefault="directed"><data key="d0">countryinfo</data>
+<node id="china">
+  <data key="d1">country</data>
+  <data key="d2">135404000</data>
+  <data key="d3">2012-12-31</data>
+</node>
+<node id="chinese">
+  <data key="d1">language</data>
+</node>
+<node id="mongolian">
+  <data key="d1">language</data>
+</node>
+<node id="tibetan">
+  <data key="d1">language</data>
+</node>
+<node id="uyghur">
+  <data key="d1">language</data>
+</node>
+<node id="zhuang">
+  <data key="d1">language</data>
+</node>
+<node id="india">
+  <data key="d1">country</data>
+  <data key="d2">1210569573</data>
+  <data key="d3">2011-03-01</data>
+</node>
+<node id="hindi">
+  <data key="d1">language</data>
+</node>
+<node id="english">
+  <data key="d1">language</data>
+</node>
+<node id="usa">
+  <data key="d1">country</data>
+  <data key="d2">316116000</data>
+  <data key="d3">2013-06-25</data>
+</node>
+<node id="indonesia">
+  <data key="d1">country</data>
+  <data key="d2">237641326</data>
+  <data key="d3">2010-05-01</data>
+</node>
+<node id="indonesian">
+  <data key="d1">language</data>
+</node>
+<node id="brazil">
+  <data key="d1">country</data>
+  <data key="d2">193946886</data>
+  <data key="d3">2012-07-01</data>
+</node>
+<node id="portuguese">
+  <data key="d1">language</data>
+</node>
+<edge source="china" target="chinese">
+  <data key="d4">speaks</data>
+</edge>
+<edge source="china" target="mongolian">
+  <data key="d4">speaks</data>
+</edge>
+<edge source="china" target="tibetan">
+  <data key="d4">speaks</data>
+</edge>
+<edge source="china" target="uyghur">
+  <data key="d4">speaks</data>
+</edge>
+<edge source="china" target="zhuang">
+  <data key="d4">speaks</data>
+</edge>
+<edge source="india" target="hindi">
+  <data key="d4">speaks</data>
+</edge>
+<edge source="india" target="english">
+  <data key="d4">speaks</data>
+</edge>
+<edge source="usa" target="english">
+  <data key="d4">speaks</data>
+</edge>
+<edge source="indonesia" target="indonesian">
+  <data key="d4">speaks</data>
+</edge>
+<edge source="brazil" target="portuguese">
+  <data key="d4">speaks</data>
+</edge>
+</graph></graphml>

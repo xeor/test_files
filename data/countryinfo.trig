@@ -1,0 +1,68 @@
+@prefix ex: <https://test-files.example/countryinfo/> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://test-files.example/countryinfo/graph/countryinfo> {
+    <https://test-files.example/countryinfo/country/brazil> a schema:Country ;
+        schema:knowsLanguage <https://test-files.example/countryinfo/language/portuguese> ;
+        schema:name "brazil" ;
+        ex:dataAge "2012-07-01"^^xsd:date ;
+        ex:population 193946886 .
+
+    <https://test-files.example/countryinfo/country/china> a schema:Country ;
+        schema:knowsLanguage <https://test-files.example/countryinfo/language/chinese>,
+            <https://test-files.example/countryinfo/language/mongolian>,
+            <https://test-files.example/countryinfo/language/tibetan>,
+            <https://test-files.example/countryinfo/language/uyghur>,
+            <https://test-files.example/countryinfo/language/zhuang> ;
+        schema:name "china" ;
+        ex:dataAge "2012-12-31"^^xsd:date ;
+        ex:population 135404000 .
+
+    <https://test-files.example/countryinfo/country/india> a schema:Country ;
+        schema:knowsLanguage <https://test-files.example/countryinfo/language/english>,
+            <https://test-files.example/countryinfo/language/hindi> ;
+        schema:name "india" ;
+        ex:dataAge "2011-03-01"^^xsd:date ;
+        ex:population 1210569573 .
+
+    <https://test-files.example/countryinfo/country/indonesia> a schema:Country ;
+        schema:knowsLanguage <https://test-files.example/countryinfo/language/indonesian> ;
+        schema:name "indonesia" ;
+        ex:dataAge "2010-05-01"^^xsd:date ;
+        ex:population 237641326 .
+
+    <https://test-files.example/countryinfo/country/usa> a schema:Country ;
+        schema:knowsLanguage <https://test-files.example/countryinfo/language/english> ;
+        schema:name "usa" ;
+        ex:dataAge "2013-06-25"^^xsd:date ;
+        ex:population 316116000 .
+
+    <https://test-files.example/countryinfo/language/chinese> a schema:Language ;
+        schema:name "chinese" .
+
+    <https://test-files.example/countryinfo/language/hindi> a schema:Language ;
+        schema:name "hindi" .
+
+    <https://test-files.example/countryinfo/language/indonesian> a schema:Language ;
+        schema:name "indonesian" .
+
+    <https://test-files.example/countryinfo/language/mongolian> a schema:Language ;
+        schema:name "mongolian" .
+
+    <https://test-files.example/countryinfo/language/portuguese> a schema:Language ;
+        schema:name "portuguese" .
+
+    <https://test-files.example/countryinfo/language/tibetan> a schema:Language ;
+        schema:name "tibetan" .
+
+    <https://test-files.example/countryinfo/language/uyghur> a schema:Language ;
+        schema:name "uyghur" .
+
+    <https://test-files.example/countryinfo/language/zhuang> a schema:Language ;
+        schema:name "zhuang" .
+
+    <https://test-files.example/countryinfo/language/english> a schema:Language ;
+        schema:name "english" .
+}
+

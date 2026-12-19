@@ -1,0 +1,256 @@
+[
+  {
+    "@id": "https://test-files.example/countryinfo/country/china",
+    "@type": [
+      "https://schema.org/Country"
+    ],
+    "https://schema.org/knowsLanguage": [
+      {
+        "@id": "https://test-files.example/countryinfo/language/chinese"
+      },
+      {
+        "@id": "https://test-files.example/countryinfo/language/mongolian"
+      },
+      {
+        "@id": "https://test-files.example/countryinfo/language/tibetan"
+      },
+      {
+        "@id": "https://test-files.example/countryinfo/language/uyghur"
+      },
+      {
+        "@id": "https://test-files.example/countryinfo/language/zhuang"
+      }
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "china"
+      }
+    ],
+    "https://test-files.example/countryinfo/dataAge": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2012-12-31"
+      }
+    ],
+    "https://test-files.example/countryinfo/population": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 135404000
+      }
+    ]
+  },
+  {
+    "@id": "https://test-files.example/countryinfo/language/hindi",
+    "@type": [
+      "https://schema.org/Language"
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "hindi"
+      }
+    ]
+  },
+  {
+    "@id": "https://test-files.example/countryinfo/language/english",
+    "@type": [
+      "https://schema.org/Language"
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "english"
+      }
+    ]
+  },
+  {
+    "@id": "https://test-files.example/countryinfo/country/india",
+    "@type": [
+      "https://schema.org/Country"
+    ],
+    "https://schema.org/knowsLanguage": [
+      {
+        "@id": "https://test-files.example/countryinfo/language/hindi"
+      },
+      {
+        "@id": "https://test-files.example/countryinfo/language/english"
+      }
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "india"
+      }
+    ],
+    "https://test-files.example/countryinfo/dataAge": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2011-03-01"
+      }
+    ],
+    "https://test-files.example/countryinfo/population": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 1210569573
+      }
+    ]
+  },
+  {
+    "@id": "https://test-files.example/countryinfo/language/mongolian",
+    "@type": [
+      "https://schema.org/Language"
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "mongolian"
+      }
+    ]
+  },
+  {
+    "@id": "https://test-files.example/countryinfo/language/zhuang",
+    "@type": [
+      "https://schema.org/Language"
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "zhuang"
+      }
+    ]
+  },
+  {
+    "@id": "https://test-files.example/countryinfo/country/usa",
+    "@type": [
+      "https://schema.org/Country"
+    ],
+    "https://schema.org/knowsLanguage": [
+      {
+        "@id": "https://test-files.example/countryinfo/language/english"
+      }
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "usa"
+      }
+    ],
+    "https://test-files.example/countryinfo/dataAge": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2013-06-25"
+      }
+    ],
+    "https://test-files.example/countryinfo/population": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 316116000
+      }
+    ]
+  },
+  {
+    "@id": "https://test-files.example/countryinfo/language/indonesian",
+    "@type": [
+      "https://schema.org/Language"
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "indonesian"
+      }
+    ]
+  },
+  {
+    "@id": "https://test-files.example/countryinfo/language/uyghur",
+    "@type": [
+      "https://schema.org/Language"
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "uyghur"
+      }
+    ]
+  },
+  {
+    "@id": "https://test-files.example/countryinfo/language/portuguese",
+    "@type": [
+      "https://schema.org/Language"
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "portuguese"
+      }
+    ]
+  },
+  {
+    "@id": "https://test-files.example/countryinfo/country/indonesia",
+    "@type": [
+      "https://schema.org/Country"
+    ],
+    "https://schema.org/knowsLanguage": [
+      {
+        "@id": "https://test-files.example/countryinfo/language/indonesian"
+      }
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "indonesia"
+      }
+    ],
+    "https://test-files.example/countryinfo/dataAge": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2010-05-01"
+      }
+    ],
+    "https://test-files.example/countryinfo/population": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 237641326
+      }
+    ]
+  },
+  {
+    "@id": "https://test-files.example/countryinfo/language/chinese",
+    "@type": [
+      "https://schema.org/Language"
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "chinese"
+      }
+    ]
+  },
+  {
+    "@id": "https://test-files.example/countryinfo/country/brazil",
+    "@type": [
+      "https://schema.org/Country"
+    ],
+    "https://schema.org/knowsLanguage": [
+      {
+        "@id": "https://test-files.example/countryinfo/language/portuguese"
+      }
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "brazil"
+      }
+    ],
+    "https://test-files.example/countryinfo/dataAge": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#date",
+        "@value": "2012-07-01"
+      }
+    ],
+    "https://test-files.example/countryinfo/population": [
+      {
+        "@type": "http://www.w3.org/2001/XMLSchema#integer",
+        "@value": 193946886
+      }
+    ]
+  },
+  {
+    "@id": "https://test-files.example/countryinfo/language/tibetan",
+    "@type": [
+      "https://schema.org/Language"
+    ],
+    "https://schema.org/name": [
+      {
+        "@value": "tibetan"
+      }
+    ]
+  }
+]

@@ -1,0 +1,25 @@
+// countryinfo as a Neo4j Cypher dump: cypher-shell < countryinfo.cypher
+CREATE (:Language {name: 'chinese'});
+CREATE (:Language {name: 'english'});
+CREATE (:Language {name: 'hindi'});
+CREATE (:Language {name: 'indonesian'});
+CREATE (:Language {name: 'mongolian'});
+CREATE (:Language {name: 'portuguese'});
+CREATE (:Language {name: 'tibetan'});
+CREATE (:Language {name: 'uyghur'});
+CREATE (:Language {name: 'zhuang'});
+CREATE (:Country {name: 'china', population: 135404000, data_age: date('2012-12-31')});
+CREATE (:Country {name: 'india', population: 1210569573, data_age: date('2011-03-01')});
+CREATE (:Country {name: 'usa', population: 316116000, data_age: date('2013-06-25')});
+CREATE (:Country {name: 'indonesia', population: 237641326, data_age: date('2010-05-01')});
+CREATE (:Country {name: 'brazil', population: 193946886, data_age: date('2012-07-01')});
+MATCH (c:Country {name: 'china'}), (l:Language {name: 'chinese'}) CREATE (c)-[:SPEAKS]->(l);
+MATCH (c:Country {name: 'china'}), (l:Language {name: 'mongolian'}) CREATE (c)-[:SPEAKS]->(l);
+MATCH (c:Country {name: 'china'}), (l:Language {name: 'tibetan'}) CREATE (c)-[:SPEAKS]->(l);
+MATCH (c:Country {name: 'china'}), (l:Language {name: 'uyghur'}) CREATE (c)-[:SPEAKS]->(l);
+MATCH (c:Country {name: 'china'}), (l:Language {name: 'zhuang'}) CREATE (c)-[:SPEAKS]->(l);
+MATCH (c:Country {name: 'india'}), (l:Language {name: 'hindi'}) CREATE (c)-[:SPEAKS]->(l);
+MATCH (c:Country {name: 'india'}), (l:Language {name: 'english'}) CREATE (c)-[:SPEAKS]->(l);
+MATCH (c:Country {name: 'usa'}), (l:Language {name: 'english'}) CREATE (c)-[:SPEAKS]->(l);
+MATCH (c:Country {name: 'indonesia'}), (l:Language {name: 'indonesian'}) CREATE (c)-[:SPEAKS]->(l);
+MATCH (c:Country {name: 'brazil'}), (l:Language {name: 'portuguese'}) CREATE (c)-[:SPEAKS]->(l);

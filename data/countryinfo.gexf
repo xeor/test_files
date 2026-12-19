@@ -1,0 +1,150 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2013-06-24">
+    <creator>NetworkX 3.7</creator>
+  </meta>
+  <graph defaultedgetype="directed" mode="static" name="countryinfo">
+    <attributes mode="static" class="edge">
+      <attribute id="3" title="relation" type="string" />
+    </attributes>
+    <attributes mode="static" class="node">
+      <attribute id="0" title="kind" type="string" />
+      <attribute id="1" title="population" type="long" />
+      <attribute id="2" title="data_age" type="string" />
+    </attributes>
+    <nodes>
+      <node id="china" label="china">
+        <attvalues>
+          <attvalue for="0" value="country" />
+          <attvalue for="1" value="135404000" />
+          <attvalue for="2" value="2012-12-31" />
+        </attvalues>
+      </node>
+      <node id="chinese" label="chinese">
+        <attvalues>
+          <attvalue for="0" value="language" />
+        </attvalues>
+      </node>
+      <node id="mongolian" label="mongolian">
+        <attvalues>
+          <attvalue for="0" value="language" />
+        </attvalues>
+      </node>
+      <node id="tibetan" label="tibetan">
+        <attvalues>
+          <attvalue for="0" value="language" />
+        </attvalues>
+      </node>
+      <node id="uyghur" label="uyghur">
+        <attvalues>
+          <attvalue for="0" value="language" />
+        </attvalues>
+      </node>
+      <node id="zhuang" label="zhuang">
+        <attvalues>
+          <attvalue for="0" value="language" />
+        </attvalues>
+      </node>
+      <node id="india" label="india">
+        <attvalues>
+          <attvalue for="0" value="country" />
+          <attvalue for="1" value="1210569573" />
+          <attvalue for="2" value="2011-03-01" />
+        </attvalues>
+      </node>
+      <node id="hindi" label="hindi">
+        <attvalues>
+          <attvalue for="0" value="language" />
+        </attvalues>
+      </node>
+      <node id="english" label="english">
+        <attvalues>
+          <attvalue for="0" value="language" />
+        </attvalues>
+      </node>
+      <node id="usa" label="usa">
+        <attvalues>
+          <attvalue for="0" value="country" />
+          <attvalue for="1" value="316116000" />
+          <attvalue for="2" value="2013-06-25" />
+        </attvalues>
+      </node>
+      <node id="indonesia" label="indonesia">
+        <attvalues>
+          <attvalue for="0" value="country" />
+          <attvalue for="1" value="237641326" />
+          <attvalue for="2" value="2010-05-01" />
+        </attvalues>
+      </node>
+      <node id="indonesian" label="indonesian">
+        <attvalues>
+          <attvalue for="0" value="language" />
+        </attvalues>
+      </node>
+      <node id="brazil" label="brazil">
+        <attvalues>
+          <attvalue for="0" value="country" />
+          <attvalue for="1" value="193946886" />
+          <attvalue for="2" value="2012-07-01" />
+        </attvalues>
+      </node>
+      <node id="portuguese" label="portuguese">
+        <attvalues>
+          <attvalue for="0" value="language" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="china" target="chinese" id="0">
+        <attvalues>
+          <attvalue for="3" value="speaks" />
+        </attvalues>
+      </edge>
+      <edge source="china" target="mongolian" id="1">
+        <attvalues>
+          <attvalue for="3" value="speaks" />
+        </attvalues>
+      </edge>
+      <edge source="china" target="tibetan" id="2">
+        <attvalues>
+          <attvalue for="3" value="speaks" />
+        </attvalues>
+      </edge>
+      <edge source="china" target="uyghur" id="3">
+        <attvalues>
+          <attvalue for="3" value="speaks" />
+        </attvalues>
+      </edge>
+      <edge source="china" target="zhuang" id="4">
+        <attvalues>
+          <attvalue for="3" value="speaks" />
+        </attvalues>
+      </edge>
+      <edge source="india" target="hindi" id="5">
+        <attvalues>
+          <attvalue for="3" value="speaks" />
+        </attvalues>
+      </edge>
+      <edge source="india" target="english" id="6">
+        <attvalues>
+          <attvalue for="3" value="speaks" />
+        </attvalues>
+      </edge>
+      <edge source="usa" target="english" id="7">
+        <attvalues>
+          <attvalue for="3" value="speaks" />
+        </attvalues>
+      </edge>
+      <edge source="indonesia" target="indonesian" id="8">
+        <attvalues>
+          <attvalue for="3" value="speaks" />
+        </attvalues>
+      </edge>
+      <edge source="brazil" target="portuguese" id="9">
+        <attvalues>
+          <attvalue for="3" value="speaks" />
+        </attvalues>
+      </edge>
+    </edges>
+  </graph>
+</gexf>
