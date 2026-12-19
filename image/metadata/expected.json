@@ -17,7 +17,44 @@
    "ingredients": [],
    "signer": "Test Files C2PA Signer"
   },
-  "no trust anchor": "Valid"
+  "no trust anchor": "Valid",
+  "exiftool 13.25": {
+   "JUMBF:JUMDType": "6332706100110010800000aa00389b71",
+   "JUMBF:JUMDLabel": "c2pa",
+   "Jpeg2000:C2PAActionsV2Salt": "c142cb194cdde6277f09231d3835a78f",
+   "CBOR:ActionsAction": "c2pa.created",
+   "CBOR:ActionsDigitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia",
+   "Jpeg2000:C2PAThumbnailClaimSalt": "34d4e6613e22a401029a2ed8c83222a5",
+   "Jpeg2000:C2PAThumbnailClaimType": "image/jpeg",
+   "Jpeg2000:C2PAThumbnailClaimData": "(Binary data 43700 bytes, use -b option to extract)",
+   "Jpeg2000:C2PAHashDataSalt": "c7f4b317786630e3a6c8f8804e3c8e4c",
+   "CBOR:ExclusionsStart": 20,
+   "CBOR:ExclusionsLength": 47061,
+   "CBOR:Name": "jumbf manifest",
+   "CBOR:Alg": "sha256",
+   "CBOR:Hash": "(Binary data 32 bytes, use -b option to extract)",
+   "CBOR:Pad": "(Binary data 9 bytes, use -b option to extract)",
+   "CBOR:InstanceID": "xmp.iid:27f65503-f7eb-4d7b-88d1-a345ad5a6638",
+   "CBOR:Claim_Generator_InfoName": "test_files provenance.py",
+   "CBOR:Claim_Generator_InfoVersion": 1,
+   "CBOR:Claim_Generator_InfoOrgContentauthC2Pa_Rs": "0.92.9",
+   "CBOR:Signature": "self#jumbf=/c2pa/urn:c2pa:d677842d-9af2-4112-8bcf-21eb80ed7bf1/c2pa.signature",
+   "CBOR:Created_AssertionsUrl": [
+    "self#jumbf=c2pa.assertions/c2pa.actions.v2",
+    "self#jumbf=c2pa.assertions/c2pa.thumbnail.claim",
+    "self#jumbf=c2pa.assertions/c2pa.hash.data"
+   ],
+   "CBOR:Created_AssertionsHash": [
+    "(Binary data 32 bytes, use -b option to extract)",
+    "(Binary data 32 bytes, use -b option to extract)",
+    "(Binary data 32 bytes, use -b option to extract)"
+   ],
+   "CBOR:Title": "generated",
+   "CBOR:Item0": "(Binary data 934 bytes, use -b option to extract)",
+   "CBOR:Item1Pad": "(Binary data 996 bytes, use -b option to extract)",
+   "CBOR:Item2": "null",
+   "CBOR:Item3": "(Binary data 64 bytes, use -b option to extract)"
+  }
  },
  "c2pa/c2pa_cropped_with_parent_ingredient.jpg": {
   "trust anchor: test root CA": {
@@ -40,13 +77,98 @@
    ],
    "signer": "Test Files C2PA Signer"
   },
-  "no trust anchor": "Valid"
+  "no trust anchor": "Valid",
+  "exiftool 13.25": {
+   "JUMBF:JUMDType": "6332706100110010800000aa00389b71",
+   "JUMBF:JUMDLabel": "c2pa",
+   "Jpeg2000:C2PAActionsV2Salt": "7c4e3c2d08785a3d2d8b16eb91ed8d09",
+   "CBOR:ActionsAction": "c2pa.created",
+   "CBOR:ActionsDigitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/digitalCapture",
+   "Jpeg2000:C2PAThumbnailClaimSalt": "3b78f84860392b8cc3bfbd2e45bc4293",
+   "Jpeg2000:C2PAThumbnailClaimType": "image/jpeg",
+   "Jpeg2000:C2PAThumbnailClaimData": "(Binary data 44100 bytes, use -b option to extract)",
+   "Jpeg2000:C2PAHashDataSalt": "08d9e6a31752721a39fe8791de62bf51",
+   "CBOR:ExclusionsStart": 20,
+   "CBOR:ExclusionsLength": 47450,
+   "CBOR:Name": "jumbf manifest",
+   "CBOR:Alg": "sha256",
+   "CBOR:Hash": "(Binary data 32 bytes, use -b option to extract)",
+   "CBOR:Pad": "(Binary data 9 bytes, use -b option to extract)",
+   "CBOR:InstanceID": "xmp.iid:2f92f30b-c349-4036-bf07-f465a43e526e",
+   "CBOR:Claim_Generator_InfoName": "test_files provenance.py",
+   "CBOR:Claim_Generator_InfoVersion": 1,
+   "CBOR:Claim_Generator_InfoOrgContentauthC2Pa_Rs": "0.92.9",
+   "CBOR:Signature": "self#jumbf=/c2pa/urn:c2pa:fe795ca8-1cba-46d9-aaff-d27e77a49bf2/c2pa.signature",
+   "CBOR:Created_AssertionsUrl": [
+    "self#jumbf=c2pa.assertions/c2pa.actions.v2",
+    "self#jumbf=c2pa.assertions/c2pa.thumbnail.claim",
+    "self#jumbf=c2pa.assertions/c2pa.hash.data"
+   ],
+   "CBOR:Created_AssertionsHash": [
+    "(Binary data 32 bytes, use -b option to extract)",
+    "(Binary data 32 bytes, use -b option to extract)",
+    "(Binary data 32 bytes, use -b option to extract)"
+   ],
+   "CBOR:Title": "capture",
+   "CBOR:Item0": "(Binary data 934 bytes, use -b option to extract)",
+   "CBOR:Item1Pad": "(Binary data 996 bytes, use -b option to extract)",
+   "CBOR:Item2": "null",
+   "CBOR:Item3": "(Binary data 64 bytes, use -b option to extract)",
+   "Jpeg2000:C2PAThumbnailIngredientSalt": "d6588ec30d3052eb0e07d0d865477098",
+   "Jpeg2000:C2PAThumbnailIngredientType": "image/jpeg",
+   "Jpeg2000:C2PAThumbnailIngredientData": "(Binary data 44100 bytes, use -b option to extract)",
+   "Jpeg2000:C2PAIngredientV3Salt": "3ddf9acc95fd71041bfaf73b5105c670",
+   "CBOR:Relationship": "parentOf",
+   "CBOR:Format": "image/jpeg",
+   "CBOR:ValidationResultsActiveManifestSuccessCode": [
+    "claimSignature.insideValidity",
+    "claimSignature.validated",
+    "assertion.hashedURI.match",
+    "assertion.hashedURI.match",
+    "assertion.hashedURI.match",
+    "assertion.dataHash.match"
+   ],
+   "CBOR:ValidationResultsActiveManifestSuccessUrl": [
+    "self#jumbf=/c2pa/urn:c2pa:fe795ca8-1cba-46d9-aaff-d27e77a49bf2/c2pa.signature",
+    "self#jumbf=/c2pa/urn:c2pa:fe795ca8-1cba-46d9-aaff-d27e77a49bf2/c2pa.signature",
+    "self#jumbf=/c2pa/urn:c2pa:fe795ca8-1cba-46d9-aaff-d27e77a49bf2/c2pa.assertions/c2pa.actions.v2",
+    "self#jumbf=/c2pa/urn:c2pa:fe795ca8-1cba-46d9-aaff-d27e77a49bf2/c2pa.assertions/c2pa.thumbnail.claim",
+    "self#jumbf=/c2pa/urn:c2pa:fe795ca8-1cba-46d9-aaff-d27e77a49bf2/c2pa.assertions/c2pa.hash.data",
+    "self#jumbf=/c2pa/urn:c2pa:fe795ca8-1cba-46d9-aaff-d27e77a49bf2/c2pa.assertions/c2pa.hash.data"
+   ],
+   "CBOR:ValidationResultsActiveManifestSuccessExplanation": [
+    "claim signature valid",
+    "claim signature valid",
+    "hashed uri matched: self#jumbf=c2pa.assertions/c2pa.actions.v2",
+    "hashed uri matched: self#jumbf=c2pa.assertions/c2pa.thumbnail.claim",
+    "hashed uri matched: self#jumbf=c2pa.assertions/c2pa.hash.data",
+    "data hash valid"
+   ],
+   "CBOR:ValidationResultsActiveManifestInformationalCode": "signingCredential.ocsp.skipped",
+   "CBOR:ValidationResultsActiveManifestInformationalUrl": "self#jumbf=/c2pa/urn:c2pa:fe795ca8-1cba-46d9-aaff-d27e77a49bf2/c2pa.signature",
+   "CBOR:ValidationResultsActiveManifestInformationalExplanation": "OCSP fetching skipped",
+   "CBOR:ValidationResultsActiveManifestFailureCode": "signingCredential.untrusted",
+   "CBOR:ValidationResultsActiveManifestFailureUrl": "self#jumbf=/c2pa/urn:c2pa:fe795ca8-1cba-46d9-aaff-d27e77a49bf2/c2pa.signature",
+   "CBOR:ValidationResultsActiveManifestFailureExplanation": "signing certificate untrusted",
+   "CBOR:ValidationResultsSpecVersion": "2.4.0",
+   "CBOR:ActiveManifestUrl": "self#jumbf=/c2pa/urn:c2pa:fe795ca8-1cba-46d9-aaff-d27e77a49bf2",
+   "CBOR:ActiveManifestAlg": "sha256",
+   "CBOR:ActiveManifestHash": "(Binary data 32 bytes, use -b option to extract)",
+   "CBOR:ClaimSignatureUrl": "self#jumbf=/c2pa/urn:c2pa:fe795ca8-1cba-46d9-aaff-d27e77a49bf2/c2pa.signature",
+   "CBOR:ClaimSignatureAlg": "sha256",
+   "CBOR:ClaimSignatureHash": "(Binary data 32 bytes, use -b option to extract)",
+   "CBOR:ThumbnailURL": "self#jumbf=c2pa.assertions/c2pa.thumbnail.ingredient",
+   "CBOR:ThumbnailHash": "(Binary data 32 bytes, use -b option to extract)",
+   "CBOR:ActionsParametersIngredientsUrl": "self#jumbf=c2pa.assertions/c2pa.ingredient.v3",
+   "CBOR:ActionsParametersIngredientsHash": "(Binary data 32 bytes, use -b option to extract)"
+  }
  },
  "c2pa/c2pa_stripped_reencoded.jpg": {
   "trust anchor: test root CA": {
    "manifest": null
   },
-  "no trust anchor": null
+  "no trust anchor": null,
+  "exiftool 13.25": {}
  },
  "c2pa/c2pa_tampered_pixels.jpg": {
   "trust anchor: test root CA": {
@@ -67,7 +189,44 @@
    "ingredients": [],
    "signer": "Test Files C2PA Signer"
   },
-  "no trust anchor": "Invalid"
+  "no trust anchor": "Invalid",
+  "exiftool 13.25": {
+   "JUMBF:JUMDType": "6332706100110010800000aa00389b71",
+   "JUMBF:JUMDLabel": "c2pa",
+   "Jpeg2000:C2PAActionsV2Salt": "7c4e3c2d08785a3d2d8b16eb91ed8d09",
+   "CBOR:ActionsAction": "c2pa.created",
+   "CBOR:ActionsDigitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/digitalCapture",
+   "Jpeg2000:C2PAThumbnailClaimSalt": "3b78f84860392b8cc3bfbd2e45bc4293",
+   "Jpeg2000:C2PAThumbnailClaimType": "image/jpeg",
+   "Jpeg2000:C2PAThumbnailClaimData": "(Binary data 44100 bytes, use -b option to extract)",
+   "Jpeg2000:C2PAHashDataSalt": "08d9e6a31752721a39fe8791de62bf51",
+   "CBOR:ExclusionsStart": 20,
+   "CBOR:ExclusionsLength": 47450,
+   "CBOR:Name": "jumbf manifest",
+   "CBOR:Alg": "sha256",
+   "CBOR:Hash": "(Binary data 32 bytes, use -b option to extract)",
+   "CBOR:Pad": "(Binary data 9 bytes, use -b option to extract)",
+   "CBOR:InstanceID": "xmp.iid:2f92f30b-c349-4036-bf07-f465a43e526e",
+   "CBOR:Claim_Generator_InfoName": "test_files provenance.py",
+   "CBOR:Claim_Generator_InfoVersion": 1,
+   "CBOR:Claim_Generator_InfoOrgContentauthC2Pa_Rs": "0.92.9",
+   "CBOR:Signature": "self#jumbf=/c2pa/urn:c2pa:fe795ca8-1cba-46d9-aaff-d27e77a49bf2/c2pa.signature",
+   "CBOR:Created_AssertionsUrl": [
+    "self#jumbf=c2pa.assertions/c2pa.actions.v2",
+    "self#jumbf=c2pa.assertions/c2pa.thumbnail.claim",
+    "self#jumbf=c2pa.assertions/c2pa.hash.data"
+   ],
+   "CBOR:Created_AssertionsHash": [
+    "(Binary data 32 bytes, use -b option to extract)",
+    "(Binary data 32 bytes, use -b option to extract)",
+    "(Binary data 32 bytes, use -b option to extract)"
+   ],
+   "CBOR:Title": "capture",
+   "CBOR:Item0": "(Binary data 934 bytes, use -b option to extract)",
+   "CBOR:Item1Pad": "(Binary data 996 bytes, use -b option to extract)",
+   "CBOR:Item2": "null",
+   "CBOR:Item3": "(Binary data 64 bytes, use -b option to extract)"
+  }
  },
  "c2pa/c2pa_tampered_signature.jpg": {
   "trust anchor: test root CA": {
@@ -87,7 +246,44 @@
    "ingredients": [],
    "signer": "Test Files C2PA Signer"
   },
-  "no trust anchor": "Invalid"
+  "no trust anchor": "Invalid",
+  "exiftool 13.25": {
+   "JUMBF:JUMDType": "6332706100110010800000aa00389b71",
+   "JUMBF:JUMDLabel": "c2pa",
+   "Jpeg2000:C2PAActionsV2Salt": "7c4e3c2d08785a3d2d8b16eb91ed8d09",
+   "CBOR:ActionsAction": "c2pa.created",
+   "CBOR:ActionsDigitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/digitalCapture",
+   "Jpeg2000:C2PAThumbnailClaimSalt": "3b78f84860392b8cc3bfbd2e45bc4293",
+   "Jpeg2000:C2PAThumbnailClaimType": "image/jpeg",
+   "Jpeg2000:C2PAThumbnailClaimData": "(Binary data 44100 bytes, use -b option to extract)",
+   "Jpeg2000:C2PAHashDataSalt": "08d9e6a31752721a39fe8791de62bf51",
+   "CBOR:ExclusionsStart": 20,
+   "CBOR:ExclusionsLength": 47450,
+   "CBOR:Name": "jumbf manifest",
+   "CBOR:Alg": "sha256",
+   "CBOR:Hash": "(Binary data 32 bytes, use -b option to extract)",
+   "CBOR:Pad": "(Binary data 9 bytes, use -b option to extract)",
+   "CBOR:InstanceID": "xmp.iid:2f92f30b-c349-4036-bf07-f465a43e526e",
+   "CBOR:Claim_Generator_InfoName": "test_files provenance.py",
+   "CBOR:Claim_Generator_InfoVersion": 1,
+   "CBOR:Claim_Generator_InfoOrgContentauthC2Pa_Rs": "0.92.9",
+   "CBOR:Signature": "self#jumbf=/c2pa/urn:c2pa:fe795ca8-1cba-46d9-aaff-d27e77a49bf2/c2pa.signature",
+   "CBOR:Created_AssertionsUrl": [
+    "self#jumbf=c2pa.assertions/c2pa.actions.v2",
+    "self#jumbf=c2pa.assertions/c2pa.thumbnail.claim",
+    "self#jumbf=c2pa.assertions/c2pa.hash.data"
+   ],
+   "CBOR:Created_AssertionsHash": [
+    "(Binary data 32 bytes, use -b option to extract)",
+    "(Binary data 32 bytes, use -b option to extract)",
+    "(Binary data 32 bytes, use -b option to extract)"
+   ],
+   "CBOR:Title": "capture",
+   "CBOR:Item0": "(Binary data 934 bytes, use -b option to extract)",
+   "CBOR:Item1Pad": "(Binary data 996 bytes, use -b option to extract)",
+   "CBOR:Item2": "null",
+   "CBOR:Item3": "(Binary data 64 bytes, use -b option to extract)"
+  }
  },
  "c2pa/c2pa_valid_capture.jpg": {
   "trust anchor: test root CA": {
@@ -107,7 +303,44 @@
    "ingredients": [],
    "signer": "Test Files C2PA Signer"
   },
-  "no trust anchor": "Valid"
+  "no trust anchor": "Valid",
+  "exiftool 13.25": {
+   "JUMBF:JUMDType": "6332706100110010800000aa00389b71",
+   "JUMBF:JUMDLabel": "c2pa",
+   "Jpeg2000:C2PAActionsV2Salt": "7c4e3c2d08785a3d2d8b16eb91ed8d09",
+   "CBOR:ActionsAction": "c2pa.created",
+   "CBOR:ActionsDigitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/digitalCapture",
+   "Jpeg2000:C2PAThumbnailClaimSalt": "3b78f84860392b8cc3bfbd2e45bc4293",
+   "Jpeg2000:C2PAThumbnailClaimType": "image/jpeg",
+   "Jpeg2000:C2PAThumbnailClaimData": "(Binary data 44100 bytes, use -b option to extract)",
+   "Jpeg2000:C2PAHashDataSalt": "08d9e6a31752721a39fe8791de62bf51",
+   "CBOR:ExclusionsStart": 20,
+   "CBOR:ExclusionsLength": 47450,
+   "CBOR:Name": "jumbf manifest",
+   "CBOR:Alg": "sha256",
+   "CBOR:Hash": "(Binary data 32 bytes, use -b option to extract)",
+   "CBOR:Pad": "(Binary data 9 bytes, use -b option to extract)",
+   "CBOR:InstanceID": "xmp.iid:2f92f30b-c349-4036-bf07-f465a43e526e",
+   "CBOR:Claim_Generator_InfoName": "test_files provenance.py",
+   "CBOR:Claim_Generator_InfoVersion": 1,
+   "CBOR:Claim_Generator_InfoOrgContentauthC2Pa_Rs": "0.92.9",
+   "CBOR:Signature": "self#jumbf=/c2pa/urn:c2pa:fe795ca8-1cba-46d9-aaff-d27e77a49bf2/c2pa.signature",
+   "CBOR:Created_AssertionsUrl": [
+    "self#jumbf=c2pa.assertions/c2pa.actions.v2",
+    "self#jumbf=c2pa.assertions/c2pa.thumbnail.claim",
+    "self#jumbf=c2pa.assertions/c2pa.hash.data"
+   ],
+   "CBOR:Created_AssertionsHash": [
+    "(Binary data 32 bytes, use -b option to extract)",
+    "(Binary data 32 bytes, use -b option to extract)",
+    "(Binary data 32 bytes, use -b option to extract)"
+   ],
+   "CBOR:Title": "capture",
+   "CBOR:Item0": "(Binary data 934 bytes, use -b option to extract)",
+   "CBOR:Item1Pad": "(Binary data 996 bytes, use -b option to extract)",
+   "CBOR:Item2": "null",
+   "CBOR:Item3": "(Binary data 64 bytes, use -b option to extract)"
+  }
  },
  "c2pa/c2pa_valid_capture.png": {
   "trust anchor: test root CA": {
@@ -127,7 +360,44 @@
    "ingredients": [],
    "signer": "Test Files C2PA Signer"
   },
-  "no trust anchor": "Valid"
+  "no trust anchor": "Valid",
+  "exiftool 13.25": {
+   "JUMBF:JUMDType": "6332706100110010800000aa00389b71",
+   "JUMBF:JUMDLabel": "c2pa",
+   "Jpeg2000:C2PAActionsV2Salt": "6836e564d33d7c38820f53a46751a8d1",
+   "CBOR:ActionsAction": "c2pa.created",
+   "CBOR:ActionsDigitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/digitalCapture",
+   "Jpeg2000:C2PAThumbnailClaimSalt": "d84e6a01fb371611e7d8e8f66fe3a81f",
+   "Jpeg2000:C2PAThumbnailClaimType": "image/jpeg",
+   "Jpeg2000:C2PAThumbnailClaimData": "(Binary data 43923 bytes, use -b option to extract)",
+   "Jpeg2000:C2PAHashDataSalt": "9d8340b82e9aa39f60c5c5eeffa1a518",
+   "CBOR:ExclusionsStart": 33,
+   "CBOR:ExclusionsLength": 47273,
+   "CBOR:Name": "jumbf manifest",
+   "CBOR:Alg": "sha256",
+   "CBOR:Hash": "(Binary data 32 bytes, use -b option to extract)",
+   "CBOR:Pad": "(Binary data 8 bytes, use -b option to extract)",
+   "CBOR:InstanceID": "xmp.iid:8fb1c5aa-e375-43b7-abc6-4b9eedb350d5",
+   "CBOR:Claim_Generator_InfoName": "test_files provenance.py",
+   "CBOR:Claim_Generator_InfoVersion": 1,
+   "CBOR:Claim_Generator_InfoOrgContentauthC2Pa_Rs": "0.92.9",
+   "CBOR:Signature": "self#jumbf=/c2pa/urn:c2pa:05e40f27-d105-413e-aae9-a06b3abd4f6e/c2pa.signature",
+   "CBOR:Created_AssertionsUrl": [
+    "self#jumbf=c2pa.assertions/c2pa.actions.v2",
+    "self#jumbf=c2pa.assertions/c2pa.thumbnail.claim",
+    "self#jumbf=c2pa.assertions/c2pa.hash.data"
+   ],
+   "CBOR:Created_AssertionsHash": [
+    "(Binary data 32 bytes, use -b option to extract)",
+    "(Binary data 32 bytes, use -b option to extract)",
+    "(Binary data 32 bytes, use -b option to extract)"
+   ],
+   "CBOR:Title": "capture",
+   "CBOR:Item0": "(Binary data 934 bytes, use -b option to extract)",
+   "CBOR:Item1Pad": "(Binary data 996 bytes, use -b option to extract)",
+   "CBOR:Item2": "null",
+   "CBOR:Item3": "(Binary data 64 bytes, use -b option to extract)"
+  }
  },
  "per_container/exif_xmp_gps.avif": {
   "Pillow": {
@@ -136,6 +406,13 @@
    "GPS": true,
    "MakerNote bytes": 61,
    "XMP": true
+  },
+  "exiftool 13.25": {
+   "Composite:GPSPosition": "59.9133 10.7389",
+   "IFD0:Make": "test_files",
+   "ExifIFD:SerialNumber": "TF-SERIAL-0001",
+   "ExifIFD:MakerNoteUnknown": "(Binary data 62 bytes, use -b option to extract)",
+   "XMP-photoshop:City": "Oslo"
   }
  },
  "per_container/exif_xmp_gps.heic": {
@@ -145,6 +422,13 @@
    "GPS": true,
    "MakerNote bytes": 61,
    "XMP": true
+  },
+  "exiftool 13.25": {
+   "Composite:GPSPosition": "59.9133 10.7389",
+   "IFD0:Make": "test_files",
+   "ExifIFD:SerialNumber": "TF-SERIAL-0001",
+   "ExifIFD:MakerNoteUnknown": "(Binary data 62 bytes, use -b option to extract)",
+   "XMP-photoshop:City": "Oslo"
   }
  },
  "per_container/exif_xmp_gps.png": {
@@ -154,6 +438,13 @@
    "GPS": true,
    "MakerNote bytes": 61,
    "XMP": true
+  },
+  "exiftool 13.25": {
+   "Composite:GPSPosition": "59.9133 10.7389",
+   "IFD0:Make": "test_files",
+   "ExifIFD:SerialNumber": "TF-SERIAL-0001",
+   "ExifIFD:MakerNoteUnknown": "(Binary data 62 bytes, use -b option to extract)",
+   "XMP-photoshop:City": "Oslo"
   }
  },
  "per_container/exif_xmp_gps.webp": {
@@ -163,6 +454,13 @@
    "GPS": true,
    "MakerNote bytes": 61,
    "XMP": true
+  },
+  "exiftool 13.25": {
+   "Composite:GPSPosition": "59.9133 10.7389",
+   "IFD0:Make": "test_files",
+   "ExifIFD:SerialNumber": "TF-SERIAL-0001",
+   "ExifIFD:MakerNoteUnknown": "(Binary data 62 bytes, use -b option to extract)",
+   "XMP-photoshop:City": "Oslo"
   }
  },
  "per_container/exif_xmp_iptc_gps.jpg": {
@@ -172,6 +470,14 @@
    "GPS": true,
    "MakerNote bytes": 61,
    "XMP": true
+  },
+  "exiftool 13.25": {
+   "Composite:GPSPosition": "59.9133 10.7389",
+   "IFD0:Make": "test_files",
+   "ExifIFD:SerialNumber": "TF-SERIAL-0001",
+   "ExifIFD:MakerNoteUnknown": "(Binary data 62 bytes, use -b option to extract)",
+   "XMP-photoshop:City": "Oslo",
+   "IPTC:City": "Oslo"
   }
  },
  "per_container/exif_xmp_iptc_gps.tif": {
@@ -181,21 +487,43 @@
    "GPS": true,
    "MakerNote bytes": 61,
    "XMP": true
+  },
+  "exiftool 13.25": {
+   "Composite:GPSPosition": "59.9133 10.7389",
+   "IFD0:Make": "test_files",
+   "ExifIFD:SerialNumber": "TF-SERIAL-0001",
+   "ExifIFD:MakerNoteUnknown": "(Binary data 62 bytes, use -b option to extract)",
+   "XMP-photoshop:City": "Oslo",
+   "IPTC:City": "Oslo"
   }
  },
  "xmp_1mib_extended_xmp.jpg": {
   "extended XMP bytes": 1342760,
   "APP1 segments": 22,
   "GUID": "1AD63D7232194A75044FEC87809B224A",
-  "DocumentAncestors": 22000
+  "DocumentAncestors": 22000,
+  "exiftool 13.25": {
+   "Composite:GPSPosition": "59.9133 10.7389",
+   "XMP-photoshop:City": "Oslo",
+   "XMP-xmpNote:HasExtendedXMP": "1AD63D7232194A75044FEC87809B224A",
+   "ExifTool:Warning": "[Minor] Extracted only 1000 photoshop:DocumentAncestors items. Ignore minor erro..."
+  }
  },
  "xmp_1mib_itxt.png": {
-  "iTXt XMP bytes": 1342760
+  "iTXt XMP bytes": 1342760,
+  "exiftool 13.25": {
+   "Composite:GPSPosition": "59.9133 10.7389",
+   "XMP-photoshop:City": "Oslo",
+   "ExifTool:Warning": "[Minor] Extracted only 1000 photoshop:DocumentAncestors items. Ignore minor erro..."
+  }
  },
  "motion_photo_jpeg_with_mp4_trailer.jpg": {
   "still bytes": 8776,
   "mp4 offset": 8776,
   "mp4 bytes": 88173,
-  "mp4 source": "video/type/testsrc_320x240_2s_h264_aac.mp4"
+  "mp4 source": "video/type/testsrc_320x240_2s_h264_aac.mp4",
+  "exiftool 13.25": {
+   "XMP-GCamera:MotionPhoto": 1
+  }
  }
 }
