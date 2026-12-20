@@ -1,0 +1,22 @@
+{
+ "signatures": [
+  {
+   "keyid": "c7c6822a5aaf0a115a0f70f9849ff2e940638f9bbe27f77cbb9ff3aae4d1ccd8",
+   "sig": "613b5a7695fd8c0c40082e716a78dc6850af4420483f748188c47d9f99bddebfa2d4658d18b00372b2a03722cf83ffc23d8fb2292c7de2d09524532feaa5f902"
+  }
+ ],
+ "signed": {
+  "_type": "targets",
+  "expires": "2099-12-31T00:00:00Z",
+  "spec_version": "1.0.31",
+  "targets": {
+   "countryinfo-1.0.0.tar.gz": {
+    "hashes": {
+     "sha256": "3d7868a25d05a4d3e3af6d92f3289fb4f7f510eeff5a1657925ff42561ea3937"
+    },
+    "length": 46
+   }
+  },
+  "version": 1
+ }
+}

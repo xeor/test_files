@@ -1,0 +1,22 @@
+{
+ "client": "python-tuf ngclient",
+ "base url": "https://tuf.test-files.example/",
+ "results": {
+  "valid": {
+   "result": "ok",
+   "target sha256": "3d7868a25d05a4d3e3af6d92f3289fb4f7f510eeff5a1657925ff42561ea3937"
+  },
+  "expired": {
+   "result": "ExpiredMetadataError",
+   "message": "timestamp.json is expired"
+  },
+  "rollback": {
+   "result": "BadVersionNumberError",
+   "message": "New timestamp version 2 must be >= 3"
+  },
+  "missing_threshold": {
+   "result": "UnsignedMetadataError",
+   "message": "targets was signed by 1/2 keys"
+  }
+ }
+}
