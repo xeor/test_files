@@ -5,7 +5,6 @@
 # Synthetic captures of plain protocols: DHCP, IPv6 (NDP, DHCPv6, extension headers), 802.1Q/QinQ, mDNS/LLMNR/NBNS,
 # NetFlow v5/v9 and IPFIX, malformed packets, HTTP request smuggling.
 import struct
-from pathlib import Path
 
 from scapy.layers.dhcp import BOOTP, DHCP
 from scapy.layers.dhcp6 import (DHCP6_Advertise, DHCP6_Solicit, DHCP6OptClientId, DHCP6OptElapsedTime, DHCP6OptIA_NA,
@@ -20,42 +19,9 @@ from scapy.layers.llmnr import LLMNRQuery, LLMNRResponse
 from scapy.layers.netbios import NBNS_ADD_ENTRY, NBNSHeader, NBNSQueryRequest, NBNSQueryResponse
 from scapy.layers.netflow import NetflowHeader, NetflowHeaderV5, NetflowRecordV5
 from scapy.packet import Raw
-from scapy.utils import wrpcap
 
-pcap_dir = Path(__file__).resolve().parent.parent / 'pcap'
-CLIENT, SERVER, ROUTER, ATTACKER = '192.0.2.10', '198.51.100.20', '192.0.2.1', '203.0.113.66'
-CLIENT_MAC, SERVER_MAC, ROUTER_MAC, ATTACKER_MAC = '02:00:00:00:00:10', '02:00:00:00:00:20', '02:00:00:00:00:01', '02:00:00:00:00:66'
-CLIENT6, ROUTER6_LL, CLIENT6_LL = '2001:db8::10', 'fe80::1', 'fe80::10'
-BROADCAST = 'ff:ff:ff:ff:ff:ff'
-START = 1372075200.0
-
-
-def write(name, packets, gap=0.001):
-    for index, packet in enumerate(packets):
-        packet.time = START + index * gap
-    wrpcap(str(pcap_dir / name), packets)
-
-
-def tcp_exchange(client, server, sport, dport, payloads, client_mac=CLIENT_MAC, server_mac=SERVER_MAC):
-    """Handshake, then each (from_client, bytes) as one segment, then FIN."""
-    c_seq, s_seq = 1000, 5000
-    to_server = Ether(src=client_mac, dst=server_mac) / IP(src=client, dst=server)
-    to_client = Ether(src=server_mac, dst=client_mac) / IP(src=server, dst=client)
-    packets = [to_server / TCP(sport=sport, dport=dport, flags='S', seq=c_seq),
-               to_client / TCP(sport=dport, dport=sport, flags='SA', seq=s_seq, ack=c_seq + 1)]
-    c_seq, s_seq = c_seq + 1, s_seq + 1
-    packets.append(to_server / TCP(sport=sport, dport=dport, flags='A', seq=c_seq, ack=s_seq))
-    for from_client, data in payloads:
-        if from_client:
-            packets.append(to_server / TCP(sport=sport, dport=dport, flags='PA', seq=c_seq, ack=s_seq) / data)
-            c_seq += len(data)
-        else:
-            packets.append(to_client / TCP(sport=dport, dport=sport, flags='PA', seq=s_seq, ack=c_seq) / data)
-            s_seq += len(data)
-    packets += [to_server / TCP(sport=sport, dport=dport, flags='FA', seq=c_seq, ack=s_seq),
-                to_client / TCP(sport=dport, dport=sport, flags='FA', seq=s_seq, ack=c_seq + 1),
-                to_server / TCP(sport=sport, dport=dport, flags='A', seq=c_seq + 1, ack=s_seq + 1)]
-    return packets
+from pcaplib import (ATTACKER, ATTACKER_MAC, BROADCAST, CLIENT, CLIENT6, CLIENT6_LL, CLIENT_MAC, ROUTER, ROUTER6_LL, ROUTER_MAC, SERVER,
+                     SERVER_MAC, START, tcp_exchange, write)
 
 
 # --- DHCP: DORA, then a rogue server offering itself as gateway and DNS

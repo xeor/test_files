@@ -10,15 +10,15 @@
 # capinfos/tshark results in expected.json when Wireshark is installed.
 import gzip
 import json
-import os
 import shutil
 import struct
 import subprocess
-import tempfile
 from pathlib import Path
 
 from scapy.all import RadioTap, rdpcap
 from scapy.layers.dot11 import Dot11, Dot11Beacon, Dot11Elt
+
+from pcaplib import tshark_env, tshark_version
 
 pcap_dir = Path(__file__).resolve().parent.parent / 'pcap'
 out = pcap_dir / 'format'
@@ -203,7 +203,7 @@ def build():
 
 
 def describe(path):
-    env = os.environ | {'WIRESHARK_CONFIG_DIR': tempfile.mkdtemp(), 'TZ': 'UTC'}  # the user's preferences and zone must not change the results
+    env = tshark_env()
     info = subprocess.run(['capinfos', '-M', '-T', '-r', '-t', '-E', '-c', '-a', str(path)], capture_output=True, text=True, env=env)
     fields = info.stdout.strip().split('\t')
     result = {'capinfos': {'type': fields[1], 'encapsulation': fields[2], 'packets': fields[3], 'first': fields[4]} if len(fields) >= 5 and info.returncode == 0
@@ -224,8 +224,8 @@ def first_error(stderr):
 if __name__ == '__main__':
     build()
     expected = {name: {'what': what} for name, what in written.items()}
-    if shutil.which('capinfos') and shutil.which('tshark'):
-        version = subprocess.run(['tshark', '-v'], capture_output=True, text=True).stdout.splitlines()[0]
+    version = tshark_version()
+    if version:
         for name in written:
             expected[name][version] = describe(out / name)
     (out / 'expected.json').write_text(json.dumps(expected, indent=1) + '\n')
