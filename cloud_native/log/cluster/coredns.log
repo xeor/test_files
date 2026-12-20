@@ -1,0 +1,8 @@
+[INFO] 10.244.1.23:41000 - 24821 "A IN countryinfo-db.test-files.svc.cluster.local. udp 62 false 512" NOERROR qr,aa,rd 120 0.000148226s
+[INFO] 10.244.1.23:53012 - 60236 "A IN c2.test-files.example.test-files.svc.cluster.local. udp 69 false 512" NXDOMAIN qr,aa,rd 150 0.001990320s
+[INFO] 10.244.1.23:53012 - 44961 "A IN c2.test-files.example.svc.cluster.local. udp 58 false 512" NXDOMAIN qr,aa,rd 150 0.000787211s
+[INFO] 10.244.1.23:53012 - 41700 "A IN c2.test-files.example.cluster.local. udp 54 false 512" NXDOMAIN qr,aa,rd 150 0.000353461s
+[INFO] 10.244.1.23:53012 - 5382 "A IN c2.test-files.example. udp 40 false 512" NOERROR qr,rd,ra 74 0.001331235s
+[INFO] 10.244.1.23:53300 - 56585 "A IN dl-cdn.alpinelinux.org. udp 41 false 512" NOERROR qr,rd,ra 210 0.002949785s
+[INFO] 10.244.1.23:53300 - 64188 "AAAA IN dl-cdn.alpinelinux.org. udp 41 false 512" NOERROR qr,rd,ra 246 0.002410858s
+[INFO] 10.244.1.23:53400 - 55722 "A IN kubernetes.default.svc.cluster.local. udp 55 false 512" NOERROR qr,aa,rd 106 0.001006023s

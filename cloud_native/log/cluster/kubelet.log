@@ -1,0 +1,7 @@
+I1217 07:59:50.000000     812 kubelet.go:2398] "SyncLoop ADD" source="api" pods=["test-files/countryinfo-7d9f8b6c5d-x2k4p"]
+I1217 07:59:52.000000     812 pod_startup_latency_tracker.go:104] "Observed pod startup duration" pod="test-files/countryinfo-7d9f8b6c5d-x2k4p" podStartSLOduration=2.1
+I1217 08:15:40.000000     812 server.go:892] "Exec" pod="test-files/countryinfo-7d9f8b6c5d-x2k4p" container="nginx" command=["sh"] user="system:serviceaccount:test-files:default"
+W1217 08:18:10.000000     812 prober.go:104] "Probe failed" probeType="Readiness" pod="test-files/countryinfo-7d9f8b6c5d-x2k4p" containerName="nginx" probeResult="failure" output="Get \"http://10.244.1.23:8080/\": context deadline exceeded"
+I1217 08:20:00.000000     812 kubelet.go:2412] "SyncLoop DELETE" source="api" pods=["test-files/countryinfo-7d9f8b6c5d-x2k4p"]
+I1217 08:20:00.050000     812 kuberuntime_container.go:779] "Killing container with a grace period" pod="test-files/countryinfo-7d9f8b6c5d-x2k4p" containerName="nginx" containerID="containerd://3f1c9e8a7b6d0d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8091a2b3c4d5e6f70812" gracePeriod=30
+I1217 08:20:02.000000     812 kubelet.go:2406] "SyncLoop REMOVE" source="api" pods=["test-files/countryinfo-7d9f8b6c5d-x2k4p"]

@@ -1,0 +1,8 @@
+time="2026-12-17T08:15:40.000000942Z" level=info msg="Exec process \"a1b2c3d4e5f60718293a4b5c6d7e8f9001a2b3c4d5e6f708192a3b4c5d6e7f80\" with command [sh] and terminal true"
+time="2026-12-17T08:15:40.020000916Z" level=info msg="TaskExec container \"3f1c9e8a7b6d0d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8091a2b3c4d5e6f70812\" exec \"a1b2c3d4e5f60718293a4b5c6d7e8f9001a2b3c4d5e6f708192a3b4c5d6e7f80\""
+time="2026-12-17T08:19:02.000000226Z" level=info msg="Exec process \"a1b2c3d4e5f60718293a4b5c6d7e8f9001a2b3c4d5e6f708192a3b4c5d6e7f80\" exits with exit code 0 and error <nil>"
+time="2026-12-17T08:20:00.060000281Z" level=info msg="StopContainer for \"3f1c9e8a7b6d0d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8091a2b3c4d5e6f70812\" with timeout 30 (s)"
+time="2026-12-17T08:20:00.070000393Z" level=info msg="Stop container \"3f1c9e8a7b6d0d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8091a2b3c4d5e6f70812\" with signal terminated"
+time="2026-12-17T08:20:01.000000582Z" level=info msg="StopContainer for \"3f1c9e8a7b6d0d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8091a2b3c4d5e6f70812\" returns successfully"
+time="2026-12-17T08:20:02.000000859Z" level=info msg="RemoveContainer for \"3f1c9e8a7b6d0d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8091a2b3c4d5e6f70812\""
+time="2026-12-17T08:20:02.040000717Z" level=warning msg="cleanup warnings time=\"2026-12-17T08:20:02Z\" level=warning msg=\"failed to remove runc container\" error=\"runc did not terminate successfully: exit status 255: \" runtime=io.containerd.runc.v2" namespace=k8s.io

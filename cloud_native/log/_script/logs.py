@@ -12,12 +12,9 @@ import json
 import random
 from datetime import timedelta
 
-from incident import ADMIN, ATTACKER, CONTAINER_ID, NODE, POD, POD_IP, at, iso, jsonl, out, requests, write_lines
+from incident import ADMIN, ATTACKER, CONTAINER_ID, NODE, POD, POD_IP, at, combined, iso, jsonl, out, requests, write_lines
 
-write_lines('nginx_access.log', [
-    f'{ip} - - [{t.strftime("%d/%b/%Y:%H:%M:%S +0000")}] "{method} {path} HTTP/1.1" {status} {size} "-" "{agent}"'
-    for t, ip, method, path, status, size, agent in requests
-])
+write_lines('nginx_access.log', [combined(request) for request in requests])
 
 # Structured application log (JSON lines)
 app = [
