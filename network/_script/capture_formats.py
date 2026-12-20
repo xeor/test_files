@@ -18,7 +18,7 @@ from pathlib import Path
 from scapy.all import RadioTap, rdpcap
 from scapy.layers.dot11 import Dot11, Dot11Beacon, Dot11Elt
 
-from pcaplib import tshark_env, tshark_version
+from pcaplib import pcap, tshark_env, tshark_version
 
 pcap_dir = Path(__file__).resolve().parent.parent / 'pcap'
 out = pcap_dir / 'format'
@@ -34,21 +34,6 @@ ETHERTYPE_IPV4, ETHERTYPE_IPV6, ETHERTYPE_ARP = 0x0800, 0x86DD, 0x0806
 def write(name, data, what):
     (out / name).write_bytes(data)
     written[name] = what
-
-
-# pcap
-
-
-def pcap(records, linktype=LINKTYPE['ethernet'], nano=False, big=False, snaplen=262144):
-    order = '>' if big else '<'
-    magic = 0xA1B23C4D if nano else 0xA1B2C3D4
-    data = struct.pack(order + 'IHHiIII', magic, 2, 4, 0, 0, snaplen, linktype)
-    for ns, frame in records:
-        seconds, rest = divmod(ns, 1_000_000_000)
-        fraction = rest if nano else rest // 1000
-        captured = frame[:snaplen]
-        data += struct.pack(order + 'IIII', seconds, fraction, len(captured), len(frame)) + captured
-    return data
 
 
 def ip_payload(frame):

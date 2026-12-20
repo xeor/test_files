@@ -1,5 +1,6 @@
 # Shared by the scapy capture generators: addresses (RFC 5737/3849), fixed start time, pcap writer, scripted TCP exchange.
 import os
+import struct
 import shutil
 import subprocess
 import tempfile
@@ -55,3 +56,16 @@ def tshark_version():
     if not (shutil.which('tshark') and shutil.which('capinfos')):
         return None
     return subprocess.run(['tshark', '-v'], capture_output=True, text=True, check=True, env=tshark_env()).stdout.splitlines()[0]
+
+
+def pcap(records, linktype=1, nano=False, big=False, snaplen=262144):
+    """Classic pcap bytes from (nanoseconds, frame) records."""
+    order = '>' if big else '<'
+    magic = 0xA1B23C4D if nano else 0xA1B2C3D4
+    data = struct.pack(order + 'IHHiIII', magic, 2, 4, 0, 0, snaplen, linktype)
+    for ns, frame in records:
+        seconds, rest = divmod(ns, 1_000_000_000)
+        fraction = rest if nano else rest // 1000
+        captured = frame[:snaplen]
+        data += struct.pack(order + 'IIII', seconds, fraction, len(captured), len(frame)) + captured
+    return data
