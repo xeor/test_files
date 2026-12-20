@@ -1,0 +1,11 @@
+[
+{   "ip": "198.51.100.20",   "timestamp": "1372075200", "ports": [ {"port": 8080, "proto": "tcp", "status": "open", "reason": "syn-ack", "ttl": 64} ] }
+,
+{   "ip": "198.51.100.20",   "timestamp": "1372075201", "ports": [ {"port": 8443, "proto": "tcp", "status": "open", "reason": "syn-ack", "ttl": 64} ] }
+,
+{   "ip": "198.51.100.20",   "timestamp": "1372075202", "ports": [ {"port": 9443, "proto": "tcp", "status": "open", "reason": "syn-ack", "ttl": 64} ] }
+,
+{   "ip": "198.51.100.21",   "timestamp": "1372075203", "ports": [ {"port": 22, "proto": "tcp", "status": "open", "reason": "syn-ack", "ttl": 63} ] }
+,
+{   "ip": "198.51.100.21",   "timestamp": "1372075204", "ports": [ {"port": 6379, "proto": "tcp", "status": "open", "reason": "syn-ack", "ttl": 63} ] }
+]

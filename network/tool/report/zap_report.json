@@ -1,0 +1,163 @@
+{
+  "@programName": "ZAP",
+  "@version": "2.16.0",
+  "@generated": "Mon, 24 Jun 2013 12:01:00",
+  "site": [
+    {
+      "@name": "http://test-files.example:8080",
+      "@host": "test-files.example",
+      "@port": "8080",
+      "@ssl": "false",
+      "alerts": [
+        {
+          "pluginid": "40018",
+          "alertRef": "40018",
+          "alert": "SQL Injection",
+          "name": "SQL Injection",
+          "riskcode": "3",
+          "confidence": "2",
+          "riskdesc": "High (Medium)",
+          "desc": "<p>SQL Injection.</p>",
+          "instances": [
+            {
+              "id": "1",
+              "uri": "http://test-files.example:8080/api/countries",
+              "method": "GET",
+              "param": "q",
+              "attack": "NO' AND '1'='2",
+              "evidence": "[]",
+              "otherinfo": ""
+            }
+          ],
+          "count": "1",
+          "solution": "<p>See vendor guidance.</p>",
+          "otherinfo": "",
+          "reference": "",
+          "cweid": "89",
+          "wascid": "0",
+          "sourceid": "1"
+        },
+        {
+          "pluginid": "40012",
+          "alertRef": "40012",
+          "alert": "Cross Site Scripting (Reflected)",
+          "name": "Cross Site Scripting (Reflected)",
+          "riskcode": "3",
+          "confidence": "2",
+          "riskdesc": "High (Medium)",
+          "desc": "<p>Cross Site Scripting (Reflected).</p>",
+          "instances": [
+            {
+              "id": "1",
+              "uri": "http://test-files.example:8080/search",
+              "method": "GET",
+              "param": "q",
+              "attack": "<scrIpt>alert(1);</scRipt>",
+              "evidence": "<scrIpt>alert(1);</scRipt>",
+              "otherinfo": ""
+            }
+          ],
+          "count": "1",
+          "solution": "<p>See vendor guidance.</p>",
+          "otherinfo": "",
+          "reference": "",
+          "cweid": "79",
+          "wascid": "0",
+          "sourceid": "1"
+        },
+        {
+          "pluginid": "10010",
+          "alertRef": "10010",
+          "alert": "Cookie No HttpOnly Flag",
+          "name": "Cookie No HttpOnly Flag",
+          "riskcode": "1",
+          "confidence": "2",
+          "riskdesc": "Low (Medium)",
+          "desc": "<p>Cookie No HttpOnly Flag.</p>",
+          "instances": [
+            {
+              "id": "1",
+              "uri": "http://test-files.example:8080/api/login",
+              "method": "POST",
+              "param": "session",
+              "attack": "",
+              "evidence": "Set-Cookie: session",
+              "otherinfo": ""
+            }
+          ],
+          "count": "1",
+          "solution": "<p>See vendor guidance.</p>",
+          "otherinfo": "",
+          "reference": "",
+          "cweid": "1004",
+          "wascid": "0",
+          "sourceid": "1"
+        },
+        {
+          "pluginid": "10038",
+          "alertRef": "10038",
+          "alert": "Content Security Policy (CSP) Header Not Set",
+          "name": "Content Security Policy (CSP) Header Not Set",
+          "riskcode": "2",
+          "confidence": "2",
+          "riskdesc": "Medium (Medium)",
+          "desc": "<p>Content Security Policy (CSP) Header Not Set.</p>",
+          "instances": [
+            {
+              "id": "1",
+              "uri": "http://test-files.example:8080/",
+              "method": "GET",
+              "param": "",
+              "attack": "",
+              "evidence": "",
+              "otherinfo": ""
+            }
+          ],
+          "count": "1",
+          "solution": "<p>See vendor guidance.</p>",
+          "otherinfo": "",
+          "reference": "",
+          "cweid": "693",
+          "wascid": "0",
+          "sourceid": "1"
+        }
+      ]
+    },
+    {
+      "@name": "https://test-files.example:9443",
+      "@host": "test-files.example",
+      "@port": "9443",
+      "@ssl": "true",
+      "alerts": [
+        {
+          "pluginid": "10035",
+          "alertRef": "10035",
+          "alert": "Strict-Transport-Security Header Not Set",
+          "name": "Strict-Transport-Security Header Not Set",
+          "riskcode": "1",
+          "confidence": "2",
+          "riskdesc": "Low (Medium)",
+          "desc": "<p>Strict-Transport-Security Header Not Set.</p>",
+          "instances": [
+            {
+              "id": "1",
+              "uri": "https://test-files.example:9443/",
+              "method": "GET",
+              "param": "",
+              "attack": "",
+              "evidence": "",
+              "otherinfo": ""
+            }
+          ],
+          "count": "1",
+          "solution": "<p>See vendor guidance.</p>",
+          "otherinfo": "",
+          "reference": "",
+          "cweid": "319",
+          "wascid": "0",
+          "sourceid": "1"
+        }
+      ]
+    }
+  ]
+}

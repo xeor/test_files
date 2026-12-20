@@ -1,0 +1,8 @@
+# Masscan 1.3 scan initiated Mon Jun 24 12:00:00 2013
+# Ports scanned: TCP(65536;0-65535) UDP(0;) SCTP(0;) PROTOCOLS(0;)
+Timestamp: 1372075200	Host: 198.51.100.20 ()	Ports: 8080/open/tcp//unknown//
+Timestamp: 1372075201	Host: 198.51.100.20 ()	Ports: 8443/open/tcp//unknown//
+Timestamp: 1372075202	Host: 198.51.100.20 ()	Ports: 9443/open/tcp//unknown//
+Timestamp: 1372075203	Host: 198.51.100.21 ()	Ports: 22/open/tcp//unknown//
+Timestamp: 1372075204	Host: 198.51.100.21 ()	Ports: 6379/open/tcp//unknown//
+# Masscan done at Mon Jun 24 12:01:00 2013

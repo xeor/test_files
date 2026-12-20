@@ -1,0 +1,146 @@
+<?xml version="1.0"?>
+<OWASPZAPReport programName="ZAP" version="2.16.0" generated="Mon, 24 Jun 2013 12:01:00">
+  <site name="http://test-files.example:8080" host="test-files.example" port="8080" ssl="false">
+    <alerts>
+      <alertitem>
+        <pluginid>40018</pluginid>
+        <alertRef>40018</alertRef>
+        <alert>SQL Injection</alert>
+        <name>SQL Injection</name>
+        <riskcode>3</riskcode>
+        <confidence>2</confidence>
+        <riskdesc>High (Medium)</riskdesc>
+        <desc>&lt;p&gt;SQL Injection.&lt;/p&gt;</desc>
+        <instances>
+          <instance>
+            <uri>http://test-files.example:8080/api/countries</uri>
+            <method>GET</method>
+            <param>q</param>
+            <attack>NO' AND '1'='2</attack>
+            <evidence>[]</evidence>
+            <otherinfo />
+          </instance>
+        </instances>
+        <count>1</count>
+        <solution>&lt;p&gt;See vendor guidance.&lt;/p&gt;</solution>
+        <otherinfo />
+        <reference />
+        <cweid>89</cweid>
+        <wascid>0</wascid>
+        <sourceid>1</sourceid>
+      </alertitem>
+      <alertitem>
+        <pluginid>40012</pluginid>
+        <alertRef>40012</alertRef>
+        <alert>Cross Site Scripting (Reflected)</alert>
+        <name>Cross Site Scripting (Reflected)</name>
+        <riskcode>3</riskcode>
+        <confidence>2</confidence>
+        <riskdesc>High (Medium)</riskdesc>
+        <desc>&lt;p&gt;Cross Site Scripting (Reflected).&lt;/p&gt;</desc>
+        <instances>
+          <instance>
+            <uri>http://test-files.example:8080/search</uri>
+            <method>GET</method>
+            <param>q</param>
+            <attack>&lt;scrIpt&gt;alert(1);&lt;/scRipt&gt;</attack>
+            <evidence>&lt;scrIpt&gt;alert(1);&lt;/scRipt&gt;</evidence>
+            <otherinfo />
+          </instance>
+        </instances>
+        <count>1</count>
+        <solution>&lt;p&gt;See vendor guidance.&lt;/p&gt;</solution>
+        <otherinfo />
+        <reference />
+        <cweid>79</cweid>
+        <wascid>0</wascid>
+        <sourceid>1</sourceid>
+      </alertitem>
+      <alertitem>
+        <pluginid>10010</pluginid>
+        <alertRef>10010</alertRef>
+        <alert>Cookie No HttpOnly Flag</alert>
+        <name>Cookie No HttpOnly Flag</name>
+        <riskcode>1</riskcode>
+        <confidence>2</confidence>
+        <riskdesc>Low (Medium)</riskdesc>
+        <desc>&lt;p&gt;Cookie No HttpOnly Flag.&lt;/p&gt;</desc>
+        <instances>
+          <instance>
+            <uri>http://test-files.example:8080/api/login</uri>
+            <method>POST</method>
+            <param>session</param>
+            <attack />
+            <evidence>Set-Cookie: session</evidence>
+            <otherinfo />
+          </instance>
+        </instances>
+        <count>1</count>
+        <solution>&lt;p&gt;See vendor guidance.&lt;/p&gt;</solution>
+        <otherinfo />
+        <reference />
+        <cweid>1004</cweid>
+        <wascid>0</wascid>
+        <sourceid>1</sourceid>
+      </alertitem>
+      <alertitem>
+        <pluginid>10038</pluginid>
+        <alertRef>10038</alertRef>
+        <alert>Content Security Policy (CSP) Header Not Set</alert>
+        <name>Content Security Policy (CSP) Header Not Set</name>
+        <riskcode>2</riskcode>
+        <confidence>2</confidence>
+        <riskdesc>Medium (Medium)</riskdesc>
+        <desc>&lt;p&gt;Content Security Policy (CSP) Header Not Set.&lt;/p&gt;</desc>
+        <instances>
+          <instance>
+            <uri>http://test-files.example:8080/</uri>
+            <method>GET</method>
+            <param />
+            <attack />
+            <evidence />
+            <otherinfo />
+          </instance>
+        </instances>
+        <count>1</count>
+        <solution>&lt;p&gt;See vendor guidance.&lt;/p&gt;</solution>
+        <otherinfo />
+        <reference />
+        <cweid>693</cweid>
+        <wascid>0</wascid>
+        <sourceid>1</sourceid>
+      </alertitem>
+    </alerts>
+  </site>
+  <site name="https://test-files.example:9443" host="test-files.example" port="9443" ssl="true">
+    <alerts>
+      <alertitem>
+        <pluginid>10035</pluginid>
+        <alertRef>10035</alertRef>
+        <alert>Strict-Transport-Security Header Not Set</alert>
+        <name>Strict-Transport-Security Header Not Set</name>
+        <riskcode>1</riskcode>
+        <confidence>2</confidence>
+        <riskdesc>Low (Medium)</riskdesc>
+        <desc>&lt;p&gt;Strict-Transport-Security Header Not Set.&lt;/p&gt;</desc>
+        <instances>
+          <instance>
+            <uri>https://test-files.example:9443/</uri>
+            <method>GET</method>
+            <param />
+            <attack />
+            <evidence />
+            <otherinfo />
+          </instance>
+        </instances>
+        <count>1</count>
+        <solution>&lt;p&gt;See vendor guidance.&lt;/p&gt;</solution>
+        <otherinfo />
+        <reference />
+        <cweid>319</cweid>
+        <wascid>0</wascid>
+        <sourceid>1</sourceid>
+      </alertitem>
+    </alerts>
+  </site>
+</OWASPZAPReport>

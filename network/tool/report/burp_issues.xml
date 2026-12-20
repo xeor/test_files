@@ -1,0 +1,88 @@
+<?xml version="1.0"?>
+<!DOCTYPE issues [
+<!ELEMENT issues (issue*)>
+<!ATTLIST issues burpVersion CDATA "">
+<!ATTLIST issues exportTime CDATA "">
+]>
+<issues burpVersion="2024.10" exportTime="Mon Jun 24 12:01:00 UTC 2013">
+  <issue>
+    <serialNumber>5000000000000000000</serialNumber>
+    <type>1049088</type>
+    <name>SQL injection</name>
+    <host ip="198.51.100.20">http://test-files.example:8080</host>
+    <path><![CDATA[/api/countries]]></path>
+    <location><![CDATA[/api/countries [q parameter]]]></location>
+    <severity>High</severity>
+    <confidence>Firm</confidence>
+    <issueBackground><![CDATA[<p>SQL injection.</p>]]></issueBackground>
+    <requestresponse>
+      <request method="GET" base64="true"><![CDATA[R0VUIC9hcGkvY291bnRyaWVzP3E9Tk8lMjclMjBBTkQlMjAlMjcxJTI3JTNEJTI3MiBIVFRQLzEuMQ0KSG9zdDogdGVzdC1maWxlcy5leGFtcGxlOjgwODANCkFjY2VwdDogYXBwbGljYXRpb24vanNvbg0KDQo=]]></request>
+      <response base64="true"><![CDATA[SFRUUC8xLjEgMjAwIE9LDQpTZXJ2ZXI6IG5naW54DQpDb250ZW50LVR5cGU6IGFwcGxpY2F0aW9uL2pzb24NCkNvbnRlbnQtTGVuZ3RoOiAyDQoNCltd]]></response>
+      <responseRedirected>false</responseRedirected>
+    </requestresponse>
+  </issue>
+  <issue>
+    <serialNumber>5000000000000000001</serialNumber>
+    <type>2097920</type>
+    <name>Cross-site scripting (reflected)</name>
+    <host ip="198.51.100.20">http://test-files.example:8080</host>
+    <path><![CDATA[/search]]></path>
+    <location><![CDATA[/search [q parameter]]]></location>
+    <severity>High</severity>
+    <confidence>Certain</confidence>
+    <issueBackground><![CDATA[<p>Cross-site scripting (reflected).</p>]]></issueBackground>
+    <requestresponse>
+      <request method="GET" base64="true"><![CDATA[R0VUIC9zZWFyY2g/cT0lM0NzY3JJcHQlM0VhbGVydCgxKSUzQiUzQyUyRnNjUmlwdCUzRSBIVFRQLzEuMQ0KSG9zdDogdGVzdC1maWxlcy5leGFtcGxlOjgwODANCg0K]]></request>
+      <response base64="true"><![CDATA[SFRUUC8xLjEgMjAwIE9LDQpDb250ZW50LVR5cGU6IHRleHQvaHRtbA0KDQo8cD5ObyByZXN1bHRzIGZvciA8c2NySXB0PmFsZXJ0KDEpOzwvc2NSaXB0PjwvcD4=]]></response>
+      <responseRedirected>false</responseRedirected>
+    </requestresponse>
+  </issue>
+  <issue>
+    <serialNumber>5000000000000000002</serialNumber>
+    <type>5244416</type>
+    <name>Cookie without HttpOnly flag set</name>
+    <host ip="198.51.100.20">http://test-files.example:8080</host>
+    <path><![CDATA[/api/login]]></path>
+    <location><![CDATA[/api/login [session parameter]]]></location>
+    <severity>Low</severity>
+    <confidence>Firm</confidence>
+    <issueBackground><![CDATA[<p>Cookie without HttpOnly flag set.</p>]]></issueBackground>
+    <requestresponse>
+      <request method="POST" base64="true"><![CDATA[UE9TVCAvYXBpL2xvZ2luIEhUVFAvMS4xDQpIb3N0OiB0ZXN0LWZpbGVzLmV4YW1wbGU6ODA4MA0KQ29udGVudC1UeXBlOiBhcHBsaWNhdGlvbi94LXd3dy1mb3JtLXVybGVuY29kZWQNCkNvbnRlbnQtTGVuZ3RoOiAzNQ0KDQp1c2VybmFtZT1qYW5lJnBhc3N3b3JkPXA0c3N3MHJkJng9MQ==]]></request>
+      <response base64="true"><![CDATA[SFRUUC8xLjEgMzAyIEZvdW5kDQpMb2NhdGlvbjogLw0KU2V0LUNvb2tpZTogc2Vzc2lvbj03ZjNhOWMyZTsgUGF0aD0vDQoNCg==]]></response>
+      <responseRedirected>false</responseRedirected>
+    </requestresponse>
+  </issue>
+  <issue>
+    <serialNumber>5000000000000000003</serialNumber>
+    <type>2098689</type>
+    <name>Content security policy: not enforced</name>
+    <host ip="198.51.100.20">http://test-files.example:8080</host>
+    <path><![CDATA[/]]></path>
+    <location><![CDATA[/]]></location>
+    <severity>Information</severity>
+    <confidence>Certain</confidence>
+    <issueBackground><![CDATA[<p>Content security policy: not enforced.</p>]]></issueBackground>
+    <requestresponse>
+      <request method="GET" base64="true"><![CDATA[R0VUIC8gSFRUUC8xLjENCkhvc3Q6IHRlc3QtZmlsZXMuZXhhbXBsZTo4MDgwDQoNCg==]]></request>
+      <response base64="true"><![CDATA[SFRUUC8xLjEgMjAwIE9LDQpDb250ZW50LVR5cGU6IHRleHQvaHRtbA0KDQo8dGl0bGU+Y291bnRyeWluZm88L3RpdGxlPg==]]></response>
+      <responseRedirected>false</responseRedirected>
+    </requestresponse>
+  </issue>
+  <issue>
+    <serialNumber>5000000000000000004</serialNumber>
+    <type>16777984</type>
+    <name>Strict transport security not enforced</name>
+    <host ip="198.51.100.20">https://test-files.example:9443</host>
+    <path><![CDATA[/]]></path>
+    <location><![CDATA[/]]></location>
+    <severity>Low</severity>
+    <confidence>Certain</confidence>
+    <issueBackground><![CDATA[<p>Strict transport security not enforced.</p>]]></issueBackground>
+    <requestresponse>
+      <request method="GET" base64="true"><![CDATA[R0VUIC8gSFRUUC8xLjENCkhvc3Q6IHRlc3QtZmlsZXMuZXhhbXBsZTo5NDQzDQoNCg==]]></request>
+      <response base64="true"><![CDATA[SFRUUC8xLjEgMjAwIE9LDQpDb250ZW50LVR5cGU6IHRleHQvcGxhaW4NCg0KbGVnYWN5]]></response>
+      <responseRedirected>false</responseRedirected>
+    </requestresponse>
+  </issue>
+</issues>

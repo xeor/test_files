@@ -1,0 +1,116 @@
+{
+ "masscan": {
+  "open": [
+   "198.51.100.20:8080",
+   "198.51.100.20:8443",
+   "198.51.100.20:9443",
+   "198.51.100.21:22",
+   "198.51.100.21:6379"
+  ],
+  "masscan_1.0_trailing_comma.json": "invalid JSON on purpose"
+ },
+ "nessus and openvas findings": [
+  {
+   "host": "198.51.100.20",
+   "port": 9443,
+   "name": "TLS Version 1.0 Protocol Detection",
+   "severity": "Medium",
+   "cves": []
+  },
+  {
+   "host": "198.51.100.20",
+   "port": 9443,
+   "name": "TLS Version 1.1 Deprecated Protocol",
+   "severity": "Medium",
+   "cves": []
+  },
+  {
+   "host": "198.51.100.20",
+   "port": 9443,
+   "name": "SSL Self-Signed Certificate",
+   "severity": "Medium",
+   "cves": []
+  },
+  {
+   "host": "198.51.100.20",
+   "port": 9443,
+   "name": "SSL Medium Strength Cipher Suites Supported (SWEET32)",
+   "severity": "High",
+   "cves": [
+    "CVE-2016-2183"
+   ]
+  },
+  {
+   "host": "198.51.100.20",
+   "port": 9443,
+   "name": "SSL RC4 Cipher Suites Supported (Bar Mitzvah)",
+   "severity": "Medium",
+   "cves": [
+    "CVE-2013-2566",
+    "CVE-2015-2808"
+   ]
+  },
+  {
+   "host": "198.51.100.21",
+   "port": 6379,
+   "name": "Redis Server Unprotected by Password Authentication",
+   "severity": "Critical",
+   "cves": []
+  },
+  {
+   "host": "198.51.100.20",
+   "port": 8080,
+   "name": "HTTP Server Type and Version",
+   "severity": "None",
+   "cves": []
+  },
+  {
+   "host": "198.51.100.21",
+   "port": 22,
+   "name": "SSH Server Type and Version Information",
+   "severity": "None",
+   "cves": []
+  }
+ ],
+ "burp and zap findings": [
+  {
+   "key": "sqli",
+   "burp": "SQL injection (High)",
+   "zap": "40018 SQL Injection (risk 3)",
+   "path": "/api/countries",
+   "param": "q"
+  },
+  {
+   "key": "xss",
+   "burp": "Cross-site scripting (reflected) (High)",
+   "zap": "40012 Cross Site Scripting (Reflected) (risk 3)",
+   "path": "/search",
+   "param": "q"
+  },
+  {
+   "key": "cookie",
+   "burp": "Cookie without HttpOnly flag set (Low)",
+   "zap": "10010 Cookie No HttpOnly Flag (risk 1)",
+   "path": "/api/login",
+   "param": "session"
+  },
+  {
+   "key": "csp",
+   "burp": "Content security policy: not enforced (Information)",
+   "zap": "10038 Content Security Policy (CSP) Header Not Set (risk 2)",
+   "path": "/",
+   "param": ""
+  },
+  {
+   "key": "hsts",
+   "burp": "Strict transport security not enforced (Low)",
+   "zap": "10035 Strict-Transport-Security Header Not Set (risk 1)",
+   "path": "/",
+   "param": ""
+  }
+ ],
+ "secrets in reports": {
+  "burp_issues.xml cookie issue request (base64)": "username=jane&password=p4ssw0rd"
+ },
+ "ids": "ZAP plugin IDs are ZAP's; Nessus plugin IDs, OpenVAS OIDs and Burp type IDs are illustrative"
+}

@@ -1,0 +1,26 @@
+<?xml version="1.0" ?>
+<NessusClientData_v2>
+<Policy><policyName>Basic Network Scan</policyName><Preferences><ServerPreferences><preference><name>TARGET</name><value>198.51.100.20,198.51.100.21</value></preference></ServerPreferences></Preferences></Policy>
+<Report name="test-files" xmlns:cm="http://www.nessus.org/cm">
+<ReportHost name="198.51.100.20"><HostProperties><tag name="HOST_END">Mon Jun 24 12:01:00 2013</tag><tag name="host-ip">198.51.100.20</tag><tag name="host-fqdn">test-files.example</tag><tag name="operating-system">Linux Kernel 6.1</tag><tag name="HOST_START">Mon Jun 24 12:00:00 2013</tag></HostProperties>
+<ReportItem port="9443" svc_name="www" protocol="tcp" severity="2" pluginID="104743" pluginName="TLS Version 1.0 Protocol Detection" pluginFamily="General"><description>TLS Version 1.0 Protocol Detection.</description><risk_factor>Medium</risk_factor><cvss3_base_score>6.5</cvss3_base_score><solution>See vendor guidance.</solution><plugin_output>TLSv1 is enabled and the server supports at least one cipher.</plugin_output></ReportItem>
+<ReportItem port="9443" svc_name="www" protocol="tcp" severity="2" pluginID="157288" pluginName="TLS Version 1.1 Deprecated Protocol" pluginFamily="General"><description>TLS Version 1.1 Deprecated Protocol.</description><risk_factor>Medium</risk_factor><cvss3_base_score>6.5</cvss3_base_score><solution>See vendor guidance.</solution><plugin_output>TLSv1.1 is enabled and the server supports at least one cipher.</plugin_output></ReportItem>
+<ReportItem port="9443" svc_name="www" protocol="tcp" severity="2" pluginID="57582" pluginName="SSL Self-Signed Certificate" pluginFamily="General"><description>SSL Self-Signed Certificate.</description><risk_factor>Medium</risk_factor><cvss3_base_score>6.5</cvss3_base_score><solution>See vendor guidance.</solution><plugin_output>The following certificate was found at the top of the certificate chain sent by the remote host, but is self-signed:
+
+|-Subject : CN=test-files.example</plugin_output></ReportItem>
+<ReportItem port="9443" svc_name="www" protocol="tcp" severity="3" pluginID="42873" pluginName="SSL Medium Strength Cipher Suites Supported (SWEET32)" pluginFamily="General"><description>SSL Medium Strength Cipher Suites Supported (SWEET32).</description><risk_factor>High</risk_factor><cvss3_base_score>7.5</cvss3_base_score><cve>CVE-2016-2183</cve><solution>See vendor guidance.</solution><plugin_output>Medium Strength Ciphers (&gt; 64-bit and &lt; 112-bit key, or 3DES)
+
+  DES-CBC3-SHA  0x00, 0x0A  RSA  RSA  3DES-CBC(168)  SHA1</plugin_output></ReportItem>
+<ReportItem port="9443" svc_name="www" protocol="tcp" severity="2" pluginID="65821" pluginName="SSL RC4 Cipher Suites Supported (Bar Mitzvah)" pluginFamily="General"><description>SSL RC4 Cipher Suites Supported (Bar Mitzvah).</description><risk_factor>Medium</risk_factor><cvss3_base_score>5.9</cvss3_base_score><cve>CVE-2013-2566</cve><cve>CVE-2015-2808</cve><solution>See vendor guidance.</solution><plugin_output>List of RC4 cipher suites supported by the remote server :
+
+  RC4-SHA  0x00, 0x05  RSA  RSA  RC4(128)  SHA1</plugin_output></ReportItem>
+<ReportItem port="8080" svc_name="www" protocol="tcp" severity="0" pluginID="10107" pluginName="HTTP Server Type and Version" pluginFamily="Service detection"><description>HTTP Server Type and Version.</description><risk_factor>None</risk_factor><solution>See vendor guidance.</solution><plugin_output>The remote web server type is :
+
+nginx</plugin_output></ReportItem>
+</ReportHost>
+<ReportHost name="198.51.100.21"><HostProperties><tag name="HOST_END">Mon Jun 24 12:01:00 2013</tag><tag name="host-ip">198.51.100.21</tag><tag name="host-fqdn">db.test-files.example</tag><tag name="operating-system">Linux Kernel 6.1</tag><tag name="HOST_START">Mon Jun 24 12:00:00 2013</tag></HostProperties>
+<ReportItem port="6379" svc_name="redis" protocol="tcp" severity="4" pluginID="100464" pluginName="Redis Server Unprotected by Password Authentication" pluginFamily="Databases"><description>Redis Server Unprotected by Password Authentication.</description><risk_factor>Critical</risk_factor><cvss3_base_score>9.8</cvss3_base_score><solution>See vendor guidance.</solution><plugin_output>The Redis server answered INFO without authentication.</plugin_output></ReportItem>
+<ReportItem port="22" svc_name="ssh" protocol="tcp" severity="0" pluginID="10267" pluginName="SSH Server Type and Version Information" pluginFamily="Service detection"><description>SSH Server Type and Version Information.</description><risk_factor>None</risk_factor><solution>See vendor guidance.</solution><plugin_output>SSH version : SSH-2.0-OpenSSH_9.6</plugin_output></ReportItem>
+</ReportHost>
+</Report>
+</NessusClientData_v2>

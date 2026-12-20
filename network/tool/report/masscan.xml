@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<!-- masscan v1.3 scan -->
+<nmaprun scanner="masscan" start="1372075200" version="1.3"  xmloutputversion="1.03">
+<scaninfo type="syn" protocol="tcp" />
+<host endtime="1372075200"><address addr="198.51.100.20" addrtype="ipv4"/><ports><port protocol="tcp" portid="8080"><state state="open" reason="syn-ack" reason_ttl="64"/></port></ports></host>
+<host endtime="1372075201"><address addr="198.51.100.20" addrtype="ipv4"/><ports><port protocol="tcp" portid="8443"><state state="open" reason="syn-ack" reason_ttl="64"/></port></ports></host>
+<host endtime="1372075202"><address addr="198.51.100.20" addrtype="ipv4"/><ports><port protocol="tcp" portid="9443"><state state="open" reason="syn-ack" reason_ttl="64"/></port></ports></host>
+<host endtime="1372075203"><address addr="198.51.100.21" addrtype="ipv4"/><ports><port protocol="tcp" portid="22"><state state="open" reason="syn-ack" reason_ttl="63"/></port></ports></host>
+<host endtime="1372075204"><address addr="198.51.100.21" addrtype="ipv4"/><ports><port protocol="tcp" portid="6379"><state state="open" reason="syn-ack" reason_ttl="63"/></port></ports></host>
+<runstats>
+<finished time="1372075260" timestr="2013-06-24 12:01:00" elapsed="60" />
+<hosts up="2" down="0" total="512" />
+</runstats>
+</nmaprun>
