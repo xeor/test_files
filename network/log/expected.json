@@ -1,0 +1,194 @@
+{
+ "envoy/access.json": "same requests as envoy/access.log, one JSON object per line",
+ "envoy/access.log": [
+  {
+   "flags": "-",
+   "line": 1,
+   "meaning": "normal"
+  },
+  {
+   "flags": "-",
+   "line": 2,
+   "meaning": "wrong password"
+  },
+  {
+   "flags": "UF",
+   "line": 3,
+   "meaning": "upstream connection failure"
+  },
+  {
+   "flags": "UH",
+   "line": 4,
+   "meaning": "no healthy upstream"
+  },
+  {
+   "flags": "NR",
+   "line": 5,
+   "meaning": "no route"
+  },
+  {
+   "flags": "UT",
+   "line": 6,
+   "meaning": "upstream timeout"
+  },
+  {
+   "flags": "RL",
+   "line": 7,
+   "meaning": "local rate limit"
+  }
+ ],
+ "haproxy/haproxy.log": [
+  {
+   "line": 1,
+   "meaning": "normal",
+   "termination": "----"
+  },
+  {
+   "line": 2,
+   "meaning": "denied by http-request deny",
+   "termination": "PR--"
+  },
+  {
+   "line": 3,
+   "meaning": "no server available",
+   "termination": "SC--"
+  },
+  {
+   "line": 4,
+   "meaning": "server timeout before headers",
+   "termination": "sH--"
+  },
+  {
+   "line": 5,
+   "meaning": "client timeout on request",
+   "termination": "cR--"
+  },
+  {
+   "line": 6,
+   "meaning": "client data timeout",
+   "termination": "cD--"
+  },
+  {
+   "format": "tcplog",
+   "line": 7,
+   "meaning": "TCP proxy session of 1 h, closed normally"
+  }
+ ],
+ "pf/pflog.pcap": {
+  "TShark (Wireshark) 5.0.0 (v5.0.0-0-gf4f95f36ce2f).": [
+   {
+    "icmp.type": "",
+    "ip.dst": "198.51.100.20",
+    "ip.src": "203.0.113.66",
+    "pflog.action": "1",
+    "pflog.dir": "1",
+    "pflog.ifname": "em0",
+    "pflog.rulenr": "1",
+    "tcp.dstport": "22",
+    "udp.dstport": ""
+   },
+   {
+    "icmp.type": "",
+    "ip.dst": "198.51.100.20",
+    "ip.src": "192.0.2.10",
+    "pflog.action": "0",
+    "pflog.dir": "1",
+    "pflog.ifname": "em0",
+    "pflog.rulenr": "2",
+    "tcp.dstport": "443",
+    "udp.dstport": ""
+   },
+   {
+    "icmp.type": "",
+    "ip.dst": "198.51.100.20",
+    "ip.src": "192.0.2.77",
+    "pflog.action": "1",
+    "pflog.dir": "1",
+    "pflog.ifname": "em0",
+    "pflog.rulenr": "0",
+    "tcp.dstport": "23",
+    "udp.dstport": ""
+   },
+   {
+    "icmp.type": "",
+    "ip.dst": "198.51.100.20",
+    "ip.src": "192.0.2.77",
+    "pflog.action": "1",
+    "pflog.dir": "1",
+    "pflog.ifname": "em0",
+    "pflog.rulenr": "0",
+    "tcp.dstport": "3389",
+    "udp.dstport": ""
+   },
+   {
+    "icmp.type": "",
+    "ip.dst": "198.51.100.20",
+    "ip.src": "192.0.2.77",
+    "pflog.action": "1",
+    "pflog.dir": "1",
+    "pflog.ifname": "em0",
+    "pflog.rulenr": "0",
+    "tcp.dstport": "",
+    "udp.dstport": "161"
+   },
+   {
+    "icmp.type": "8",
+    "ip.dst": "198.51.100.20",
+    "ip.src": "203.0.113.66",
+    "pflog.action": "1",
+    "pflog.dir": "1",
+    "pflog.ifname": "em0",
+    "pflog.rulenr": "1",
+    "tcp.dstport": "",
+    "udp.dstport": ""
+   },
+   {
+    "icmp.type": "",
+    "ip.dst": "192.0.2.53",
+    "ip.src": "198.51.100.20",
+    "pflog.action": "0",
+    "pflog.dir": "2",
+    "pflog.ifname": "em0",
+    "pflog.rulenr": "3",
+    "tcp.dstport": "",
+    "udp.dstport": "53"
+   }
+  ],
+  "rules": {
+   "0": "block log all",
+   "1": "block drop in log quick on em0 from 203.0.113.66",
+   "2": "pass in log on em0 proto tcp to 198.51.100.20 port 443",
+   "3": "pass out log on em0 keep state"
+  }
+ },
+ "squid/access.log": [
+  {
+   "line": 1,
+   "meaning": "miss, fetched"
+  },
+  {
+   "line": 2,
+   "meaning": "memory hit"
+  },
+  {
+   "line": 3,
+   "meaning": "HTTPS tunnel"
+  },
+  {
+   "line": 4,
+   "meaning": "blocked by ACL"
+  },
+  {
+   "line": 5,
+   "meaning": "proxy auth required"
+  },
+  {
+   "line": 6,
+   "meaning": "client aborted"
+  },
+  {
+   "line": 7,
+   "meaning": "revalidated, changed"
+  }
+ ]
+}
