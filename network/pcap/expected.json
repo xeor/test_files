@@ -1,4 +1,31 @@
 {
+ "bacnet_whois_iam_readproperty.pcap": {
+  "TShark (Wireshark) 5.0.0 (v5.0.0-0-gf4f95f36ce2f).": {
+   "expert errors": [],
+   "fields": {
+    "bacapp.confirmed_service": [
+     "12",
+     "12"
+    ],
+    "bacapp.present_value.real": [
+     "21.5"
+    ],
+    "bacapp.type": [
+     "1",
+     "1",
+     "0",
+     "3"
+    ],
+    "bacapp.unconfirmed_service": [
+     "8",
+     "0"
+    ]
+   },
+   "protocols": {
+    "BACnet-APDU": 4
+   }
+  }
+ },
  "cleartext_credentials.pcap": {
   "TShark (Wireshark) 5.0.0 (v5.0.0-0-gf4f95f36ce2f).": {
    "-z credentials": [
@@ -38,6 +65,175 @@
   },
   "password": "p4ssw0rd",
   "user": "jane"
+ },
+ "coap_discovery_observe_post.pcap": {
+  "TShark (Wireshark) 5.0.0 (v5.0.0-0-gf4f95f36ce2f).": {
+   "expert errors": [],
+   "fields": {
+    "coap.code": [
+     "1",
+     "69",
+     "1",
+     "69",
+     "69",
+     "2",
+     "68"
+    ],
+    "coap.opt.observe": [
+     "0",
+     "12",
+     "13"
+    ],
+    "coap.opt.uri_path": [
+     ".well-known,core",
+     "sensors,temp",
+     "actuators,led"
+    ],
+    "coap.payload": [
+     "Payload Content-Format: application/link-format, Length: 65",
+     "Payload Content-Format: text/plain; charset=utf-8, Length: 4",
+     "Payload Content-Format: text/plain; charset=utf-8, Length: 4",
+     "Payload Content-Format: application/octet-stream (no Content-Format), Length: 2"
+    ]
+   },
+   "protocols": {
+    "CoAP": 7
+   }
+  }
+ },
+ "dnp3_read_class0_direct_operate.pcap": {
+  "TShark (Wireshark) 5.0.0 (v5.0.0-0-gf4f95f36ce2f).": {
+   "expert errors": [],
+   "fields": {
+    "dnp3.al.ana.int": [
+     "215,-40"
+    ],
+    "dnp3.al.func": [
+     "1",
+     "129",
+     "5",
+     "129"
+    ],
+    "dnp3.al.obj": [
+     "0x3c01",
+     "0x0102,0x1e02",
+     "0x0c01",
+     "0x0c01"
+    ],
+    "dnp3.ctl.prifunc": [
+     "4",
+     "4",
+     "4",
+     "4"
+    ]
+   },
+   "protocols": {
+    "DNP 3.0": 4,
+    "TCP": 6
+   }
+  }
+ },
+ "modbus_tcp_read_write_exception_device_id.pcap": {
+  "TShark (Wireshark) 5.0.0 (v5.0.0-0-gf4f95f36ce2f).": {
+   "expert errors": [],
+   "fields": {
+    "modbus.exception_code": [
+     "2"
+    ],
+    "modbus.func_code": [
+     "3",
+     "3",
+     "6",
+     "6",
+     "15",
+     "15",
+     "3",
+     "3",
+     "43",
+     "43"
+    ],
+    "modbus.object_str_value": [
+     "test-files,TF-PLC,1.0"
+    ]
+   },
+   "protocols": {
+    "Modbus/TCP": 10,
+    "TCP": 6
+   }
+  }
+ },
+ "mqtt_connect_subscribe_publish.pcap": {
+  "TShark (Wireshark) 5.0.0 (v5.0.0-0-gf4f95f36ce2f).": {
+   "expert errors": [],
+   "fields": {
+    "mqtt.msg": [
+     "6f6e6c696e65",
+     "32312e35"
+    ],
+    "mqtt.msgtype": [
+     "1",
+     "2",
+     "8",
+     "9",
+     "3",
+     "3",
+     "4",
+     "12",
+     "13",
+     "14"
+    ],
+    "mqtt.passwd": [
+     "p4ssw0rd"
+    ],
+    "mqtt.topic": [
+     "sensors/#",
+     "sensors/status",
+     "sensors/temperature"
+    ],
+    "mqtt.username": [
+     "jane"
+    ]
+   },
+   "protocols": {
+    "MQTT": 10,
+    "TCP": 6
+   }
+  }
+ },
+ "s7comm_setup_read_db1.pcap": {
+  "TShark (Wireshark) 5.0.0 (v5.0.0-0-gf4f95f36ce2f).": {
+   "expert errors": [],
+   "fields": {
+    "cotp.type": [
+     "0x0e",
+     "0x0d",
+     "0x0f",
+     "0x0f",
+     "0x0f",
+     "0x0f"
+    ],
+    "s7comm.header.rosctr": [
+     "1",
+     "3",
+     "1",
+     "3"
+    ],
+    "s7comm.param.func": [
+     "0xf0",
+     "0xf0",
+     "0x04",
+     "0x04"
+    ],
+    "s7comm.resp.data": [
+     "002a0015"
+    ]
+   },
+   "protocols": {
+    "COTP": 2,
+    "S7COMM": 4,
+    "TCP": 6
+   }
+  }
  },
  "smtp_starttls_stripping.pcap": {
   "TShark (Wireshark) 5.0.0 (v5.0.0-0-gf4f95f36ce2f).": {
