@@ -1,0 +1,30 @@
+{
+ "signatures": [
+  {
+   "keyid": "1ffd66477467f2456dfed3089c13c0f6cacebb2efa990d3bd9ddbf0cea45c7fc",
+   "sig": "fbb3eb9eec2779c2f0bb8b3304e558164631ffa6f8effbe32f86b8c774fd665e43f0fba563594cdc879725fdf4b6264f5d9729b63ac555ee610c7bf255afd305"
+  }
+ ],
+ "signed": {
+  "_type": "link",
+  "byproducts": {
+   "return-value": 0,
+   "stderr": "",
+   "stdout": ""
+  },
+  "command": [
+   "true"
+  ],
+  "environment": {},
+  "materials": {},
+  "name": "fetch",
+  "products": {
+   "src/requirements.txt": {
+    "sha256": "050b0d2cc1b290e23c89936154e934f5c6d3bee49c72632373fdcd1d72afe2b0"
+   },
+   "src/server.py": {
+    "sha256": "cee13b3b4d9138c55b0fc047eeb88a70170e6c2a21de2d8292fbf6450692393d"
+   }
+  }
+ }
+}

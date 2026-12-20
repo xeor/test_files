@@ -1,0 +1,10 @@
+{
+ "1ffd66477467f2456dfed3089c13c0f6cacebb2efa990d3bd9ddbf0cea45c7fc": {
+  "keytype": "ed25519",
+  "scheme": "ed25519",
+  "keyval": {
+   "public": "6ba59ff1719c5a2cbd4f96569e0a3cefafc39a3659d951d88f8aae445f72e619"
+  },
+  "keyid": "1ffd66477467f2456dfed3089c13c0f6cacebb2efa990d3bd9ddbf0cea45c7fc"
+ }
+}

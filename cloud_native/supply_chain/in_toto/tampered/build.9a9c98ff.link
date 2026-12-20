@@ -1,0 +1,42 @@
+{
+ "signatures": [
+  {
+   "keyid": "9a9c98ff746d4d368e1c210e65fc40a2ef9baa8d368cbf15d81e1d1070e7a2a0",
+   "sig": "7e601d47e141dd2e34898b563e6a4838cb292056655c5f9b6f86f976903ff4f5aa9bb1aed858a21b2096527dc34ab4102ae70077dcbe91ca9c700695bbd93803"
+  }
+ ],
+ "signed": {
+  "_type": "link",
+  "byproducts": {
+   "return-value": 0,
+   "stderr": "",
+   "stdout": ""
+  },
+  "command": [
+   "python3",
+   "-c",
+   "import gzip, io, tarfile, pathlib\nbuffer = io.BytesIO()\nwith tarfile.open(fileobj=buffer, mode=\"w\", format=tarfile.PAX_FORMAT) as archive:\n    for path in sorted(pathlib.Path(\"src\").iterdir()):\n        info = tarfile.TarInfo(path.name); data = path.read_bytes(); info.size = len(data); info.mtime = 0\n        archive.addfile(info, io.BytesIO(data))\npathlib.Path(\"dist\").mkdir(exist_ok=True)\npathlib.Path(\"dist/countryinfo-1.0.0.tar.gz\").write_bytes(gzip.compress(buffer.getvalue(), mtime=0))\n"
+  ],
+  "environment": {},
+  "materials": {
+   "src/requirements.txt": {
+    "sha256": "050b0d2cc1b290e23c89936154e934f5c6d3bee49c72632373fdcd1d72afe2b0"
+   },
+   "src/server.py": {
+    "sha256": "cee13b3b4d9138c55b0fc047eeb88a70170e6c2a21de2d8292fbf6450692393d"
+   }
+  },
+  "name": "build",
+  "products": {
+   "dist/countryinfo-1.0.0.tar.gz": {
+    "sha256": "167f655a276e02b66fe0995391771d62a99cf302bddbc7a01a59ed0344499cca"
+   },
+   "src/requirements.txt": {
+    "sha256": "050b0d2cc1b290e23c89936154e934f5c6d3bee49c72632373fdcd1d72afe2b0"
+   },
+   "src/server.py": {
+    "sha256": "cee13b3b4d9138c55b0fc047eeb88a70170e6c2a21de2d8292fbf6450692393d"
+   }
+  }
+ }
+}

@@ -1,0 +1,183 @@
+{
+ "signatures": [
+  {
+   "keyid": "ff56ed71836b8e63e8250ec46c1722a84716a5c7bb4bcccbf0d6c302f8662e20",
+   "sig": "6c6c39804a2cfbe7d19f7b81e4bf3d9c36c9f8fc6a5bc07f10bff8256e17ec683fd5f29e34a469736f8e41d2e127738077223380795592804fa80b27a60afb05"
+  }
+ ],
+ "signed": {
+  "_type": "layout",
+  "expires": "2099-12-31T00:00:00Z",
+  "inspect": [
+   {
+    "_type": "inspection",
+    "expected_materials": [
+     [
+      "MATCH",
+      "dist/countryinfo-1.0.0.tar.gz",
+      "WITH",
+      "PRODUCTS",
+      "FROM",
+      "build"
+     ],
+     [
+      "ALLOW",
+      "keys/*"
+     ],
+     [
+      "ALLOW",
+      "root.layout"
+     ],
+     [
+      "ALLOW",
+      "*.link"
+     ],
+     [
+      "DISALLOW",
+      "*"
+     ]
+    ],
+    "expected_products": [
+     [
+      "MATCH",
+      "server.py",
+      "IN",
+      "",
+      "WITH",
+      "PRODUCTS",
+      "IN",
+      "src",
+      "FROM",
+      "fetch"
+     ],
+     [
+      "MATCH",
+      "requirements.txt",
+      "IN",
+      "",
+      "WITH",
+      "PRODUCTS",
+      "IN",
+      "src",
+      "FROM",
+      "fetch"
+     ],
+     [
+      "ALLOW",
+      "dist/countryinfo-1.0.0.tar.gz"
+     ],
+     [
+      "ALLOW",
+      "keys/*"
+     ],
+     [
+      "ALLOW",
+      "root.layout"
+     ],
+     [
+      "ALLOW",
+      "*.link"
+     ],
+     [
+      "DISALLOW",
+      "*"
+     ]
+    ],
+    "name": "untar",
+    "run": [
+     "tar",
+     "xzf",
+     "dist/countryinfo-1.0.0.tar.gz"
+    ]
+   }
+  ],
+  "keys": {
+   "1ffd66477467f2456dfed3089c13c0f6cacebb2efa990d3bd9ddbf0cea45c7fc": {
+    "keyid": "1ffd66477467f2456dfed3089c13c0f6cacebb2efa990d3bd9ddbf0cea45c7fc",
+    "keytype": "ed25519",
+    "keyval": {
+     "public": "6ba59ff1719c5a2cbd4f96569e0a3cefafc39a3659d951d88f8aae445f72e619"
+    },
+    "scheme": "ed25519"
+   },
+   "9a9c98ff746d4d368e1c210e65fc40a2ef9baa8d368cbf15d81e1d1070e7a2a0": {
+    "keyid": "9a9c98ff746d4d368e1c210e65fc40a2ef9baa8d368cbf15d81e1d1070e7a2a0",
+    "keytype": "ed25519",
+    "keyval": {
+     "public": "1c9e5a19254a225ea40e9aa39ecf8f8286b3ddf1833e07b361e46e84cf6a0b76"
+    },
+    "scheme": "ed25519"
+   }
+  },
+  "readme": "countryinfo release: alice fetches the source, bob builds the archive; the inspection unpacks it.",
+  "steps": [
+   {
+    "_type": "step",
+    "expected_command": [
+     "true"
+    ],
+    "expected_materials": [],
+    "expected_products": [
+     [
+      "CREATE",
+      "src/server.py"
+     ],
+     [
+      "CREATE",
+      "src/requirements.txt"
+     ],
+     [
+      "DISALLOW",
+      "*"
+     ]
+    ],
+    "name": "fetch",
+    "pubkeys": [
+     "1ffd66477467f2456dfed3089c13c0f6cacebb2efa990d3bd9ddbf0cea45c7fc"
+    ],
+    "threshold": 1
+   },
+   {
+    "_type": "step",
+    "expected_command": [
+     "python3",
+     "-c",
+     "import gzip, io, tarfile, pathlib\nbuffer = io.BytesIO()\nwith tarfile.open(fileobj=buffer, mode=\"w\", format=tarfile.PAX_FORMAT) as archive:\n    for path in sorted(pathlib.Path(\"src\").iterdir()):\n        info = tarfile.TarInfo(path.name); data = path.read_bytes(); info.size = len(data); info.mtime = 0\n        archive.addfile(info, io.BytesIO(data))\npathlib.Path(\"dist\").mkdir(exist_ok=True)\npathlib.Path(\"dist/countryinfo-1.0.0.tar.gz\").write_bytes(gzip.compress(buffer.getvalue(), mtime=0))\n"
+    ],
+    "expected_materials": [
+     [
+      "MATCH",
+      "src/*",
+      "WITH",
+      "PRODUCTS",
+      "FROM",
+      "fetch"
+     ],
+     [
+      "DISALLOW",
+      "*"
+     ]
+    ],
+    "expected_products": [
+     [
+      "CREATE",
+      "dist/countryinfo-1.0.0.tar.gz"
+     ],
+     [
+      "ALLOW",
+      "src/*"
+     ],
+     [
+      "DISALLOW",
+      "*"
+     ]
+    ],
+    "name": "build",
+    "pubkeys": [
+     "9a9c98ff746d4d368e1c210e65fc40a2ef9baa8d368cbf15d81e1d1070e7a2a0"
+    ],
+    "threshold": 1
+   }
+  ]
+ }
+}

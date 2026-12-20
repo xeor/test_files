@@ -1,0 +1,13 @@
+{
+ "verifier": "in_toto.verifylib.in_toto_verify",
+ "layout key": "keys/owner.pub.json",
+ "results": {
+  "valid": {
+   "result": "ok"
+  },
+  "tampered": {
+   "result": "RuleVerificationError",
+   "message": "'DISALLOW *' matched the following artifacts: ['dist/countryinfo-1.0.0.tar.gz']\nFull trace for 'expected_materials' of item 'untar':\nAvailable materials (used for queue):\n['dist/countryinfo-1.0.0.tar.gz']\nAvailable products:\n['server.py', 'dist/countryinfo-1.0.0.tar.gz']\nQueue after 'MATCH dist/countryinfo-1.0.0.tar.gz WITH PRODUCTS FROM build':\n['dist/countryinfo-1.0.0.tar.gz']\nQueue after 'ALLOW keys/*':\n['dist/countryinfo-1.0.0.tar.gz']\nQueue after 'ALLOW root.layout':\n['dist/countryinfo-1.0.0.tar.gz']\nQueue after 'ALLOW *.link':\n['dist/countryinfo-1.0.0.tar.gz']\n"
+  }
+ }
+}
