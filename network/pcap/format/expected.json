@@ -1,0 +1,334 @@
+{
+ "usec_little_endian.pcap": {
+  "what": "classic pcap, magic a1b2c3d4, microseconds, little-endian (reference)",
+  "TShark (Wireshark) 5.0.0 (v5.0.0-0-gf4f95f36ce2f).": {
+   "capinfos": {
+    "type": "pcap",
+    "encapsulation": "ether",
+    "packets": "34",
+    "first": "2013-06-24 12:00:00.001000"
+   },
+   "tshark protocols": {
+    "ARP": 2,
+    "DNS": 6,
+    "HTTP": 3,
+    "HTTP/JSON": 1,
+    "ICMP": 2,
+    "SSL": 1,
+    "TCP": 12,
+    "TLSv1.2": 1,
+    "TLSv1.3": 6
+   }
+  }
+ },
+ "nsec_little_endian.pcap": {
+  "what": "magic a1b23c4d: nanosecond timestamps",
+  "TShark (Wireshark) 5.0.0 (v5.0.0-0-gf4f95f36ce2f).": {
+   "capinfos": {
+    "type": "nsecpcap",
+    "encapsulation": "ether",
+    "packets": "34",
+    "first": "2013-06-24 12:00:00.001000000"
+   },
+   "tshark protocols": {
+    "ARP": 2,
+    "DNS": 6,
+    "HTTP": 3,
+    "HTTP/JSON": 1,
+    "ICMP": 2,
+    "SSL": 1,
+    "TCP": 12,
+    "TLSv1.2": 1,
+    "TLSv1.3": 6
+   }
+  }
+ },
+ "usec_big_endian.pcap": {
+  "what": "magic stored big-endian (d4c3b2a1 when read little-endian)",
+  "TShark (Wireshark) 5.0.0 (v5.0.0-0-gf4f95f36ce2f).": {
+   "capinfos": {
+    "type": "pcap",
+    "encapsulation": "ether",
+    "packets": "34",
+    "first": "2013-06-24 12:00:00.001000"
+   },
+   "tshark protocols": {
+    "ARP": 2,
+    "DNS": 6,
+    "HTTP": 3,
+    "HTTP/JSON": 1,
+    "ICMP": 2,
+    "SSL": 1,
+    "TCP": 12,
+    "TLSv1.2": 1,
+    "TLSv1.3": 6
+   }
+  }
+ },
+ "nsec_big_endian.pcap": {
+  "what": "nanoseconds, big-endian",
+  "TShark (Wireshark) 5.0.0 (v5.0.0-0-gf4f95f36ce2f).": {
+   "capinfos": {
+    "type": "nsecpcap",
+    "encapsulation": "ether",
+    "packets": "34",
+    "first": "2013-06-24 12:00:00.001000000"
+   },
+   "tshark protocols": {
+    "ARP": 2,
+    "DNS": 6,
+    "HTTP": 3,
+    "HTTP/JSON": 1,
+    "ICMP": 2,
+    "SSL": 1,
+    "TCP": 12,
+    "TLSv1.2": 1,
+    "TLSv1.3": 6
+   }
+  }
+ },
+ "snaplen_64.pcap": {
+  "what": "snaplen 64: caplen < len for every larger packet",
+  "TShark (Wireshark) 5.0.0 (v5.0.0-0-gf4f95f36ce2f).": {
+   "capinfos": {
+    "type": "pcap",
+    "encapsulation": "ether",
+    "packets": "34",
+    "first": "2013-06-24 12:00:00.001000"
+   },
+   "tshark protocols": {
+    "ARP": 2,
+    "DNS": 6,
+    "HTTP": 4,
+    "ICMP": 2,
+    "SSL": 2,
+    "TCP": 12,
+    "TLSv1.2": 6
+   }
+  }
+ },
+ "truncated_mid_record.pcap": {
+  "what": "last record cut 37 bytes short",
+  "TShark (Wireshark) 5.0.0 (v5.0.0-0-gf4f95f36ce2f).": {
+   "capinfos": {
+    "exit": 1,
+    "error": "capinfos: An error occurred after reading 33 packets from \"truncated_mid_record.pcap\"."
+   },
+   "tshark protocols": {
+    "ARP": 2,
+    "DNS": 6,
+    "HTTP": 3,
+    "HTTP/JSON": 1,
+    "ICMP": 2,
+    "SSL": 1,
+    "TCP": 11,
+    "TLSv1.2": 1,
+    "TLSv1.3": 6
+   },
+   "tshark error": "tshark: The file \"truncated_mid_record.pcap\" appears to have been cut short in the middle of a packet."
+  }
+ },
+ "usec_little_endian.pcap.gz": {
+  "what": "the reference pcap gzip-compressed",
+  "TShark (Wireshark) 5.0.0 (v5.0.0-0-gf4f95f36ce2f).": {
+   "capinfos": {
+    "type": "pcap",
+    "encapsulation": "ether",
+    "packets": "34",
+    "first": "2013-06-24 12:00:00.001000"
+   },
+   "tshark protocols": {
+    "ARP": 2,
+    "DNS": 6,
+    "HTTP": 3,
+    "HTTP/JSON": 1,
+    "ICMP": 2,
+    "SSL": 1,
+    "TCP": 12,
+    "TLSv1.2": 1,
+    "TLSv1.3": 6
+   }
+  }
+ },
+ "pcapng_rich.pcapng": {
+  "what": "SHB comment, IDB eth0 (usec) and tun0 raw IPv4 (nsec), DSB with tls_keylog.txt, NRB, EPB comments and flags, SPB, ISB",
+  "TShark (Wireshark) 5.0.0 (v5.0.0-0-gf4f95f36ce2f).": {
+   "capinfos": {
+    "type": "pcapng",
+    "encapsulation": "per-packet",
+    "packets": "39",
+    "first": "n/a"
+   },
+   "tshark protocols": {
+    "ARP": 3,
+    "DNS": 10,
+    "HTTP": 4,
+    "HTTP/JSON": 2,
+    "ICMP": 2,
+    "SSL": 1,
+    "TCP": 12,
+    "TLSv1.2": 1,
+    "TLSv1.3": 4
+   }
+  }
+ },
+ "pcapng_big_endian.pcapng": {
+  "what": "pcapng section written big-endian (byte-order magic 1a2b3c4d)",
+  "TShark (Wireshark) 5.0.0 (v5.0.0-0-gf4f95f36ce2f).": {
+   "capinfos": {
+    "type": "pcapng",
+    "encapsulation": "ether",
+    "packets": "6",
+    "first": "2013-06-24 12:00:00.001000"
+   },
+   "tshark protocols": {
+    "ARP": 2,
+    "DNS": 4
+   }
+  }
+ },
+ "linktype_sll.pcap": {
+  "what": "Linux cooked v1 (113)",
+  "TShark (Wireshark) 5.0.0 (v5.0.0-0-gf4f95f36ce2f).": {
+   "capinfos": {
+    "type": "pcap",
+    "encapsulation": "linux-sll",
+    "packets": "34",
+    "first": "2013-06-24 12:00:00.001000"
+   },
+   "tshark protocols": {
+    "ARP": 2,
+    "DNS": 6,
+    "HTTP": 3,
+    "HTTP/JSON": 1,
+    "ICMP": 2,
+    "SSL": 1,
+    "TCP": 12,
+    "TLSv1.2": 1,
+    "TLSv1.3": 6
+   }
+  }
+ },
+ "linktype_sll2.pcap": {
+  "what": "Linux cooked v2 (276)",
+  "TShark (Wireshark) 5.0.0 (v5.0.0-0-gf4f95f36ce2f).": {
+   "capinfos": {
+    "type": "pcap",
+    "encapsulation": "linux-sll2",
+    "packets": "34",
+    "first": "2013-06-24 12:00:00.001000"
+   },
+   "tshark protocols": {
+    "ARP": 2,
+    "DNS": 6,
+    "HTTP": 3,
+    "HTTP/JSON": 1,
+    "ICMP": 2,
+    "SSL": 1,
+    "TCP": 12,
+    "TLSv1.2": 1,
+    "TLSv1.3": 6
+   }
+  }
+ },
+ "linktype_raw.pcap": {
+  "what": "raw IPv4 (101), IPv4 packets only",
+  "TShark (Wireshark) 5.0.0 (v5.0.0-0-gf4f95f36ce2f).": {
+   "capinfos": {
+    "type": "pcap",
+    "encapsulation": "rawip",
+    "packets": "32",
+    "first": "2013-06-24 12:00:00.002999"
+   },
+   "tshark protocols": {
+    "DNS": 6,
+    "HTTP": 3,
+    "HTTP/JSON": 1,
+    "ICMP": 2,
+    "SSL": 1,
+    "TCP": 12,
+    "TLSv1.2": 1,
+    "TLSv1.3": 6
+   }
+  }
+ },
+ "linktype_null.pcap": {
+  "what": "BSD loopback null (0), 4-byte AF header; IP packets only",
+  "TShark (Wireshark) 5.0.0 (v5.0.0-0-gf4f95f36ce2f).": {
+   "capinfos": {
+    "type": "pcap",
+    "encapsulation": "null",
+    "packets": "32",
+    "first": "2013-06-24 12:00:00.002999"
+   },
+   "tshark protocols": {
+    "DNS": 6,
+    "HTTP": 3,
+    "HTTP/JSON": 1,
+    "ICMP": 2,
+    "SSL": 1,
+    "TCP": 12,
+    "TLSv1.2": 1,
+    "TLSv1.3": 6
+   }
+  }
+ },
+ "linktype_radiotap_beacon.pcap": {
+  "what": "radiotap (127) + 802.11 beacon, SSID test-files, channel 6",
+  "TShark (Wireshark) 5.0.0 (v5.0.0-0-gf4f95f36ce2f).": {
+   "capinfos": {
+    "type": "pcap",
+    "encapsulation": "ieee-802-11-radiotap",
+    "packets": "1",
+    "first": "2013-06-24 12:00:00.001000"
+   },
+   "tshark protocols": {
+    "802.11": 1
+   }
+  }
+ },
+ "snoop.snoop": {
+  "what": "Sun snoop v2 (RFC 1761), Ethernet",
+  "TShark (Wireshark) 5.0.0 (v5.0.0-0-gf4f95f36ce2f).": {
+   "capinfos": {
+    "type": "snoop",
+    "encapsulation": "ether",
+    "packets": "34",
+    "first": "2013-06-24 12:00:00.001000"
+   },
+   "tshark protocols": {
+    "ARP": 2,
+    "DNS": 6,
+    "HTTP": 3,
+    "HTTP/JSON": 1,
+    "ICMP": 2,
+    "SSL": 1,
+    "TCP": 12,
+    "TLSv1.2": 1,
+    "TLSv1.3": 6
+   }
+  }
+ },
+ "ethernet.erf": {
+  "what": "Endace ERF type 2 (Ethernet), 64-bit fixed-point timestamps",
+  "TShark (Wireshark) 5.0.0 (v5.0.0-0-gf4f95f36ce2f).": {
+   "capinfos": {
+    "type": "erf",
+    "encapsulation": "erf",
+    "packets": "34",
+    "first": "2013-06-24 12:00:00.001000000"
+   },
+   "tshark protocols": {
+    "ARP": 2,
+    "DNS": 6,
+    "HTTP": 3,
+    "HTTP/JSON": 1,
+    "ICMP": 2,
+    "SSL": 1,
+    "TCP": 12,
+    "TLSv1.2": 1,
+    "TLSv1.3": 6
+   }
+  }
+ }
+}
