@@ -93,5 +93,22 @@
    "Stereo 3D ",
    "H.26[45] User Data Unregistered SEI message "
   ]
+ },
+ "mpegts_pts_33bit_wrap_at_0.72s.ts": {
+  "output_ts_offset s": 95443,
+  "wrap at 90 kHz": 8589934592,
+  "video PES": 50,
+  "raw PES PTS before and after the wrap (index, pts)": [
+   [
+    16,
+    8589924000
+   ],
+   [
+    17,
+    7408
+   ]
+  ],
+  "ffprobe packet pts (unwrapped by libavformat), max": 111808,
+  "ffprobe format duration": "2.021333"
  }
 }
