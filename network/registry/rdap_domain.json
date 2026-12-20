@@ -1,0 +1,272 @@
+{
+  "rdapConformance": [
+    "rdap_level_0",
+    "redacted",
+    "icann_rdap_response_profile_1",
+    "icann_rdap_technical_implementation_guide_1"
+  ],
+  "objectClassName": "domain",
+  "handle": "2013062401_DOMAIN_EXAMPLE-VRSN",
+  "ldhName": "test-files.example",
+  "unicodeName": "test-files.example",
+  "status": [
+    "client transfer prohibited",
+    "server delete prohibited",
+    "active"
+  ],
+  "events": [
+    {
+      "eventAction": "registration",
+      "eventDate": "2013-06-24T12:00:00Z"
+    },
+    {
+      "eventAction": "expiration",
+      "eventDate": "2033-06-24T12:00:00Z"
+    },
+    {
+      "eventAction": "last changed",
+      "eventDate": "2026-01-01T00:00:00Z"
+    },
+    {
+      "eventAction": "last update of RDAP database",
+      "eventDate": "2026-12-20T12:00:00Z"
+    }
+  ],
+  "entities": [
+    {
+      "objectClassName": "entity",
+      "handle": "9999",
+      "roles": [
+        "registrar"
+      ],
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "Test Files Registrar, Inc."
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "org"
+          ]
+        ]
+      ],
+      "publicIds": [
+        {
+          "type": "IANA Registrar ID",
+          "identifier": "9999"
+        }
+      ],
+      "entities": [
+        {
+          "objectClassName": "entity",
+          "handle": "",
+          "roles": [
+            "abuse"
+          ],
+          "vcardArray": [
+            "vcard",
+            [
+              [
+                "version",
+                {},
+                "text",
+                "4.0"
+              ],
+              [
+                "fn",
+                {},
+                "text",
+                "Abuse"
+              ],
+              [
+                "kind",
+                {},
+                "text",
+                "group"
+              ],
+              [
+                "email",
+                {},
+                "text",
+                "abuse@registrar.test-files.example"
+              ]
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "objectClassName": "entity",
+      "handle": "",
+      "roles": [
+        "registrant"
+      ],
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            ""
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "individual"
+          ],
+          [
+            "org",
+            {},
+            "text",
+            "Test Files AS"
+          ],
+          [
+            "adr",
+            {
+              "cc": "NO"
+            },
+            "text",
+            [
+              "",
+              "",
+              "",
+              "",
+              "Oslo",
+              "",
+              "NO"
+            ]
+          ]
+        ]
+      ],
+      "remarks": [
+        {
+          "title": "REDACTED FOR PRIVACY",
+          "type": "object redacted due to authorization",
+          "description": [
+            "Some of the data in this object has been removed."
+          ]
+        }
+      ]
+    }
+  ],
+  "nameservers": [
+    {
+      "objectClassName": "nameserver",
+      "ldhName": "ns1.test-files.example",
+      "ipAddresses": {
+        "v4": [
+          "192.0.2.53"
+        ],
+        "v6": [
+          "2001:db8::51"
+        ]
+      }
+    },
+    {
+      "objectClassName": "nameserver",
+      "ldhName": "ns2.test-files.example",
+      "ipAddresses": {
+        "v4": [
+          "192.0.2.54"
+        ],
+        "v6": [
+          "2001:db8::52"
+        ]
+      }
+    }
+  ],
+  "secureDNS": {
+    "delegationSigned": true,
+    "dsData": [
+      {
+        "keyTag": 12345,
+        "algorithm": 13,
+        "digestType": 2,
+        "digest": "3A8F0E9C6B0C2A1D4E5F60718293A4B5C6D7E8F9011223344556677889900AAB"
+      }
+    ]
+  },
+  "redacted": [
+    {
+      "name": {
+        "type": "Registrant Name"
+      },
+      "prePath": "$.entities[?(@.roles[0]=='registrant')].vcardArray[1][?(@[0]=='fn')][3]",
+      "pathLang": "jsonpath",
+      "method": "emptyValue",
+      "reason": {
+        "type": "Server policy"
+      }
+    },
+    {
+      "name": {
+        "type": "Registrant Email"
+      },
+      "prePath": "$.entities[?(@.roles[0]=='registrant')].vcardArray[1][?(@[0]=='email')]",
+      "method": "removal",
+      "reason": {
+        "type": "Server policy"
+      }
+    },
+    {
+      "name": {
+        "type": "Registrant Street"
+      },
+      "prePath": "$.entities[?(@.roles[0]=='registrant')].vcardArray[1][?(@[0]=='adr')][3][:3]",
+      "method": "emptyValue",
+      "reason": {
+        "type": "Server policy"
+      }
+    }
+  ],
+  "links": [
+    {
+      "value": "https://rdap.test-files.example/domain/test-files.example",
+      "rel": "self",
+      "href": "https://rdap.test-files.example/domain/test-files.example",
+      "type": "application/rdap+json"
+    },
+    {
+      "value": "https://rdap.test-files.example/domain/test-files.example",
+      "rel": "related",
+      "href": "https://rdap.registrar.test-files.example/domain/test-files.example",
+      "type": "application/rdap+json"
+    }
+  ],
+  "notices": [
+    {
+      "title": "Terms of Use",
+      "description": [
+        "Test data. Service subject to the terms of use."
+      ],
+      "links": [
+        {
+          "value": "https://rdap.test-files.example/help",
+          "rel": "terms-of-service",
+          "href": "https://rdap.test-files.example/terms",
+          "type": "text/html"
+        }
+      ]
+    }
+  ]
+}

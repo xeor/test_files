@@ -1,0 +1,33 @@
+Domain Name: test-files.example
+Registry Domain ID: 2013062401_DOMAIN_EXAMPLE-VRSN
+Registrar WHOIS Server: whois.registrar.test-files.example
+Registrar URL: http://www.registrar.test-files.example
+Updated Date: 2026-01-01T00:00:00Z
+Creation Date: 2013-06-24T12:00:00Z
+Registrar Registration Expiration Date: 2033-06-24T12:00:00Z
+Registrar: Test Files Registrar, Inc.
+Registrar IANA ID: 9999
+Domain Status: clientTransferProhibited https://icann.org/epp#clientTransferProhibited
+Registry Registrant ID: REDACTED FOR PRIVACY
+Registrant Name: REDACTED FOR PRIVACY
+Registrant Organization: Test Files AS
+Registrant Street: REDACTED FOR PRIVACY
+Registrant City: REDACTED FOR PRIVACY
+Registrant State/Province: Oslo
+Registrant Postal Code: REDACTED FOR PRIVACY
+Registrant Country: NO
+Registrant Phone: REDACTED FOR PRIVACY
+Registrant Email: Please query the RDDS service of the Registrar of Record identified in this output for information on how to contact the Registrant, Admin, or Tech contact of the queried domain name.
+Registry Admin ID: REDACTED FOR PRIVACY
+Admin Name: REDACTED FOR PRIVACY
+Admin Email: REDACTED FOR PRIVACY
+Registry Tech ID: REDACTED FOR PRIVACY
+Tech Name: REDACTED FOR PRIVACY
+Tech Email: REDACTED FOR PRIVACY
+Name Server: ns1.test-files.example
+Name Server: ns2.test-files.example
+DNSSEC: signedDelegation
+Registrar Abuse Contact Email: abuse@registrar.test-files.example
+Registrar Abuse Contact Phone: +47.00000000
+URL of the ICANN WHOIS Data Problem Reporting System: http://wdprs.internic.net/
+>>> Last update of WHOIS database: 2026-12-20T12:00:00Z <<<

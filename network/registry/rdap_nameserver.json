@@ -1,0 +1,44 @@
+{
+  "rdapConformance": [
+    "rdap_level_0",
+    "redacted",
+    "icann_rdap_response_profile_1",
+    "icann_rdap_technical_implementation_guide_1"
+  ],
+  "objectClassName": "nameserver",
+  "ldhName": "ns1.test-files.example",
+  "ipAddresses": {
+    "v4": [
+      "192.0.2.53"
+    ],
+    "v6": [
+      "2001:db8::51"
+    ]
+  },
+  "handle": "NS1_TEST-FILES",
+  "status": [
+    "active"
+  ],
+  "events": [
+    {
+      "eventAction": "registration",
+      "eventDate": "2013-06-24T12:00:00Z"
+    }
+  ],
+  "notices": [
+    {
+      "title": "Terms of Use",
+      "description": [
+        "Test data. Service subject to the terms of use."
+      ],
+      "links": [
+        {
+          "value": "https://rdap.test-files.example/help",
+          "rel": "terms-of-service",
+          "href": "https://rdap.test-files.example/terms",
+          "type": "text/html"
+        }
+      ]
+    }
+  ]
+}

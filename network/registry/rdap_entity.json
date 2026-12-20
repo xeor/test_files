@@ -1,0 +1,86 @@
+{
+  "rdapConformance": [
+    "rdap_level_0",
+    "redacted",
+    "icann_rdap_response_profile_1",
+    "icann_rdap_technical_implementation_guide_1"
+  ],
+  "objectClassName": "entity",
+  "handle": "TF1-TEST",
+  "roles": [
+    "administrative"
+  ],
+  "vcardArray": [
+    "vcard",
+    [
+      [
+        "version",
+        {},
+        "text",
+        "4.0"
+      ],
+      [
+        "fn",
+        {},
+        "text",
+        "Test Files NOC"
+      ],
+      [
+        "kind",
+        {},
+        "text",
+        "group"
+      ],
+      [
+        "org",
+        {},
+        "text",
+        "Test Files AS"
+      ],
+      [
+        "email",
+        {},
+        "text",
+        "noc@test-files.example"
+      ],
+      [
+        "adr",
+        {
+          "cc": "NO"
+        },
+        "text",
+        [
+          "",
+          "",
+          "Testveien 1",
+          "Oslo",
+          "",
+          "0001",
+          "NO"
+        ]
+      ]
+    ]
+  ],
+  "events": [
+    {
+      "eventAction": "registration",
+      "eventDate": "2013-06-24T12:00:00Z"
+    }
+  ],
+  "notices": [
+    {
+      "title": "Terms of Use",
+      "description": [
+        "Test data. Service subject to the terms of use."
+      ],
+      "links": [
+        {
+          "value": "https://rdap.test-files.example/help",
+          "rel": "terms-of-service",
+          "href": "https://rdap.test-files.example/terms",
+          "type": "text/html"
+        }
+      ]
+    }
+  ]
+}

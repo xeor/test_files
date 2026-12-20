@@ -1,0 +1,138 @@
+{
+  "rdapConformance": [
+    "rdap_level_0",
+    "redacted",
+    "icann_rdap_response_profile_1",
+    "icann_rdap_technical_implementation_guide_1"
+  ],
+  "objectClassName": "ip network",
+  "handle": "NET-198-51-100-0-1",
+  "startAddress": "198.51.100.0",
+  "endAddress": "198.51.100.255",
+  "ipVersion": "v4",
+  "name": "TEST-NET-2",
+  "type": "IANA Special Use",
+  "country": "US",
+  "parentHandle": "NET-198-0-0-0-0",
+  "status": [
+    "active"
+  ],
+  "cidr0_cidrs": [
+    {
+      "v4prefix": "198.51.100.0",
+      "length": 24
+    }
+  ],
+  "events": [
+    {
+      "eventAction": "registration",
+      "eventDate": "2013-06-24T12:00:00Z"
+    },
+    {
+      "eventAction": "last changed",
+      "eventDate": "2026-01-01T00:00:00Z"
+    }
+  ],
+  "entities": [
+    {
+      "objectClassName": "entity",
+      "handle": "TFU-1",
+      "roles": [
+        "registrant"
+      ],
+      "vcardArray": [
+        "vcard",
+        [
+          [
+            "version",
+            {},
+            "text",
+            "4.0"
+          ],
+          [
+            "fn",
+            {},
+            "text",
+            "Test Files Upstream"
+          ],
+          [
+            "kind",
+            {},
+            "text",
+            "org"
+          ],
+          [
+            "adr",
+            {
+              "cc": "US"
+            },
+            "text",
+            [
+              "",
+              "",
+              "1 Example Way",
+              "Example City",
+              "VA",
+              "00000",
+              "US"
+            ]
+          ]
+        ]
+      ],
+      "entities": [
+        {
+          "objectClassName": "entity",
+          "handle": "ABUSE-TFU-ARIN",
+          "roles": [
+            "abuse"
+          ],
+          "vcardArray": [
+            "vcard",
+            [
+              [
+                "version",
+                {},
+                "text",
+                "4.0"
+              ],
+              [
+                "fn",
+                {},
+                "text",
+                "Abuse"
+              ],
+              [
+                "kind",
+                {},
+                "text",
+                "group"
+              ],
+              [
+                "email",
+                {},
+                "text",
+                "abuse@test-files.example"
+              ]
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "notices": [
+    {
+      "title": "Terms of Use",
+      "description": [
+        "Test data. Service subject to the terms of use."
+      ],
+      "links": [
+        {
+          "value": "https://rdap.test-files.example/help",
+          "rel": "terms-of-service",
+          "href": "https://rdap.test-files.example/terms",
+          "type": "text/html"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+No match for "NOT-REGISTERED.TEST-FILES.EXAMPLE".
+>>> Last update of whois database: 2026-12-20T12:00:00Z <<<

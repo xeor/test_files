@@ -1,0 +1,36 @@
+#
+# ARIN WHOIS data and services are subject to the Terms of Use
+# available at: https://www.arin.net/resources/registry/whois/tou/
+#
+
+NetRange:       198.51.100.0 - 198.51.100.255
+CIDR:           198.51.100.0/24
+NetName:        TEST-NET-2
+NetHandle:      NET-198-51-100-0-1
+Parent:         NET198 (NET-198-0-0-0-0)
+NetType:        IANA Special Use
+OriginAS:       AS64501
+Organization:   Test Files Upstream (TFU-1)
+RegDate:        2013-06-24
+Updated:        2026-01-01
+Comment:        Documentation range (RFC 5737). Test data.
+Ref:            https://rdap.arin.net/registry/ip/198.51.100.0
+
+OrgName:        Test Files Upstream
+OrgId:          TFU-1
+Address:        1 Example Way
+City:           Example City
+StateProv:      VA
+PostalCode:     00000
+Country:        US
+RegDate:        2013-06-24
+Updated:        2026-01-01
+
+OrgAbuseHandle: ABUSE-TFU-ARIN
+OrgAbuseName:   Abuse
+OrgAbusePhone:  +1-000-000-0000
+OrgAbuseEmail:  abuse@test-files.example
+
+#
+# ARIN WHOIS data and services are subject to the Terms of Use
+#

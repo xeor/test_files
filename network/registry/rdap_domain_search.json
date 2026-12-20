@@ -1,0 +1,41 @@
+{
+  "rdapConformance": [
+    "rdap_level_0",
+    "redacted",
+    "icann_rdap_response_profile_1",
+    "icann_rdap_technical_implementation_guide_1"
+  ],
+  "domainSearchResults": [
+    {
+      "objectClassName": "domain",
+      "ldhName": "test-files.example",
+      "handle": "2013062401_DOMAIN_EXAMPLE-VRSN"
+    },
+    {
+      "objectClassName": "domain",
+      "ldhName": "www.test-files.example",
+      "handle": "2013062402_DOMAIN_EXAMPLE-VRSN"
+    }
+  ],
+  "paging_metadata": {
+    "totalCount": 2,
+    "pageSize": 50,
+    "pageNumber": 1
+  },
+  "notices": [
+    {
+      "title": "Terms of Use",
+      "description": [
+        "Test data. Service subject to the terms of use."
+      ],
+      "links": [
+        {
+          "value": "https://rdap.test-files.example/help",
+          "rel": "terms-of-service",
+          "href": "https://rdap.test-files.example/terms",
+          "type": "text/html"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+% This is the RIPE Database query service.
+% The objects are in RPSL format.
+%
+% The RIPE Database is subject to Terms and Conditions.
+% See https://docs.db.ripe.net/terms-conditions.html
+
+% Note: this output has been filtered.
+%       To receive output for a database update, use the "-B" flag.
+
+% Information related to '192.0.2.0 - 192.0.2.255'
+
+% Abuse contact for '192.0.2.0 - 192.0.2.255' is 'abuse@test-files.example'
+
+inetnum:        192.0.2.0 - 192.0.2.255
+netname:        TEST-FILES-NET
+descr:          Test Files office LAN
+country:        NO
+admin-c:        TF1-TEST
+tech-c:         TF1-TEST
+status:         ASSIGNED PA
+mnt-by:         TEST-FILES-MNT
+created:        2013-06-24T12:00:00Z
+last-modified:  2026-01-01T00:00:00Z
+source:         RIPE # Filtered
+
+role:           Test Files NOC
+address:        Testveien 1
+address:        0001 Oslo
+address:        NORWAY
+abuse-mailbox:  abuse@test-files.example
+nic-hdl:        TF1-TEST
+mnt-by:         TEST-FILES-MNT
+created:        2013-06-24T12:00:00Z
+last-modified:  2026-01-01T00:00:00Z
+source:         RIPE # Filtered
+
+% Information related to '192.0.2.0/24AS64500'
+
+route:          192.0.2.0/24
+descr:          Test Files
+origin:         AS64500
+mnt-by:         TEST-FILES-MNT
+created:        2013-06-24T12:00:00Z
+last-modified:  2026-01-01T00:00:00Z
+source:         RIPE
+
+% This query was served by the RIPE Database Query Service version 1.120 (TEST)
+
