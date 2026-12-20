@@ -6,8 +6,9 @@ import struct
 FREE, END, FATSECT = 0xFFFFFFFF, 0xFFFFFFFE, 0xFFFFFFFD
 
 
-def cfb(tree):
-    """tree: {name: bytes | dict} for streams and storages."""
+def cfb(tree, root_clsid=bytes(16)):
+    """tree: {name: bytes | dict} for streams and storages; root_clsid: 16 bytes (GUID bytes_le) for the Root Entry."""
+    assert len(root_clsid) == 16
     entries = [{'name': 'Root Entry', 'type': 5, 'children': [], 'data': None}]
 
     def add(node, parent):
@@ -50,7 +51,8 @@ def cfb(tree):
     for entry in entries:
         name = entry['name'].encode('utf-16-le') + b'\0\0'
         directory += name.ljust(64, b'\0') + struct.pack('<HBB', len(name), entry['type'], 1)
-        directory += struct.pack('<III', entry['left'], entry['right'], entry['child']) + b'\0' * 16 + b'\0' * 4 + b'\0' * 16
+        clsid = root_clsid if entry['type'] == 5 else bytes(16)
+        directory += struct.pack('<III', entry['left'], entry['right'], entry['child']) + clsid + b'\0' * 4 + b'\0' * 16
         directory += struct.pack('<II', entry.get('start', 0), entry.get('size', 0)) + b'\0' * 4
     directory += b'\0' * (-len(directory) % 512)
     minifat_bytes = b''.join(struct.pack('<I', value) for value in minifat)

@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
-# Outlook formats: .msg ([MS-OXMSG], compound file) and TNEF winmail.dat ([MS-OXTNEF]), plus an .eml carrying winmail.dat.
+# Outlook formats: .msg ([MS-OXMSG], compound file) and TNEF winmail.dat ([MS-OXTNEF]), plus an .eml carrying winmail.dat;
+# .msg forwarding an embedded .msg (attach method 5, __substg1.0_3701000D storage) and an .oft template (root CLSID 0006F046).
+import uuid
 import struct
 import sys
 from datetime import datetime, timezone
@@ -21,7 +23,9 @@ SENDER, SENDER_ADDRESS = 'Jane Doe', 'jane.doe@example.com'
 RECIPIENT, RECIPIENT_ADDRESS = 'John Doe', 'john.doe@test-files.example'
 ATTACHMENT_NAME, ATTACHMENT = 'lorem.txt', lorem.encode()
 
-PT_LONG, PT_BOOLEAN, PT_SYSTIME, PT_UNICODE, PT_BINARY = 0x0003, 0x000B, 0x0040, 0x001F, 0x0102
+PT_LONG, PT_OBJECT, PT_BOOLEAN, PT_SYSTIME, PT_UNICODE, PT_BINARY = 0x0003, 0x000D, 0x000B, 0x0040, 0x001F, 0x0102
+OFT_CLSID = uuid.UUID('0006F046-0000-0000-C000-000000000046').bytes_le
+MSGFLAG_READ, MSGFLAG_UNSENT = 0x1, 0x8
 
 
 def filetime(moment):
@@ -38,6 +42,8 @@ def properties(props, header):
             streams[f'__substg1.0_{tag:08X}'] = data
             size = len(data) + (2 if prop_type == PT_UNICODE else 0)
             table += struct.pack('<IIII', tag, 6, size, 0)
+        elif prop_type == PT_OBJECT:
+            table += struct.pack('<IIII', tag, 6, 0xFFFFFFFF, 0)  # data is the __substg1.0_<tag> storage
         elif prop_type == PT_SYSTIME:
             table += struct.pack('<IIQ', tag, 6, filetime(value))
         else:
@@ -45,32 +51,69 @@ def properties(props, header):
     return bytes(table), streams
 
 
+def message_storage(props, recipients, attachments, embedded=False):
+    """recipients: [props]; attachments: [(props, embedded message storage or None)]. Embedded messages have a 24-byte header and no named properties."""
+    counts = (len(recipients), len(attachments), len(recipients), len(attachments))
+    table, streams = properties(props, struct.pack('<8sIIII', b'', *counts) + (b'' if embedded else bytes(8)))
+    tree = {'__properties_version1.0': table, **streams}
+    if not embedded:
+        tree['__nameid_version1.0'] = {'__substg1.0_00020102': b'', '__substg1.0_00030102': b'', '__substg1.0_00040102': b''}
+    for number, recipient in enumerate(recipients):
+        recipient_table, recipient_streams = properties(recipient, bytes(8))
+        tree[f'__recip_version1.0_#{number:08X}'] = {'__properties_version1.0': recipient_table, **recipient_streams}
+    for number, (attachment, inner) in enumerate(attachments):
+        attachment_table, attachment_streams = properties(attachment, bytes(8))
+        tree[f'__attach_version1.0_#{number:08X}'] = {'__properties_version1.0': attachment_table, **attachment_streams,
+                                                      **({f'__substg1.0_{0x3701 << 16 | PT_OBJECT:08X}': inner} if inner else {})}
+    return tree
+
+
+def message_props(subject, body, sender, sender_address, recipient, message_id, sent, flags):
+    props = [(0x001A, PT_UNICODE, 'IPM.Note'), (0x0037, PT_UNICODE, subject), (0x0E1D, PT_UNICODE, subject), (0x1000, PT_UNICODE, body)]
+    if sender:
+        props += [(0x0C1A, PT_UNICODE, sender), (0x0C1F, PT_UNICODE, sender_address), (0x0C1E, PT_UNICODE, 'SMTP'),
+                  (0x0042, PT_UNICODE, sender), (0x0065, PT_UNICODE, sender_address)]
+    if recipient:
+        props.append((0x0E04, PT_UNICODE, recipient))
+    if message_id:
+        props.append((0x1035, PT_UNICODE, message_id))
+    if sent:
+        props += [(0x0039, PT_SYSTIME, sent), (0x0E06, PT_SYSTIME, sent)]
+    return props + [(0x0E07, PT_LONG, flags), (0x0E1B, PT_BOOLEAN, 1), (0x340D, PT_LONG, 0x00040000)]  # STORE_UNICODE_OK
+
+
+def recipient_props(name, address):
+    return [(0x3001, PT_UNICODE, name), (0x3002, PT_UNICODE, 'SMTP'), (0x3003, PT_UNICODE, address),
+            (0x39FE, PT_UNICODE, address), (0x0C15, PT_LONG, 1), (0x3000, PT_LONG, 0)]
+
+
+def file_attachment(name, data, mime, extension):
+    return [(0x3705, PT_LONG, 1), (0x3704, PT_UNICODE, name), (0x3707, PT_UNICODE, name),
+            (0x3001, PT_UNICODE, name), (0x370E, PT_UNICODE, mime), (0x3703, PT_UNICODE, extension),
+            (0x3701, PT_BINARY, data), (0x0E21, PT_LONG, 0), (0x0E20, PT_LONG, len(data))]
+
+
 def msg():
-    top = [
-        (0x001A, PT_UNICODE, 'IPM.Note'), (0x0037, PT_UNICODE, SUBJECT), (0x0E1D, PT_UNICODE, SUBJECT),
-        (0x1000, PT_UNICODE, lorem), (0x0C1A, PT_UNICODE, SENDER), (0x0C1F, PT_UNICODE, SENDER_ADDRESS),
-        (0x0C1E, PT_UNICODE, 'SMTP'), (0x0042, PT_UNICODE, SENDER), (0x0065, PT_UNICODE, SENDER_ADDRESS),
-        (0x0E04, PT_UNICODE, RECIPIENT), (0x1035, PT_UNICODE, '<outlook.1@test-files.example>'),
-        (0x0039, PT_SYSTIME, SENT), (0x0E06, PT_SYSTIME, SENT), (0x0E07, PT_LONG, 1), (0x0E1B, PT_BOOLEAN, 1),
-        (0x340D, PT_LONG, 0x00040000),  # STORE_UNICODE_OK
-    ]
-    table, streams = properties(top, struct.pack('<8sIIII8s', b'', 1, 1, 1, 1, b''))
-    recipient_table, recipient_streams = properties([
-        (0x3001, PT_UNICODE, RECIPIENT), (0x3002, PT_UNICODE, 'SMTP'), (0x3003, PT_UNICODE, RECIPIENT_ADDRESS),
-        (0x39FE, PT_UNICODE, RECIPIENT_ADDRESS), (0x0C15, PT_LONG, 1), (0x3000, PT_LONG, 0),
-    ], b'\0' * 8)
-    attachment_table, attachment_streams = properties([
-        (0x3705, PT_LONG, 1), (0x3704, PT_UNICODE, ATTACHMENT_NAME), (0x3707, PT_UNICODE, ATTACHMENT_NAME),
-        (0x3001, PT_UNICODE, ATTACHMENT_NAME), (0x370E, PT_UNICODE, 'text/plain'), (0x3703, PT_UNICODE, '.txt'),
-        (0x3701, PT_BINARY, ATTACHMENT), (0x0E21, PT_LONG, 0), (0x0E20, PT_LONG, len(ATTACHMENT)),
-    ], b'\0' * 8)
-    tree = {
-        '__properties_version1.0': table, **streams,
-        '__nameid_version1.0': {'__substg1.0_00020102': b'', '__substg1.0_00030102': b'', '__substg1.0_00040102': b''},
-        '__recip_version1.0_#00000000': {'__properties_version1.0': recipient_table, **recipient_streams},
-        '__attach_version1.0_#00000000': {'__properties_version1.0': attachment_table, **attachment_streams},
-    }
-    return cfb(tree)
+    return cfb(message_storage(message_props(SUBJECT, lorem, SENDER, SENDER_ADDRESS, RECIPIENT, '<outlook.1@test-files.example>', SENT, MSGFLAG_READ),
+                               [recipient_props(RECIPIENT, RECIPIENT_ADDRESS)],
+                               [(file_attachment(ATTACHMENT_NAME, ATTACHMENT, 'text/plain', '.txt'), None)]))
+
+
+def msg_with_embedded_msg():
+    forwarded = datetime(2013, 6, 24, 13, 0, tzinfo=timezone.utc)
+    inner = message_storage(message_props(SUBJECT, lorem, SENDER, SENDER_ADDRESS, RECIPIENT, '<outlook.1@test-files.example>', SENT, MSGFLAG_READ),
+                            [recipient_props(RECIPIENT, RECIPIENT_ADDRESS)],
+                            [(file_attachment(ATTACHMENT_NAME, ATTACHMENT, 'text/plain', '.txt'), None)], embedded=True)
+    embedded = [(0x3705, PT_LONG, 5), (0x3001, PT_UNICODE, SUBJECT), (0x370E, PT_UNICODE, 'application/vnd.ms-outlook'),
+                (0x3701, PT_OBJECT, None), (0x0E21, PT_LONG, 0)]
+    return cfb(message_storage(message_props(f'FW: {SUBJECT}', 'The original message is attached as an Outlook item.\r\n', RECIPIENT, RECIPIENT_ADDRESS,
+                                             'Mary Major', '<outlook.2@test-files.example>', forwarded, MSGFLAG_READ),
+                               [recipient_props('Mary Major', 'mary.major@example.com')], [(embedded, inner)]))
+
+
+def oft():
+    body = 'Week: [week]\r\nDone:\r\n- \r\nNext:\r\n- \r\n'
+    return cfb(message_storage(message_props('Weekly status [week]', body, None, None, None, None, None, MSGFLAG_UNSENT), [], []), root_clsid=OFT_CLSID)
 
 
 def tnef_attribute(level, attr_id, attr_type, data):
@@ -98,6 +141,8 @@ def tnef():
 
 
 (message_dir / 'outlook_attachment.msg').write_bytes(msg())
+(message_dir / 'outlook_embedded_msg.msg').write_bytes(msg_with_embedded_msg())
+(message_dir / 'outlook_template.oft').write_bytes(oft())
 winmail = tnef()
 (message_dir / 'winmail.dat').write_bytes(winmail)
 
