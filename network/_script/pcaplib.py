@@ -24,13 +24,17 @@ def write(name, packets, gap=0.001):
     wrpcap(str(pcap_dir / name), packets)
 
 
-def tcp_exchange(client, server, sport, dport, payloads, client_mac=CLIENT_MAC, server_mac=SERVER_MAC, mss=None):
-    """Handshake, then each (from_client, bytes) as one segment (or mss-sized segments), then FIN."""
+SYN_OPTIONS = [('MSS', 1460), ('NOP', None), ('WScale', 7), ('SAckOK', b'')]
+
+
+def tcp_exchange(client, server, sport, dport, payloads, client_mac=CLIENT_MAC, server_mac=SERVER_MAC, mss=None, syn_options=False):
+    """Handshake (SYN/SYN-ACK with SYN_OPTIONS if syn_options), then each (from_client, bytes) as one segment (or mss-sized segments), then FIN."""
     c_seq, s_seq = 1000, 5000
     to_server = Ether(src=client_mac, dst=server_mac) / IP(src=client, dst=server)
     to_client = Ether(src=server_mac, dst=client_mac) / IP(src=server, dst=client)
-    packets = [to_server / TCP(sport=sport, dport=dport, flags='S', seq=c_seq),
-               to_client / TCP(sport=dport, dport=sport, flags='SA', seq=s_seq, ack=c_seq + 1)]
+    options = SYN_OPTIONS if syn_options else []
+    packets = [to_server / TCP(sport=sport, dport=dport, flags='S', seq=c_seq, options=options),
+               to_client / TCP(sport=dport, dport=sport, flags='SA', seq=s_seq, ack=c_seq + 1, options=options)]
     c_seq, s_seq = c_seq + 1, s_seq + 1
     packets.append(to_server / TCP(sport=sport, dport=dport, flags='A', seq=c_seq, ack=s_seq))
     if mss:

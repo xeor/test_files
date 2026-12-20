@@ -1,0 +1,165 @@
+{
+ "arp_spoofing_gateway.pcap": {
+  "TShark (Wireshark) 5.0.0 (v5.0.0-0-gf4f95f36ce2f).": {
+   "expert warnings and errors": [
+    "4 Sequence ARP/RARP Duplicate IP address configured (192.0.2.1)"
+   ],
+   "http uri / status": [],
+   "protocols": {
+    "ARP": 6,
+    "ICMP": 2
+   }
+  }
+ },
+ "dga_nxdomain_lookups.pcap": {
+  "TShark (Wireshark) 5.0.0 (v5.0.0-0-gf4f95f36ce2f).": {
+   "expert warnings and errors": [],
+   "http uri / status": [],
+   "protocols": {
+    "DNS": 60
+   }
+  }
+ },
+ "dns_any_ntp_monlist_amplification.pcap": {
+  "TShark (Wireshark) 5.0.0 (v5.0.0-0-gf4f95f36ce2f).": {
+   "expert warnings and errors": [],
+   "http uri / status": [],
+   "protocols": {
+    "DNS": 6,
+    "NTP": 5
+   }
+  }
+ },
+ "eicar_http_plain_gzip_chunked.pcap": {
+  "TShark (Wireshark) 5.0.0 (v5.0.0-0-gf4f95f36ce2f).": {
+   "expert warnings and errors": [],
+   "http uri / status": [
+    "/eicar.com",
+    "/eicar.com 200",
+    "/eicar.com.gz",
+    "/eicar.com.gz 200",
+    "/eicar-chunked.com",
+    "/eicar-chunked.com 200"
+   ],
+   "protocols": {
+    "HTTP": 6,
+    "TCP": 18
+   }
+  }
+ },
+ "http_beacon_60s_jitter.pcap": {
+  "TShark (Wireshark) 5.0.0 (v5.0.0-0-gf4f95f36ce2f).": {
+   "expert warnings and errors": [],
+   "http uri / status": [
+    "/updates?id=tf-000",
+    "/updates?id=tf-000 200",
+    "/updates?id=tf-001",
+    "/updates?id=tf-001 200",
+    "/updates?id=tf-002",
+    "/updates?id=tf-002 200",
+    "/updates?id=tf-003",
+    "/updates?id=tf-003 200",
+    "/updates?id=tf-004",
+    "/updates?id=tf-004 200",
+    "/updates?id=tf-005",
+    "/updates?id=tf-005 200",
+    "/updates?id=tf-006",
+    "/updates?id=tf-006 200",
+    "/updates?id=tf-007",
+    "/updates?id=tf-007 200",
+    "/updates?id=tf-008",
+    "/updates?id=tf-008 200",
+    "/updates?id=tf-009",
+    "/updates?id=tf-009 200",
+    "/updates?id=tf-010",
+    "/updates?id=tf-010 200",
+    "/updates?id=tf-011",
+    "/updates?id=tf-011 200",
+    "/updates?id=tf-012",
+    "/updates?id=tf-012 200",
+    "/updates?id=tf-013",
+    "/updates?id=tf-013 200",
+    "/updates?id=tf-014",
+    "/updates?id=tf-014 200",
+    "/updates?id=tf-015",
+    "/updates?id=tf-015 200",
+    "/updates?id=tf-016",
+    "/updates?id=tf-016 200",
+    "/updates?id=tf-017",
+    "/updates?id=tf-017 200",
+    "/updates?id=tf-018",
+    "/updates?id=tf-018 200",
+    "/updates?id=tf-019",
+    "/updates?id=tf-019 200"
+   ],
+   "protocols": {
+    "HTTP": 40,
+    "TCP": 120
+   }
+  }
+ },
+ "icmp_tunnel.pcap": {
+  "TShark (Wireshark) 5.0.0 (v5.0.0-0-gf4f95f36ce2f).": {
+   "expert warnings and errors": [],
+   "http uri / status": [],
+   "protocols": {
+    "ICMP": 20
+   }
+  }
+ },
+ "tcp_overlap_out_of_order_retransmission.pcap": {
+  "TShark (Wireshark) 5.0.0 (v5.0.0-0-gf4f95f36ce2f).": {
+   "expert warnings and errors": [
+    "1 Sequence TCP Previous segment(s) not captured (common at capture start)"
+   ],
+   "http uri / status": [
+    "200"
+   ],
+   "protocols": {
+    "HTTP": 1,
+    "TCP": 10
+   }
+  },
+  "TShark (Wireshark) 5.0.0 (v5.0.0-0-gf4f95f36ce2f). with tcp.reassemble_out_of_order": {
+   "expert warnings and errors": [
+    "1 Sequence TCP Previous segment(s) not captured (common at capture start)"
+   ],
+   "http uri / status": [
+    "/aaaa.html",
+    "/aaaa.html 200"
+   ],
+   "protocols": {
+    "HTTP": 2,
+    "TCP": 9
+   }
+  }
+ },
+ "tcp_rst_injection.pcap": {
+  "TShark (Wireshark) 5.0.0 (v5.0.0-0-gf4f95f36ce2f).": {
+   "expert warnings and errors": [
+    "1 Sequence TCP Connection reset (RST)"
+   ],
+   "http uri / status": [
+    "/stream",
+    "/stream 200"
+   ],
+   "protocols": {
+    "HTTP": 2,
+    "TCP": 9
+   }
+  }
+ },
+ "testmyids_uid0_response.pcap": {
+  "TShark (Wireshark) 5.0.0 (v5.0.0-0-gf4f95f36ce2f).": {
+   "expert warnings and errors": [],
+   "http uri / status": [
+    "/",
+    "/ 200"
+   ],
+   "protocols": {
+    "HTTP": 2,
+    "TCP": 6
+   }
+  }
+ }
+}
