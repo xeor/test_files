@@ -26,6 +26,41 @@
    }
   }
  },
+ "bgp_open_update_withdraw_notification.pcap": {
+  "TShark (Wireshark) 5.0.0 (v5.0.0-0-gf4f95f36ce2f).": {
+   "expert errors": [],
+   "fields (distinct)": {
+    "bgp.cap.4as": [
+     "64500",
+     "64501"
+    ],
+    "bgp.mp_reach_nlri_ipv4_prefix": [],
+    "bgp.nlri_prefix": [
+     "198.51.100.0"
+    ],
+    "bgp.notify.major_error": [
+     "6"
+    ],
+    "bgp.open.myas": [
+     "64500",
+     "64501"
+    ],
+    "bgp.type": [
+     "1",
+     "4",
+     "2",
+     "3"
+    ],
+    "bgp.withdrawn_prefix": [
+     "198.51.100.0"
+    ]
+   },
+   "protocols": {
+    "BGP": 8,
+    "TCP": 6
+   }
+  }
+ },
  "cleartext_credentials.pcap": {
   "TShark (Wireshark) 5.0.0 (v5.0.0-0-gf4f95f36ce2f).": {
    "-z credentials": [
@@ -133,6 +168,41 @@
    }
   }
  },
+ "dns_axfr_and_dnssec.pcap": {
+  "TShark (Wireshark) 5.0.0 (v5.0.0-0-gf4f95f36ce2f).": {
+   "expert errors": [],
+   "fields (distinct)": {
+    "dns.flags.rcode": [
+     "0",
+     "3"
+    ],
+    "dns.nsec.next_domain_name": [
+     "ns1.test-files.example,_dmarc.test-files.example"
+    ],
+    "dns.qry.type": [
+     "252",
+     "1",
+     "48"
+    ],
+    "dns.resp.type": [
+     "6,2,2,1,28,15,15,16,257,257,65,35,1,44,1,1,5,5,1,16,16,33,33,1,1,52,64,1,1,1,1,6",
+     "41",
+     "1,46,41",
+     "48,46,41",
+     "6,46,47,1,46,47,46,47,1,2,6,15,16,28,35,46,47,48,65,257,46,41"
+    ],
+    "dns.rrsig.type_covered": [
+     "1",
+     "48",
+     "6,47,47"
+    ]
+   },
+   "protocols": {
+    "DNS": 8,
+    "TCP": 6
+   }
+  }
+ },
  "modbus_tcp_read_write_exception_device_id.pcap": {
   "TShark (Wireshark) 5.0.0 (v5.0.0-0-gf4f95f36ce2f).": {
    "expert errors": [],
@@ -200,6 +270,51 @@
    }
   }
  },
+ "ntp_client_server.pcap": {
+  "TShark (Wireshark) 5.0.0 (v5.0.0-0-gf4f95f36ce2f).": {
+   "expert errors": [],
+   "fields (distinct)": {
+    "ntp.flags.mode": [
+     "3",
+     "4"
+    ],
+    "ntp.refid": [
+     "00000000",
+     "c000027b"
+    ],
+    "ntp.stratum": [
+     "0",
+     "2"
+    ]
+   },
+   "protocols": {
+    "NTP": 2
+   }
+  }
+ },
+ "ospf_hello_simple_password.pcap": {
+  "TShark (Wireshark) 5.0.0 (v5.0.0-0-gf4f95f36ce2f).": {
+   "expert errors": [],
+   "fields (distinct)": {
+    "ospf.auth.simple": [
+     "p4ssw0rd"
+    ],
+    "ospf.auth.type": [
+     "1"
+    ],
+    "ospf.msg": [
+     "1"
+    ],
+    "ospf.srcrouter": [
+     "192.0.2.1",
+     "192.0.2.2"
+    ]
+   },
+   "protocols": {
+    "OSPF": 3
+   }
+  }
+ },
  "s7comm_setup_read_db1.pcap": {
   "TShark (Wireshark) 5.0.0 (v5.0.0-0-gf4f95f36ce2f).": {
    "expert errors": [],
@@ -235,6 +350,39 @@
    }
   }
  },
+ "sip_rtp_call_dtmf.pcap": {
+  "TShark (Wireshark) 5.0.0 (v5.0.0-0-gf4f95f36ce2f).": {
+   "expert errors": [],
+   "fields (distinct)": {
+    "rtp.p_type": [
+     "0",
+     "101"
+    ],
+    "rtpevent.event_id": [
+     "1",
+     "2",
+     "3",
+     "12"
+    ],
+    "sip.Method": [
+     "INVITE",
+     "ACK",
+     "BYE"
+    ],
+    "sip.Status-Code": [
+     "100",
+     "180",
+     "200"
+    ]
+   },
+   "protocols": {
+    "RTP": 60,
+    "RTP EVENT": 24,
+    "SIP": 5,
+    "SIP/SDP": 2
+   }
+  }
+ },
  "smtp_starttls_stripping.pcap": {
   "TShark (Wireshark) 5.0.0 (v5.0.0-0-gf4f95f36ce2f).": {
    "-z credentials": [],
@@ -246,5 +394,83 @@
   },
   "password": "p4ssw0rd",
   "user": "jane"
+ },
+ "snmp_v2c_get_walk_set_trap.pcap": {
+  "TShark (Wireshark) 5.0.0 (v5.0.0-0-gf4f95f36ce2f).": {
+   "expert errors": [],
+   "fields (distinct)": {
+    "snmp.community": [
+     "public",
+     "private"
+    ],
+    "snmp.name": [
+     "1.3.6.1.2.1.1.1.0",
+     "1.3.6.1.2.1.1.2.0",
+     "1.3.6.1.2.1.1.3.0",
+     "1.3.6.1.2.1.1.4.0",
+     "1.3.6.1.2.1.1.6.0",
+     "1.3.6.1.2.1.1.3.0,1.3.6.1.6.3.1.1.4.1.0,1.3.6.1.2.1.2.2.1.1.2"
+    ],
+    "snmp.value.octets": [
+     "4c696e75782073773120362e313220746573742d66696c6573",
+     "6f707340746573742d66696c65732e6578616d706c65",
+     "7261636b20342c20726f772042"
+    ]
+   },
+   "protocols": {
+    "SNMP": 11
+   }
+  }
+ },
+ "stp_rstp_lldp.pcap": {
+  "TShark (Wireshark) 5.0.0 (v5.0.0-0-gf4f95f36ce2f).": {
+   "expert errors": [],
+   "fields (distinct)": {
+    "lldp.chassis.id.mac": [
+     "02:00:00:00:00:01"
+    ],
+    "lldp.mgn.addr.ip4": [
+     "192.0.2.1"
+    ],
+    "lldp.port.id": [
+     "ge-0/0/1"
+    ],
+    "lldp.tlv.system.name": [
+     "sw1.test-files.example"
+    ],
+    "stp.version": [
+     "0",
+     "2"
+    ]
+   },
+   "protocols": {
+    "LLDP": 1,
+    "STP": 2
+   }
+  }
+ },
+ "syslog_rfc3164_rfc5424.pcap": {
+  "TShark (Wireshark) 5.0.0 (v5.0.0-0-gf4f95f36ce2f).": {
+   "expert errors": [],
+   "fields (distinct)": {
+    "syslog.facility": [
+     "4",
+     "20",
+     "1"
+    ],
+    "syslog.level": [
+     "2",
+     "5"
+    ],
+    "syslog.msg": [
+     "812]: Failed password for root from 203.0.113.66 port 52144 ssh2",
+     "User jane logged in",
+     "no structured data, nil fields"
+    ]
+   },
+   "protocols": {
+    "Syslog": 3
+   }
+  }
  }
 }
