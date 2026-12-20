@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 2,
+  "mediaType": "application/vnd.oci.image.index.v1+json",
+  "manifests": [
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:ba0955340ae65828380a293497591518d533e035811f10d52517fa8024c88ae1",
+      "size": 459,
+      "annotations": {
+        "org.opencontainers.image.ref.name": "latest"
+      },
+      "platform": {
+        "architecture": "amd64",
+        "os": "linux"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:652bbf55c94c1f7206f8a25cc7601c61a996773daf20e8a90abdc4fa7586b513",
+      "size": 728,
+      "annotations": {
+        "io.cncf.notary.x509chain.thumbprint#S256": "[\"65d5c37133332809c3175f94bbc4023ddbbf23d9d36c23557ba8b8616c933c67\"]",
+        "org.opencontainers.image.created": "2026-12-20T18:57:57Z"
+      }
+    }
+  ]
+}

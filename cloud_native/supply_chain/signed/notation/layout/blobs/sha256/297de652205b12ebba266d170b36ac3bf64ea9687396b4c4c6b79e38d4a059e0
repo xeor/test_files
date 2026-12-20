@@ -1,0 +1,1 @@
+{"architecture":"amd64","os":"linux","config":{"Entrypoint":["/hello"],"User":"65534:65534"},"rootfs":{"type":"layers","diff_ids":["sha256:4be84ee9b6e98416e47833b26721ec6c213e73c537bd281d2d9d01eb5720fc4a"]},"history":[{"created_by":"cloud_native/container/_script/oci_layout.py"}]}

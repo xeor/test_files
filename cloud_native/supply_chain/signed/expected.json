@@ -1,0 +1,50 @@
+{
+ "versions": {
+  "cosign": "GitVersion: v3.1.7",
+  "helm": "v4.3.3+gcd79a89",
+  "notation": "Version: 1.3.2"
+ },
+ "verifications": {
+  "cosign_blob_valid": {
+   "expected": "ok",
+   "exit code": 0,
+   "last line": "Verified OK"
+  },
+  "cosign_blob_tampered": {
+   "expected": "fail",
+   "exit code": 1,
+   "last line": "error during command execution: failed to verify signature: could not verify message: invalid signature when validating ASN.1 encoded signature"
+  },
+  "cosign_attestation_valid": {
+   "expected": "ok",
+   "exit code": 0,
+   "last line": "Verified OK"
+  },
+  "cosign_attestation_tampered": {
+   "expected": "fail",
+   "exit code": 1,
+   "last line": "error during command execution: failed to verify signature: could not verify envelope: accepted signatures do not match threshold, Found: 0, Expected 1"
+  },
+  "helm_valid": {
+   "expected": "ok",
+   "exit code": 0,
+   "last line": "Chart Hash Verified: sha256:779c50a78e3e08dbc54776a15d793f9b8cfbd91eff3f8e81aa270c84f5dc4a69"
+  },
+  "helm_tampered": {
+   "expected": "fail",
+   "exit code": 1,
+   "last line": "Error: sha256 sum does not match for countryinfo-1.0.0.tgz: \"sha256:779c50a78e3e08dbc54776a15d793f9b8cfbd91eff3f8e81aa270c84f5dc4a69\" != \"sha256:e1b75c73e9373f3a7a44f76456e722e855b68da859b8886527724ec0f56c278b\""
+  },
+  "notation_valid": {
+   "expected": "ok",
+   "exit code": 0,
+   "last line": "Successfully verified signature for layout@sha256:19aea8a7a80c754eeae315a9be98994e1bfaa3a1ae97a4666a0babaf3999e146"
+  },
+  "notation_tampered": {
+   "expected": "fail",
+   "exit code": 1,
+   "last line": "Error: signature verification failed: no signature is associated with \"local/countryinfo@sha256:ba0955340ae65828380a293497591518d533e035811f10d52517fa8024c88ae1\", make sure the artifact was signed successfully"
+  }
+ },
+ "not as expected": []
+}

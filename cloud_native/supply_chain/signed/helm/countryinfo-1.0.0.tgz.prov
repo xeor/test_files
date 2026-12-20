@@ -1,0 +1,28 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+apiVersion: v2
+appVersion: 1.0.0
+description: Minimal Helm chart from test_files
+name: countryinfo
+type: application
+version: 1.0.0
+
+...
+files:
+  countryinfo-1.0.0.tgz: sha256:779c50a78e3e08dbc54776a15d793f9b8cfbd91eff3f8e81aa270c84f5dc4a69
+
+-----BEGIN PGP SIGNATURE-----
+
+wsE4BAEBCgBtBYJrKCU1CRA/BjcMax1CuEUUAAAAAAAcACBzYWx0QG5vdGF0aW9u
+cy5vcGVucGdwanMub3JnYX2zuVsmgfFySkfqNzwjV5ivvDDbeXB5rPDlgQ0NsTMW
+IQS8WysflpeMp0IZ4jU/BjcMax1CuAAA2zAL9j0sxf4bEeSd61UiGHUNd8Qv/pk2
+w8GJI0q+TywDmiMY2iGmhuQ6HnJvTSQGeuoY4WBoe7aUaa7RpkwDc5ler+uK5+on
+xyw8vnw2tzkD2zVvGXImooukPDup8aIL1EFl+pPAUEmDgxg2thocgGYfknHT5Ikp
+rrvfMuCzT6Kgtza68YSh9V3278BUlGGI1uImDkHxBxU3mqz/v2MwMmMOArA4xfHg
+pFkpR/sun+Ocb9G7S+MsFQ97ZIVbJWXN6CS2rDGh6bCtPluoNq6781Jb0jRhiVQN
+lKsnTCvxzoy9jUmfP5AUEtSCDUw6IZ/HJQJcr+zMFPux9fFaSnJQSjZWJqd1f7nS
+cC5amDXHBYT4EbUfVIcREQZ2WsuPY052rF/aiaJDRFEUYT3Miva9Zd/22gTTmJw/
+PTznjZmv5xO1pEBx2GZJISaqkSgccJ0XJ14yB2jBym+AfC6YuL/jCssC/rvwmZeL
+MtvZX/HNmJhG8uSElS9Jb3i+k2CA/IEMWS1C
+-----END PGP SIGNATURE-----

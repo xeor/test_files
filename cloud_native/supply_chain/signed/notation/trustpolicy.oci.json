@@ -1,0 +1,2 @@
+{"version": "1.0", "trustPolicies": [{"name": "test-files", "registryScopes": ["local/countryinfo"], "signatureVerification": {"level": "strict"},
+  "trustStores": ["ca:test-files.example"], "trustedIdentities": ["*"]}]}
