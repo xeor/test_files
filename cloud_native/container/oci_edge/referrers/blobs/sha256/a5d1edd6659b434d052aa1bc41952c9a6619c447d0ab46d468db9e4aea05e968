@@ -1,0 +1,1 @@
+{"mediaType":"application/vnd.dev.sigstore.bundle.v0.3+json","messageSignature":{"messageDigest":{"algorithm":"SHA2_256","digest":"4KO/thwLwb4zlcz+brQ2SEeazpDWuIhC5mwvuHvqzXM="},"signature":"ZmFrZSBzaWduYXR1cmUsIHRlc3QgZGF0YQ=="}}

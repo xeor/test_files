@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 2,
+  "mediaType": "application/vnd.oci.image.index.v1+json",
+  "manifests": [
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:e0a3bfb61c0bc1be3395ccfe6eb43648479ace90d6b88842e66c2fb87beacd73",
+      "size": 401,
+      "annotations": {
+        "org.opencontainers.image.ref.name": "latest"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:50a637dfefbb2372d2c89c9fa1bd1a70dfd7886357681f8745df9c186e2a0abd",
+      "size": 694,
+      "artifactType": "application/vnd.dev.sigstore.bundle.v0.3+json",
+      "annotations": {
+        "org.opencontainers.image.ref.name": "vnd.dev.sigstore.bundle.v0.3"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:22720a4a42648da6bb847401403c15e7ea6ffd9425985f4ee87f45316f289ee5",
+      "size": 646,
+      "artifactType": "application/spdx+json",
+      "annotations": {
+        "org.opencontainers.image.ref.name": "spdx"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:7a2cfe031bd0187f9fa79bab3c8970b9a9c9d53a87e2e17d123846c1b909ff31",
+      "size": 660,
+      "artifactType": "application/vnd.in-toto+json",
+      "annotations": {
+        "org.opencontainers.image.ref.name": "vnd.in-toto"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.index.v1+json",
+      "digest": "sha256:25e10f16e0eeee9c817f90e6a38833699af05008d224fa848d006d61a940527e",
+      "size": 694,
+      "annotations": {
+        "org.opencontainers.image.ref.name": "sha256-e0a3bfb61c0bc1be3395ccfe6eb43648479ace90d6b88842e66c2fb87beacd73"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:ca6e0e8c81695389baf480d3ba5803a70dbfb8550c5a70aa30e80120c749b6b8",
+      "size": 496,
+      "annotations": {
+        "org.opencontainers.image.ref.name": "sha256-e0a3bfb61c0bc1be3395ccfe6eb43648479ace90d6b88842e66c2fb87beacd73.sig"
+      }
+    }
+  ]
+}

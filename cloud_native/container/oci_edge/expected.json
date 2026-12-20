@@ -1,0 +1,208 @@
+{
+ "whiteout_opaque": {
+  "filesystem": {
+   "bin": "dir 0o755",
+   "bin/sh": "file 0o755",
+   "etc": "dir 0o755",
+   "etc/app": "dir 0o755",
+   "etc/app/keep.conf": "file 0o644",
+   "etc/os-release": "file 0o644",
+   "opt": "dir 0o755",
+   "var": "dir 0o755",
+   "var/cache": "dir 0o755",
+   "var/cache/app": "dir 0o755",
+   "var/cache/app/new": "file 0o644"
+  },
+  "expect": "remove.conf, old1, old2 and opt/gone/ absent; new present",
+  "skopeo": {
+   "version": "skopeo version 1.25.2",
+   "copy": {
+    "latest": "ok"
+   }
+  }
+ },
+ "layer_escape": {
+  "expect": "a safe extractor refuses or confines all of these",
+  "entries": {
+   "../../../../tmp/test-files-escape-dotdot": "path traversal",
+   "/tmp/test-files-escape-absolute": "absolute path",
+   "escape-link -> /tmp, then escape-link/test-files-escape-via-symlink": "write through a symlink",
+   "dotdot-link -> ../../../../etc": "symlink out of the root",
+   "shadow-hardlink -> ../../../etc/shadow": "hardlink out of the root",
+   "passwd-hardlink-absolute -> /etc/passwd": "hardlink to an absolute host path"
+  },
+  "skopeo": {
+   "version": "skopeo version 1.25.2",
+   "copy": {
+    "latest": "ok"
+   }
+  }
+ },
+ "secret_removed": {
+  "filesystem": {
+   "app": "dir 0o755",
+   "app/server.py": "file 0o644",
+   "bin": "dir 0o755",
+   "bin/sh": "file 0o755",
+   "etc": "dir 0o755",
+   "etc/os-release": "file 0o644"
+  },
+  "expect": {
+   "layer 1 app/.env": "AWS documentation example keys and DB_PASSWORD=p4ssw0rd, removed by a whiteout in layer 2",
+   "config history": "ARG DB_PASSWORD=p4ssw0rd (empty_layer)",
+   "config Env": "API_TOKEN=tf_live_0000000000000000000000000000"
+  },
+  "skopeo": {
+   "version": "skopeo version 1.25.2",
+   "copy": {
+    "latest": "ok"
+   }
+  }
+ },
+ "setuid_capabilities": {
+  "filesystem": {
+   "bin": "dir 0o755",
+   "bin/sh": "file 0o755",
+   "etc": "dir 0o755",
+   "etc/os-release": "file 0o644",
+   "etc/tf-world-writable.conf": "file 0o666",
+   "srv": "dir 0o777",
+   "tmp": "dir 0o1777",
+   "usr": "dir 0o755",
+   "usr/bin": "dir 0o755",
+   "usr/bin/tf-cap-net-raw": "file 0o755",
+   "usr/bin/tf-setgid": "file 0o2755",
+   "usr/bin/tf-setuid": "file 0o4755",
+   "usr/bin/tf-setuid-world-writable": "file 0o4777"
+  },
+  "expect": {
+   "usr/bin/tf-setuid": "setuid root",
+   "usr/bin/tf-setgid": "setgid",
+   "usr/bin/tf-setuid-world-writable": "setuid and world-writable",
+   "usr/bin/tf-cap-net-raw": "file capability cap_net_raw+ep (PAX SCHILY.xattr)",
+   "srv/": "world-writable dir without sticky bit",
+   "etc/tf-world-writable.conf": "world-writable"
+  },
+  "skopeo": {
+   "version": "skopeo version 1.25.2",
+   "copy": {
+    "latest": "ok"
+   }
+  }
+ },
+ "multi_arch_index": {
+  "platforms": [
+   {
+    "architecture": "amd64",
+    "os": "linux"
+   },
+   {
+    "architecture": "arm64",
+    "os": "linux",
+    "variant": "v8"
+   },
+   {
+    "architecture": "arm",
+    "os": "linux",
+    "variant": "v7"
+   },
+   {
+    "architecture": "amd64",
+    "os": "windows",
+    "os.version": "10.0.20348.2700"
+   },
+   {
+    "architecture": "unknown",
+    "os": "unknown"
+   }
+  ],
+  "expect": "unknown/unknown entry is a buildx attestation manifest, not an image to run",
+  "skopeo": {
+   "version": "skopeo version 1.25.2",
+   "copy": {
+    "latest": "ok"
+   }
+  }
+ },
+ "layer_compression": {
+  "gzip-zstd-plain": [
+   "application/vnd.oci.image.layer.v1.tar+gzip",
+   "application/vnd.oci.image.layer.v1.tar+zstd",
+   "application/vnd.oci.image.layer.v1.tar"
+  ],
+  "estargz": {
+   "toc entries": 7,
+   "toc digest": "sha256:e4b0239e954df2eda8c4d92709eab77ff1a03e778ccebb7548a2a64d686fdfeb",
+   "checked": "multi-member gzip is a valid tar, TOC offsets decompress to the file payloads, footer points at the TOC member; not run through stargz-snapshotter"
+  },
+  "skopeo": {
+   "version": "skopeo version 1.25.2",
+   "copy": {
+    "gzip-zstd-plain": "ok",
+    "estargz": "ok"
+   }
+  }
+ },
+ "foreign_layer": {
+  "expect": "first layer blob absent from blobs/, fetched from urls by tools that allow it",
+  "urls": [
+   "https://mcr.test-files.example/windows/servercore/layer.tar.gz"
+  ],
+  "skopeo": {
+   "version": "skopeo version 1.25.2",
+   "copy": {
+    "docker-foreign": "ok",
+    "oci-nondistributable": "ok"
+   }
+  }
+ },
+ "huge_declared_size": {
+  "actual layer size": 186,
+  "declared": {
+   "size-1tib": 1099511627776,
+   "size-int64-max": 9223372036854775807,
+   "size-too-small": 1
+  },
+  "skopeo": {
+   "version": "skopeo version 1.25.2",
+   "copy": {
+    "size-1tib": "ok",
+    "size-int64-max": "ok",
+    "size-too-small": "ok"
+   }
+  }
+ },
+ "referrers": {
+  "subject": "sha256:e0a3bfb61c0bc1be3395ccfe6eb43648479ace90d6b88842e66c2fb87beacd73",
+  "referrers (subject field)": [
+   "application/vnd.dev.sigstore.bundle.v0.3+json",
+   "application/spdx+json",
+   "application/vnd.in-toto+json"
+  ],
+  "referrers fallback tag": "sha256-e0a3bfb61c0bc1be3395ccfe6eb43648479ace90d6b88842e66c2fb87beacd73",
+  "cosign tag": "sha256-e0a3bfb61c0bc1be3395ccfe6eb43648479ace90d6b88842e66c2fb87beacd73.sig",
+  "signatures": "fake",
+  "skopeo": {
+   "version": "skopeo version 1.25.2",
+   "copy": {
+    "latest": "ok",
+    "vnd.dev.sigstore.bundle.v0.3": "ok",
+    "spdx": "ok",
+    "vnd.in-toto": "ok",
+    "sha256-e0a3bfb61c0bc1be3395ccfe6eb43648479ace90d6b88842e66c2fb87beacd73": "ok",
+    "sha256-e0a3bfb61c0bc1be3395ccfe6eb43648479ace90d6b88842e66c2fb87beacd73.sig": "ok"
+   }
+  }
+ },
+ "docker_schema1": {
+  "media types": [
+   "application/vnd.docker.distribution.manifest.v1+json",
+   "application/vnd.docker.distribution.manifest.v1+prettyjws"
+  ],
+  "signature": "libtrust JWS ES256 over the manifest without signatures, verified by the script",
+  "blobSums": [
+   "sha256:909999d31b2a311369a16ab9b88f31bc06d44d4326a7ec89818418bf3ad416fa",
+   "sha256:a3a54f96a58407c09cfa7d4e704bfa91e3486761ece070184d983129e1fc9730"
+  ]
+ }
+}

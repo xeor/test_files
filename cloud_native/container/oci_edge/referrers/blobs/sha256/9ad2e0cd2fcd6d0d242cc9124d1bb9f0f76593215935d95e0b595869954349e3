@@ -1,0 +1,1 @@
+{"critical":{"identity":{"docker-reference":"registry.test-files.example/test-files"},"image":{"docker-manifest-digest":"sha256:e0a3bfb61c0bc1be3395ccfe6eb43648479ace90d6b88842e66c2fb87beacd73"},"type":"cosign container image signature"},"optional":null}

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 2,
+  "mediaType": "application/vnd.oci.image.index.v1+json",
+  "manifests": [
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:1060f6f4dcdabbf8de3eeb42f25323f15c969131814a54eadce0dd87a362b550",
+      "size": 411,
+      "annotations": {
+        "org.opencontainers.image.ref.name": "size-1tib"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:7efd62ed5f5e6b667652f914ab9f9ec428abad38a45fbd339e3efe891fad9d04",
+      "size": 417,
+      "annotations": {
+        "org.opencontainers.image.ref.name": "size-int64-max"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:0b57477be0e7a0a2ab4ad9c9077adb14f6b2cd641ed23d397aaafb9e566a8cca",
+      "size": 399,
+      "annotations": {
+        "org.opencontainers.image.ref.name": "size-too-small"
+      }
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+   "schemaVersion": 1,
+   "name": "test-files/schema1",
+   "tag": "latest",
+   "architecture": "amd64",
+   "fsLayers": [
+      {
+         "blobSum": "sha256:a3a54f96a58407c09cfa7d4e704bfa91e3486761ece070184d983129e1fc9730"
+      },
+      {
+         "blobSum": "sha256:909999d31b2a311369a16ab9b88f31bc06d44d4326a7ec89818418bf3ad416fa"
+      }
+   ],
+   "history": [
+      {
+         "v1Compatibility": "{\"id\":\"77ea7eee3d80b1a38f83906dd3048e2689457eb90e18a7d12f839c5ae37106a2\",\"created\":\"2013-06-24T12:00:00Z\",\"container_config\":{\"Cmd\":[\"/bin/sh -c #(nop) ADD file in /\"]},\"parent\":\"4fbec69b941195fd56f8212a5000e304129451d82efca94ff0e0fb2d5355472e\",\"architecture\":\"amd64\",\"os\":\"linux\"}"
+      },
+      {
+         "v1Compatibility": "{\"id\":\"4fbec69b941195fd56f8212a5000e304129451d82efca94ff0e0fb2d5355472e\",\"created\":\"2013-06-24T12:00:00Z\",\"container_config\":{\"Cmd\":[\"/bin/sh -c #(nop) ADD file in /\"]}}"
+      }
+   ],
+   "signatures": [
+      {
+         "header": {
+            "jwk": {
+               "crv": "P-256",
+               "kty": "EC",
+               "x": "Tzy2AQ_bT_569M86bncERtdZDLhvGkzqBRwdLaliaNY",
+               "y": "764w6N5GXSphB79fd8i63-sYAvEXPjhRabNP_rGLlK4"
+            },
+            "alg": "ES256"
+         },
+         "signature": "Fu_rmwGr9TBP1Qv2x5Gsf9FkX8_L74mzroaMv5rUNNPcz7qEGTn3O0I5ucLZUeYBTbnfTNyAlC9Q29NVCo8a6Q",
+         "protected": "eyJmb3JtYXRMZW5ndGgiOjk1NSwiZm9ybWF0VGFpbCI6IkNuMCIsInRpbWUiOiIyMDEzLTA2LTI0VDEyOjAwOjAwWiJ9"
+      }
+   ]
+}

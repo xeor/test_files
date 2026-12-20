@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 2,
+  "mediaType": "application/vnd.oci.image.index.v1+json",
+  "manifests": [
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:93fa7e60239df2444ba494066d8e55ec0cccc7d32b6f769817754ef174ab5399",
+      "size": 706,
+      "annotations": {
+        "org.opencontainers.image.ref.name": "gzip-zstd-plain"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:5fa33e909aea4a771a78914ec91b51a5e14816a218c3962fe6a794ef5dbe58fa",
+      "size": 585,
+      "annotations": {
+        "org.opencontainers.image.ref.name": "estargz"
+      }
+    }
+  ]
+}

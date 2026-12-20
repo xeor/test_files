@@ -1,0 +1,1 @@
+{"architecture":"amd64","config":{"Cmd":["/bin/sh"]},"created":"2013-06-24T12:00:00Z","history":[{"created":"2013-06-24T12:00:00Z","created_by":"cloud_native/container/_script/oci_edge.py"}],"os":"linux","rootfs":{"diff_ids":["sha256:321f220033b0c77214ad7adce296017d75ae25cf2f7a61de5e3abb8d8d70da42"],"type":"layers"}}

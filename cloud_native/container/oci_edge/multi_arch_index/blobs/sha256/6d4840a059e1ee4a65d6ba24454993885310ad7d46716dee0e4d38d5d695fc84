@@ -1,0 +1,1 @@
+{"_type":"https://in-toto.io/Statement/v1","predicate":{"name":"test-files","packages":[],"spdxVersion":"SPDX-2.3"},"predicateType":"https://spdx.dev/Document","subject":[{"digest":{"sha256":"118f918a4ce02abc5f40a980ff618eb0e953f1d70f4b0874bd209573fd03c920"},"name":"test-files"}]}

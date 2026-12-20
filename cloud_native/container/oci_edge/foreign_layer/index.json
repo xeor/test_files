@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 2,
+  "mediaType": "application/vnd.oci.image.index.v1+json",
+  "manifests": [
+    {
+      "mediaType": "application/vnd.docker.distribution.manifest.v2+json",
+      "digest": "sha256:d8de66e16b649b685195935868137d1a47fba7be336e207a228fccba9634133a",
+      "size": 665,
+      "annotations": {
+        "org.opencontainers.image.ref.name": "docker-foreign"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:dbd9d640cad170d0ff8eee1db0769b5fd9ea02af75be6bba1fb9bf73d44a21b3",
+      "size": 646,
+      "annotations": {
+        "org.opencontainers.image.ref.name": "oci-nondistributable"
+      }
+    }
+  ]
+}
