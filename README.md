@@ -274,6 +274,7 @@ Folders starting with `_` hold metadata used to generate the files next to them:
     - `_script/container.sh video python3 _script/container_build.py mkv`: MKV with the test font attached and used by ASS subtitles, ordered chapters (1-2 s plays before 0-1 s); side-by-side stereo as MKV StereoMode and H.264 frame-packing SEI in `edge_case/`
     - `_script/container.sh video python3 _script/container_build.py location`: GPS (Oslo) as MP4 `udta/©xyz` and MOV `com.apple.quicktime.location.ISO6709`
   - `streaming/` - HLS (`index.m3u8` + TS) and DASH (`manifest.mpd` + fMP4), 1 s segments
+    - `dash_cenc_clearkey/` - `_script/container.sh video python3 _script/container_build.py cenc`: CENC DASH (shaka-packager), test key, KID and ClearKey JWK in `streaming/expected.json`; decrypts with `ffmpeg -decryption_key`
   - `subtitle/` - SRT, WebVTT, ASS, TTML, SBV; embedded SRT + ASS in MKV, `mov_text` in MP4, burned in
   - `type/` - 2 s 320x240 test pattern with 440 Hz tone: H.264, HEVC, AV1, VP8, VP9, ProRes 422 HQ, MPEG-1/2, FLV1, MJPEG, WMV2, Theora, FFV1, H.263, DV, VVC/H.266; containers MP4, WebM, MKV, MOV, TS, MPG, FLV, AVI, WMV, OGV, 3GP, DV
 - `web/`

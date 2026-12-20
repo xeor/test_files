@@ -1,0 +1,36 @@
+{
+ "dash_cenc_clearkey/manifest.mpd": {
+  "scheme": "CENC AES-128-CTR, clear lead 0, 1 s segments",
+  "key_id": "7465737466696c657300000000000001",
+  "key": "7465737466696c65736b657900000001",
+  "iv": "7465737466696c65",
+  "ClearKey license (JWK)": {
+   "keys": [
+    {
+     "kty": "oct",
+     "kid": "dGVzdGZpbGVzAAAAAAAAAQ",
+     "k": "dGVzdGZpbGVza2V5AAAAAQ"
+    }
+   ]
+  },
+  "ContentProtection schemes in MPD": [
+   "urn:mpeg:dash:mp4protection:2011",
+   "urn:uuid:1077efec-c0b2-4d02-ace3-3c1e52e2fb4b"
+  ],
+  "ffmpeg -decryption_key: decoded video frames": 100,
+  "ffmpeg without key: errors": 90,
+  "files": [
+   "audio_1.m4s",
+   "audio_2.m4s",
+   "audio_3.m4s",
+   "audio_4.m4s",
+   "audio_init.mp4",
+   "manifest.mpd",
+   "video_1.m4s",
+   "video_2.m4s",
+   "video_3.m4s",
+   "video_4.m4s",
+   "video_init.mp4"
+  ]
+ }
+}
