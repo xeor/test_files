@@ -1,0 +1,4 @@
+# Nmap 7.95 scan initiated Sun Dec 20 14:26:13 2026 as: nmap -sT -Pn -n -sV -p 8080,8443,9443 --script ssl-cert,ssl-enum-ciphers,http-title,http-headers -oA /work/network/tool/nmap_countryinfo test-files.example
+Host: 127.0.0.1 ()	Status: Up
+Host: 127.0.0.1 ()	Ports: 8080/open/tcp//http//nginx 1.26.3/, 8443/open/tcp//ssl|http//nginx 1.26.3/, 9443/open/tcp//ssl|http//nginx 1.26.3/
+# Nmap done at Sun Dec 20 14:26:25 2026 -- 1 IP address (1 host up) scanned in 12.34 seconds

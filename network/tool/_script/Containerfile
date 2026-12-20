@@ -1,0 +1,8 @@
+# nginx target + nmap, testssl.sh, sslyze; nft/iptables for ruleset checks (needs NET_ADMIN in the container's own netns).
+# Run: CONTAINER_RUN_ARGS='--cap-add NET_ADMIN' _script/container.sh network/tool
+FROM docker.io/library/debian:trixie-slim
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates python3 python3-venv nginx nmap testssl.sh \
+    nftables iptables bsdextrautils dnsutils procps \
+ && rm -rf /var/lib/apt/lists/*
+RUN python3 -m venv /opt/sslyze && /opt/sslyze/bin/pip install --no-cache-dir sslyze
+CMD ["python3", "_script/scan.py"]

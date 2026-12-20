@@ -1,0 +1,156 @@
+# Nmap 7.95 scan initiated Sun Dec 20 14:26:13 2026 as: nmap -sT -Pn -n -sV -p 8080,8443,9443 --script ssl-cert,ssl-enum-ciphers,http-title,http-headers -oA /work/network/tool/nmap_countryinfo test-files.example
+Nmap scan report for test-files.example (127.0.0.1)
+Host is up (0.00013s latency).
+
+PORT     STATE SERVICE  VERSION
+8080/tcp open  http     nginx 1.26.3
+| http-headers: 
+|   Server: nginx/1.26.3
+|   Date: Sun, 20 Dec 2026 14:26:25 GMT
+|   Content-Type: text/html
+|   Content-Length: 67
+|   Connection: close
+|   
+|_  (Request type: HEAD)
+|_http-server-header: nginx/1.26.3
+|_http-title: countryinfo
+8443/tcp open  ssl/http nginx 1.26.3
+|_http-title: Site doesn't have a title (text/plain).
+|_http-server-header: nginx/1.26.3
+| ssl-cert: Subject: commonName=test-files.example
+| Subject Alternative Name: DNS:test-files.example
+| Issuer: commonName=Test Files Intermediate CA
+| Public Key type: ec
+| Public Key bits: 256
+| Signature Algorithm: ecdsa-with-SHA256
+| Not valid before: 2026-01-01T00:00:00
+| Not valid after:  2126-01-01T00:00:00
+| MD5:   9b71:3f42:e00b:ab0c:8a84:1073:0d63:f951
+|_SHA-1: edf3:3399:37ab:0011:bc18:e4dc:4966:735c:93e7:b8c7
+| ssl-enum-ciphers: 
+|   TLSv1.2: 
+|     ciphers: 
+|       TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA (secp256r1) - A
+|       TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA256 (secp256r1) - A
+|       TLS_ECDHE_ECDSA_WITH_AES_128_CCM (secp256r1) - A
+|       TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256 (secp256r1) - A
+|       TLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA (secp256r1) - A
+|       TLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA384 (secp256r1) - A
+|       TLS_ECDHE_ECDSA_WITH_AES_256_CCM (secp256r1) - A
+|       TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384 (secp256r1) - A
+|       TLS_ECDHE_ECDSA_WITH_ARIA_128_GCM_SHA256 (secp256r1) - A
+|       TLS_ECDHE_ECDSA_WITH_ARIA_256_GCM_SHA384 (secp256r1) - A
+|       TLS_ECDHE_ECDSA_WITH_CAMELLIA_128_CBC_SHA256 (secp256r1) - A
+|       TLS_ECDHE_ECDSA_WITH_CAMELLIA_256_CBC_SHA384 (secp256r1) - A
+|       TLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256 (secp256r1) - A
+|     compressors: 
+|       NULL
+|     cipher preference: client
+|   TLSv1.3: 
+|     ciphers: 
+|       TLS_AKE_WITH_AES_128_GCM_SHA256 (secp256r1) - A
+|       TLS_AKE_WITH_AES_256_GCM_SHA384 (secp256r1) - A
+|       TLS_AKE_WITH_CHACHA20_POLY1305_SHA256 (secp256r1) - A
+|     cipher preference: client
+|_  least strength: A
+| http-headers: 
+|   Server: nginx/1.26.3
+|   Date: Sun, 20 Dec 2026 14:26:25 GMT
+|   Content-Type: text/plain
+|   Content-Length: 6
+|   Connection: close
+|   Strict-Transport-Security: max-age=63072000
+|   
+|_  (Request type: HEAD)
+9443/tcp open  ssl/http nginx 1.26.3
+| ssl-enum-ciphers: 
+|   TLSv1.0: 
+|     ciphers: 
+|       TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA (ecdh_x25519) - A
+|       TLS_ECDH_anon_WITH_AES_256_CBC_SHA (ecdh_x25519) - F
+|       TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA (ecdh_x25519) - A
+|       TLS_ECDH_anon_WITH_AES_128_CBC_SHA (ecdh_x25519) - F
+|       TLS_RSA_WITH_AES_256_CBC_SHA (rsa 2048) - A
+|       TLS_RSA_WITH_CAMELLIA_256_CBC_SHA (rsa 2048) - A
+|       TLS_RSA_WITH_AES_128_CBC_SHA (rsa 2048) - A
+|       TLS_RSA_WITH_CAMELLIA_128_CBC_SHA (rsa 2048) - A
+|     compressors: 
+|       NULL
+|     cipher preference: server
+|     warnings: 
+|       Anonymous key exchange, score capped at F
+|   TLSv1.1: 
+|     ciphers: 
+|       TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA (ecdh_x25519) - A
+|       TLS_ECDH_anon_WITH_AES_256_CBC_SHA (ecdh_x25519) - F
+|       TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA (ecdh_x25519) - A
+|       TLS_ECDH_anon_WITH_AES_128_CBC_SHA (ecdh_x25519) - F
+|       TLS_RSA_WITH_AES_256_CBC_SHA (rsa 2048) - A
+|       TLS_RSA_WITH_CAMELLIA_256_CBC_SHA (rsa 2048) - A
+|       TLS_RSA_WITH_AES_128_CBC_SHA (rsa 2048) - A
+|       TLS_RSA_WITH_CAMELLIA_128_CBC_SHA (rsa 2048) - A
+|     compressors: 
+|       NULL
+|     cipher preference: server
+|     warnings: 
+|       Anonymous key exchange, score capped at F
+|   TLSv1.2: 
+|     ciphers: 
+|       TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384 (ecdh_x25519) - A
+|       TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256 (ecdh_x25519) - A
+|       TLS_ECDHE_RSA_WITH_ARIA_256_GCM_SHA384 (ecdh_x25519) - A
+|       TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256 (ecdh_x25519) - A
+|       TLS_ECDHE_RSA_WITH_ARIA_128_GCM_SHA256 (ecdh_x25519) - A
+|       TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA384 (ecdh_x25519) - A
+|       TLS_ECDHE_RSA_WITH_CAMELLIA_256_CBC_SHA384 (ecdh_x25519) - A
+|       TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256 (ecdh_x25519) - A
+|       TLS_ECDHE_RSA_WITH_CAMELLIA_128_CBC_SHA256 (ecdh_x25519) - A
+|       TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA (ecdh_x25519) - A
+|       TLS_ECDH_anon_WITH_AES_256_CBC_SHA (ecdh_x25519) - F
+|       TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA (ecdh_x25519) - A
+|       TLS_ECDH_anon_WITH_AES_128_CBC_SHA (ecdh_x25519) - F
+|       TLS_RSA_WITH_AES_256_GCM_SHA384 (rsa 2048) - A
+|       TLS_RSA_WITH_AES_256_CCM (rsa 2048) - A
+|       TLS_RSA_WITH_ARIA_256_GCM_SHA384 (rsa 2048) - A
+|       TLS_RSA_WITH_AES_128_GCM_SHA256 (rsa 2048) - A
+|       TLS_RSA_WITH_AES_128_CCM (rsa 2048) - A
+|       TLS_RSA_WITH_ARIA_128_GCM_SHA256 (rsa 2048) - A
+|       TLS_RSA_WITH_AES_256_CCM_8 (rsa 2048) - A
+|       TLS_RSA_WITH_AES_128_CCM_8 (rsa 2048) - A
+|       TLS_RSA_WITH_AES_256_CBC_SHA256 (rsa 2048) - A
+|       TLS_RSA_WITH_CAMELLIA_256_CBC_SHA256 (rsa 2048) - A
+|       TLS_RSA_WITH_AES_128_CBC_SHA256 (rsa 2048) - A
+|       TLS_RSA_WITH_CAMELLIA_128_CBC_SHA256 (rsa 2048) - A
+|       TLS_RSA_WITH_AES_256_CBC_SHA (rsa 2048) - A
+|       TLS_RSA_WITH_CAMELLIA_256_CBC_SHA (rsa 2048) - A
+|       TLS_RSA_WITH_AES_128_CBC_SHA (rsa 2048) - A
+|       TLS_RSA_WITH_CAMELLIA_128_CBC_SHA (rsa 2048) - A
+|     compressors: 
+|       NULL
+|     cipher preference: server
+|     warnings: 
+|       Anonymous key exchange, score capped at F
+|_  least strength: F
+| http-headers: 
+|   Server: nginx/1.26.3
+|   Date: Sun, 20 Dec 2026 14:26:25 GMT
+|   Content-Type: text/plain
+|   Content-Length: 6
+|   Connection: close
+|   
+|_  (Request type: HEAD)
+|_http-server-header: nginx/1.26.3
+| ssl-cert: Subject: commonName=test-files.example
+| Subject Alternative Name: DNS:test-files.example
+| Issuer: commonName=test-files.example
+| Public Key type: rsa
+| Public Key bits: 2048
+| Signature Algorithm: sha256WithRSAEncryption
+| Not valid before: 2026-12-16T21:05:52
+| Not valid after:  2126-11-22T21:05:52
+| MD5:   a4fc:e12f:034b:78d8:70ef:d65e:9828:adf6
+|_SHA-1: d0ce:4d6a:259e:daab:cdf0:5fcc:7ba3:01d2:f337:0579
+|_http-title: Site doesn't have a title (text/plain).
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Sun Dec 20 14:26:25 2026 -- 1 IP address (1 host up) scanned in 12.34 seconds

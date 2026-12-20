@@ -1,0 +1,145 @@
+{
+ "config rulesets": {
+  "iptables_save_open.rules": "iptables-restore --test: ok",
+  "iptables_save_tight.rules": "iptables-restore --test: ok",
+  "nftables_open.nft": "nft -c -f: ok",
+  "nftables_tight.nft": "nft -c -f: ok"
+ },
+ "nmap": {
+  "files": [
+   "nmap_countryinfo.xml",
+   "nmap_countryinfo.gnmap",
+   "nmap_countryinfo.nmap"
+  ],
+  "ports": {
+   "8080": {
+    "scripts": [
+     "http-headers",
+     "http-server-header",
+     "http-title"
+    ],
+    "service": "http",
+    "state": "open",
+    "tunnel": null
+   },
+   "8443": {
+    "scripts": [
+     "http-headers",
+     "http-server-header",
+     "http-title",
+     "ssl-cert",
+     "ssl-enum-ciphers"
+    ],
+    "service": "http",
+    "state": "open",
+    "tunnel": "ssl"
+   },
+   "9443": {
+    "scripts": [
+     "http-headers",
+     "http-server-header",
+     "http-title",
+     "ssl-cert",
+     "ssl-enum-ciphers"
+    ],
+    "service": "http",
+    "state": "open",
+    "tunnel": "ssl"
+   }
+  }
+ },
+ "sslyze": {
+  "file": "sslyze.json",
+  "servers": {
+   "8443": {
+    "accepted cipher suites": {
+     "ssl_2_0_cipher_suites": 0,
+     "ssl_3_0_cipher_suites": 0,
+     "tls_1_0_cipher_suites": 0,
+     "tls_1_1_cipher_suites": 0,
+     "tls_1_2_cipher_suites": 13,
+     "tls_1_3_cipher_suites": 3
+    },
+    "status": "COMPLETED"
+   },
+   "9443": {
+    "accepted cipher suites": {
+     "ssl_2_0_cipher_suites": 0,
+     "ssl_3_0_cipher_suites": 0,
+     "tls_1_0_cipher_suites": 8,
+     "tls_1_1_cipher_suites": 8,
+     "tls_1_2_cipher_suites": 29,
+     "tls_1_3_cipher_suites": 0
+    },
+    "status": "COMPLETED"
+   }
+  }
+ },
+ "target": {
+  "host": "test-files.example",
+  "ports": {
+   "http": 8080,
+   "tls_legacy": 9443,
+   "tls_modern": 8443
+  }
+ },
+ "testssl": {
+  "tls_legacy": {
+   "file": "testssl_tls_legacy.json",
+   "medium or worse": [
+    "BEAST_CBC_TLS1",
+    "cert_chain_of_trust",
+    "cert_extlifeSpan",
+    "cert_revocation",
+    "cipher-tls1_1_xc018",
+    "cipher-tls1_1_xc019",
+    "cipher-tls1_2_xc018",
+    "cipher-tls1_2_xc019",
+    "cipher-tls1_xc018",
+    "cipher-tls1_xc019",
+    "cipherlist_aNULL",
+    "overall_grade",
+    "security_headers"
+   ],
+   "protocols": {
+    "ALPN": "http/1.1",
+    "NPN": "not offered",
+    "SSLv2": "not offered",
+    "SSLv3": "not offered",
+    "TLS1": "offered (deprecated)",
+    "TLS1_1": "offered (deprecated)",
+    "TLS1_2": "offered",
+    "TLS1_3": "not offered + downgraded to weaker protocol"
+   }
+  },
+  "tls_modern": {
+   "file": "testssl_tls_modern.json",
+   "medium or worse": [
+    "cert_chain_of_trust",
+    "cert_extlifeSpan",
+    "cert_revocation",
+    "overall_grade",
+    "security_headers"
+   ],
+   "protocols": {
+    "ALPN": "http/1.1",
+    "ALPN_HTTP2": "h2",
+    "NPN": "not offered",
+    "SSLv2": "not offered",
+    "SSLv3": "not offered",
+    "TLS1": "not offered",
+    "TLS1_1": "not offered",
+    "TLS1_2": "offered",
+    "TLS1_3": "offered with final"
+   }
+  }
+ },
+ "versions": {
+  "iptables": "iptables v1.8.11 (nf_tables)",
+  "nft": "nftables v1.1.3 (Commodore Bullmoose #4)",
+  "nginx": "nginx version: nginx/1.26.3",
+  "nmap": "Nmap version 7.95 ( https://nmap.org )",
+  "sslyze": "7.0.1",
+  "testssl": "testssl version 3.2.1 from https://testssl.sh/"
+ }
+}
