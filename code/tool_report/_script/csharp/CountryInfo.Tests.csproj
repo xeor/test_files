@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Compiles code/countryinfo/csharp/CountryInfo.cs (its top-level statements are the entry point) with MSTest tests.
+       Restored in the image (versions float to the latest at build time); report.sh passes CountryInfoSource. -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <IsPackable>false</IsPackable>
+    <GenerateProgramFile>false</GenerateProgramFile>
+    <CountryInfoSource>../../../countryinfo/csharp/CountryInfo.cs</CountryInfoSource>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="$(CountryInfoSource)" Link="CountryInfo.cs" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="*" />
+    <PackageReference Include="MSTest.TestAdapter" Version="*" />
+    <PackageReference Include="MSTest.TestFramework" Version="*" />
+  </ItemGroup>
+</Project>

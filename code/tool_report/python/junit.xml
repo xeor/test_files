@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="2" tests="6" time="0.143" timestamp="2026-12-20T21:59:39.763454+00:00" hostname="68d7445caaaa"><testcase classname="code.tool_report._script.tests.test_countryinfo" name="test_sorted_by_population" time="0.007" /><testcase classname="code.tool_report._script.tests.test_countryinfo" name="test_total_is_sum" time="0.004"><properties><property name="total" value="2093677785" /></properties></testcase><testcase classname="code.tool_report._script.tests.test_countryinfo" name="test_missing_file" time="0.004" /><testcase classname="code.tool_report._script.tests.test_countryinfo" name="test_deliberate_failure" time="0.004"><failure message="AssertionError: deliberate failure for report importers&#10;assert 'stdout' == 'atlantis'&#10;  &#10;  - atlantis&#10;  + stdout">monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0xffff95cb85a0&gt;
+capsys = &lt;_pytest.capture.CaptureFixture object at 0xffff95c782b0&gt;
+
+    def test_deliberate_failure(monkeypatch, capsys):
+        print('stdout captured for the report')
+        first = run(monkeypatch, capsys, DATA)[0].split()[0]
+&gt;       assert first == 'atlantis', 'deliberate failure for report importers'
+E       AssertionError: deliberate failure for report importers
+E       assert 'stdout' == 'atlantis'
+E         
+E         - atlantis
+E         + stdout
+
+code/tool_report/_script/tests/test_countryinfo.py:39: AssertionError</failure></testcase><testcase classname="code.tool_report._script.tests.test_countryinfo" name="test_csv_input" time="0.001"><skipped type="pytest.skip" message="deliberate skip: CSV input is covered by the C version">/work/code/tool_report/_script/tests/test_countryinfo.py:42: deliberate skip: CSV input is covered by the C version</skipped></testcase><testcase classname="code.tool_report._script.tests.test_countryinfo" name="test_languages_sorted" time="0.006"><skipped type="pytest.xfail" message="deliberate xfail: languages are not sorted" /></testcase></testsuite></testsuites>

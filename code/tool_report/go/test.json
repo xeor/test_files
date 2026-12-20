@@ -1,0 +1,29 @@
+{"Time":"2026-12-20T21:59:44.81850291Z","Action":"start","Package":"test-files.example/countryinfo"}
+{"Time":"2026-12-20T21:59:44.821440713Z","Action":"run","Package":"test-files.example/countryinfo","Test":"TestSortedByPopulation"}
+{"Time":"2026-12-20T21:59:44.821772506Z","Action":"output","Package":"test-files.example/countryinfo","Test":"TestSortedByPopulation","Output":"=== RUN   TestSortedByPopulation\n","OutputType":"frame"}
+{"Time":"2026-12-20T21:59:44.822476217Z","Action":"output","Package":"test-files.example/countryinfo","Test":"TestSortedByPopulation","Output":"--- PASS: TestSortedByPopulation (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-20T21:59:44.822654217Z","Action":"pass","Package":"test-files.example/countryinfo","Test":"TestSortedByPopulation","Elapsed":0}
+{"Time":"2026-12-20T21:59:44.822804718Z","Action":"run","Package":"test-files.example/countryinfo","Test":"TestTotalIsSum"}
+{"Time":"2026-12-20T21:59:44.822929552Z","Action":"output","Package":"test-files.example/countryinfo","Test":"TestTotalIsSum","Output":"=== RUN   TestTotalIsSum\n","OutputType":"frame"}
+{"Time":"2026-12-20T21:59:44.823165302Z","Action":"output","Package":"test-files.example/countryinfo","Test":"TestTotalIsSum","Output":"--- PASS: TestTotalIsSum (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-20T21:59:44.823427178Z","Action":"pass","Package":"test-files.example/countryinfo","Test":"TestTotalIsSum","Elapsed":0}
+{"Time":"2026-12-20T21:59:44.823599137Z","Action":"run","Package":"test-files.example/countryinfo","Test":"TestDeliberateFailure"}
+{"Time":"2026-12-20T21:59:44.823715596Z","Action":"output","Package":"test-files.example/countryinfo","Test":"TestDeliberateFailure","Output":"=== RUN   TestDeliberateFailure\n","OutputType":"frame"}
+{"Time":"2026-12-20T21:59:44.823828805Z","Action":"output","Package":"test-files.example/countryinfo","Test":"TestDeliberateFailure","Output":"    countryinfo_test.go:65: stdout captured for the report\n"}
+{"Time":"2026-12-20T21:59:44.823978055Z","Action":"output","Package":"test-files.example/countryinfo","Test":"TestDeliberateFailure","Output":"    countryinfo_test.go:67: deliberate failure for report importers: first country \"india\", want \"atlantis\"\n","OutputType":"error"}
+{"Time":"2026-12-20T21:59:44.824120181Z","Action":"output","Package":"test-files.example/countryinfo","Test":"TestDeliberateFailure","Output":"--- FAIL: TestDeliberateFailure (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-20T21:59:44.824242223Z","Action":"fail","Package":"test-files.example/countryinfo","Test":"TestDeliberateFailure","Elapsed":0}
+{"Time":"2026-12-20T21:59:44.824347474Z","Action":"run","Package":"test-files.example/countryinfo","Test":"TestSkipped"}
+{"Time":"2026-12-20T21:59:44.824449516Z","Action":"output","Package":"test-files.example/countryinfo","Test":"TestSkipped","Output":"=== RUN   TestSkipped\n","OutputType":"frame"}
+{"Time":"2026-12-20T21:59:44.824616141Z","Action":"output","Package":"test-files.example/countryinfo","Test":"TestSkipped","Output":"    countryinfo_test.go:72: deliberate skip: CSV input is covered by the C version\n"}
+{"Time":"2026-12-20T21:59:44.82474085Z","Action":"output","Package":"test-files.example/countryinfo","Test":"TestSkipped","Output":"--- SKIP: TestSkipped (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-20T21:59:44.824859434Z","Action":"skip","Package":"test-files.example/countryinfo","Test":"TestSkipped","Elapsed":0}
+{"Time":"2026-12-20T21:59:44.824966726Z","Action":"run","Package":"test-files.example/countryinfo","Test":"TestProfileLoad"}
+{"Time":"2026-12-20T21:59:44.825071559Z","Action":"output","Package":"test-files.example/countryinfo","Test":"TestProfileLoad","Output":"=== RUN   TestProfileLoad\n","OutputType":"frame"}
+{"Time":"2026-12-20T21:59:44.825176935Z","Action":"output","Package":"test-files.example/countryinfo","Test":"TestProfileLoad","Output":"    countryinfo_test.go:77: set COUNTRYINFO_PROFILE to run\n"}
+{"Time":"2026-12-20T21:59:44.82527631Z","Action":"output","Package":"test-files.example/countryinfo","Test":"TestProfileLoad","Output":"--- SKIP: TestProfileLoad (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-12-20T21:59:44.825433144Z","Action":"skip","Package":"test-files.example/countryinfo","Test":"TestProfileLoad","Elapsed":0}
+{"Time":"2026-12-20T21:59:44.825526686Z","Action":"output","Package":"test-files.example/countryinfo","Output":"FAIL\n","OutputType":"frame"}
+{"Time":"2026-12-20T21:59:44.825625562Z","Action":"output","Package":"test-files.example/countryinfo","Output":"coverage: 81.8% of statements\n"}
+{"Time":"2026-12-20T21:59:44.825999896Z","Action":"output","Package":"test-files.example/countryinfo","Output":"FAIL\ttest-files.example/countryinfo\t0.006s\n","OutputType":"frame"}
+{"Time":"2026-12-20T21:59:44.826109188Z","Action":"fail","Package":"test-files.example/countryinfo","Elapsed":0.008}

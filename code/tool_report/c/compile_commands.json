@@ -1,0 +1,3 @@
+[
+{ "directory": "/work", "file": "code/countryinfo/c/countryinfo.c", "output": "/tmp/tmp.6AsDoFbjBS/countryinfo.o", "arguments": ["/usr/lib/llvm-19/bin/clang", "-xc", "code/countryinfo/c/countryinfo.c", "-o", "/tmp/tmp.6AsDoFbjBS/countryinfo.o", "-O2", "-ftime-trace", "-ftime-trace-granularity=50", "-c", "--target=aarch64-unknown-linux-gnu"]}
+]

@@ -1,0 +1,93 @@
+{
+ "versions": [
+  "pytest 9.2.0",
+  "go version go1.27.5 linux/arm64",
+  "Debian clang version 19.1.7 (3+b1)",
+  "openjdk version \"25.0.5.1\" 2026-11-17 LTS",
+  "jacoco 0.8.16",
+  "dotnet 10.0.405",
+  "shellcheck 0.10.0",
+  "ruff 0.17.8",
+  "semgrep 1.190.0",
+  "perf version 6.12.122"
+ ],
+ "runs": {
+  "pytest": {
+   "expected exit code": 1,
+   "exit code": 1,
+   "last line": "========= 1 failed, 3 passed, 1 skipped, 1 xfailed, 1 warning in 0.13s ========="
+  },
+  "go_test": {
+   "expected exit code": 1,
+   "exit code": 1,
+   "last line": "{\"Time\":\"2026-12-20T21:59:44.826109188Z\",\"Action\":\"fail\",\"Package\":\"test-files.example/countryinfo\",\"Elapsed\":0.008}"
+  },
+  "go_cpu_profile": {
+   "expected exit code": 0,
+   "exit code": 0,
+   "last line": "PASS"
+  },
+  "perf_record": {
+   "expected exit code": 0,
+   "exit code": 0,
+   "last line": "[ perf record: Captured and wrote 0.008 MB /work/code/tool_report/perf/perf.data (42 samples) ]"
+  },
+  "clang": {
+   "expected exit code": 0,
+   "exit code": 0,
+   "last line": ""
+  },
+  "java_run": {
+   "expected exit code": 0,
+   "exit code": 0,
+   "last line": "total        2093677785"
+  },
+  "jacoco_report": {
+   "expected exit code": 0,
+   "exit code": 0,
+   "last line": "[INFO] Analyzing 2 classes."
+  },
+  "dotnet_test": {
+   "expected exit code": 1,
+   "exit code": 1,
+   "last line": "VSTEST_ARTIFACTS_DIRECTORY environment variable was not found, falling back to a user-private temporary directory. This is most likely caused by an outdated Microsoft.NET.Test.Sdk package reference in the test project."
+  },
+  "shellcheck": {
+   "expected exit code": 1,
+   "exit code": 1,
+   "last line": ""
+  },
+  "ruff": {
+   "expected exit code": 1,
+   "exit code": 1,
+   "last line": ""
+  },
+  "semgrep": {
+   "expected exit code": 0,
+   "exit code": 0,
+   "last line": "Ran 4 rules on 22 files: 6 findings."
+  }
+ },
+ "not as expected": [],
+ "files": [
+  "c/compile_commands.json",
+  "c/countryinfo.time-trace.json",
+  "csharp/results.trx",
+  "go/coverage.out",
+  "go/cpu.collapsed",
+  "go/cpu.pprof",
+  "go/test.json",
+  "java/jacoco.csv",
+  "java/jacoco.exec",
+  "java/jacoco.xml",
+  "lint/ruff.codeclimate.json",
+  "lint/semgrep.gitlab-sast.json",
+  "lint/shellcheck.checkstyle.xml",
+  "perf/perf.collapsed",
+  "perf/perf.data",
+  "python/cobertura.xml",
+  "python/junit.xml",
+  "python/lcov.info",
+  "python/testresults.tap"
+ ]
+}

@@ -1,0 +1,28 @@
+1..6
+# TAP results for code/tool_report/_script/tests/test_countryinfo.py
+ok 1 code/tool_report/_script/tests/test_countryinfo.py::test_sorted_by_population
+ok 2 code/tool_report/_script/tests/test_countryinfo.py::test_total_is_sum
+ok 3 code/tool_report/_script/tests/test_countryinfo.py::test_missing_file
+not ok 4 code/tool_report/_script/tests/test_countryinfo.py::test_deliberate_failure
+# monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0xffff95cb85a0>
+# capsys = <_pytest.capture.CaptureFixture object at 0xffff95c782b0>
+# 
+#     def test_deliberate_failure(monkeypatch, capsys):
+#         print('stdout captured for the report')
+#         first = run(monkeypatch, capsys, DATA)[0].split()[0]
+# >       assert first == 'atlantis', 'deliberate failure for report importers'
+# E       AssertionError: deliberate failure for report importers
+# E       assert 'stdout' == 'atlantis'
+# E         
+# E         - atlantis
+# E         + stdout
+# 
+# code/tool_report/_script/tests/test_countryinfo.py:39: AssertionError
+# --- Captured Log ---
+# 
+# --- Captured Out ---
+# 
+# --- Captured Err ---
+#
+ok 5 code/tool_report/_script/tests/test_countryinfo.py::test_csv_input # SKIP deliberate skip: CSV input is covered by the C version
+not ok 6 code/tool_report/_script/tests/test_countryinfo.py::test_languages_sorted # TODO expected failure: deliberate xfail: languages are not sorted

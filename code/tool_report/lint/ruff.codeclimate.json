@@ -1,0 +1,287 @@
+[
+  {
+    "check_name": "S105",
+    "description": "S105: Possible hardcoded password assigned to: \"SECRET_KEY\"",
+    "severity": "major",
+    "fingerprint": "d4dcac806580741c",
+    "location": {
+      "path": "code/vulnerable/python/app.py",
+      "positions": {
+        "begin": {
+          "line": 13,
+          "column": 28
+        },
+        "end": {
+          "line": 13,
+          "column": 65
+        }
+      }
+    }
+  },
+  {
+    "check_name": "S105",
+    "description": "S105: Possible hardcoded password assigned to: \"AWS_SECRET_ACCESS_KEY\"",
+    "severity": "major",
+    "fingerprint": "69349e2059cc613b",
+    "location": {
+      "path": "code/vulnerable/python/app.py",
+      "positions": {
+        "begin": {
+          "line": 14,
+          "column": 25
+        },
+        "end": {
+          "line": 14,
+          "column": 67
+        }
+      }
+    }
+  },
+  {
+    "check_name": "E501",
+    "description": "E501: Line too long (92 > 88)",
+    "severity": "major",
+    "fingerprint": "3e9d4abff8f3a96b",
+    "location": {
+      "path": "code/vulnerable/python/app.py",
+      "positions": {
+        "begin": {
+          "line": 14,
+          "column": 89
+        },
+        "end": {
+          "line": 14,
+          "column": 93
+        }
+      }
+    }
+  },
+  {
+    "check_name": "S608",
+    "description": "S608: Possible SQL injection vector through string-based query construction",
+    "severity": "major",
+    "fingerprint": "611a8ea191dec580",
+    "location": {
+      "path": "code/vulnerable/python/app.py",
+      "positions": {
+        "begin": {
+          "line": 20,
+          "column": 27
+        },
+        "end": {
+          "line": 20,
+          "column": 87
+        }
+      }
+    }
+  },
+  {
+    "check_name": "E501",
+    "description": "E501: Line too long (116 > 88)",
+    "severity": "major",
+    "fingerprint": "26351bc4dd71b584",
+    "location": {
+      "path": "code/vulnerable/python/app.py",
+      "positions": {
+        "begin": {
+          "line": 20,
+          "column": 89
+        },
+        "end": {
+          "line": 20,
+          "column": 117
+        }
+      }
+    }
+  },
+  {
+    "check_name": "S602",
+    "description": "S602: `subprocess` call with `shell=True` identified, security issue",
+    "severity": "major",
+    "fingerprint": "88631d9338c82444",
+    "location": {
+      "path": "code/vulnerable/python/app.py",
+      "positions": {
+        "begin": {
+          "line": 25,
+          "column": 12
+        },
+        "end": {
+          "line": 25,
+          "column": 35
+        }
+      }
+    }
+  },
+  {
+    "check_name": "E501",
+    "description": "E501: Line too long (104 > 88)",
+    "severity": "major",
+    "fingerprint": "ea629fa089c65a04",
+    "location": {
+      "path": "code/vulnerable/python/app.py",
+      "positions": {
+        "begin": {
+          "line": 25,
+          "column": 89
+        },
+        "end": {
+          "line": 25,
+          "column": 105
+        }
+      }
+    }
+  },
+  {
+    "check_name": "S301",
+    "description": "S301: `pickle` and modules that wrap it can be unsafe when used to deserialize untrusted data, possible security issue",
+    "severity": "major",
+    "fingerprint": "8bf5155d384f8289",
+    "location": {
+      "path": "code/vulnerable/python/app.py",
+      "positions": {
+        "begin": {
+          "line": 35,
+          "column": 16
+        },
+        "end": {
+          "line": 35,
+          "column": 42
+        }
+      }
+    }
+  },
+  {
+    "check_name": "S506",
+    "description": "S506: Probable use of unsafe loader `Loader` with `yaml.load`. Allows instantiation of arbitrary objects. Consider `yaml.safe_load`.",
+    "severity": "major",
+    "fingerprint": "1365bcb4d2ba8983",
+    "location": {
+      "path": "code/vulnerable/python/app.py",
+      "positions": {
+        "begin": {
+          "line": 40,
+          "column": 47
+        },
+        "end": {
+          "line": 40,
+          "column": 58
+        }
+      }
+    }
+  },
+  {
+    "check_name": "S310",
+    "description": "S310: Audit URL open for permitted schemes. Allowing use of `file:` or custom schemes is often unexpected.",
+    "severity": "major",
+    "fingerprint": "274644441ef8b4d5",
+    "location": {
+      "path": "code/vulnerable/python/app.py",
+      "positions": {
+        "begin": {
+          "line": 45,
+          "column": 12
+        },
+        "end": {
+          "line": 45,
+          "column": 55
+        }
+      }
+    }
+  },
+  {
+    "check_name": "S324",
+    "description": "S324: Probable use of insecure hash functions in `hashlib`: `md5`",
+    "severity": "major",
+    "fingerprint": "377b63940521dfe9",
+    "location": {
+      "path": "code/vulnerable/python/app.py",
+      "positions": {
+        "begin": {
+          "line": 50,
+          "column": 12
+        },
+        "end": {
+          "line": 50,
+          "column": 23
+        }
+      }
+    }
+  },
+  {
+    "check_name": "E501",
+    "description": "E501: Line too long (96 > 88)",
+    "severity": "major",
+    "fingerprint": "b153d3516ef55136",
+    "location": {
+      "path": "code/vulnerable/python/app.py",
+      "positions": {
+        "begin": {
+          "line": 50,
+          "column": 89
+        },
+        "end": {
+          "line": 50,
+          "column": 97
+        }
+      }
+    }
+  },
+  {
+    "check_name": "S307",
+    "description": "S307: Use of possibly insecure function; consider using `ast.literal_eval`",
+    "severity": "major",
+    "fingerprint": "f265c28fd85b99f4",
+    "location": {
+      "path": "code/vulnerable/python/app.py",
+      "positions": {
+        "begin": {
+          "line": 55,
+          "column": 16
+        },
+        "end": {
+          "line": 55,
+          "column": 42
+        }
+      }
+    }
+  },
+  {
+    "check_name": "S104",
+    "description": "S104: Possible binding to all interfaces",
+    "severity": "major",
+    "fingerprint": "2fd6eb9594a3cf54",
+    "location": {
+      "path": "code/vulnerable/python/app.py",
+      "positions": {
+        "begin": {
+          "line": 59,
+          "column": 18
+        },
+        "end": {
+          "line": 59,
+          "column": 27
+        }
+      }
+    }
+  },
+  {
+    "check_name": "S201",
+    "description": "S201: Use of `debug=True` in Flask app detected",
+    "severity": "major",
+    "fingerprint": "51a9f679b6fedf2a",
+    "location": {
+      "path": "code/vulnerable/python/app.py",
+      "positions": {
+        "begin": {
+          "line": 59,
+          "column": 29
+        },
+        "end": {
+          "line": 59,
+          "column": 39
+        }
+      }
+    }
+  }
+]

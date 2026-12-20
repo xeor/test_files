@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<checkstyle version='4.3'>
+<file name='code/countryinfo/sh/countryinfo.sh' >
+</file>
+<file name='code/countryinfo/bash/countryinfo.bash' >
+</file>
+<file name='code/syntax&#95;error/syntax&#95;error.sh' >
+<error line='3' column='3' severity='info' message='The mentioned syntax error was in this simple command.' source='ShellCheck.SC1009' />
+<error line='3' column='8' severity='error' message='Couldn&#39;t parse this double quoted string. Fix to allow more checks.' source='ShellCheck.SC1073' />
+<error line='6' column='1' severity='error' message='Expected end of double quoted string. Fix any mentioned problems and try again.' source='ShellCheck.SC1072' />
+</file>
+<file name='code/syntax&#95;error/syntax&#95;error.bash' >
+<error line='2' column='9' severity='info' message='The mentioned syntax error was in this brace group.' source='ShellCheck.SC1009' />
+<error line='3' column='3' severity='error' message='Couldn&#39;t find &#39;fi&#39; for this &#39;if&#39;.' source='ShellCheck.SC1046' />
+<error line='3' column='3' severity='error' message='Couldn&#39;t parse this if expression. Fix to allow more checks.' source='ShellCheck.SC1073' />
+<error line='5' column='1' severity='error' message='Expected &#39;fi&#39; matching previously mentioned &#39;if&#39;.' source='ShellCheck.SC1047' />
+<error line='5' column='2' severity='error' message='Unexpected keyword/token. Fix any mentioned problems and try again.' source='ShellCheck.SC1072' />
+</file>
+</checkstyle>
