@@ -645,5 +645,13 @@
    }
   },
   "typed": "Jane<Tab>p4ssw0rd<Enter>"
+ },
+ "websocket.pcap": {
+  "Sec-WebSocket-Accept": "tMmswzlLI/rhJnr95u7P3ipOpjY=",
+  "TShark (Wireshark) 5.0.0 (v5.0.0-0-gf4f95f36ce2f).": {
+   "HTTP": 2,
+   "TCP": 6,
+   "WebSocket": 9
+  }
  }
 }

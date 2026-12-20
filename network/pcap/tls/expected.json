@@ -1,4 +1,50 @@
 {
+ "doh.pcap": {
+  "TShark (Wireshark) 5.0.0 (v5.0.0-0-gf4f95f36ce2f).": {
+   "with application_keylog.txt": {
+    "DoH": 4,
+    "HTTP2": 5,
+    "SSL": 1,
+    "TCP": 6,
+    "TLSv1.2": 1,
+    "TLSv1.3": 4
+   },
+   "without keylog": {
+    "SSL": 1,
+    "TCP": 6,
+    "TLSv1.2": 1,
+    "TLSv1.3": 13
+   }
+  }
+ },
+ "doq.pcap": {
+  "TShark (Wireshark) 5.0.0 (v5.0.0-0-gf4f95f36ce2f).": {
+   "with doq_keylog.txt": {
+    "DNS": 2,
+    "QUIC": 9
+   },
+   "without keylog": {
+    "QUIC": 11
+   }
+  }
+ },
+ "dot.pcap": {
+  "TShark (Wireshark) 5.0.0 (v5.0.0-0-gf4f95f36ce2f).": {
+   "with application_keylog.txt": {
+    "DNS": 2,
+    "SSL": 1,
+    "TCP": 6,
+    "TLSv1.2": 1,
+    "TLSv1.3": 4
+   },
+   "without keylog": {
+    "SSL": 1,
+    "TCP": 6,
+    "TLSv1.2": 1,
+    "TLSv1.3": 6
+   }
+  }
+ },
  "failed_handshakes_invalid_certificates.pcap": {
   "bad_signature.pem": {
    "alert": "decrypt_error",
@@ -103,6 +149,25 @@
   },
   "wrong_pem_label.pem": {
    "skipped": "not loadable: no CERTIFICATE PEM block"
+  }
+ },
+ "http2_grpc.pcap": {
+  "TShark (Wireshark) 5.0.0 (v5.0.0-0-gf4f95f36ce2f).": {
+   "with application_keylog.txt": {
+    "GRPC/PB(<UNKNOWN>)": 3,
+    "HTTP2": 7,
+    "HTTP2/JSON": 1,
+    "SSL": 1,
+    "TCP": 6,
+    "TLSv1.2": 1,
+    "TLSv1.3": 4
+   },
+   "without keylog": {
+    "SSL": 1,
+    "TCP": 6,
+    "TLSv1.2": 1,
+    "TLSv1.3": 15
+   }
   }
  },
  "mtls_client_certificate.pcap": {

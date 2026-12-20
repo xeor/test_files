@@ -99,10 +99,10 @@ def client_context(cafile, keylog=None, maximum=ssl.TLSVersion.TLSv1_2, ciphers=
     return context
 
 
-def server_context(cert, key, ciphers=None, client_ca=None):
+def server_context(cert, key, ciphers=None, client_ca=None, maximum=ssl.TLSVersion.TLSv1_2):
     context = ssl.SSLContext(ssl.PROTOCOL_TLS_SERVER)
     context.load_cert_chain(cert, key)
-    context.maximum_version = ssl.TLSVersion.TLSv1_2
+    context.maximum_version = maximum
     if ciphers:
         context.set_ciphers(ciphers)
     if client_ca:
@@ -250,7 +250,9 @@ if __name__ == '__main__':
     write('tls/mtls_client_certificate.pcap', packets)
     packets, failures = failed_handshakes()
     write('tls/failed_handshakes_invalid_certificates.pcap', packets)
-    expected = {'openssl': ssl.OPENSSL_VERSION, 'mtls_client_certificate.pcap': mtls, 'failed_handshakes_invalid_certificates.pcap': failures}
+    expected_path = out / 'expected.json'
+    expected = json.loads(expected_path.read_text()) if expected_path.exists() else {}  # application_sessions.py adds its own keys
+    expected |= {'openssl': ssl.OPENSSL_VERSION, 'mtls_client_certificate.pcap': mtls, 'failed_handshakes_invalid_certificates.pcap': failures}
     version = tshark_version()
     if version:
         expected['tls12_rsa_key_exchange.pcap'] = {version: tshark_check(out / 'tls12_rsa_key_exchange.pcap',
@@ -258,5 +260,5 @@ if __name__ == '__main__':
         expected['mtls_client_certificate.pcap'][version] = tshark_check(out / 'mtls_client_certificate.pcap',
                                                                          ['-o', f'tls.keylog_file:{(out / "mtls_keylog.txt").relative_to(repo)}'],
                                                                          'http || tls.handshake.type == 11 || tls.alert_message')
-    (out / 'expected.json').write_text(json.dumps(expected, indent=1, sort_keys=True) + '\n')
+    expected_path.write_text(json.dumps(expected, indent=1, sort_keys=True) + '\n')
     print(json.dumps(expected, indent=1))
