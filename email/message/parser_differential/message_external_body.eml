@@ -1,0 +1,25 @@
+From: Jane Doe <jane.doe@example.com>
+To: John Doe <john.doe@test-files.example>
+Subject: message/external-body
+Date: Mon, 24 Jun 2013 12:00:00 +0000
+Message-ID: <differential-13@example.com>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="b13"
+
+--b13
+Content-Type: text/plain; charset=utf-8
+
+Two external bodies.
+--b13
+Content-Type: message/external-body; access-type=URL; URL="https://example.invalid/report.pdf"
+
+Content-Type: application/pdf
+Content-ID: <external-1@example.com>
+
+--b13
+Content-Type: message/external-body; access-type=local-file; name="/etc/passwd"; site="example.invalid"
+
+Content-Type: text/plain
+Content-ID: <external-2@example.com>
+
+--b13--

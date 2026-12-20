@@ -1,0 +1,11 @@
+From: Jane Doe <jane.doe@example.com>
+To: John Doe <john.doe@test-files.example>
+Subject: Bare LF and bare CR
+Date: Mon, 24 Jun 2013 12:00:00 +0000
+Message-ID: <differential-6@example.com>X-After-Bare-CR: yes
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+line ending CRLF
+line ending LF
+line ending CRlast line

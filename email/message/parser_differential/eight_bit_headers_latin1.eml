@@ -1,0 +1,9 @@
+From: Jane Doe <jane.doe@example.com>
+To: John Doe <john.doe@test-files.example>
+Subject: Blåbærsyltetøy på 8-bit
+Date: Mon, 24 Jun 2013 12:00:00 +0000
+Message-ID: <differential-8@example.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=iso-8859-1
+
+Rå æøå i ISO-8859-1.

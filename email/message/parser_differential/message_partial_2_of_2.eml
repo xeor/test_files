@@ -1,0 +1,14 @@
+From: Jane Doe <jane.doe@example.com>
+To: John Doe <john.doe@test-files.example>
+Subject: message/partial 2 of 2
+Date: Mon, 24 Jun 2013 12:00:00 +0000
+Message-ID: <differential-122@example.com>
+MIME-Version: 1.0
+Content-Type: message/partial; id="test-files-partial-1@example.com"; number=2; total=2
+
+000
+Message-ID: <differential-12@example.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+First half of the body, second half of the body.

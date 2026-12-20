@@ -1,0 +1,10 @@
+From: Jane Doe <jane.doe@example.com>
+To: John Doe <john.doe@test-files.example>
+Subject: Two Content-Type headers
+Date: Mon, 24 Jun 2013 12:00:00 +0000
+Message-ID: <differential-10@example.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+Content-Type: text/html; charset=utf-8
+
+<p>Shown as <b>HTML</b> or as plain text, depending on which header wins.</p>

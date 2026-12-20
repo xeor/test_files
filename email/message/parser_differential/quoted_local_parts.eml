@@ -1,0 +1,10 @@
+From: "attacker@example.invalid"@example.com
+To: "john..doe"@test-files.example, "a\"b c"@test-files.example
+Reply-To: "user@example.com <attacker@example.invalid>"@example.invalid
+Subject: Quoted local parts
+Date: Mon, 24 Jun 2013 12:00:00 +0000
+Message-ID: <differential-3@example.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+The From domain is example.com; the local part looks like another address.

@@ -1,0 +1,7 @@
+From: Jane Doe <jane.doe@example.com>
+To: John Doe <john.doe@test-files.example>
+Subject: No Date and no Message-ID
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+RFC 5322 requires Date.

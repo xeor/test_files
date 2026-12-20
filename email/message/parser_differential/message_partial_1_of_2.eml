@@ -1,0 +1,12 @@
+From: Jane Doe <jane.doe@example.com>
+To: John Doe <john.doe@test-files.example>
+Subject: message/partial 1 of 2
+Date: Mon, 24 Jun 2013 12:00:00 +0000
+Message-ID: <differential-121@example.com>
+MIME-Version: 1.0
+Content-Type: message/partial; id="test-files-partial-1@example.com"; number=1; total=2
+
+From: Jane Doe <jane.doe@example.com>
+To: John Doe <john.doe@test-files.example>
+Subject: Reassembled from message/partial
+Date: Mon, 24 Jun 2013 12:00:00 +0

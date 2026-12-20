@@ -1,0 +1,10 @@
+From: Trusted Sender <ceo@example.com>
+From: Attacker <attacker@example.invalid>
+To: John Doe <john.doe@test-files.example>
+Subject: Two From headers
+Date: Mon, 24 Jun 2013 12:00:00 +0000
+Message-ID: <differential-1@example.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+Which From does the client show, and which one did DMARC check?

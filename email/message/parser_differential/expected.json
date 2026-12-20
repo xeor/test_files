@@ -1,0 +1,1316 @@
+{
+ "two_from_headers.eml": {
+  "what": "two From headers: ceo@example.com then attacker@example.invalid",
+  "differences": {},
+  "Python email compat32": {
+   "From": [
+    "Trusted Sender <ceo@example.com>",
+    "Attacker <attacker@example.invalid>"
+   ],
+   "Subject": "Two From headers",
+   "Content-Type": "text/plain",
+   "parts": [
+    "text/plain"
+   ],
+   "attachments": [],
+   "defects": []
+  },
+  "Python email default": {
+   "From": [
+    "Trusted Sender <ceo@example.com>",
+    "Attacker <attacker@example.invalid>"
+   ],
+   "Subject": "Two From headers",
+   "Content-Type": "text/plain",
+   "parts": [
+    "text/plain"
+   ],
+   "attachments": [],
+   "defects": []
+  },
+  "Python email strict": {
+   "From": [
+    "Trusted Sender <ceo@example.com>",
+    "Attacker <attacker@example.invalid>"
+   ],
+   "Subject": "Two From headers",
+   "Content-Type": "text/plain",
+   "parts": [
+    "text/plain"
+   ],
+   "attachments": [],
+   "defects": []
+  },
+  "Node mailparser 3.15.6": {
+   "From": [
+    "Trusted Sender <ceo@example.com>"
+   ],
+   "Subject": "Two From headers",
+   "Content-Type": "text/plain",
+   "attachments": [],
+   "unnamed attachments": [],
+   "text": "Which From does the client show, and which one did DMARC check?\n",
+   "html": false
+  },
+  "addresses (compat32 headers)": {
+   "From": {
+    "getaddresses strict": [
+     [
+      "Trusted Sender",
+      "ceo@example.com"
+     ],
+     [
+      "Attacker",
+      "attacker@example.invalid"
+     ]
+    ],
+    "getaddresses strict=False": [
+     [
+      "Trusted Sender",
+      "ceo@example.com"
+     ],
+     [
+      "Attacker",
+      "attacker@example.invalid"
+     ]
+    ]
+   },
+   "To": {
+    "getaddresses strict": [
+     [
+      "John Doe",
+      "john.doe@test-files.example"
+     ]
+    ],
+    "getaddresses strict=False": [
+     [
+      "John Doe",
+      "john.doe@test-files.example"
+     ]
+    ]
+   }
+  }
+ },
+ "address_group_and_comments.eml": {
+  "what": "comments inside the From address, empty group in To, named group with a quoted comma in Cc",
+  "differences": {
+   "From": {
+    "Python email compat32": [
+     "(the sender) jane.doe(at work)@example.com (Jane)"
+    ],
+    "Python email default": [
+     "jane.doe@example.com"
+    ],
+    "Python email strict": [
+     "jane.doe@example.com"
+    ]
+   }
+  },
+  "Python email compat32": {
+   "From": [
+    "(the sender) jane.doe(at work)@example.com (Jane)"
+   ],
+   "Subject": "Groups and comments",
+   "Content-Type": "text/plain",
+   "parts": [
+    "text/plain"
+   ],
+   "attachments": [],
+   "defects": []
+  },
+  "Python email default": {
+   "From": [
+    "jane.doe@example.com"
+   ],
+   "Subject": "Groups and comments",
+   "Content-Type": "text/plain",
+   "parts": [
+    "text/plain"
+   ],
+   "attachments": [],
+   "defects": []
+  },
+  "Python email strict": {
+   "From": [
+    "jane.doe@example.com"
+   ],
+   "Subject": "Groups and comments",
+   "Content-Type": "text/plain",
+   "parts": [
+    "text/plain"
+   ],
+   "attachments": [],
+   "defects": []
+  },
+  "Node mailparser 3.15.6": {
+   "From": [
+    "the sender at work Jane <jane.doe@example.com>"
+   ],
+   "Subject": "Groups and comments",
+   "Content-Type": "text/plain",
+   "attachments": [],
+   "unnamed attachments": [],
+   "text": "Empty group in To, named group in Cc, comments around and inside the From addres",
+   "html": false
+  },
+  "addresses (compat32 headers)": {
+   "From": {
+    "getaddresses strict": [
+     [
+      "the sender at work at work Jane",
+      "jane.doe@example.com"
+     ]
+    ],
+    "getaddresses strict=False": [
+     [
+      "the sender at work at work Jane",
+      "jane.doe@example.com"
+     ]
+    ]
+   },
+   "To": {
+    "getaddresses strict": [
+     [
+      "",
+      ""
+     ]
+    ],
+    "getaddresses strict=False": [
+     [
+      "",
+      ""
+     ]
+    ]
+   },
+   "Cc": {
+    "getaddresses strict": [
+     [
+      "John",
+      "john.doe@test-files.example"
+     ],
+     [
+      "Doe, Jane",
+      "jane.doe@example.com"
+     ],
+     [
+      "",
+      "other@example.com"
+     ]
+    ],
+    "getaddresses strict=False": [
+     [
+      "John",
+      "john.doe@test-files.example"
+     ],
+     [
+      "Doe, Jane",
+      "jane.doe@example.com"
+     ],
+     [
+      "",
+      "other@example.com"
+     ]
+    ]
+   }
+  }
+ },
+ "quoted_local_parts.eml": {
+  "what": "quoted local parts containing @, double dots, escaped quote, and a whole address",
+  "differences": {},
+  "Python email compat32": {
+   "From": [
+    "\"attacker@example.invalid\"@example.com"
+   ],
+   "Subject": "Quoted local parts",
+   "Content-Type": "text/plain",
+   "parts": [
+    "text/plain"
+   ],
+   "attachments": [],
+   "defects": []
+  },
+  "Python email default": {
+   "From": [
+    "\"attacker@example.invalid\"@example.com"
+   ],
+   "Subject": "Quoted local parts",
+   "Content-Type": "text/plain",
+   "parts": [
+    "text/plain"
+   ],
+   "attachments": [],
+   "defects": []
+  },
+  "Python email strict": {
+   "From": [
+    "\"attacker@example.invalid\"@example.com"
+   ],
+   "Subject": "Quoted local parts",
+   "Content-Type": "text/plain",
+   "parts": [
+    "text/plain"
+   ],
+   "attachments": [],
+   "defects": []
+  },
+  "Node mailparser 3.15.6": {
+   "From": [
+    "<\"attacker@example.invalid\"@example.com>"
+   ],
+   "Subject": "Quoted local parts",
+   "Content-Type": "text/plain",
+   "attachments": [],
+   "unnamed attachments": [],
+   "text": "The From domain is example.com; the local part looks like another address.\n",
+   "html": false
+  },
+  "addresses (compat32 headers)": {
+   "From": {
+    "getaddresses strict": [
+     [
+      "",
+      "\"attacker@example.invalid\"@example.com"
+     ]
+    ],
+    "getaddresses strict=False": [
+     [
+      "",
+      "\"attacker@example.invalid\"@example.com"
+     ]
+    ]
+   },
+   "To": {
+    "getaddresses strict": [
+     [
+      "",
+      "\"john..doe\"@test-files.example"
+     ],
+     [
+      "",
+      "\"a\\\"b c\"@test-files.example"
+     ]
+    ],
+    "getaddresses strict=False": [
+     [
+      "",
+      "\"john..doe\"@test-files.example"
+     ],
+     [
+      "",
+      "\"a\\\"b c\"@test-files.example"
+     ]
+    ]
+   },
+   "Reply-To": {
+    "getaddresses strict": [
+     [
+      "",
+      "\"user@example.com <attacker@example.invalid>\"@example.invalid"
+     ]
+    ],
+    "getaddresses strict=False": [
+     [
+      "",
+      "\"user@example.com <attacker@example.invalid>\"@example.invalid"
+     ]
+    ]
+   }
+  }
+ },
+ "missing_date_and_message_id.eml": {
+  "what": "no Date, no Message-ID",
+  "differences": {},
+  "Python email compat32": {
+   "From": [
+    "Jane Doe <jane.doe@example.com>"
+   ],
+   "Subject": "No Date and no Message-ID",
+   "Content-Type": "text/plain",
+   "parts": [
+    "text/plain"
+   ],
+   "attachments": [],
+   "defects": []
+  },
+  "Python email default": {
+   "From": [
+    "Jane Doe <jane.doe@example.com>"
+   ],
+   "Subject": "No Date and no Message-ID",
+   "Content-Type": "text/plain",
+   "parts": [
+    "text/plain"
+   ],
+   "attachments": [],
+   "defects": []
+  },
+  "Python email strict": {
+   "From": [
+    "Jane Doe <jane.doe@example.com>"
+   ],
+   "Subject": "No Date and no Message-ID",
+   "Content-Type": "text/plain",
+   "parts": [
+    "text/plain"
+   ],
+   "attachments": [],
+   "defects": []
+  },
+  "Node mailparser 3.15.6": {
+   "From": [
+    "Jane Doe <jane.doe@example.com>"
+   ],
+   "Subject": "No Date and no Message-ID",
+   "Content-Type": "text/plain",
+   "attachments": [],
+   "unnamed attachments": [],
+   "text": "RFC 5322 requires Date.\n",
+   "html": false
+  },
+  "addresses (compat32 headers)": {
+   "From": {
+    "getaddresses strict": [
+     [
+      "Jane Doe",
+      "jane.doe@example.com"
+     ]
+    ],
+    "getaddresses strict=False": [
+     [
+      "Jane Doe",
+      "jane.doe@example.com"
+     ]
+    ]
+   },
+   "To": {
+    "getaddresses strict": [
+     [
+      "John Doe",
+      "john.doe@test-files.example"
+     ]
+    ],
+    "getaddresses strict=False": [
+     [
+      "John Doe",
+      "john.doe@test-files.example"
+     ]
+    ]
+   }
+  }
+ },
+ "lines_over_998.eml": {
+  "what": "1508-octet header line, 2000-octet body line (limit 998)",
+  "differences": {},
+  "Python email compat32": {
+   "From": [
+    "Jane Doe <jane.doe@example.com>"
+   ],
+   "Subject": "Lines over 998 octets",
+   "Content-Type": "text/plain",
+   "parts": [
+    "text/plain"
+   ],
+   "attachments": [],
+   "defects": []
+  },
+  "Python email default": {
+   "From": [
+    "Jane Doe <jane.doe@example.com>"
+   ],
+   "Subject": "Lines over 998 octets",
+   "Content-Type": "text/plain",
+   "parts": [
+    "text/plain"
+   ],
+   "attachments": [],
+   "defects": []
+  },
+  "Python email strict": {
+   "From": [
+    "Jane Doe <jane.doe@example.com>"
+   ],
+   "Subject": "Lines over 998 octets",
+   "Content-Type": "text/plain",
+   "parts": [
+    "text/plain"
+   ],
+   "attachments": [],
+   "defects": []
+  },
+  "Node mailparser 3.15.6": {
+   "From": [
+    "Jane Doe <jane.doe@example.com>"
+   ],
+   "Subject": "Lines over 998 octets",
+   "Content-Type": "text/plain",
+   "attachments": [],
+   "unnamed attachments": [],
+   "text": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+   "html": false
+  },
+  "addresses (compat32 headers)": {
+   "From": {
+    "getaddresses strict": [
+     [
+      "Jane Doe",
+      "jane.doe@example.com"
+     ]
+    ],
+    "getaddresses strict=False": [
+     [
+      "Jane Doe",
+      "jane.doe@example.com"
+     ]
+    ]
+   },
+   "To": {
+    "getaddresses strict": [
+     [
+      "John Doe",
+      "john.doe@test-files.example"
+     ]
+    ],
+    "getaddresses strict=False": [
+     [
+      "John Doe",
+      "john.doe@test-files.example"
+     ]
+    ]
+   }
+  }
+ },
+ "bare_lf_and_bare_cr.eml": {
+  "what": "From and Subject end in bare LF; Message-ID ends in bare CR followed by another header; mixed body line ends",
+  "differences": {},
+  "Python email compat32": {
+   "From": [
+    "Jane Doe <jane.doe@example.com>"
+   ],
+   "Subject": "Bare LF and bare CR",
+   "Content-Type": "text/plain",
+   "parts": [
+    "text/plain"
+   ],
+   "attachments": [],
+   "defects": []
+  },
+  "Python email default": {
+   "From": [
+    "Jane Doe <jane.doe@example.com>"
+   ],
+   "Subject": "Bare LF and bare CR",
+   "Content-Type": "text/plain",
+   "parts": [
+    "text/plain"
+   ],
+   "attachments": [],
+   "defects": []
+  },
+  "Python email strict": {
+   "From": [
+    "Jane Doe <jane.doe@example.com>"
+   ],
+   "Subject": "Bare LF and bare CR",
+   "Content-Type": "text/plain",
+   "parts": [
+    "text/plain"
+   ],
+   "attachments": [],
+   "defects": []
+  },
+  "Node mailparser 3.15.6": {
+   "From": [
+    "Jane Doe <jane.doe@example.com>"
+   ],
+   "Subject": "Bare LF and bare CR",
+   "Content-Type": "text/plain",
+   "attachments": [],
+   "unnamed attachments": [],
+   "text": "line ending CRLF\nline ending LF\nline ending CR\rlast line\n",
+   "html": false
+  },
+  "addresses (compat32 headers)": {
+   "From": {
+    "getaddresses strict": [
+     [
+      "Jane Doe",
+      "jane.doe@example.com"
+     ]
+    ],
+    "getaddresses strict=False": [
+     [
+      "Jane Doe",
+      "jane.doe@example.com"
+     ]
+    ]
+   },
+   "To": {
+    "getaddresses strict": [
+     [
+      "John Doe",
+      "john.doe@test-files.example"
+     ]
+    ],
+    "getaddresses strict=False": [
+     [
+      "John Doe",
+      "john.doe@test-files.example"
+     ]
+    ]
+   }
+  }
+ },
+ "nul_bytes.eml": {
+  "what": "NUL in the Subject and in the body",
+  "differences": {},
+  "Python email compat32": {
+   "From": [
+    "Jane Doe <jane.doe@example.com>"
+   ],
+   "Subject": "NUL\u0000 in the subject",
+   "Content-Type": "text/plain",
+   "parts": [
+    "text/plain"
+   ],
+   "attachments": [],
+   "defects": []
+  },
+  "Python email default": {
+   "From": [
+    "Jane Doe <jane.doe@example.com>"
+   ],
+   "Subject": "NUL\u0000 in the subject",
+   "Content-Type": "text/plain",
+   "parts": [
+    "text/plain"
+   ],
+   "attachments": [],
+   "defects": []
+  },
+  "Python email strict": {
+   "From": [
+    "Jane Doe <jane.doe@example.com>"
+   ],
+   "Subject": "NUL\u0000 in the subject",
+   "Content-Type": "text/plain",
+   "parts": [
+    "text/plain"
+   ],
+   "attachments": [],
+   "defects": []
+  },
+  "Node mailparser 3.15.6": {
+   "From": [
+    "Jane Doe <jane.doe@example.com>"
+   ],
+   "Subject": "NUL\u0000 in the subject",
+   "Content-Type": "text/plain",
+   "attachments": [],
+   "unnamed attachments": [],
+   "text": "before NUL\u0000after NUL\n",
+   "html": false
+  },
+  "addresses (compat32 headers)": {
+   "From": {
+    "getaddresses strict": [
+     [
+      "Jane Doe",
+      "jane.doe@example.com"
+     ]
+    ],
+    "getaddresses strict=False": [
+     [
+      "Jane Doe",
+      "jane.doe@example.com"
+     ]
+    ]
+   },
+   "To": {
+    "getaddresses strict": [
+     [
+      "John Doe",
+      "john.doe@test-files.example"
+     ]
+    ],
+    "getaddresses strict=False": [
+     [
+      "John Doe",
+      "john.doe@test-files.example"
+     ]
+    ]
+   }
+  }
+ },
+ "eight_bit_headers_latin1.eml": {
+  "what": "raw ISO-8859-1 bytes in Subject (no encoded-word), declared only in the body Content-Type",
+  "differences": {},
+  "Python email compat32": {
+   "From": [
+    "Jane Doe <jane.doe@example.com>"
+   ],
+   "Subject": "Bl�b�rsyltet�y p� 8-bit",
+   "Content-Type": "text/plain",
+   "parts": [
+    "text/plain"
+   ],
+   "attachments": [],
+   "defects": []
+  },
+  "Python email default": {
+   "From": [
+    "Jane Doe <jane.doe@example.com>"
+   ],
+   "Subject": "Bl�b�rsyltet�y p� 8-bit",
+   "Content-Type": "text/plain",
+   "parts": [
+    "text/plain"
+   ],
+   "attachments": [],
+   "defects": []
+  },
+  "Python email strict": {
+   "From": [
+    "Jane Doe <jane.doe@example.com>"
+   ],
+   "Subject": "Bl�b�rsyltet�y p� 8-bit",
+   "Content-Type": "text/plain",
+   "parts": [
+    "text/plain"
+   ],
+   "attachments": [],
+   "defects": []
+  },
+  "Node mailparser 3.15.6": {
+   "From": [
+    "Jane Doe <jane.doe@example.com>"
+   ],
+   "Subject": "Bl�b�rsyltet�y p� 8-bit",
+   "Content-Type": "text/plain",
+   "attachments": [],
+   "unnamed attachments": [],
+   "text": "Rå æøå i ISO-8859-1.\n",
+   "html": false
+  },
+  "addresses (compat32 headers)": {
+   "From": {
+    "getaddresses strict": [
+     [
+      "Jane Doe",
+      "jane.doe@example.com"
+     ]
+    ],
+    "getaddresses strict=False": [
+     [
+      "Jane Doe",
+      "jane.doe@example.com"
+     ]
+    ]
+   },
+   "To": {
+    "getaddresses strict": [
+     [
+      "John Doe",
+      "john.doe@test-files.example"
+     ]
+    ],
+    "getaddresses strict=False": [
+     [
+      "John Doe",
+      "john.doe@test-files.example"
+     ]
+    ]
+   }
+  }
+ },
+ "two_boundary_parameters.eml": {
+  "what": "boundary=\"outer\" then boundary=\"inner\": with outer, one text part (hidden.txt is text inside it); with inner, hidden.txt is an attachment",
+  "differences": {},
+  "Python email compat32": {
+   "From": [
+    "Jane Doe <jane.doe@example.com>"
+   ],
+   "Subject": "Two boundary parameters",
+   "Content-Type": "multipart/mixed",
+   "parts": [
+    "multipart/mixed",
+    "text/plain"
+   ],
+   "attachments": [],
+   "defects": []
+  },
+  "Python email default": {
+   "From": [
+    "Jane Doe <jane.doe@example.com>"
+   ],
+   "Subject": "Two boundary parameters",
+   "Content-Type": "multipart/mixed",
+   "parts": [
+    "multipart/mixed",
+    "text/plain"
+   ],
+   "attachments": [],
+   "defects": []
+  },
+  "Python email strict": {
+   "From": [
+    "Jane Doe <jane.doe@example.com>"
+   ],
+   "Subject": "Two boundary parameters",
+   "Content-Type": "multipart/mixed",
+   "parts": [
+    "multipart/mixed",
+    "text/plain"
+   ],
+   "attachments": [],
+   "defects": []
+  },
+  "Node mailparser 3.15.6": {
+   "From": [
+    "Jane Doe <jane.doe@example.com>"
+   ],
+   "Subject": "Two boundary parameters",
+   "Content-Type": "multipart/mixed",
+   "attachments": [],
+   "unnamed attachments": [],
+   "text": "Visible text. The boundary parameter appears twice.\n--inner\nContent-Type: text/p",
+   "html": false
+  },
+  "addresses (compat32 headers)": {
+   "From": {
+    "getaddresses strict": [
+     [
+      "Jane Doe",
+      "jane.doe@example.com"
+     ]
+    ],
+    "getaddresses strict=False": [
+     [
+      "Jane Doe",
+      "jane.doe@example.com"
+     ]
+    ]
+   },
+   "To": {
+    "getaddresses strict": [
+     [
+      "John Doe",
+      "john.doe@test-files.example"
+     ]
+    ],
+    "getaddresses strict=False": [
+     [
+      "John Doe",
+      "john.doe@test-files.example"
+     ]
+    ]
+   }
+  }
+ },
+ "two_content_type_headers.eml": {
+  "what": "Content-Type text/plain then text/html",
+  "differences": {},
+  "Python email compat32": {
+   "From": [
+    "Jane Doe <jane.doe@example.com>"
+   ],
+   "Subject": "Two Content-Type headers",
+   "Content-Type": "text/plain",
+   "parts": [
+    "text/plain"
+   ],
+   "attachments": [],
+   "defects": []
+  },
+  "Python email default": {
+   "From": [
+    "Jane Doe <jane.doe@example.com>"
+   ],
+   "Subject": "Two Content-Type headers",
+   "Content-Type": "text/plain",
+   "parts": [
+    "text/plain"
+   ],
+   "attachments": [],
+   "defects": []
+  },
+  "Python email strict": {
+   "From": [
+    "Jane Doe <jane.doe@example.com>"
+   ],
+   "Subject": "Two Content-Type headers",
+   "Content-Type": "text/plain",
+   "parts": [
+    "text/plain"
+   ],
+   "attachments": [],
+   "defects": []
+  },
+  "Node mailparser 3.15.6": {
+   "From": [
+    "Jane Doe <jane.doe@example.com>"
+   ],
+   "Subject": "Two Content-Type headers",
+   "Content-Type": "text/plain",
+   "attachments": [],
+   "unnamed attachments": [],
+   "text": "<p>Shown as <b>HTML</b> or as plain text, depending on which header wins.</p>\n",
+   "html": false
+  },
+  "addresses (compat32 headers)": {
+   "From": {
+    "getaddresses strict": [
+     [
+      "Jane Doe",
+      "jane.doe@example.com"
+     ]
+    ],
+    "getaddresses strict=False": [
+     [
+      "Jane Doe",
+      "jane.doe@example.com"
+     ]
+    ]
+   },
+   "To": {
+    "getaddresses strict": [
+     [
+      "John Doe",
+      "john.doe@test-files.example"
+     ]
+    ],
+    "getaddresses strict=False": [
+     [
+      "John Doe",
+      "john.doe@test-files.example"
+     ]
+    ]
+   }
+  }
+ },
+ "rfc2231_continuations_and_plain_filename.eml": {
+  "what": "filename=\"invoice.txt\" and RFC 2231 filename*0*/1/2 = \"résumé_continued_part.txt\" on the same disposition",
+  "differences": {
+   "attachments (Python default vs mailparser)": {
+    "Python email default": [
+     "invoice.txt"
+    ],
+    "Node mailparser 3.15.6": [
+     "résumé_continued_part.txt"
+    ]
+   }
+  },
+  "Python email compat32": {
+   "From": [
+    "Jane Doe <jane.doe@example.com>"
+   ],
+   "Subject": "RFC 2231 file name continuations",
+   "Content-Type": "multipart/mixed",
+   "parts": [
+    "multipart/mixed",
+    "text/plain",
+    "text/plain"
+   ],
+   "attachments": [
+    "invoice.txt"
+   ],
+   "defects": []
+  },
+  "Python email default": {
+   "From": [
+    "Jane Doe <jane.doe@example.com>"
+   ],
+   "Subject": "RFC 2231 file name continuations",
+   "Content-Type": "multipart/mixed",
+   "parts": [
+    "multipart/mixed",
+    "text/plain",
+    "text/plain"
+   ],
+   "attachments": [
+    "invoice.txt"
+   ],
+   "defects": []
+  },
+  "Python email strict": {
+   "From": [
+    "Jane Doe <jane.doe@example.com>"
+   ],
+   "Subject": "RFC 2231 file name continuations",
+   "Content-Type": "multipart/mixed",
+   "parts": [
+    "multipart/mixed",
+    "text/plain",
+    "text/plain"
+   ],
+   "attachments": [
+    "invoice.txt"
+   ],
+   "defects": []
+  },
+  "Node mailparser 3.15.6": {
+   "From": [
+    "Jane Doe <jane.doe@example.com>"
+   ],
+   "Subject": "RFC 2231 file name continuations",
+   "Content-Type": "multipart/mixed",
+   "attachments": [
+    "résumé_continued_part.txt"
+   ],
+   "unnamed attachments": [],
+   "text": "See attachment.",
+   "html": false
+  },
+  "addresses (compat32 headers)": {
+   "From": {
+    "getaddresses strict": [
+     [
+      "Jane Doe",
+      "jane.doe@example.com"
+     ]
+    ],
+    "getaddresses strict=False": [
+     [
+      "Jane Doe",
+      "jane.doe@example.com"
+     ]
+    ]
+   },
+   "To": {
+    "getaddresses strict": [
+     [
+      "John Doe",
+      "john.doe@test-files.example"
+     ]
+    ],
+    "getaddresses strict=False": [
+     [
+      "John Doe",
+      "john.doe@test-files.example"
+     ]
+    ]
+   }
+  }
+ },
+ "message_partial_1_of_2.eml": {
+  "what": "message/partial number 1 of 2; joined they form one RFC 822 message",
+  "differences": {},
+  "Python email compat32": {
+   "From": [
+    "Jane Doe <jane.doe@example.com>"
+   ],
+   "Subject": "message/partial 1 of 2",
+   "Content-Type": "message/partial",
+   "parts": [
+    "message/partial",
+    "text/plain"
+   ],
+   "attachments": [],
+   "defects": []
+  },
+  "Python email default": {
+   "From": [
+    "Jane Doe <jane.doe@example.com>"
+   ],
+   "Subject": "message/partial 1 of 2",
+   "Content-Type": "message/partial",
+   "parts": [
+    "message/partial",
+    "text/plain"
+   ],
+   "attachments": [],
+   "defects": []
+  },
+  "Python email strict": {
+   "From": [
+    "Jane Doe <jane.doe@example.com>"
+   ],
+   "Subject": "message/partial 1 of 2",
+   "Content-Type": "message/partial",
+   "parts": [
+    "message/partial",
+    "text/plain"
+   ],
+   "attachments": [],
+   "defects": []
+  },
+  "Node mailparser 3.15.6": {
+   "From": [
+    "Jane Doe <jane.doe@example.com>"
+   ],
+   "Subject": "message/partial 1 of 2",
+   "Content-Type": "message/partial",
+   "attachments": [],
+   "unnamed attachments": [
+    "message/partial"
+   ],
+   "text": "",
+   "html": false
+  },
+  "addresses (compat32 headers)": {
+   "From": {
+    "getaddresses strict": [
+     [
+      "Jane Doe",
+      "jane.doe@example.com"
+     ]
+    ],
+    "getaddresses strict=False": [
+     [
+      "Jane Doe",
+      "jane.doe@example.com"
+     ]
+    ]
+   },
+   "To": {
+    "getaddresses strict": [
+     [
+      "John Doe",
+      "john.doe@test-files.example"
+     ]
+    ],
+    "getaddresses strict=False": [
+     [
+      "John Doe",
+      "john.doe@test-files.example"
+     ]
+    ]
+   }
+  }
+ },
+ "message_partial_2_of_2.eml": {
+  "what": "message/partial number 2 of 2; joined they form one RFC 822 message",
+  "differences": {
+   "Content-Type": {
+    "Python email compat32": "message/partial",
+    "Python email default": "message/partial",
+    "Python email strict": null
+   },
+   "From": {
+    "Python email compat32": [
+     "Jane Doe <jane.doe@example.com>"
+    ],
+    "Python email default": [
+     "Jane Doe <jane.doe@example.com>"
+    ],
+    "Python email strict": null
+   },
+   "Subject": {
+    "Python email compat32": "message/partial 2 of 2",
+    "Python email default": "message/partial 2 of 2",
+    "Python email strict": null
+   },
+   "attachments": {
+    "Python email compat32": [],
+    "Python email default": [],
+    "Python email strict": null
+   },
+   "defects": {
+    "Python email compat32": [
+     "MissingHeaderBodySeparatorDefect"
+    ],
+    "Python email default": [
+     "MissingHeaderBodySeparatorDefect"
+    ],
+    "Python email strict": null
+   },
+   "error": {
+    "Python email compat32": null,
+    "Python email default": null,
+    "Python email strict": "MissingHeaderBodySeparatorDefect: "
+   },
+   "parts": {
+    "Python email compat32": [
+     "message/partial",
+     "text/plain"
+    ],
+    "Python email default": [
+     "message/partial",
+     "text/plain"
+    ],
+    "Python email strict": null
+   }
+  },
+  "Python email compat32": {
+   "From": [
+    "Jane Doe <jane.doe@example.com>"
+   ],
+   "Subject": "message/partial 2 of 2",
+   "Content-Type": "message/partial",
+   "parts": [
+    "message/partial",
+    "text/plain"
+   ],
+   "attachments": [],
+   "defects": [
+    "MissingHeaderBodySeparatorDefect"
+   ]
+  },
+  "Python email default": {
+   "From": [
+    "Jane Doe <jane.doe@example.com>"
+   ],
+   "Subject": "message/partial 2 of 2",
+   "Content-Type": "message/partial",
+   "parts": [
+    "message/partial",
+    "text/plain"
+   ],
+   "attachments": [],
+   "defects": [
+    "MissingHeaderBodySeparatorDefect"
+   ]
+  },
+  "Python email strict": {
+   "error": "MissingHeaderBodySeparatorDefect: "
+  },
+  "Node mailparser 3.15.6": {
+   "From": [
+    "Jane Doe <jane.doe@example.com>"
+   ],
+   "Subject": "message/partial 2 of 2",
+   "Content-Type": "message/partial",
+   "attachments": [],
+   "unnamed attachments": [
+    "message/partial"
+   ],
+   "text": "",
+   "html": false
+  },
+  "addresses (compat32 headers)": {
+   "From": {
+    "getaddresses strict": [
+     [
+      "Jane Doe",
+      "jane.doe@example.com"
+     ]
+    ],
+    "getaddresses strict=False": [
+     [
+      "Jane Doe",
+      "jane.doe@example.com"
+     ]
+    ]
+   },
+   "To": {
+    "getaddresses strict": [
+     [
+      "John Doe",
+      "john.doe@test-files.example"
+     ]
+    ],
+    "getaddresses strict=False": [
+     [
+      "John Doe",
+      "john.doe@test-files.example"
+     ]
+    ]
+   }
+  }
+ },
+ "message_external_body.eml": {
+  "what": "message/external-body with access-type URL (example.invalid) and local-file /etc/passwd",
+  "differences": {},
+  "Python email compat32": {
+   "From": [
+    "Jane Doe <jane.doe@example.com>"
+   ],
+   "Subject": "message/external-body",
+   "Content-Type": "multipart/mixed",
+   "parts": [
+    "multipart/mixed",
+    "text/plain",
+    "message/external-body",
+    "application/pdf",
+    "message/external-body",
+    "text/plain"
+   ],
+   "attachments": [
+    "/etc/passwd"
+   ],
+   "defects": []
+  },
+  "Python email default": {
+   "From": [
+    "Jane Doe <jane.doe@example.com>"
+   ],
+   "Subject": "message/external-body",
+   "Content-Type": "multipart/mixed",
+   "parts": [
+    "multipart/mixed",
+    "text/plain",
+    "message/external-body",
+    "application/pdf",
+    "message/external-body",
+    "text/plain"
+   ],
+   "attachments": [
+    "/etc/passwd"
+   ],
+   "defects": []
+  },
+  "Python email strict": {
+   "From": [
+    "Jane Doe <jane.doe@example.com>"
+   ],
+   "Subject": "message/external-body",
+   "Content-Type": "multipart/mixed",
+   "parts": [
+    "multipart/mixed",
+    "text/plain",
+    "message/external-body",
+    "application/pdf",
+    "message/external-body",
+    "text/plain"
+   ],
+   "attachments": [
+    "/etc/passwd"
+   ],
+   "defects": []
+  },
+  "Node mailparser 3.15.6": {
+   "From": [
+    "Jane Doe <jane.doe@example.com>"
+   ],
+   "Subject": "message/external-body",
+   "Content-Type": "multipart/mixed",
+   "attachments": [
+    "/etc/passwd"
+   ],
+   "unnamed attachments": [
+    "message/external-body"
+   ],
+   "text": "Two external bodies.",
+   "html": false
+  },
+  "addresses (compat32 headers)": {
+   "From": {
+    "getaddresses strict": [
+     [
+      "Jane Doe",
+      "jane.doe@example.com"
+     ]
+    ],
+    "getaddresses strict=False": [
+     [
+      "Jane Doe",
+      "jane.doe@example.com"
+     ]
+    ]
+   },
+   "To": {
+    "getaddresses strict": [
+     [
+      "John Doe",
+      "john.doe@test-files.example"
+     ]
+    ],
+    "getaddresses strict=False": [
+     [
+      "John Doe",
+      "john.doe@test-files.example"
+     ]
+    ]
+   }
+  }
+ }
+}

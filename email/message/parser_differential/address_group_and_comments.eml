@@ -1,0 +1,10 @@
+From: (the sender) jane.doe(at work)@example.com (Jane)
+To: undisclosed-recipients:;
+Cc: Team: john.doe@test-files.example (John), "Doe, Jane" <jane.doe@example.com>;, other@example.com
+Subject: Groups and comments
+Date: Mon, 24 Jun 2013 12:00:00 +0000
+Message-ID: <differential-2@example.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+Empty group in To, named group in Cc, comments around and inside the From address.
