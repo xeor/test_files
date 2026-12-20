@@ -80,5 +80,18 @@
   "ffprobe frame 0 side data with -export_side_data film_grain": [
    "Film grain parameters"
   ]
+ },
+ "stereo_side_by_side_mkv_stereomode.mkv": {
+  "mkvinfo": [
+   "Video stereo mode: 1 (side by side (left first))"
+  ],
+  "layout": "left eye: test pattern, right eye: negated pattern"
+ },
+ "stereo_side_by_side_h264_frame_packing_sei.mp4": {
+  "x264": "frame-packing=3 (side by side)",
+  "ffprobe frame 0 side data": [
+   "Stereo 3D ",
+   "H.26[45] User Data Unregistered SEI message "
+  ]
  }
 }

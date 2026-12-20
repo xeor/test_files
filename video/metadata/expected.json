@@ -1,0 +1,19 @@
+{
+ "mkv_attached_font_ass_ordered_chapters.mkv": {
+  "mkvinfo": [
+   "Codec ID: V_MPEG4/ISO/AVC",
+   "Codec ID: A_AAC",
+   "Codec ID: S_TEXT/ASS",
+   "File name: test_files.ttf",
+   "MIME type: font/ttf",
+   "Edition flag ordered: 1",
+   "Chapter string: plays first: 1-2 s",
+   "Chapter string: plays second: 0-1 s"
+  ],
+  "ASS style font": "Test Files (only digits, space and E F I L S T), text \"TEST FILES 1\" / \"TEST FILES 2\"",
+  "ordered edition plays": [
+   "1-2 s",
+   "0-1 s"
+  ]
+ }
+}
