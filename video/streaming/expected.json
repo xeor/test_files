@@ -32,5 +32,16 @@
    "video_4.m4s",
    "video_init.mp4"
   ]
+ },
+ "ll_hls/ll_hls_ended.m3u8": {
+  "segments": 4,
+  "parts": 16,
+  "PART-TARGET": 0.32,
+  "ffmpeg frames decoded (ffmpeg ignores EXT-X-PART, uses the segment byte ranges)": 100,
+  "ffmpeg errors": ""
+ },
+ "ll_hls/ll_hls_live_snapshot_preload_hint.m3u8": {
+  "what": "same without ENDLIST, with EXT-X-PRELOAD-HINT for a part that does not exist yet",
+  "ffmpeg": "not run: a live playlist is reloaded forever"
  }
 }
