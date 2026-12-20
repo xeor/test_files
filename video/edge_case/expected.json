@@ -1,0 +1,64 @@
+{
+ "mp4_edit_list_empty_edit_1s_delay.mp4": {
+  "what": "all streams start 1 s late: empty edit (media_time -1) then the media",
+  "elst per track (movie/media timescale units)": [
+   [
+    {
+     "segment_duration": 1000,
+     "media_time": -1,
+     "rate": 1,
+     "rate_fraction": 0
+    },
+    {
+     "segment_duration": 2000,
+     "media_time": 1024,
+     "rate": 1,
+     "rate_fraction": 0
+    }
+   ],
+   [
+    {
+     "segment_duration": 978,
+     "media_time": -1,
+     "rate": 1,
+     "rate_fraction": 0
+    },
+    {
+     "segment_duration": 2022,
+     "media_time": 0,
+     "rate": 1,
+     "rate_fraction": 0
+    }
+   ]
+  ],
+  "ffprobe start_time per stream": {
+   "video": "1.000000",
+   "audio": "0.978000"
+  }
+ },
+ "mp4_edit_list_media_time_skips_0.5s_negative_start.mp4": {
+  "what": "stream copy from 0.5 s: the GOP starts at 0, the edit list hides the first 0.5 s (packets with negative pts)",
+  "elst per track (movie/media timescale units)": [
+   [
+    {
+     "segment_duration": 1500,
+     "media_time": 7424,
+     "rate": 1,
+     "rate_fraction": 0
+    }
+   ],
+   [
+    {
+     "segment_duration": 1500,
+     "media_time": 25024,
+     "rate": 1,
+     "rate_fraction": 0
+    }
+   ]
+  ],
+  "ffprobe start_time per stream": {
+   "video": "0.000000",
+   "audio": "0.000000"
+  }
+ }
+}

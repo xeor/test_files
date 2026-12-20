@@ -1,0 +1,10 @@
+# Video tools for video/: ffmpeg (x264, SVT-AV1, libaom), mkvtoolnix, dvdauthor, avifenc; shaka-packager release binary.
+# Run: _script/container.sh video   (one step: _script/container.sh video python3 _script/container_build.py cenc)
+FROM --platform=$BUILDPLATFORM docker.io/library/debian:trixie-slim
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates curl python3 ffmpeg mkvtoolnix dvdauthor libavif-bin file \
+ && rm -rf /var/lib/apt/lists/*
+ARG SHAKA=v3.9.3
+RUN arch=$(dpkg --print-architecture | sed 's/amd64/x64/') \
+ && curl -fsSLo /usr/local/bin/packager https://github.com/shaka-project/shaka-packager/releases/download/$SHAKA/packager-linux-$arch \
+ && chmod 755 /usr/local/bin/packager
+CMD ["python3", "_script/container_build.py"]
