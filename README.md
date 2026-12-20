@@ -240,6 +240,7 @@ Folders starting with `_` hold metadata used to generate the files next to them:
   - `metadata/` - ID3v2.4 + ID3v1 and ID3v2.3 with cover, FLAC and Ogg Vorbis comments, iTunes tags with cover, RIFF INFO, ID3v2.4 chapters (CTOC/CHAP) with unsynced and synced lyrics (USLT/SYLT)
   - `playlist/` - M3U, extended M3U8 (UTF-8 titles), PLS, XSPF; hostile M3U with path traversal, `file://`, cloud metadata URL, UNC and SMB paths, `C:\con\con`
   - `sample_format/` - WAV as u8, s16, s24, s32, f32, f64, mu-law, A-law, IMA/MS ADPCM; 8, 22.05, 48, 96, 192 kHz
+  - `speech/` - `_script/container.sh sound python3 _script/container_build.py speech`, text and timings in `expected.json`: one sentence in English and Norwegian (espeak-ng) clean, white noise at 10 dB SNR, 8 kHz G.711 telephone, word by word with exact word timings; two English speakers taking turns (diarisation truth)
   - `tone/` - 440/1000 Hz sine, silence, white and pink noise, stereo with different left/right, 10 Hz, 21 kHz, 20 Hz-20 kHz sweep, clipped, DTMF `123A`
   - `type/` - WAV, AIFF, FLAC, MP3, MP2, Ogg Vorbis, Opus, AAC and ALAC (M4A), AC-3, E-AC-3, WMA, AU, CAF, W64, TTA, WavPack, MKA, raw s16le, MIDI, iLBC in CAF (Core Audio only, ffmpeg refuses it), DSD64 as DSF and DSDIFF (0.1 s), C major scale as MOD, XM and IT (one looped sine sample), SoundFont 2 (`sine.sf2`)
 - `text/`

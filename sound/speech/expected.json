@@ -1,0 +1,236 @@
+{
+ "speech_en_clean_16khz.wav": {
+  "text": "The quick brown fox jumps over the lazy dog, while the test files are transcribed.",
+  "language": "en",
+  "voice": "espeak-ng en-us",
+  "speech start s": 0.5,
+  "speech end s": 6.004
+ },
+ "speech_en_white_noise_snr_10db_16khz.wav": {
+  "text": "The quick brown fox jumps over the lazy dog, while the test files are transcribed.",
+  "language": "en",
+  "voice": "espeak-ng en-us",
+  "speech start s": 0.5,
+  "speech end s": 6.004,
+  "noise": "white, SNR 10 dB against the voiced RMS, seed 20130624"
+ },
+ "speech_en_telephone_8khz_mulaw.wav": {
+  "text": "The quick brown fox jumps over the lazy dog, while the test files are transcribed.",
+  "language": "en",
+  "voice": "espeak-ng en-us",
+  "speech start s": 0.5,
+  "speech end s": 6.004,
+  "channel": "300-3400 Hz band-pass, 8 kHz, G.711 mu-law",
+  "codec_name": "pcm_mulaw",
+  "sample_rate": "8000",
+  "channels": 1,
+  "duration": 6.504
+ },
+ "speech_en_word_by_word_16khz.wav": {
+  "text": "The quick brown fox jumps over the lazy dog, while the test files are transcribed.",
+  "language": "en",
+  "how": "each word synthesised alone, 250 ms gaps",
+  "words": [
+   {
+    "word": "The",
+    "start": 0.5,
+    "end": 0.806
+   },
+   {
+    "word": "quick",
+    "start": 1.056,
+    "end": 1.48
+   },
+   {
+    "word": "brown",
+    "start": 1.73,
+    "end": 2.18
+   },
+   {
+    "word": "fox",
+    "start": 2.43,
+    "end": 2.96
+   },
+   {
+    "word": "jumps",
+    "start": 3.21,
+    "end": 3.791
+   },
+   {
+    "word": "over",
+    "start": 4.041,
+    "end": 4.496
+   },
+   {
+    "word": "the",
+    "start": 4.746,
+    "end": 5.052
+   },
+   {
+    "word": "lazy",
+    "start": 5.302,
+    "end": 5.8
+   },
+   {
+    "word": "dog",
+    "start": 6.05,
+    "end": 6.46
+   },
+   {
+    "word": "while",
+    "start": 6.71,
+    "end": 7.189
+   },
+   {
+    "word": "the",
+    "start": 7.439,
+    "end": 7.745
+   },
+   {
+    "word": "test",
+    "start": 7.995,
+    "end": 8.4
+   },
+   {
+    "word": "files",
+    "start": 8.65,
+    "end": 9.219
+   },
+   {
+    "word": "are",
+    "start": 9.469,
+    "end": 9.849
+   },
+   {
+    "word": "transcribed",
+    "start": 10.099,
+    "end": 10.92
+   }
+  ]
+ },
+ "speech_no_clean_16khz.wav": {
+  "text": "Den raske brune reven hopper over den late hunden, mens testfilene blir transkribert.",
+  "language": "no",
+  "voice": "espeak-ng nb",
+  "speech start s": 0.5,
+  "speech end s": 6.213
+ },
+ "speech_no_white_noise_snr_10db_16khz.wav": {
+  "text": "Den raske brune reven hopper over den late hunden, mens testfilene blir transkribert.",
+  "language": "no",
+  "voice": "espeak-ng nb",
+  "speech start s": 0.5,
+  "speech end s": 6.213,
+  "noise": "white, SNR 10 dB against the voiced RMS, seed 20130624"
+ },
+ "speech_no_telephone_8khz_mulaw.wav": {
+  "text": "Den raske brune reven hopper over den late hunden, mens testfilene blir transkribert.",
+  "language": "no",
+  "voice": "espeak-ng nb",
+  "speech start s": 0.5,
+  "speech end s": 6.213,
+  "channel": "300-3400 Hz band-pass, 8 kHz, G.711 mu-law",
+  "codec_name": "pcm_mulaw",
+  "sample_rate": "8000",
+  "channels": 1,
+  "duration": 6.713
+ },
+ "speech_no_word_by_word_16khz.wav": {
+  "text": "Den raske brune reven hopper over den late hunden, mens testfilene blir transkribert.",
+  "language": "no",
+  "how": "each word synthesised alone, 250 ms gaps",
+  "words": [
+   {
+    "word": "Den",
+    "start": 0.5,
+    "end": 0.853
+   },
+   {
+    "word": "raske",
+    "start": 1.103,
+    "end": 1.524
+   },
+   {
+    "word": "brune",
+    "start": 1.774,
+    "end": 2.193
+   },
+   {
+    "word": "reven",
+    "start": 2.443,
+    "end": 2.976
+   },
+   {
+    "word": "hopper",
+    "start": 3.226,
+    "end": 3.711
+   },
+   {
+    "word": "over",
+    "start": 3.961,
+    "end": 4.393
+   },
+   {
+    "word": "den",
+    "start": 4.643,
+    "end": 4.996
+   },
+   {
+    "word": "late",
+    "start": 5.246,
+    "end": 5.583
+   },
+   {
+    "word": "hunden",
+    "start": 5.833,
+    "end": 6.297
+   },
+   {
+    "word": "mens",
+    "start": 6.547,
+    "end": 6.951
+   },
+   {
+    "word": "testfilene",
+    "start": 7.201,
+    "end": 7.907
+   },
+   {
+    "word": "blir",
+    "start": 8.157,
+    "end": 8.539
+   },
+   {
+    "word": "transkribert",
+    "start": 8.789,
+    "end": 9.795
+   }
+  ]
+ },
+ "speech_en_two_speakers_turns_16khz.wav": {
+  "speakers": 2,
+  "turns": [
+   {
+    "speaker": "A",
+    "voice": "en-us+m3",
+    "text": "Good morning. Are the test files ready for transcription?",
+    "start": 0.5,
+    "end": 4.207
+   },
+   {
+    "speaker": "B",
+    "voice": "en-us+f3",
+    "text": "Yes, both the English and the Norwegian files are ready.",
+    "start": 4.807,
+    "end": 8.416
+   },
+   {
+    "speaker": "A",
+    "voice": "en-us+m3",
+    "text": "Thank you.",
+    "start": 9.016,
+    "end": 9.662
+   }
+  ]
+ }
+}

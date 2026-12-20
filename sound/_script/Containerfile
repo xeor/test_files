@@ -1,0 +1,14 @@
+# Audio tools for sound/: espeak-ng, ffmpeg (gsm, speex, opus), speexenc, mpcenc, sox, mido; amr_encode.c on opencore-amr/vo-amrwbenc.
+# Run: _script/container.sh sound   (one step: _script/container.sh sound python3 _script/container_build.py speech)
+FROM --platform=$BUILDPLATFORM docker.io/library/debian:trixie-slim AS build
+RUN apt-get update && apt-get install -y --no-install-recommends gcc libc6-dev libopencore-amrnb-dev libvo-amrwbenc-dev \
+ && rm -rf /var/lib/apt/lists/*
+COPY amr_encode.c /src/
+RUN gcc -O2 -Wall -Wextra -Werror -o /src/amr_encode /src/amr_encode.c -lopencore-amrnb -lvo-amrwbenc
+
+FROM --platform=$BUILDPLATFORM docker.io/library/debian:trixie-slim
+RUN apt-get update && apt-get install -y --no-install-recommends \
+      python3 python3-numpy python3-mido espeak-ng ffmpeg speex musepack-tools sox file libopencore-amrnb0 libvo-amrwbenc0 \
+ && rm -rf /var/lib/apt/lists/*
+COPY --from=build /src/amr_encode /usr/local/bin/
+CMD ["python3", "_script/container_build.py"]
