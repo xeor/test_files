@@ -1,0 +1,63 @@
+{
+ "replaygain_tags.flac": {
+  "signal": "1 kHz stereo sine, amplitude 0.7, 5 s",
+  "ffmpeg ebur128": {
+   "I": "-3.1 LUFS",
+   "LRA": "0.0 LU",
+   "Peak": "-3.1 dBFS"
+  },
+  "tags read by ffprobe": {
+   "REPLAYGAIN_TRACK_GAIN": "-14.90 dB",
+   "REPLAYGAIN_TRACK_PEAK": "0.700000",
+   "REPLAYGAIN_ALBUM_GAIN": "-14.90 dB",
+   "REPLAYGAIN_ALBUM_PEAK": "0.700000"
+  },
+  "ReplayGain 2 reference": "-18 LUFS",
+  "R128_TRACK_GAIN": null
+ },
+ "replaygain_tags_id3v2_txxx.mp3": {
+  "signal": "1 kHz stereo sine, amplitude 0.7, 5 s",
+  "ffmpeg ebur128": {
+   "I": "-3.1 LUFS",
+   "LRA": "0.0 LU",
+   "Peak": "-3.1 dBFS"
+  },
+  "tags read by ffprobe": {
+   "REPLAYGAIN_TRACK_GAIN": "-14.90 dB",
+   "REPLAYGAIN_TRACK_PEAK": "0.700000",
+   "REPLAYGAIN_ALBUM_GAIN": "-14.90 dB",
+   "REPLAYGAIN_ALBUM_PEAK": "0.700000"
+  },
+  "ReplayGain 2 reference": "-18 LUFS",
+  "R128_TRACK_GAIN": null
+ },
+ "replaygain_tags.ogg": {
+  "signal": "1 kHz stereo sine, amplitude 0.7, 5 s",
+  "ffmpeg ebur128": {
+   "I": "-3.1 LUFS",
+   "LRA": "0.0 LU",
+   "Peak": "-3.1 dBFS"
+  },
+  "tags read by ffprobe": {
+   "REPLAYGAIN_TRACK_GAIN": "-14.90 dB",
+   "REPLAYGAIN_TRACK_PEAK": "0.700000",
+   "REPLAYGAIN_ALBUM_GAIN": "-14.90 dB",
+   "REPLAYGAIN_ALBUM_PEAK": "0.700000"
+  },
+  "ReplayGain 2 reference": "-18 LUFS",
+  "R128_TRACK_GAIN": null
+ },
+ "r128_track_gain.opus": {
+  "signal": "1 kHz stereo sine, amplitude 0.7, 5 s",
+  "ffmpeg ebur128": {
+   "I": "-3.1 LUFS",
+   "LRA": "0.0 LU",
+   "Peak": "-3.1 dBFS"
+  },
+  "tags read by ffprobe": {
+   "R128_TRACK_GAIN": "-5094"
+  },
+  "ReplayGain 2 reference": "-18 LUFS",
+  "R128_TRACK_GAIN": "Q7.8 dB relative to -23 LUFS"
+ }
+}

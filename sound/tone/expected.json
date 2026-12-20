@@ -1,0 +1,11 @@
+{
+ "ebu_r128_reference_1khz_stereo_minus_23_lufs_10s.flac": {
+  "signal": "1 kHz sine, both channels at -23 dBFS peak, 10 s (EBU Tech 3341 case 1 uses 20 s)",
+  "expected integrated loudness": "-23.0 LUFS",
+  "ffmpeg ebur128": {
+   "I": "-23.0 LUFS",
+   "LRA": "0.0 LU",
+   "Peak": "-23.0 dBFS"
+  }
+ }
+}

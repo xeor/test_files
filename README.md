@@ -242,6 +242,7 @@ Folders starting with `_` hold metadata used to generate the files next to them:
   - `sample_format/` - WAV as u8, s16, s24, s32, f32, f64, mu-law, A-law, IMA/MS ADPCM; 8, 22.05, 48, 96, 192 kHz
   - `speech/` - `_script/container.sh sound python3 _script/container_build.py speech`, text and timings in `expected.json`: one sentence in English and Norwegian (espeak-ng) clean, white noise at 10 dB SNR, 8 kHz G.711 telephone, word by word with exact word timings; two English speakers taking turns (diarisation truth)
   - `tone/` - 440/1000 Hz sine, silence, white and pink noise, stereo with different left/right, 10 Hz, 21 kHz, 20 Hz-20 kHz sweep, clipped, DTMF `123A`
+    - `_script/container.sh sound python3 _script/container_build.py loudness`: EBU R128 reference 1 kHz stereo at -23 LUFS (ffmpeg ebur128 in `expected.json`); ReplayGain tags in FLAC, MP3 (ID3v2 TXXX), Ogg Vorbis and Opus `R128_TRACK_GAIN` in `metadata/`
   - `type/` - WAV, AIFF, FLAC, MP3, MP2, Ogg Vorbis, Opus, AAC and ALAC (M4A), AC-3, E-AC-3, WMA, AU, CAF, W64, TTA, WavPack, MKA, raw s16le, MIDI, iLBC in CAF (Core Audio only, ffmpeg refuses it), DSD64 as DSF and DSDIFF (0.1 s), C major scale as MOD, XM and IT (one looped sine sample), SoundFont 2 (`sine.sf2`)
     - `_script/container.sh sound python3 _script/container_build.py formats`, ffprobe and `file` results in `expected.json`: AMR-NB, AMR-WB (`amr_encode.c`; Debian ffmpeg has no AMR encoder), Speex, GSM raw and in WAV, Musepack SV8, Opus in WebM, MIDI format 0 and 1 with GM/GS SysEx, MusicXML
 - `text/`
