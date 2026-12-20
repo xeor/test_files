@@ -236,6 +236,7 @@ Folders starting with `_` hold metadata used to generate the files next to them:
   - `channel/` - 5.1 and 7.1 (each channel its own frequency), 5.1 AC-3, stereo with inverted phase (silent in mono)
   - `edge_case/` - truncated MP3/WAV, RIFF/data size `0xFFFFFFFF` (streaming), zero samples, FLAC named `.wav`, VBR MP3 with and without Xing header (without: ffprobe says 7.05 s, real 3.06 s)
     - `hostile/` - `uv run video/_script/hostile.py`, ffmpeg result in `expected.json`: FLAC VORBIS_COMMENT vendor length and comment count 0xFFFFFFFF, Ogg Vorbis vendor length and OpusTags comment count 0xFFFFFFFF (page CRCs valid)
+    - `gapless/` - `_script/container.sh sound python3 _script/container_build.py gapless`: one 4 s chirp split at 2.000 s as MP3, AAC (M4A) and Opus; decoded lengths and join error in `expected.json` (ffmpeg 7.1 ignores the end of the AAC `elst`: 256 extra samples, ffmpeg 9.1 trims it)
   - `length/` - 440 Hz sine: 0 s, 100 ms, 1 s, 10 s
   - `metadata/` - ID3v2.4 + ID3v1 and ID3v2.3 with cover, FLAC and Ogg Vorbis comments, iTunes tags with cover, RIFF INFO, ID3v2.4 chapters (CTOC/CHAP) with unsynced and synced lyrics (USLT/SYLT)
   - `playlist/` - M3U, extended M3U8 (UTF-8 titles), PLS, XSPF; hostile M3U with path traversal, `file://`, cloud metadata URL, UNC and SMB paths, `C:\con\con`

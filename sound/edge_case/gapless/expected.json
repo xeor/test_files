@@ -1,0 +1,59 @@
+{
+ "chirp_4s_source.wav": {
+  "signal": "chirp 220 Hz rising 110 Hz/s, 4 s, 48 kHz; parts split at exactly 2.000 s (sample 96000)"
+ },
+ "chirp_part1_of_2.mp3": {
+  "codec": "mp3",
+  "trim info": "LAME tag encoder delay/padding",
+  "ffmpeg 7.1.6-0+deb13u1: decoded samples part 1, part 2 (source: 96000 each)": [
+   96000,
+   96000
+  ],
+  "ffmpeg 7.1.6-0+deb13u1: joined decode, max abs error within 10 ms of the split": 0.0151
+ },
+ "chirp_part2_of_2.mp3": {
+  "codec": "mp3",
+  "trim info": "LAME tag encoder delay/padding",
+  "ffmpeg 7.1.6-0+deb13u1: decoded samples part 1, part 2 (source: 96000 each)": [
+   96000,
+   96000
+  ],
+  "ffmpeg 7.1.6-0+deb13u1: joined decode, max abs error within 10 ms of the split": 0.0151
+ },
+ "chirp_part1_of_2.m4a": {
+  "codec": "aac",
+  "trim info": "MP4 elst: media_time 1024, duration 2.000 s",
+  "ffmpeg 7.1.6-0+deb13u1: decoded samples part 1, part 2 (source: 96000 each)": [
+   96256,
+   96256
+  ],
+  "ffmpeg 7.1.6-0+deb13u1: joined decode, max abs error within 10 ms of the split": 0.8925
+ },
+ "chirp_part2_of_2.m4a": {
+  "codec": "aac",
+  "trim info": "MP4 elst: media_time 1024, duration 2.000 s",
+  "ffmpeg 7.1.6-0+deb13u1: decoded samples part 1, part 2 (source: 96000 each)": [
+   96256,
+   96256
+  ],
+  "ffmpeg 7.1.6-0+deb13u1: joined decode, max abs error within 10 ms of the split": 0.8925
+ },
+ "chirp_part1_of_2.opus": {
+  "codec": "opus",
+  "trim info": "OpusHead pre-skip, end granule position",
+  "ffmpeg 7.1.6-0+deb13u1: decoded samples part 1, part 2 (source: 96000 each)": [
+   96000,
+   96000
+  ],
+  "ffmpeg 7.1.6-0+deb13u1: joined decode, max abs error within 10 ms of the split": 0.0074
+ },
+ "chirp_part2_of_2.opus": {
+  "codec": "opus",
+  "trim info": "OpusHead pre-skip, end granule position",
+  "ffmpeg 7.1.6-0+deb13u1: decoded samples part 1, part 2 (source: 96000 each)": [
+   96000,
+   96000
+  ],
+  "ffmpeg 7.1.6-0+deb13u1: joined decode, max abs error within 10 ms of the split": 0.0074
+ }
+}
