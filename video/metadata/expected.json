@@ -15,5 +15,18 @@
    "1-2 s",
    "0-1 s"
   ]
+ },
+ "gps_udta_xyz_oslo.mp4": {
+  "box": "udta/©xyz",
+  "ffprobe format tags": {
+   "location-eng": "+59.9133+010.7389/",
+   "location": "+59.9133+010.7389/"
+  }
+ },
+ "gps_quicktime_location_iso6709_oslo.mov": {
+  "box": "meta/keys mdta com.apple.quicktime.location.ISO6709",
+  "ffprobe format tags": {
+   "com.apple.quicktime.location.ISO6709": "+59.9133+010.7389+023.000/"
+  }
  }
 }
