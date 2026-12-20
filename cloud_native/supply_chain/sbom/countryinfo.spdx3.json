@@ -1,0 +1,259 @@
+{
+  "@context": "https://spdx.org/rdf/3.0.1/spdx-context.jsonld",
+  "@graph": [
+    {
+      "type": "CreationInfo",
+      "@id": "_:creation",
+      "specVersion": "3.0.1",
+      "created": "2026-12-18T09:00:00Z",
+      "createdBy": [
+        "https://test-files.example/spdx/countryinfo/org"
+      ],
+      "createdUsing": [
+        "https://test-files.example/spdx/countryinfo/tool"
+      ]
+    },
+    {
+      "type": "Organization",
+      "spdxId": "https://test-files.example/spdx/countryinfo/org",
+      "creationInfo": "_:creation",
+      "name": "Test Files"
+    },
+    {
+      "type": "Tool",
+      "spdxId": "https://test-files.example/spdx/countryinfo/tool",
+      "creationInfo": "_:creation",
+      "name": "cloud_native/supply_chain/_script/sbom3.py"
+    },
+    {
+      "type": "SpdxDocument",
+      "spdxId": "https://test-files.example/spdx/countryinfo/doc",
+      "creationInfo": "_:creation",
+      "name": "countryinfo 1.0.0",
+      "profileConformance": [
+        "core",
+        "software",
+        "security",
+        "build",
+        "ai",
+        "dataset",
+        "simpleLicensing"
+      ],
+      "rootElement": [
+        "https://test-files.example/spdx/countryinfo/pkg"
+      ],
+      "element": [
+        "https://test-files.example/spdx/countryinfo/tool",
+        "https://test-files.example/spdx/countryinfo/org",
+        "https://test-files.example/spdx/countryinfo/pkg",
+        "https://test-files.example/spdx/countryinfo/file-server",
+        "https://test-files.example/spdx/countryinfo/file-req",
+        "https://test-files.example/spdx/countryinfo/pkg-flask",
+        "https://test-files.example/spdx/countryinfo/vuln",
+        "https://test-files.example/spdx/countryinfo/vex",
+        "https://test-files.example/spdx/countryinfo/rel-contains",
+        "https://test-files.example/spdx/countryinfo/rel-depends",
+        "https://test-files.example/spdx/countryinfo/build",
+        "https://test-files.example/spdx/countryinfo/rel-build",
+        "https://test-files.example/spdx/countryinfo/model",
+        "https://test-files.example/spdx/countryinfo/dataset",
+        "https://test-files.example/spdx/countryinfo/rel-trained",
+        "https://test-files.example/spdx/countryinfo/license"
+      ]
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "https://test-files.example/spdx/countryinfo/pkg",
+      "creationInfo": "_:creation",
+      "name": "test-files-countryinfo",
+      "software_packageVersion": "1.0.0",
+      "software_packageUrl": "pkg:pypi/test-files-countryinfo@1.0.0",
+      "software_downloadLocation": "https://test-files.example/countryinfo-1.0.0.tar.gz",
+      "software_primaryPurpose": "application",
+      "suppliedBy": "https://test-files.example/spdx/countryinfo/org",
+      "verifiedUsing": [
+        {
+          "type": "Hash",
+          "algorithm": "sha256",
+          "hashValue": "0535ed2cc49bdac81cadda02fd20436cf7438f85538b9253613181d3e2180896"
+        }
+      ]
+    },
+    {
+      "type": "software_File",
+      "spdxId": "https://test-files.example/spdx/countryinfo/file-server",
+      "creationInfo": "_:creation",
+      "name": "server.py",
+      "software_primaryPurpose": "source",
+      "verifiedUsing": [
+        {
+          "type": "Hash",
+          "algorithm": "sha256",
+          "hashValue": "2cfe246728c5361774c7cf67cddb105cd77f306d3bf267797f79c307bbb9a904"
+        }
+      ]
+    },
+    {
+      "type": "software_File",
+      "spdxId": "https://test-files.example/spdx/countryinfo/file-req",
+      "creationInfo": "_:creation",
+      "name": "requirements.txt",
+      "software_primaryPurpose": "manifest"
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "https://test-files.example/spdx/countryinfo/pkg-flask",
+      "creationInfo": "_:creation",
+      "name": "flask",
+      "software_packageVersion": "3.1.2",
+      "software_packageUrl": "pkg:pypi/flask@3.1.2",
+      "software_primaryPurpose": "library"
+    },
+    {
+      "type": "simplelicensing_LicenseExpression",
+      "spdxId": "https://test-files.example/spdx/countryinfo/license",
+      "creationInfo": "_:creation",
+      "simplelicensing_licenseExpression": "MIT"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "https://test-files.example/spdx/countryinfo/rel-contains",
+      "creationInfo": "_:creation",
+      "from": "https://test-files.example/spdx/countryinfo/pkg",
+      "relationshipType": "contains",
+      "to": [
+        "https://test-files.example/spdx/countryinfo/file-server",
+        "https://test-files.example/spdx/countryinfo/file-req"
+      ],
+      "completeness": "complete"
+    },
+    {
+      "type": "LifecycleScopedRelationship",
+      "spdxId": "https://test-files.example/spdx/countryinfo/rel-depends",
+      "creationInfo": "_:creation",
+      "from": "https://test-files.example/spdx/countryinfo/pkg",
+      "relationshipType": "dependsOn",
+      "to": [
+        "https://test-files.example/spdx/countryinfo/pkg-flask"
+      ],
+      "scope": "runtime"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "https://test-files.example/spdx/countryinfo/rel-license",
+      "creationInfo": "_:creation",
+      "from": "https://test-files.example/spdx/countryinfo/pkg",
+      "relationshipType": "hasConcludedLicense",
+      "to": [
+        "https://test-files.example/spdx/countryinfo/license"
+      ]
+    },
+    {
+      "type": "security_Vulnerability",
+      "spdxId": "https://test-files.example/spdx/countryinfo/vuln",
+      "creationInfo": "_:creation",
+      "name": "CVE-2099-0001",
+      "summary": "Command injection in /ping",
+      "externalIdentifier": [
+        {
+          "type": "ExternalIdentifier",
+          "externalIdentifierType": "cve",
+          "identifier": "CVE-2099-0001"
+        }
+      ],
+      "security_publishedTime": "2026-12-18T09:00:00Z"
+    },
+    {
+      "type": "security_VexAffectedVulnAssessmentRelationship",
+      "spdxId": "https://test-files.example/spdx/countryinfo/vex",
+      "creationInfo": "_:creation",
+      "from": "https://test-files.example/spdx/countryinfo/vuln",
+      "relationshipType": "affects",
+      "to": [
+        "https://test-files.example/spdx/countryinfo/pkg"
+      ],
+      "security_assessedElement": "https://test-files.example/spdx/countryinfo/file-server",
+      "security_actionStatement": "Upgrade to 1.0.1.",
+      "security_publishedTime": "2026-12-18T09:00:00Z"
+    },
+    {
+      "type": "build_Build",
+      "spdxId": "https://test-files.example/spdx/countryinfo/build",
+      "creationInfo": "_:creation",
+      "build_buildType": "https://test-files.example/build/podman@v1",
+      "build_buildId": "countryinfo-1.0.0-1",
+      "build_buildStartTime": "2026-12-17T07:50:00Z",
+      "build_buildEndTime": "2026-12-17T07:52:00Z",
+      "build_configSourceUri": [
+        "https://github.test-files.example/test-files/countryinfo/blob/main/Containerfile"
+      ]
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "https://test-files.example/spdx/countryinfo/rel-build",
+      "creationInfo": "_:creation",
+      "from": "https://test-files.example/spdx/countryinfo/build",
+      "relationshipType": "hasOutput",
+      "to": [
+        "https://test-files.example/spdx/countryinfo/pkg"
+      ]
+    },
+    {
+      "type": "ai_AIPackage",
+      "spdxId": "https://test-files.example/spdx/countryinfo/model",
+      "creationInfo": "_:creation",
+      "name": "log-anomaly-detector",
+      "software_packageVersion": "0.3.0",
+      "software_downloadLocation": "https://test-files.example/models/log-anomaly-detector-0.3.0.onnx",
+      "software_primaryPurpose": "model",
+      "suppliedBy": "https://test-files.example/spdx/countryinfo/org",
+      "releaseTime": "2026-12-18T09:00:00Z",
+      "ai_typeOfModel": [
+        "isolation forest"
+      ],
+      "ai_domain": [
+        "security",
+        "log analysis"
+      ],
+      "ai_informationAboutTraining": "Trained on cloud_native/log access logs (normal traffic only).",
+      "ai_autonomyType": "no",
+      "ai_safetyRiskAssessment": "low",
+      "ai_useSensitivePersonalInformation": "no",
+      "ai_metric": [
+        {
+          "type": "DictionaryEntry",
+          "key": "f1",
+          "value": "0.91"
+        }
+      ]
+    },
+    {
+      "type": "dataset_DatasetPackage",
+      "spdxId": "https://test-files.example/spdx/countryinfo/dataset",
+      "creationInfo": "_:creation",
+      "name": "countryinfo-access-logs",
+      "software_downloadLocation": "https://test-files.example/datasets/countryinfo-access-logs.jsonl",
+      "software_primaryPurpose": "data",
+      "releaseTime": "2026-12-18T09:00:00Z",
+      "builtTime": "2026-12-18T09:00:00Z",
+      "dataset_datasetType": [
+        "text",
+        "timeseries"
+      ],
+      "dataset_datasetSize": 48,
+      "dataset_confidentialityLevel": "green",
+      "dataset_hasSensitivePersonalInformation": "no",
+      "dataset_dataCollectionProcess": "nginx access logs"
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "https://test-files.example/spdx/countryinfo/rel-trained",
+      "creationInfo": "_:creation",
+      "from": "https://test-files.example/spdx/countryinfo/model",
+      "relationshipType": "trainedOn",
+      "to": [
+        "https://test-files.example/spdx/countryinfo/dataset"
+      ]
+    }
+  ]
+}

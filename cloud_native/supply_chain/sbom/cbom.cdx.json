@@ -1,0 +1,335 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:da8c603d-54a7-4fa7-8dc5-ff7c9896693a",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-18T09:00:00Z",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "name": "sbom3.py"
+        }
+      ]
+    },
+    "component": {
+      "type": "application",
+      "bom-ref": "countryinfo",
+      "name": "countryinfo",
+      "version": "1.0.0"
+    }
+  },
+  "components": [
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "cert-leaf",
+      "name": "CN=test-files.example",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d1039c92c15344cea2a6cd399974af9c18bfdaf74c380c818662f677bd4f7e4b"
+        }
+      ],
+      "cryptoProperties": {
+        "assetType": "certificate",
+        "certificateProperties": {
+          "subjectName": "CN=test-files.example",
+          "issuerName": "CN=Test Files Intermediate CA",
+          "notValidBefore": "2026-01-01T00:00:00Z",
+          "notValidAfter": "2126-01-01T00:00:00Z",
+          "signatureAlgorithmRef": "alg-ecdsa-p256-sha256",
+          "subjectPublicKeyRef": "key-leaf",
+          "certificateFormat": "X.509",
+          "certificateExtension": "pem"
+        },
+        "oid": "2.5.4.3"
+      },
+      "properties": [
+        {
+          "name": "test-files:path",
+          "value": "crypto/certificate/chain/leaf_cert.pem"
+        },
+        {
+          "name": "test-files:sha256-fingerprint",
+          "value": "d1039c92c15344cea2a6cd399974af9c18bfdaf74c380c818662f677bd4f7e4b"
+        }
+      ]
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "key-leaf",
+      "name": "leaf public key",
+      "cryptoProperties": {
+        "assetType": "related-crypto-material",
+        "relatedCryptoMaterialProperties": {
+          "type": "public-key",
+          "algorithmRef": "alg-ecdsa-p256-sha256",
+          "size": 256,
+          "format": "PEM",
+          "state": "active"
+        }
+      }
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "alg-ecdsa-p256-sha256",
+      "name": "ECDSA-P256-SHA256",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "signature",
+          "executionEnvironment": "software-plain-ram",
+          "implementationPlatform": "generic",
+          "cryptoFunctions": [
+            "sign",
+            "verify"
+          ],
+          "curve": "secp256r1",
+          "classicalSecurityLevel": 128,
+          "nistQuantumSecurityLevel": 0
+        },
+        "oid": "1.2.840.10045.4.3.2"
+      }
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "alg-aes-256-gcm",
+      "name": "AES-256-GCM",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "ae",
+          "executionEnvironment": "software-plain-ram",
+          "implementationPlatform": "generic",
+          "cryptoFunctions": [
+            "encrypt",
+            "decrypt"
+          ],
+          "mode": "gcm",
+          "classicalSecurityLevel": 256,
+          "nistQuantumSecurityLevel": 1
+        },
+        "oid": "2.16.840.1.101.3.4.1.46"
+      }
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "alg-chacha20-poly1305",
+      "name": "ChaCha20-Poly1305",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "ae",
+          "executionEnvironment": "software-plain-ram",
+          "implementationPlatform": "generic",
+          "cryptoFunctions": [
+            "encrypt",
+            "decrypt"
+          ],
+          "classicalSecurityLevel": 256
+        }
+      }
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "alg-pbkdf2-sha256",
+      "name": "PBKDF2-HMAC-SHA256 (Cisco type 8)",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "kdf",
+          "executionEnvironment": "software-plain-ram",
+          "implementationPlatform": "generic",
+          "cryptoFunctions": [
+            "keyderive"
+          ],
+          "classicalSecurityLevel": 128
+        }
+      }
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "alg-scrypt",
+      "name": "scrypt N=16384 r=1 p=1 (Cisco type 9)",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "kdf",
+          "executionEnvironment": "software-plain-ram",
+          "implementationPlatform": "generic",
+          "cryptoFunctions": [
+            "keyderive"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "alg-md5",
+      "name": "MD5 (md5crypt, Cisco type 5)",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "hash",
+          "executionEnvironment": "software-plain-ram",
+          "implementationPlatform": "generic",
+          "cryptoFunctions": [
+            "digest"
+          ],
+          "classicalSecurityLevel": 0
+        },
+        "oid": "1.2.840.113549.2.5"
+      },
+      "properties": [
+        {
+          "name": "test-files:status",
+          "value": "deprecated, do not use"
+        }
+      ]
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "alg-rsa-pkcs1v15",
+      "name": "RSA-2048 PKCS#1 v1.5 key transport",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "pke",
+          "executionEnvironment": "software-plain-ram",
+          "implementationPlatform": "generic",
+          "cryptoFunctions": [
+            "encapsulate",
+            "decapsulate"
+          ],
+          "classicalSecurityLevel": 112,
+          "nistQuantumSecurityLevel": 0,
+          "padding": "pkcs1v15"
+        },
+        "oid": "1.2.840.113549.1.1.1"
+      },
+      "properties": [
+        {
+          "name": "test-files:status",
+          "value": "deprecated, do not use"
+        }
+      ]
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "alg-ml-kem-768",
+      "name": "ML-KEM-768",
+      "cryptoProperties": {
+        "assetType": "algorithm",
+        "algorithmProperties": {
+          "primitive": "kem",
+          "executionEnvironment": "software-plain-ram",
+          "implementationPlatform": "generic",
+          "cryptoFunctions": [
+            "encapsulate",
+            "decapsulate"
+          ],
+          "classicalSecurityLevel": 192,
+          "nistQuantumSecurityLevel": 3
+        },
+        "oid": "2.16.840.1.101.3.4.4.2"
+      }
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "proto-tls13",
+      "name": "TLS 1.3",
+      "cryptoProperties": {
+        "assetType": "protocol",
+        "protocolProperties": {
+          "type": "tls",
+          "version": "1.3",
+          "cipherSuites": [
+            {
+              "name": "TLS_AES_256_GCM_SHA384",
+              "algorithms": [
+                "alg-aes-256-gcm"
+              ],
+              "identifiers": [
+                "0x13",
+                "0x02"
+              ]
+            },
+            {
+              "name": "TLS_CHACHA20_POLY1305_SHA256",
+              "algorithms": [
+                "alg-chacha20-poly1305"
+              ],
+              "identifiers": [
+                "0x13",
+                "0x03"
+              ]
+            }
+          ],
+          "cryptoRefArray": [
+            "cert-leaf",
+            "alg-ml-kem-768"
+          ]
+        }
+      }
+    },
+    {
+      "type": "cryptographic-asset",
+      "bom-ref": "proto-tls12-rsa",
+      "name": "TLS 1.2 RSA key exchange",
+      "cryptoProperties": {
+        "assetType": "protocol",
+        "protocolProperties": {
+          "type": "tls",
+          "version": "1.2",
+          "cipherSuites": [
+            {
+              "name": "TLS_RSA_WITH_AES_128_GCM_SHA256",
+              "algorithms": [
+                "alg-rsa-pkcs1v15"
+              ],
+              "identifiers": [
+                "0x00",
+                "0x9C"
+              ]
+            }
+          ]
+        }
+      },
+      "properties": [
+        {
+          "name": "test-files:capture",
+          "value": "network/pcap/tls/"
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "countryinfo",
+      "dependsOn": [
+        "proto-tls13",
+        "proto-tls12-rsa",
+        "alg-pbkdf2-sha256",
+        "alg-scrypt",
+        "alg-md5"
+      ]
+    },
+    {
+      "ref": "proto-tls13",
+      "dependsOn": [
+        "alg-aes-256-gcm",
+        "alg-chacha20-poly1305",
+        "cert-leaf",
+        "alg-ml-kem-768"
+      ]
+    },
+    {
+      "ref": "cert-leaf",
+      "dependsOn": [
+        "alg-ecdsa-p256-sha256",
+        "key-leaf"
+      ]
+    }
+  ]
+}

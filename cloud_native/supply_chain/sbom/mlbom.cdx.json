@@ -1,0 +1,161 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:e5f9c9bc-4071-4fc2-853d-ad089ca49fc5",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-18T09:00:00Z",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "name": "sbom3.py"
+        }
+      ]
+    },
+    "component": {
+      "type": "machine-learning-model",
+      "bom-ref": "model",
+      "name": "log-anomaly-detector",
+      "version": "0.3.0",
+      "purl": "pkg:generic/log-anomaly-detector@0.3.0",
+      "modelCard": {
+        "modelParameters": {
+          "approach": {
+            "type": "unsupervised"
+          },
+          "task": "anomaly detection",
+          "architectureFamily": "isolation forest",
+          "modelArchitecture": "IsolationForest(n_estimators=200)",
+          "datasets": [
+            {
+              "ref": "dataset"
+            }
+          ],
+          "inputs": [
+            {
+              "format": "nginx combined log line"
+            }
+          ],
+          "outputs": [
+            {
+              "format": "anomaly score 0..1"
+            }
+          ]
+        },
+        "quantitativeAnalysis": {
+          "performanceMetrics": [
+            {
+              "type": "f1",
+              "value": "0.91",
+              "slice": "cloud_native/log incident"
+            },
+            {
+              "type": "false positive rate",
+              "value": "0.04"
+            }
+          ]
+        },
+        "considerations": {
+          "users": [
+            "SOC analysts"
+          ],
+          "useCases": [
+            "flag unusual requests in access logs"
+          ],
+          "technicalLimitations": [
+            "trained on 48 requests; not for production"
+          ],
+          "ethicalConsiderations": [
+            {
+              "name": "client IPs are personal data",
+              "mitigationStrategy": "documentation ranges only"
+            }
+          ],
+          "fairnessAssessments": [
+            {
+              "groupAtRisk": "clients behind shared NAT",
+              "benefits": "none",
+              "harms": "one bad client can flag the whole NAT",
+              "mitigationStrategy": "score per request"
+            }
+          ],
+          "environmentalConsiderations": {
+            "energyConsumptions": [
+              {
+                "activity": "training",
+                "energyProviders": [
+                  {
+                    "organization": {
+                      "name": "Test Files"
+                    },
+                    "energySource": "hydropower",
+                    "energyProvided": {
+                      "value": 0.002,
+                      "unit": "kWh"
+                    }
+                  }
+                ],
+                "activityEnergyCost": {
+                  "value": 0.002,
+                  "unit": "kWh"
+                }
+              }
+            ]
+          }
+        }
+      },
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "0f445d84dfb851bb1098819667c7bc5c3971e9496d35843b43778c295d746b1c"
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "data",
+      "bom-ref": "dataset",
+      "name": "countryinfo-access-logs",
+      "data": [
+        {
+          "type": "dataset",
+          "name": "countryinfo-access-logs",
+          "classification": "public",
+          "sensitiveData": [
+            "client IP addresses"
+          ],
+          "governance": {
+            "owners": [
+              {
+                "organization": {
+                  "name": "Test Files"
+                }
+              }
+            ]
+          },
+          "contents": {
+            "url": "https://test-files.example/datasets/countryinfo-access-logs.jsonl"
+          }
+        }
+      ]
+    },
+    {
+      "type": "framework",
+      "bom-ref": "sklearn",
+      "name": "scikit-learn",
+      "version": "1.8.0",
+      "purl": "pkg:pypi/scikit-learn@1.8.0"
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "model",
+      "dependsOn": [
+        "sklearn",
+        "dataset"
+      ]
+    }
+  ]
+}
