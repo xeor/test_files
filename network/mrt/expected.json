@@ -1,0 +1,181 @@
+{
+ "bview.20130624.1200.mrt": [
+  {
+   "type": "TABLE_DUMP_V2",
+   "subtype": "PEER_INDEX_TABLE",
+   "peers": [
+    [
+     "198.51.100.1",
+     "64501"
+    ],
+    [
+     "2001:db8:1::1",
+     "65551"
+    ]
+   ]
+  },
+  {
+   "type": "TABLE_DUMP_V2",
+   "subtype": "RIB_IPV4_UNICAST",
+   "prefix": "192.0.2.0/24",
+   "as_path": [
+    {
+     "AS_SEQUENCE": [
+      "64501",
+      "64496"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "TABLE_DUMP_V2",
+   "subtype": "RIB_IPV4_UNICAST",
+   "prefix": "198.51.100.0/24",
+   "as_path": [
+    {
+     "AS_SEQUENCE": [
+      "64501",
+      "64497",
+      "64497",
+      "64497"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "TABLE_DUMP_V2",
+   "subtype": "RIB_IPV4_UNICAST",
+   "prefix": "198.51.100.0/25",
+   "as_path": [
+    {
+     "AS_SEQUENCE": [
+      "64501",
+      "64511"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "TABLE_DUMP_V2",
+   "subtype": "RIB_IPV4_UNICAST",
+   "prefix": "203.0.113.0/24",
+   "as_path": [
+    {
+     "AS_SEQUENCE": [
+      "64501",
+      "64498"
+     ]
+    },
+    {
+     "AS_SET": [
+      "64499",
+      "64502"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "TABLE_DUMP_V2",
+   "subtype": "RIB_IPV6_UNICAST",
+   "prefix": "2001:db8::/32",
+   "as_path": [
+    {
+     "AS_SEQUENCE": [
+      "65551",
+      "64496"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "TABLE_DUMP_V2",
+   "subtype": "RIB_IPV6_UNICAST",
+   "prefix": "2001:db8:beef::/48",
+   "as_path": [
+    {
+     "AS_SEQUENCE": [
+      "65551",
+      "65550",
+      "64511"
+     ]
+    }
+   ]
+  }
+ ],
+ "updates.20130624.1200.mrt": [
+  {
+   "type": "BGP4MP",
+   "subtype": "BGP4MP_STATE_CHANGE_AS4",
+   "state": "Idle -> Active"
+  },
+  {
+   "type": "BGP4MP",
+   "subtype": "BGP4MP_STATE_CHANGE_AS4",
+   "state": "Active -> OpenSent"
+  },
+  {
+   "type": "BGP4MP",
+   "subtype": "BGP4MP_MESSAGE_AS4",
+   "bgp": "OPEN"
+  },
+  {
+   "type": "BGP4MP",
+   "subtype": "BGP4MP_STATE_CHANGE_AS4",
+   "state": "OpenSent -> OpenConfirm"
+  },
+  {
+   "type": "BGP4MP",
+   "subtype": "BGP4MP_STATE_CHANGE_AS4",
+   "state": "OpenConfirm -> Established"
+  },
+  {
+   "type": "BGP4MP",
+   "subtype": "BGP4MP_MESSAGE_AS4",
+   "bgp": "KEEPALIVE"
+  },
+  {
+   "type": "BGP4MP",
+   "subtype": "BGP4MP_MESSAGE_AS4",
+   "bgp": "UPDATE",
+   "announced": [
+    "192.0.2.0/24"
+   ]
+  },
+  {
+   "type": "BGP4MP",
+   "subtype": "BGP4MP_MESSAGE_AS4",
+   "bgp": "UPDATE",
+   "announced": [
+    "2001:db8::/32"
+   ]
+  },
+  {
+   "type": "BGP4MP",
+   "subtype": "BGP4MP_MESSAGE_AS4",
+   "bgp": "UPDATE",
+   "withdrawn": [
+    "192.0.2.0/24"
+   ]
+  },
+  {
+   "type": "BGP4MP",
+   "subtype": "BGP4MP_MESSAGE_AS4",
+   "bgp": "UPDATE",
+   "announced": [
+    "198.51.100.0/25"
+   ]
+  },
+  {
+   "type": "BGP4MP",
+   "subtype": "BGP4MP_MESSAGE_AS4",
+   "bgp": "NOTIFICATION"
+  },
+  {
+   "type": "BGP4MP",
+   "subtype": "BGP4MP_STATE_CHANGE_AS4",
+   "state": "Established -> Idle"
+  }
+ ],
+ "updates.20130624.1200.mrt.gz": "same records as updates.20130624.1200.mrt",
+ "mrtparse": "2.2.0"
+}
