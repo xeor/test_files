@@ -60,5 +60,19 @@
    "video": "0.000000",
    "audio": "0.000000"
   }
+ },
+ "h264_open_gop_bframes_3.mkv": {
+  "x264-params": "open-gop=1:bframes=3:b-pyramid=normal:keyint=25:min-keyint=25:scenecut=0",
+  "first 30 frames, presentation order (* = key frame)": "I*BBBPBBBPBBBPBBBPBBBPBBBPI*BBBP",
+  "IDR slices (NAL 5)": 1,
+  "recovery point SEI present": true,
+  "reading": "one IDR, later I-frames are non-IDR with recovery points: open GOP"
+ },
+ "h264_open_gop_bframes_3.ts": {
+  "x264-params": "open-gop=1:bframes=3:b-pyramid=normal:keyint=25:min-keyint=25:scenecut=0",
+  "first 30 frames, presentation order (* = key frame)": "I*BBBPBBBPBBBPBBBPBBBPBBBPI*BBBP",
+  "IDR slices (NAL 5)": 1,
+  "recovery point SEI present": true,
+  "reading": "one IDR, later I-frames are non-IDR with recovery points: open GOP"
  }
 }
