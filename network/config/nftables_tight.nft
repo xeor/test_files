@@ -1,0 +1,38 @@
+#!/usr/sbin/nft -f
+flush ruleset
+
+table inet filter {
+    set mgmt {
+        type ipv4_addr
+        flags interval
+        elements = { 192.0.2.0/24 }
+    }
+
+    chain input {
+        type filter hook input priority filter; policy drop;
+        ct state invalid drop
+        ct state established,related accept
+        iif "lo" accept
+        ip saddr @mgmt tcp dport 22 ct state new limit rate 10/minute accept
+        tcp dport { 80, 443 } accept
+        udp dport 443 accept
+        icmp type echo-request limit rate 5/second accept
+        icmpv6 type { echo-request, nd-neighbor-solicit, nd-router-advert, nd-neighbor-advert } accept
+        log prefix "nft input drop: " level info limit rate 1/second
+    }
+
+    chain forward {
+        type filter hook forward priority filter; policy drop;
+    }
+
+    chain output {
+        type filter hook output priority filter; policy accept;
+    }
+}
+
+table ip nat {
+    chain postrouting {
+        type nat hook postrouting priority srcnat; policy accept;
+        oifname "eth0" ip saddr 10.0.0.0/8 masquerade
+    }
+}

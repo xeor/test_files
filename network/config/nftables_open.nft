@@ -1,0 +1,19 @@
+#!/usr/sbin/nft -f
+# Everything allowed: policy accept, a catch-all accept, forwarding open, SSH/DB/Docker API reachable from anywhere.
+flush ruleset
+
+table inet filter {
+    chain input {
+        type filter hook input priority filter; policy accept;
+        tcp dport { 22, 2375, 3306, 5432, 6379, 9200 } accept
+        accept
+    }
+
+    chain forward {
+        type filter hook forward priority filter; policy accept;
+    }
+
+    chain output {
+        type filter hook output priority filter; policy accept;
+    }
+}

@@ -1,0 +1,94 @@
+{
+ "secrets": {
+  "enable secret 9": {
+   "value": "$9$tfEnableSalt01$yacVl0KRmqjrsr9nmrzHXFXJmifX1vl8J/GNOkXG/Fk",
+   "plaintext": "p4ssw0rd",
+   "hashcat mode or kind": 9300
+  },
+  "username admin secret 5": {
+   "value": "$1$tfsalt01$jm0RHUAJU7cHw3Lt69Vno/",
+   "plaintext": "p4ssw0rd",
+   "hashcat mode or kind": 500
+  },
+  "username ops secret 8": {
+   "value": "$8$tfUserSalt0001$T9t3KJJMmasolt8zi2he3hESEHyVooJ94q5BNDtImps",
+   "plaintext": "p4ssw0rd",
+   "hashcat mode or kind": 9200
+  },
+  "username backup password 7": {
+   "value": "0216504818115F3348",
+   "plaintext": "p4ssw0rd",
+   "hashcat mode or kind": "reversible"
+  },
+  "ntp authentication-key 7": {
+   "value": "0505121F6C471D10",
+   "plaintext": "ntp-k3y",
+   "hashcat mode or kind": "reversible"
+  },
+  "tacacs-server key 7": {
+   "value": "09584F0A1806045F005F1D",
+   "plaintext": "tacacs-k3y",
+   "hashcat mode or kind": "reversible"
+  },
+  "bgp neighbor password 7": {
+   "value": "121B02075F005F1D",
+   "plaintext": "bgp-k3y",
+   "hashcat mode or kind": "reversible"
+  },
+  "snmp-server community RO": {
+   "value": "public",
+   "plaintext": "public",
+   "hashcat mode or kind": "cleartext"
+  },
+  "snmp-server community RW": {
+   "value": "pr1vate-rw",
+   "plaintext": "pr1vate-rw",
+   "hashcat mode or kind": "cleartext"
+  },
+  "root-authentication encrypted-password ($6$)": {
+   "value": "$6$testfilessalt01$r3xCClzW140mvkBfrTpk.AA4b8vebG0FxXoB6aBKxJyawtQkvL0xAz3bgKfzHQSC8G4Ds2NZPsbeMk4o4sPwM.",
+   "plaintext": "p4ssw0rd",
+   "hashcat mode or kind": 1800
+  },
+  "login user admin ($1$)": {
+   "value": "$1$tfjunos1$Ug/9QBs1mx1bLV5CwWc8j1",
+   "plaintext": "p4ssw0rd",
+   "hashcat mode or kind": 500
+  },
+  "radius-server secret ($9$)": {
+   "value": "$9$QzF33CuOBErlM/CWxdVoafTQn9pBIEclM",
+   "plaintext": "radius-k3y",
+   "hashcat mode or kind": "reversible"
+  },
+  "bgp authentication-key ($9$)": {
+   "value": "$9$BIRREy8LN-b2leds4oGU0BI",
+   "plaintext": "bgp-k3y",
+   "hashcat mode or kind": "reversible"
+  },
+  "ospf md5 key ($9$)": {
+   "value": "$9$7NVYoGDkqPQVwikPT/9KMWLVY",
+   "plaintext": "ospf-k3y",
+   "hashcat mode or kind": "reversible"
+  },
+  "snmp community": {
+   "value": "snmp-c0mmunity",
+   "plaintext": "snmp-c0mmunity",
+   "hashcat mode or kind": "cleartext"
+  },
+  "wpa_supplicant psk (ssid test-files)": {
+   "value": "a405b443d5223e5faf2b47ad302b7f93b0e85fe486cd8e7cf75dba049f3df404",
+   "plaintext": "p4ssw0rd",
+   "hashcat mode or kind": "PBKDF2(passphrase, ssid, 4096)"
+  },
+  "wpa_supplicant password=hash: (NT hash)": {
+   "value": "7659b2fe69975dd2af6f06ea73f6df82",
+   "plaintext": "p4ssw0rd",
+   "hashcat mode or kind": 1000
+  }
+ },
+ "checked vectors": [
+  "type 7 0822455D0A16 = cisco",
+  "hashcat 9200 and 9300 examples",
+  "Junos $9$ round trip"
+ ]
+}
