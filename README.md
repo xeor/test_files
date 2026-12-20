@@ -98,6 +98,7 @@ Folders starting with `_` hold metadata used to generate the files next to them:
     - `kustomize/`, `helm/` - base + overlay, minimal chart and the packaged chart `.tgz`
     - `all_in_one.yaml` (multi-document), `kubeconfig.yaml` (fake)
   - `log/` - one consistent incident (scan, command injection, reverse shell, token theft) across nginx, app JSON, CRI container log, Kubernetes audit, Falco, CloudTrail, VPC Flow Logs, syslog (RFC 3164/5424), journald, auditd
+    - `windows/` - the stolen `countryinfo-db` credentials reused over RDP on WS-ADMIN (`python3 cloud_native/log/_script/windows.py`): Security 4625 x3, 4624 type 10, 4672, 4720 `backup-admin`, 4732 Administrators, 1102 log cleared; Sysmon 1 (PowerShell `-EncodedCommand` = `Write-Output test-files`), 22, 3 to 203.0.113.66:4444, 11, 13 Run key; rendered event XML and flattened JSON lines
     - `siem/` - the incident's key events (`incident.TIMELINE`) per format (`cd cloud_native/log/_script && uv run siem.py`): Apache vhost_combined, CEF in syslog (escaped `=`, `|`, `\`, newline; pycef misreads them, see `expected.json`), LEEF 1.0 and 2.0 (`^` delimiter), GELF 1.1 and one zlib UDP payload, logfmt, ECS 8.17, OCSF 1.4 (HTTP, Process, File System, API Activity)
   - `observability/` - OpenTelemetry Collector, Prometheus config and rules, Alertmanager, ServiceMonitor/PrometheusRule, Grafana dashboard
   - `policy/`
