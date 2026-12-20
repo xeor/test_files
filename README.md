@@ -278,6 +278,7 @@ Folders starting with `_` hold metadata used to generate the files next to them:
     - `ll_hls/` - `_script/container.sh video python3 _script/container_build.py llhls`: LL-HLS with `EXT-X-PART` byte ranges over one fMP4 file, ended playlist and live snapshot with `EXT-X-PRELOAD-HINT`
   - `subtitle/` - SRT, WebVTT, ASS, TTML, SBV; embedded SRT + ASS in MKV, `mov_text` in MP4, burned in
   - `type/` - 2 s 320x240 test pattern with 440 Hz tone: H.264, HEVC, AV1, VP8, VP9, ProRes 422 HQ, MPEG-1/2, FLV1, MJPEG, WMV2, Theora, FFV1, H.263, DV, VVC/H.266; containers MP4, WebM, MKV, MOV, TS, MPG, FLV, AVI, WMV, OGV, 3GP, DV
+    - `_script/container.sh video python3 _script/container_build.py dvd avif`: DVD-Video `dvd_video_ts/VIDEO_TS` (PAL, dvdauthor); AVIF image sequence of the same test pattern as the AV1 MP4
 - `web/`
   - `http/` - raw HTTP/1.1: chunked with trailer, gzip/br/zstd and stacked `Content-Encoding`, multipart upload with traversal file names, duplicate and folded headers, CONNECT/`OPTIONS *`/absolute form, `Set-Cookie` variants (prefixes, Partitioned, legacy expires, nameless), 100/103 before 200, 204/304 with `Content-Length`, bare LF
   - `site/` - RSS 2.0 (and with XXE), Atom, JSON Feed, sitemap and index, `robots.txt`, web manifest, `.well-known` (OIDC discovery, `assetlinks.json`, `apple-app-site-association`, MTA-STS, `webauthn`, `security.txt` plain, clearsigned with `crypto/openpgp` ed25519 and expired), CSP and Reporting API reports, PAC, `ads.txt`
