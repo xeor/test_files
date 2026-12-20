@@ -1,0 +1,67 @@
+{
+  "using": [
+    "urn:ietf:params:jmap:core",
+    "urn:ietf:params:jmap:mail"
+  ],
+  "methodCalls": [
+    [
+      "Mailbox/get",
+      {
+        "accountId": "A13824",
+        "ids": null
+      },
+      "0"
+    ],
+    [
+      "Email/query",
+      {
+        "accountId": "A13824",
+        "filter": {
+          "inMailbox": "M-inbox"
+        },
+        "sort": [
+          {
+            "property": "receivedAt",
+            "isAscending": false
+          }
+        ],
+        "collapseThreads": true,
+        "position": 0,
+        "limit": 10,
+        "calculateTotal": true
+      },
+      "1"
+    ],
+    [
+      "Email/get",
+      {
+        "accountId": "A13824",
+        "#ids": {
+          "resultOf": "1",
+          "name": "Email/query",
+          "path": "/ids"
+        },
+        "properties": null,
+        "fetchTextBodyValues": true,
+        "maxBodyValueBytes": 4096
+      },
+      "2"
+    ],
+    [
+      "Email/changes",
+      {
+        "accountId": "A13824",
+        "sinceState": "E-expired"
+      },
+      "3"
+    ],
+    [
+      "Calendar/get",
+      {
+        "accountId": "A13824",
+        "ids": null
+      },
+      "4"
+    ]
+  ]
+}

@@ -1,0 +1,668 @@
+{
+  "methodResponses": [
+    [
+      "Mailbox/get",
+      {
+        "accountId": "A13824",
+        "state": "MB1",
+        "list": [
+          {
+            "id": "M-inbox",
+            "name": "Inbox",
+            "parentId": null,
+            "role": "inbox",
+            "sortOrder": 10,
+            "totalEmails": 4,
+            "unreadEmails": 2,
+            "totalThreads": 4,
+            "unreadThreads": 2,
+            "myRights": {
+              "mayReadItems": true,
+              "mayAddItems": true,
+              "mayRemoveItems": true,
+              "maySetSeen": true,
+              "maySetKeywords": true,
+              "mayCreateChild": true,
+              "mayRename": false,
+              "mayDelete": false,
+              "maySubmit": true
+            },
+            "isSubscribed": true
+          },
+          {
+            "id": "M-sent",
+            "name": "Sent",
+            "parentId": null,
+            "role": "sent",
+            "sortOrder": 20,
+            "totalEmails": 0,
+            "unreadEmails": 0,
+            "totalThreads": 0,
+            "unreadThreads": 0,
+            "myRights": {
+              "mayReadItems": true,
+              "mayAddItems": true,
+              "mayRemoveItems": true,
+              "maySetSeen": true,
+              "maySetKeywords": true,
+              "mayCreateChild": true,
+              "mayRename": false,
+              "mayDelete": false,
+              "maySubmit": true
+            },
+            "isSubscribed": true
+          },
+          {
+            "id": "M-junk",
+            "name": "Junk",
+            "parentId": null,
+            "role": "junk",
+            "sortOrder": 30,
+            "totalEmails": 0,
+            "unreadEmails": 0,
+            "totalThreads": 0,
+            "unreadThreads": 0,
+            "myRights": {
+              "mayReadItems": true,
+              "mayAddItems": true,
+              "mayRemoveItems": true,
+              "maySetSeen": true,
+              "maySetKeywords": true,
+              "mayCreateChild": true,
+              "mayRename": false,
+              "mayDelete": false,
+              "maySubmit": true
+            },
+            "isSubscribed": true
+          },
+          {
+            "id": "M-projects",
+            "name": "Projects",
+            "parentId": null,
+            "role": null,
+            "sortOrder": 40,
+            "totalEmails": 0,
+            "unreadEmails": 0,
+            "totalThreads": 0,
+            "unreadThreads": 0,
+            "myRights": {
+              "mayReadItems": true,
+              "mayAddItems": true,
+              "mayRemoveItems": true,
+              "maySetSeen": true,
+              "maySetKeywords": true,
+              "mayCreateChild": true,
+              "mayRename": true,
+              "mayDelete": true,
+              "maySubmit": true
+            },
+            "isSubscribed": true
+          },
+          {
+            "id": "M-test-files",
+            "name": "test-files",
+            "parentId": "M-projects",
+            "role": null,
+            "sortOrder": 10,
+            "totalEmails": 0,
+            "unreadEmails": 0,
+            "totalThreads": 0,
+            "unreadThreads": 0,
+            "myRights": {
+              "mayReadItems": true,
+              "mayAddItems": true,
+              "mayRemoveItems": true,
+              "maySetSeen": true,
+              "maySetKeywords": true,
+              "mayCreateChild": true,
+              "mayRename": true,
+              "mayDelete": true,
+              "maySubmit": true
+            },
+            "isSubscribed": true
+          }
+        ],
+        "notFound": []
+      },
+      "0"
+    ],
+    [
+      "Email/query",
+      {
+        "accountId": "A13824",
+        "queryState": "Q1",
+        "canCalculateChanges": true,
+        "position": 0,
+        "ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4"
+        ],
+        "total": 4
+      },
+      "1"
+    ],
+    [
+      "Email/get",
+      {
+        "accountId": "A13824",
+        "state": "E1",
+        "list": [
+          {
+            "id": "E1",
+            "blobId": "G48909ac4c1c27e581f52f4c90079ea6bf8e03c8e",
+            "threadId": "T1",
+            "mailboxIds": {
+              "M-inbox": true
+            },
+            "keywords": {
+              "$seen": true
+            },
+            "size": 755,
+            "receivedAt": "2013-06-24T12:00:00Z",
+            "messageId": [
+              "test-files-1@example.com"
+            ],
+            "inReplyTo": null,
+            "references": null,
+            "sender": null,
+            "from": [
+              {
+                "name": "Jane Doe",
+                "email": "jane.doe@example.com"
+              }
+            ],
+            "to": [
+              {
+                "name": "John Doe",
+                "email": "john.doe@test-files.example"
+              }
+            ],
+            "cc": null,
+            "bcc": null,
+            "replyTo": null,
+            "subject": "Plain text",
+            "sentAt": "2013-06-24T12:00:00+00:00",
+            "hasAttachment": false,
+            "preview": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor i",
+            "bodyStructure": {
+              "partId": "1",
+              "blobId": "G631122f43816683c8acd443ef6ed8f9eaaca0df5",
+              "size": 448,
+              "type": "text/plain",
+              "charset": "utf-8",
+              "disposition": null,
+              "cid": null,
+              "name": null,
+              "location": null,
+              "language": null
+            },
+            "textBody": [
+              {
+                "partId": "1",
+                "blobId": "G631122f43816683c8acd443ef6ed8f9eaaca0df5",
+                "size": 448,
+                "type": "text/plain",
+                "charset": "utf-8",
+                "disposition": null,
+                "cid": null,
+                "name": null,
+                "location": null,
+                "language": null
+              }
+            ],
+            "htmlBody": [
+              {
+                "partId": "1",
+                "blobId": "G631122f43816683c8acd443ef6ed8f9eaaca0df5",
+                "size": 448,
+                "type": "text/plain",
+                "charset": "utf-8",
+                "disposition": null,
+                "cid": null,
+                "name": null,
+                "location": null,
+                "language": null
+              }
+            ],
+            "attachments": [],
+            "bodyValues": {
+              "1": {
+                "value": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.\r\n",
+                "isEncodingProblem": false,
+                "isTruncated": false
+              }
+            }
+          },
+          {
+            "id": "E2",
+            "blobId": "G27acb4ef344a89469077d9dcf1271586605fb8cb",
+            "threadId": "T2",
+            "mailboxIds": {
+              "M-inbox": true
+            },
+            "keywords": {},
+            "size": 1622,
+            "receivedAt": "2013-06-24T12:00:00Z",
+            "messageId": [
+              "test-files-2@example.com"
+            ],
+            "inReplyTo": null,
+            "references": null,
+            "sender": null,
+            "from": [
+              {
+                "name": "Jane Doe",
+                "email": "jane.doe@example.com"
+              }
+            ],
+            "to": [
+              {
+                "name": "John Doe",
+                "email": "john.doe@test-files.example"
+              }
+            ],
+            "cc": null,
+            "bcc": null,
+            "replyTo": null,
+            "subject": "HTML with plain text alternative",
+            "sentAt": "2013-06-24T12:00:00+00:00",
+            "hasAttachment": false,
+            "preview": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor i",
+            "bodyStructure": {
+              "partId": null,
+              "blobId": null,
+              "size": 0,
+              "type": "multipart/alternative",
+              "charset": null,
+              "disposition": null,
+              "cid": null,
+              "name": null,
+              "location": null,
+              "language": null,
+              "subParts": [
+                {
+                  "partId": "1",
+                  "blobId": "G631122f43816683c8acd443ef6ed8f9eaaca0df5",
+                  "size": 448,
+                  "type": "text/plain",
+                  "charset": "utf-8",
+                  "disposition": null,
+                  "cid": null,
+                  "name": null,
+                  "location": null,
+                  "language": null
+                },
+                {
+                  "partId": "2",
+                  "blobId": "Gad0b7cd71a981db2e20fc886f033e810e7393b88",
+                  "size": 503,
+                  "type": "text/html",
+                  "charset": "utf-8",
+                  "disposition": null,
+                  "cid": null,
+                  "name": null,
+                  "location": null,
+                  "language": null
+                }
+              ]
+            },
+            "textBody": [
+              {
+                "partId": "1",
+                "blobId": "G631122f43816683c8acd443ef6ed8f9eaaca0df5",
+                "size": 448,
+                "type": "text/plain",
+                "charset": "utf-8",
+                "disposition": null,
+                "cid": null,
+                "name": null,
+                "location": null,
+                "language": null
+              }
+            ],
+            "htmlBody": [
+              {
+                "partId": "2",
+                "blobId": "Gad0b7cd71a981db2e20fc886f033e810e7393b88",
+                "size": 503,
+                "type": "text/html",
+                "charset": "utf-8",
+                "disposition": null,
+                "cid": null,
+                "name": null,
+                "location": null,
+                "language": null
+              }
+            ],
+            "attachments": [],
+            "bodyValues": {
+              "1": {
+                "value": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.\r\n",
+                "isEncodingProblem": false,
+                "isTruncated": false
+              }
+            }
+          },
+          {
+            "id": "E3",
+            "blobId": "G864d6cedb579a338f7f8811df63a8f9d3eeb0b81",
+            "threadId": "T3",
+            "mailboxIds": {
+              "M-inbox": true
+            },
+            "keywords": {
+              "$seen": true
+            },
+            "size": 3083,
+            "receivedAt": "2013-06-24T12:00:00Z",
+            "messageId": [
+              "test-files-3@example.com"
+            ],
+            "inReplyTo": null,
+            "references": null,
+            "sender": null,
+            "from": [
+              {
+                "name": "Jane Doe",
+                "email": "jane.doe@example.com"
+              }
+            ],
+            "to": [
+              {
+                "name": "John Doe",
+                "email": "john.doe@test-files.example"
+              }
+            ],
+            "cc": null,
+            "bcc": null,
+            "replyTo": null,
+            "subject": "Attachments",
+            "sentAt": "2013-06-24T12:00:00+00:00",
+            "hasAttachment": true,
+            "preview": "See the attached PDF and image.",
+            "bodyStructure": {
+              "partId": null,
+              "blobId": null,
+              "size": 0,
+              "type": "multipart/mixed",
+              "charset": null,
+              "disposition": null,
+              "cid": null,
+              "name": null,
+              "location": null,
+              "language": null,
+              "subParts": [
+                {
+                  "partId": "1",
+                  "blobId": "Gdcf6af9e796d31edf17497a806b559dbcabc6071",
+                  "size": 33,
+                  "type": "text/plain",
+                  "charset": "utf-8",
+                  "disposition": null,
+                  "cid": null,
+                  "name": null,
+                  "location": null,
+                  "language": null
+                },
+                {
+                  "partId": "2",
+                  "blobId": "G67afc3653990953a7b33de7c28fb1854262e5848",
+                  "size": 1515,
+                  "type": "application/pdf",
+                  "charset": null,
+                  "disposition": "attachment",
+                  "cid": null,
+                  "name": "lorem.pdf",
+                  "location": null,
+                  "language": null
+                },
+                {
+                  "partId": "3",
+                  "blobId": "Gcadf78d9e711e07091b5ae3711d37d0ed2687a91",
+                  "size": 116,
+                  "type": "image/png",
+                  "charset": null,
+                  "disposition": "attachment",
+                  "cid": null,
+                  "name": "yellow_8x8.png",
+                  "location": null,
+                  "language": null
+                }
+              ]
+            },
+            "textBody": [
+              {
+                "partId": "1",
+                "blobId": "Gdcf6af9e796d31edf17497a806b559dbcabc6071",
+                "size": 33,
+                "type": "text/plain",
+                "charset": "utf-8",
+                "disposition": null,
+                "cid": null,
+                "name": null,
+                "location": null,
+                "language": null
+              }
+            ],
+            "htmlBody": [
+              {
+                "partId": "1",
+                "blobId": "Gdcf6af9e796d31edf17497a806b559dbcabc6071",
+                "size": 33,
+                "type": "text/plain",
+                "charset": "utf-8",
+                "disposition": null,
+                "cid": null,
+                "name": null,
+                "location": null,
+                "language": null
+              }
+            ],
+            "attachments": [
+              {
+                "partId": "2",
+                "blobId": "G67afc3653990953a7b33de7c28fb1854262e5848",
+                "size": 1515,
+                "type": "application/pdf",
+                "charset": null,
+                "disposition": "attachment",
+                "cid": null,
+                "name": "lorem.pdf",
+                "location": null,
+                "language": null
+              },
+              {
+                "partId": "3",
+                "blobId": "Gcadf78d9e711e07091b5ae3711d37d0ed2687a91",
+                "size": 116,
+                "type": "image/png",
+                "charset": null,
+                "disposition": "attachment",
+                "cid": null,
+                "name": "yellow_8x8.png",
+                "location": null,
+                "language": null
+              }
+            ],
+            "bodyValues": {
+              "1": {
+                "value": "See the attached PDF and image.\r\n",
+                "isEncodingProblem": false,
+                "isTruncated": false
+              }
+            }
+          },
+          {
+            "id": "E4",
+            "blobId": "G4accd58a6bd4658ea60426405a6475137d405353",
+            "threadId": "T4",
+            "mailboxIds": {
+              "M-inbox": true
+            },
+            "keywords": {},
+            "size": 1247,
+            "receivedAt": "2013-06-24T12:00:00Z",
+            "messageId": [
+              "test-files-4@example.com"
+            ],
+            "inReplyTo": null,
+            "references": null,
+            "sender": null,
+            "from": [
+              {
+                "name": "Jane Doe",
+                "email": "jane.doe@example.com"
+              }
+            ],
+            "to": [
+              {
+                "name": "John Doe",
+                "email": "john.doe@test-files.example"
+              }
+            ],
+            "cc": null,
+            "bcc": null,
+            "replyTo": null,
+            "subject": "Inline image",
+            "sentAt": "2013-06-24T12:00:00+00:00",
+            "hasAttachment": false,
+            "preview": "HTML with an inline image.",
+            "bodyStructure": {
+              "partId": null,
+              "blobId": null,
+              "size": 0,
+              "type": "multipart/alternative",
+              "charset": null,
+              "disposition": null,
+              "cid": null,
+              "name": null,
+              "location": null,
+              "language": null,
+              "subParts": [
+                {
+                  "partId": "1",
+                  "blobId": "G1354cae27bdd08cd806a558f00fcd06eca6e2155",
+                  "size": 28,
+                  "type": "text/plain",
+                  "charset": "utf-8",
+                  "disposition": null,
+                  "cid": null,
+                  "name": null,
+                  "location": null,
+                  "language": null
+                },
+                {
+                  "partId": null,
+                  "blobId": null,
+                  "size": 0,
+                  "type": "multipart/related",
+                  "charset": null,
+                  "disposition": null,
+                  "cid": null,
+                  "name": null,
+                  "location": null,
+                  "language": null,
+                  "subParts": [
+                    {
+                      "partId": "2.1",
+                      "blobId": "G8ba802657e31c15f3f4d6606dc40342d89bf46d0",
+                      "size": 83,
+                      "type": "text/html",
+                      "charset": "utf-8",
+                      "disposition": null,
+                      "cid": null,
+                      "name": null,
+                      "location": null,
+                      "language": null
+                    },
+                    {
+                      "partId": "2.2",
+                      "blobId": "Gcadf78d9e711e07091b5ae3711d37d0ed2687a91",
+                      "size": 116,
+                      "type": "image/png",
+                      "charset": null,
+                      "disposition": "inline",
+                      "cid": "yellow@test-files.example",
+                      "name": null,
+                      "location": null,
+                      "language": null
+                    }
+                  ]
+                }
+              ]
+            },
+            "textBody": [
+              {
+                "partId": "1",
+                "blobId": "G1354cae27bdd08cd806a558f00fcd06eca6e2155",
+                "size": 28,
+                "type": "text/plain",
+                "charset": "utf-8",
+                "disposition": null,
+                "cid": null,
+                "name": null,
+                "location": null,
+                "language": null
+              }
+            ],
+            "htmlBody": [
+              {
+                "partId": "2.1",
+                "blobId": "G8ba802657e31c15f3f4d6606dc40342d89bf46d0",
+                "size": 83,
+                "type": "text/html",
+                "charset": "utf-8",
+                "disposition": null,
+                "cid": null,
+                "name": null,
+                "location": null,
+                "language": null
+              }
+            ],
+            "attachments": [
+              {
+                "partId": "2.2",
+                "blobId": "Gcadf78d9e711e07091b5ae3711d37d0ed2687a91",
+                "size": 116,
+                "type": "image/png",
+                "charset": null,
+                "disposition": "inline",
+                "cid": "yellow@test-files.example",
+                "name": null,
+                "location": null,
+                "language": null
+              }
+            ],
+            "bodyValues": {
+              "1": {
+                "value": "HTML with an inline image.\r\n",
+                "isEncodingProblem": false,
+                "isTruncated": false
+              }
+            }
+          }
+        ],
+        "notFound": []
+      },
+      "2"
+    ],
+    [
+      "error",
+      {
+        "type": "cannotCalculateChanges",
+        "description": "sinceState E-expired is too old"
+      },
+      "3"
+    ],
+    [
+      "error",
+      {
+        "type": "unknownMethod"
+      },
+      "4"
+    ]
+  ],
+  "sessionState": "S1"
+}

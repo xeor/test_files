@@ -1,0 +1,10 @@
+{
+  "@type": "StateChange",
+  "changed": {
+    "A13824": {
+      "Email": "E2",
+      "Mailbox": "MB2",
+      "Thread": "T2"
+    }
+  }
+}
