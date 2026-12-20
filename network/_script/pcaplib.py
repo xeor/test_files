@@ -24,8 +24,8 @@ def write(name, packets, gap=0.001):
     wrpcap(str(pcap_dir / name), packets)
 
 
-def tcp_exchange(client, server, sport, dport, payloads, client_mac=CLIENT_MAC, server_mac=SERVER_MAC):
-    """Handshake, then each (from_client, bytes) as one segment, then FIN."""
+def tcp_exchange(client, server, sport, dport, payloads, client_mac=CLIENT_MAC, server_mac=SERVER_MAC, mss=None):
+    """Handshake, then each (from_client, bytes) as one segment (or mss-sized segments), then FIN."""
     c_seq, s_seq = 1000, 5000
     to_server = Ether(src=client_mac, dst=server_mac) / IP(src=client, dst=server)
     to_client = Ether(src=server_mac, dst=client_mac) / IP(src=server, dst=client)
@@ -33,6 +33,8 @@ def tcp_exchange(client, server, sport, dport, payloads, client_mac=CLIENT_MAC, 
                to_client / TCP(sport=dport, dport=sport, flags='SA', seq=s_seq, ack=c_seq + 1)]
     c_seq, s_seq = c_seq + 1, s_seq + 1
     packets.append(to_server / TCP(sport=sport, dport=dport, flags='A', seq=c_seq, ack=s_seq))
+    if mss:
+        payloads = [(from_client, data[i:i + mss]) for from_client, data in payloads for i in range(0, len(data), mss)]
     for from_client, data in payloads:
         if from_client:
             packets.append(to_server / TCP(sport=sport, dport=dport, flags='PA', seq=c_seq, ack=s_seq) / data)

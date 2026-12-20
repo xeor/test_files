@@ -1,0 +1,128 @@
+{
+ "failed_handshakes_invalid_certificates.pcap": {
+  "bad_signature.pem": {
+   "alert": "decrypt_error",
+   "client port": 49400,
+   "verify": "7 certificate signature failure"
+  },
+  "ca_without_key_cert_sign_fullchain.pem": {
+   "alert": "unknown_ca",
+   "client port": 49401,
+   "verify": "79 invalid CA certificate"
+  },
+  "cn_200_chars_over_limit.pem": {
+   "alert": "unexpected_message",
+   "client port": 49402,
+   "verify": "passed (chain and host name); then unexpected ServerHelloDone, as no ServerKeyExchange was built"
+  },
+  "cn_null_byte.pem": {
+   "alert": "bad_certificate",
+   "client port": 49403,
+   "verify": "62 Hostname mismatch, certificate is not valid for 'test-files.example'."
+  },
+  "eku_client_auth_only.pem": {
+   "alert": "unsupported_certificate",
+   "client port": 49404,
+   "verify": "26 unsuitable certificate purpose"
+  },
+  "empty_subject_san_not_critical.pem": {
+   "alert": "unexpected_message",
+   "client port": 49405,
+   "verify": "passed (chain and host name); then unexpected ServerHelloDone, as no ServerKeyExchange was built"
+  },
+  "expired.pem": {
+   "alert": "certificate_expired",
+   "client port": 49406,
+   "verify": "10 certificate has expired"
+  },
+  "garbage_base64.pem": {
+   "skipped": "not loadable: Unable to load PEM file. See https://cryptography.io/en/latest/faq/#why-can-t-i-"
+  },
+  "hostname_mismatch_other_example.pem": {
+   "alert": "bad_certificate",
+   "client port": 49407,
+   "verify": "62 Hostname mismatch, certificate is not valid for 'test-files.example'."
+  },
+  "issuer_not_ca_fullchain.pem": {
+   "alert": "unknown_ca",
+   "client port": 49408,
+   "verify": "79 invalid CA certificate"
+  },
+  "md5_signature_fullchain.pem": {
+   "alert": "bad_certificate",
+   "client port": 49409,
+   "verify": "68 CA signature digest algorithm too weak"
+  },
+  "name_constraints_violation_fullchain.pem": {
+   "alert": "bad_certificate",
+   "client port": 49410,
+   "verify": "62 Hostname mismatch, certificate is not valid for 'test-files.example'."
+  },
+  "no_san_cn_only.pem": {
+   "alert": "unexpected_message",
+   "client port": 49411,
+   "verify": "passed (chain and host name); then unexpected ServerHelloDone, as no ServerKeyExchange was built"
+  },
+  "not_yet_valid.pem": {
+   "alert": "bad_certificate",
+   "client port": 49412,
+   "verify": "9 certificate is not yet valid"
+  },
+  "path_length_exceeded_fullchain.pem": {
+   "alert": "unknown_ca",
+   "client port": 49413,
+   "verify": "25 path length constraint exceeded"
+  },
+  "rsa_1024_weak_key.pem": {
+   "alert": "bad_certificate",
+   "client port": 49414,
+   "verify": "66 EE certificate key too weak"
+  },
+  "self_signed_leaf.pem": {
+   "alert": "unknown_ca",
+   "client port": 49415,
+   "verify": "18 self-signed certificate"
+  },
+  "sha1_signature.pem": {
+   "alert": "bad_certificate",
+   "client port": 49416,
+   "verify": "68 CA signature digest algorithm too weak"
+  },
+  "trailing_data.der": {
+   "alert": "decode_error",
+   "client port": 49417,
+   "verify": "ssl error: CERT_LENGTH_MISMATCH"
+  },
+  "truncated.pem": {
+   "skipped": "not loadable: Unable to load PEM file. See https://cryptography.io/en/latest/faq/#why-can-t-i-"
+  },
+  "unknown_critical_extension.pem": {
+   "alert": "certificate_unknown",
+   "client port": 49418,
+   "verify": "34 unhandled critical extension"
+  },
+  "wrong_pem_label.pem": {
+   "skipped": "not loadable: no CERTIFICATE PEM block"
+  }
+ },
+ "mtls_client_certificate.pcap": {
+  "TShark (Wireshark) 5.0.0 (v5.0.0-0-gf4f95f36ce2f).": [
+   "5 Server Hello, Certificate, Server Key Exchange, Certificate Request, Server Hello Done",
+   "6 Certificate, Client Key Exchange, Certificate Verify, Change Cipher Spec, Finished",
+   "8 GET /data/countryinfo.json HTTP/1.1",
+   "9 HTTP/1.1 200 OK , JSON (application/json)",
+   "17 Server Hello, Certificate, Server Key Exchange, Certificate Request, Server Hello Done",
+   "18 Certificate, Client Key Exchange, Change Cipher Spec, Finished",
+   "19 Alert (Level: Fatal, Description: Handshake Failure)"
+  ],
+  "accepted": "client certificate CN=jane",
+  "rejected without client certificate": "server: PEER_DID_NOT_RETURN_A_CERTIFICATE"
+ },
+ "openssl": "OpenSSL 3.5.9 29 Sep 2026",
+ "tls12_rsa_key_exchange.pcap": {
+  "TShark (Wireshark) 5.0.0 (v5.0.0-0-gf4f95f36ce2f).": [
+   "8 GET /data/countryinfo.json HTTP/1.1",
+   "9 HTTP/1.1 200 OK , JSON (application/json)"
+  ]
+ }
+}
