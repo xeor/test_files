@@ -1,0 +1,133 @@
+{
+ "Findings": [
+  {
+   "SchemaVersion": "2018-10-08",
+   "Id": "arn:aws:guardduty:eu-north-1:123456789012:detector/0a1b2c3d4e5f60718293a4b5c6d7e8f9/finding/tf000000000000000000000000000001",
+   "ProductArn": "arn:aws:securityhub:eu-north-1::product/aws/guardduty",
+   "ProductName": "GuardDuty",
+   "CompanyName": "Amazon",
+   "Region": "eu-north-1",
+   "GeneratorId": "arn:aws:guardduty:eu-north-1:123456789012:detector/0a1b2c3d4e5f60718293a4b5c6d7e8f9",
+   "AwsAccountId": "123456789012",
+   "Types": [
+    "TTPs/Execution:Kubernetes/ExecInKubeSystemPod"
+   ],
+   "FirstObservedAt": "2026-12-17T08:15:40.000Z",
+   "LastObservedAt": "2026-12-17T08:17:40.000Z",
+   "CreatedAt": "2026-12-17T08:15:40.000Z",
+   "UpdatedAt": "2026-12-17T08:20:40.000Z",
+   "Severity": {
+    "Product": 5.0,
+    "Label": "MEDIUM",
+    "Normalized": 50
+   },
+   "Title": "Command executed inside a pod by an unusual caller",
+   "Description": "Command executed inside a pod by an unusual caller. Test data from test_files.",
+   "Network": {
+    "Direction": "IN",
+    "SourceIpV4": "203.0.113.66"
+   },
+   "Resources": [
+    {
+     "Type": "AwsEksCluster",
+     "Id": "arn:aws:eks:eu-north-1:123456789012:cluster/test-files",
+     "Partition": "aws",
+     "Region": "eu-north-1"
+    }
+   ],
+   "Workflow": {
+    "Status": "NEW"
+   },
+   "RecordState": "ACTIVE",
+   "ProductFields": {
+    "aws/guardduty/service/count": "1"
+   }
+  },
+  {
+   "SchemaVersion": "2018-10-08",
+   "Id": "arn:aws:guardduty:eu-north-1:123456789012:detector/0a1b2c3d4e5f60718293a4b5c6d7e8f9/finding/tf000000000000000000000000000002",
+   "ProductArn": "arn:aws:securityhub:eu-north-1::product/aws/guardduty",
+   "ProductName": "GuardDuty",
+   "CompanyName": "Amazon",
+   "Region": "eu-north-1",
+   "GeneratorId": "arn:aws:guardduty:eu-north-1:123456789012:detector/0a1b2c3d4e5f60718293a4b5c6d7e8f9",
+   "AwsAccountId": "123456789012",
+   "Types": [
+    "TTPs/UnauthorizedAccess:IAMUser/MaliciousIPCaller.Custom"
+   ],
+   "FirstObservedAt": "2026-12-17T08:21:00.000Z",
+   "LastObservedAt": "2026-12-17T08:23:00.000Z",
+   "CreatedAt": "2026-12-17T08:21:00.000Z",
+   "UpdatedAt": "2026-12-17T08:26:00.000Z",
+   "Severity": {
+    "Product": 8.0,
+    "Label": "HIGH",
+    "Normalized": 80
+   },
+   "Title": "API called from an IP on a custom threat list",
+   "Description": "API called from an IP on a custom threat list. Test data from test_files.",
+   "Network": {
+    "Direction": "IN",
+    "SourceIpV4": "203.0.113.66"
+   },
+   "Resources": [
+    {
+     "Type": "AwsIamAccessKey",
+     "Id": "AKIAIOSFODNN7EXAMPLE",
+     "Partition": "aws",
+     "Region": "eu-north-1"
+    }
+   ],
+   "Workflow": {
+    "Status": "NEW"
+   },
+   "RecordState": "ACTIVE",
+   "ProductFields": {
+    "aws/guardduty/service/count": "1"
+   }
+  },
+  {
+   "SchemaVersion": "2018-10-08",
+   "Id": "arn:aws:guardduty:eu-north-1:123456789012:detector/0a1b2c3d4e5f60718293a4b5c6d7e8f9/finding/tf000000000000000000000000000003",
+   "ProductArn": "arn:aws:securityhub:eu-north-1::product/aws/guardduty",
+   "ProductName": "GuardDuty",
+   "CompanyName": "Amazon",
+   "Region": "eu-north-1",
+   "GeneratorId": "arn:aws:guardduty:eu-north-1:123456789012:detector/0a1b2c3d4e5f60718293a4b5c6d7e8f9",
+   "AwsAccountId": "123456789012",
+   "Types": [
+    "TTPs/Discovery:IAMUser/AnomalousBehavior"
+   ],
+   "FirstObservedAt": "2026-12-17T08:21:30.000Z",
+   "LastObservedAt": "2026-12-17T08:23:30.000Z",
+   "CreatedAt": "2026-12-17T08:21:30.000Z",
+   "UpdatedAt": "2026-12-17T08:26:30.000Z",
+   "Severity": {
+    "Product": 5.0,
+    "Label": "MEDIUM",
+    "Normalized": 50
+   },
+   "Title": "Unusual discovery calls with the access key",
+   "Description": "Unusual discovery calls with the access key. Test data from test_files.",
+   "Network": {
+    "Direction": "IN",
+    "SourceIpV4": "203.0.113.66"
+   },
+   "Resources": [
+    {
+     "Type": "AwsIamAccessKey",
+     "Id": "AKIAIOSFODNN7EXAMPLE",
+     "Partition": "aws",
+     "Region": "eu-north-1"
+    }
+   ],
+   "Workflow": {
+    "Status": "NEW"
+   },
+   "RecordState": "ACTIVE",
+   "ProductFields": {
+    "aws/guardduty/service/count": "3"
+   }
+  }
+ ]
+}

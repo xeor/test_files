@@ -1,0 +1,171 @@
+{
+ "Findings": [
+  {
+   "AccountId": "123456789012",
+   "Arn": "arn:aws:guardduty:eu-north-1:123456789012:detector/0a1b2c3d4e5f60718293a4b5c6d7e8f9/finding/tf000000000000000000000000000001",
+   "CreatedAt": "2026-12-17T08:15:40.000Z",
+   "UpdatedAt": "2026-12-17T08:20:40.000Z",
+   "Id": "tf000000000000000000000000000001",
+   "Partition": "aws",
+   "Region": "eu-north-1",
+   "SchemaVersion": "2.0",
+   "Severity": 5.0,
+   "Title": "Command executed inside a pod by an unusual caller",
+   "Type": "Execution:Kubernetes/ExecInKubeSystemPod",
+   "Description": "Command executed inside a pod by an unusual caller. Test data from test_files.",
+   "Resource": {
+    "ResourceType": "EKSCluster",
+    "EksClusterDetails": {
+     "Name": "test-files",
+     "Arn": "arn:aws:eks:eu-north-1:123456789012:cluster/test-files"
+    },
+    "KubernetesDetails": {
+     "KubernetesUserDetails": {
+      "Username": "system:serviceaccount:test-files:default"
+     },
+     "KubernetesWorkloadDetails": {
+      "Name": "countryinfo-7d9f8b6c5d-x2k4p",
+      "Namespace": "test-files",
+      "Type": "pods"
+     }
+    }
+   },
+   "Service": {
+    "Action": {
+     "ActionType": "KUBERNETES_API_CALL",
+     "KubernetesApiCallAction": {
+      "RequestUri": "/api/v1/namespaces/test-files/pods/countryinfo-7d9f8b6c5d-x2k4p/exec",
+      "Verb": "create",
+      "SourceIps": [
+       "203.0.113.66"
+      ],
+      "StatusCode": 101,
+      "RemoteIpDetails": {
+       "IpAddressV4": "203.0.113.66",
+       "Organization": {
+        "Asn": "64511",
+        "AsnOrg": "TEST-NET-3",
+        "Isp": "Documentation",
+        "Org": "Documentation"
+       },
+       "Country": {
+        "CountryName": "Norway"
+       }
+      }
+     }
+    },
+    "Archived": false,
+    "Count": 1,
+    "DetectorId": "0a1b2c3d4e5f60718293a4b5c6d7e8f9",
+    "EventFirstSeen": "2026-12-17T08:15:40.000Z",
+    "EventLastSeen": "2026-12-17T08:17:40.000Z",
+    "ResourceRole": "TARGET",
+    "ServiceName": "guardduty"
+   }
+  },
+  {
+   "AccountId": "123456789012",
+   "Arn": "arn:aws:guardduty:eu-north-1:123456789012:detector/0a1b2c3d4e5f60718293a4b5c6d7e8f9/finding/tf000000000000000000000000000002",
+   "CreatedAt": "2026-12-17T08:21:00.000Z",
+   "UpdatedAt": "2026-12-17T08:26:00.000Z",
+   "Id": "tf000000000000000000000000000002",
+   "Partition": "aws",
+   "Region": "eu-north-1",
+   "SchemaVersion": "2.0",
+   "Severity": 8.0,
+   "Title": "API called from an IP on a custom threat list",
+   "Type": "UnauthorizedAccess:IAMUser/MaliciousIPCaller.Custom",
+   "Description": "API called from an IP on a custom threat list. Test data from test_files.",
+   "Resource": {
+    "ResourceType": "AccessKey",
+    "AccessKeyDetails": {
+     "AccessKeyId": "AKIAIOSFODNN7EXAMPLE",
+     "PrincipalId": "AIDAEXAMPLEEXAMPLE001",
+     "UserName": "test-files",
+     "UserType": "IAMUser"
+    }
+   },
+   "Service": {
+    "Action": {
+     "ActionType": "AWS_API_CALL",
+     "AwsApiCallAction": {
+      "Api": "GetCallerIdentity",
+      "CallerType": "Remote IP",
+      "ServiceName": "sts.amazonaws.com",
+      "RemoteIpDetails": {
+       "IpAddressV4": "203.0.113.66",
+       "Organization": {
+        "Asn": "64511",
+        "AsnOrg": "TEST-NET-3",
+        "Isp": "Documentation",
+        "Org": "Documentation"
+       },
+       "Country": {
+        "CountryName": "Norway"
+       }
+      }
+     }
+    },
+    "Archived": false,
+    "Count": 1,
+    "DetectorId": "0a1b2c3d4e5f60718293a4b5c6d7e8f9",
+    "EventFirstSeen": "2026-12-17T08:21:00.000Z",
+    "EventLastSeen": "2026-12-17T08:23:00.000Z",
+    "ResourceRole": "TARGET",
+    "ServiceName": "guardduty"
+   }
+  },
+  {
+   "AccountId": "123456789012",
+   "Arn": "arn:aws:guardduty:eu-north-1:123456789012:detector/0a1b2c3d4e5f60718293a4b5c6d7e8f9/finding/tf000000000000000000000000000003",
+   "CreatedAt": "2026-12-17T08:21:30.000Z",
+   "UpdatedAt": "2026-12-17T08:26:30.000Z",
+   "Id": "tf000000000000000000000000000003",
+   "Partition": "aws",
+   "Region": "eu-north-1",
+   "SchemaVersion": "2.0",
+   "Severity": 5.0,
+   "Title": "Unusual discovery calls with the access key",
+   "Type": "Discovery:IAMUser/AnomalousBehavior",
+   "Description": "Unusual discovery calls with the access key. Test data from test_files.",
+   "Resource": {
+    "ResourceType": "AccessKey",
+    "AccessKeyDetails": {
+     "AccessKeyId": "AKIAIOSFODNN7EXAMPLE",
+     "PrincipalId": "AIDAEXAMPLEEXAMPLE001",
+     "UserName": "test-files",
+     "UserType": "IAMUser"
+    }
+   },
+   "Service": {
+    "Action": {
+     "ActionType": "AWS_API_CALL",
+     "AwsApiCallAction": {
+      "Api": "ListBuckets",
+      "CallerType": "Remote IP",
+      "ServiceName": "s3.amazonaws.com",
+      "RemoteIpDetails": {
+       "IpAddressV4": "203.0.113.66",
+       "Organization": {
+        "Asn": "64511",
+        "AsnOrg": "TEST-NET-3",
+        "Isp": "Documentation",
+        "Org": "Documentation"
+       },
+       "Country": {
+        "CountryName": "Norway"
+       }
+      }
+     }
+    },
+    "Archived": false,
+    "Count": 3,
+    "DetectorId": "0a1b2c3d4e5f60718293a4b5c6d7e8f9",
+    "EventFirstSeen": "2026-12-17T08:21:30.000Z",
+    "EventLastSeen": "2026-12-17T08:23:30.000Z",
+    "ResourceRole": "TARGET",
+    "ServiceName": "guardduty"
+   }
+  }
+ ]
+}

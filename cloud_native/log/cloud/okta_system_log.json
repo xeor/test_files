@@ -1,0 +1,427 @@
+[
+ {
+  "uuid": "00000000-0000-4000-8000-001797496260",
+  "published": "2026-12-17T08:31:00.000Z",
+  "eventType": "user.session.start",
+  "version": "0",
+  "severity": "WARN",
+  "displayMessage": "user.session.start",
+  "actor": {
+   "id": "00u1testfiles0000001",
+   "type": "User",
+   "alternateId": "admin@test-files.example",
+   "displayName": "Admin"
+  },
+  "client": {
+   "userAgent": {
+    "rawUserAgent": "python-requests/2.32.5",
+    "os": "Unknown",
+    "browser": "UNKNOWN"
+   },
+   "zone": "null",
+   "device": "Unknown",
+   "ipAddress": "203.0.113.66",
+   "geographicalContext": {
+    "country": "Norway"
+   }
+  },
+  "outcome": {
+   "result": "FAILURE",
+   "reason": "INVALID_CREDENTIALS"
+  },
+  "transaction": {
+   "type": "WEB",
+   "id": "tf1797496260"
+  },
+  "securityContext": {
+   "asNumber": 64511,
+   "asOrg": "documentation",
+   "isp": "documentation",
+   "isProxy": false
+  },
+  "target": [
+   {
+    "id": "00u1testfiles0000001",
+    "type": "User",
+    "alternateId": "admin@test-files.example"
+   }
+  ]
+ },
+ {
+  "uuid": "00000000-0000-4000-8000-001797496264",
+  "published": "2026-12-17T08:31:04.000Z",
+  "eventType": "user.session.start",
+  "version": "0",
+  "severity": "WARN",
+  "displayMessage": "user.session.start",
+  "actor": {
+   "id": "00u1testfiles0000001",
+   "type": "User",
+   "alternateId": "admin@test-files.example",
+   "displayName": "Admin"
+  },
+  "client": {
+   "userAgent": {
+    "rawUserAgent": "python-requests/2.32.5",
+    "os": "Unknown",
+    "browser": "UNKNOWN"
+   },
+   "zone": "null",
+   "device": "Unknown",
+   "ipAddress": "203.0.113.66",
+   "geographicalContext": {
+    "country": "Norway"
+   }
+  },
+  "outcome": {
+   "result": "FAILURE",
+   "reason": "INVALID_CREDENTIALS"
+  },
+  "transaction": {
+   "type": "WEB",
+   "id": "tf1797496264"
+  },
+  "securityContext": {
+   "asNumber": 64511,
+   "asOrg": "documentation",
+   "isp": "documentation",
+   "isProxy": false
+  },
+  "target": [
+   {
+    "id": "00u1testfiles0000001",
+    "type": "User",
+    "alternateId": "admin@test-files.example"
+   }
+  ]
+ },
+ {
+  "uuid": "00000000-0000-4000-8000-001797496268",
+  "published": "2026-12-17T08:31:08.000Z",
+  "eventType": "user.session.start",
+  "version": "0",
+  "severity": "WARN",
+  "displayMessage": "user.session.start",
+  "actor": {
+   "id": "00u1testfiles0000001",
+   "type": "User",
+   "alternateId": "admin@test-files.example",
+   "displayName": "Admin"
+  },
+  "client": {
+   "userAgent": {
+    "rawUserAgent": "python-requests/2.32.5",
+    "os": "Unknown",
+    "browser": "UNKNOWN"
+   },
+   "zone": "null",
+   "device": "Unknown",
+   "ipAddress": "203.0.113.66",
+   "geographicalContext": {
+    "country": "Norway"
+   }
+  },
+  "outcome": {
+   "result": "FAILURE",
+   "reason": "INVALID_CREDENTIALS"
+  },
+  "transaction": {
+   "type": "WEB",
+   "id": "tf1797496268"
+  },
+  "securityContext": {
+   "asNumber": 64511,
+   "asOrg": "documentation",
+   "isp": "documentation",
+   "isProxy": false
+  },
+  "target": [
+   {
+    "id": "00u1testfiles0000001",
+    "type": "User",
+    "alternateId": "admin@test-files.example"
+   }
+  ]
+ },
+ {
+  "uuid": "00000000-0000-4000-8000-001797496280",
+  "published": "2026-12-17T08:31:20.000Z",
+  "eventType": "user.session.start",
+  "version": "0",
+  "severity": "INFO",
+  "displayMessage": "user.session.start",
+  "actor": {
+   "id": "00u1testfiles0000001",
+   "type": "User",
+   "alternateId": "admin@test-files.example",
+   "displayName": "Admin"
+  },
+  "client": {
+   "userAgent": {
+    "rawUserAgent": "python-requests/2.32.5",
+    "os": "Unknown",
+    "browser": "UNKNOWN"
+   },
+   "zone": "null",
+   "device": "Unknown",
+   "ipAddress": "203.0.113.66",
+   "geographicalContext": {
+    "country": "Norway"
+   }
+  },
+  "outcome": {
+   "result": "SUCCESS",
+   "reason": null
+  },
+  "transaction": {
+   "type": "WEB",
+   "id": "tf1797496280"
+  },
+  "securityContext": {
+   "asNumber": 64511,
+   "asOrg": "documentation",
+   "isp": "documentation",
+   "isProxy": false
+  },
+  "target": [
+   {
+    "id": "00u1testfiles0000001",
+    "type": "User",
+    "alternateId": "admin@test-files.example"
+   }
+  ]
+ },
+ {
+  "uuid": "00000000-0000-4000-8000-001797496290",
+  "published": "2026-12-17T08:31:30.000Z",
+  "eventType": "user.mfa.okta_verify.deny_push",
+  "version": "0",
+  "severity": "WARN",
+  "displayMessage": "user.mfa.okta_verify.deny_push",
+  "actor": {
+   "id": "00u1testfiles0000001",
+   "type": "User",
+   "alternateId": "admin@test-files.example",
+   "displayName": "Admin"
+  },
+  "client": {
+   "userAgent": {
+    "rawUserAgent": "python-requests/2.32.5",
+    "os": "Unknown",
+    "browser": "UNKNOWN"
+   },
+   "zone": "null",
+   "device": "Unknown",
+   "ipAddress": "203.0.113.66",
+   "geographicalContext": {
+    "country": "Norway"
+   }
+  },
+  "outcome": {
+   "result": "FAILURE",
+   "reason": "User rejected Okta push verify"
+  },
+  "transaction": {
+   "type": "WEB",
+   "id": "tf1797496290"
+  },
+  "securityContext": {
+   "asNumber": 64511,
+   "asOrg": "documentation",
+   "isp": "documentation",
+   "isProxy": false
+  },
+  "target": [
+   {
+    "id": "00u1testfiles0000001",
+    "type": "User",
+    "alternateId": "admin@test-files.example"
+   }
+  ]
+ },
+ {
+  "uuid": "00000000-0000-4000-8000-001797496300",
+  "published": "2026-12-17T08:31:40.000Z",
+  "eventType": "user.mfa.okta_verify.deny_push",
+  "version": "0",
+  "severity": "WARN",
+  "displayMessage": "user.mfa.okta_verify.deny_push",
+  "actor": {
+   "id": "00u1testfiles0000001",
+   "type": "User",
+   "alternateId": "admin@test-files.example",
+   "displayName": "Admin"
+  },
+  "client": {
+   "userAgent": {
+    "rawUserAgent": "python-requests/2.32.5",
+    "os": "Unknown",
+    "browser": "UNKNOWN"
+   },
+   "zone": "null",
+   "device": "Unknown",
+   "ipAddress": "203.0.113.66",
+   "geographicalContext": {
+    "country": "Norway"
+   }
+  },
+  "outcome": {
+   "result": "FAILURE",
+   "reason": "User rejected Okta push verify"
+  },
+  "transaction": {
+   "type": "WEB",
+   "id": "tf1797496300"
+  },
+  "securityContext": {
+   "asNumber": 64511,
+   "asOrg": "documentation",
+   "isp": "documentation",
+   "isProxy": false
+  },
+  "target": [
+   {
+    "id": "00u1testfiles0000001",
+    "type": "User",
+    "alternateId": "admin@test-files.example"
+   }
+  ]
+ },
+ {
+  "uuid": "00000000-0000-4000-8000-001797496330",
+  "published": "2026-12-17T08:32:10.000Z",
+  "eventType": "user.authentication.auth_via_mfa",
+  "version": "0",
+  "severity": "INFO",
+  "displayMessage": "user.authentication.auth_via_mfa",
+  "actor": {
+   "id": "00u1testfiles0000001",
+   "type": "User",
+   "alternateId": "admin@test-files.example",
+   "displayName": "Admin"
+  },
+  "client": {
+   "userAgent": {
+    "rawUserAgent": "python-requests/2.32.5",
+    "os": "Unknown",
+    "browser": "UNKNOWN"
+   },
+   "zone": "null",
+   "device": "Unknown",
+   "ipAddress": "203.0.113.66",
+   "geographicalContext": {
+    "country": "Norway"
+   }
+  },
+  "outcome": {
+   "result": "SUCCESS",
+   "reason": null
+  },
+  "transaction": {
+   "type": "WEB",
+   "id": "tf1797496330"
+  },
+  "securityContext": {
+   "asNumber": 64511,
+   "asOrg": "documentation",
+   "isp": "documentation",
+   "isProxy": false
+  },
+  "target": [
+   {
+    "id": "00u1testfiles0000001",
+    "type": "User",
+    "alternateId": "admin@test-files.example"
+   }
+  ]
+ },
+ {
+  "uuid": "00000000-0000-4000-8000-001797496380",
+  "published": "2026-12-17T08:33:00.000Z",
+  "eventType": "user.account.update_password",
+  "version": "0",
+  "severity": "INFO",
+  "displayMessage": "user.account.update_password",
+  "actor": {
+   "id": "00u1testfiles0000001",
+   "type": "User",
+   "alternateId": "admin@test-files.example",
+   "displayName": "Admin"
+  },
+  "client": {
+   "userAgent": {
+    "rawUserAgent": "python-requests/2.32.5",
+    "os": "Unknown",
+    "browser": "UNKNOWN"
+   },
+   "zone": "null",
+   "device": "Unknown",
+   "ipAddress": "203.0.113.66",
+   "geographicalContext": {
+    "country": "Norway"
+   }
+  },
+  "outcome": {
+   "result": "SUCCESS",
+   "reason": null
+  },
+  "transaction": {
+   "type": "WEB",
+   "id": "tf1797496380"
+  },
+  "securityContext": {
+   "asNumber": 64511,
+   "asOrg": "documentation",
+   "isp": "documentation",
+   "isProxy": false
+  },
+  "target": [
+   {
+    "id": "00u1testfiles0000001",
+    "type": "User",
+    "alternateId": "admin@test-files.example"
+   }
+  ]
+ },
+ {
+  "uuid": "00000000-0000-4000-8000-001797496800",
+  "published": "2026-12-17T08:40:00.000Z",
+  "eventType": "user.session.end",
+  "version": "0",
+  "severity": "INFO",
+  "displayMessage": "user.session.end",
+  "actor": {
+   "id": "00u1testfiles0000001",
+   "type": "User",
+   "alternateId": "admin@test-files.example",
+   "displayName": "Admin"
+  },
+  "client": {
+   "ipAddress": "192.0.2.10",
+   "userAgent": {
+    "rawUserAgent": "Mozilla/5.0"
+   }
+  },
+  "outcome": {
+   "result": "SUCCESS",
+   "reason": null
+  },
+  "transaction": {
+   "type": "WEB",
+   "id": "tf1797496800"
+  },
+  "securityContext": {
+   "asNumber": 64511,
+   "asOrg": "documentation",
+   "isp": "documentation",
+   "isProxy": false
+  },
+  "target": [
+   {
+    "id": "00u1testfiles0000001",
+    "type": "User",
+    "alternateId": "admin@test-files.example"
+   }
+  ]
+ }
+]
