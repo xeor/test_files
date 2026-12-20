@@ -1,0 +1,8 @@
+# Suricata with ET Open rules (fetched by suricata-update at build time) for network/pcap.
+# Run: _script/container.sh network   -> network/pcap/suricata_alerts.json
+FROM --platform=$BUILDPLATFORM docker.io/library/debian:trixie-slim
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates python3 suricata suricata-update \
+ && rm -rf /var/lib/apt/lists/*
+RUN suricata-update --no-test --no-reload && test -s /var/lib/suricata/rules/suricata.rules \
+ && date -u +%Y-%m-%d > /var/lib/suricata/rules/fetched
+CMD ["python3", "_script/suricata_alerts.py"]

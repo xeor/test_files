@@ -1,0 +1,111 @@
+{
+ "alerts": {
+  "8021x_eap_md5_radius_pap.pcap": {},
+  "arp_dns_icmp_http_tls.pcapng": {},
+  "attack/arp_spoofing_gateway.pcap": {},
+  "attack/dga_nxdomain_lookups.pcap": {},
+  "attack/dns_any_ntp_monlist_amplification.pcap": {},
+  "attack/eicar_http_plain_gzip_chunked.pcap": {},
+  "attack/http_beacon_60s_jitter.pcap": {},
+  "attack/icmp_tunnel.pcap": {},
+  "attack/tcp_overlap_out_of_order_retransmission.pcap": {
+   "2210050 SURICATA STREAM reassembly overlap with different data": 1
+  },
+  "attack/tcp_rst_injection.pcap": {},
+  "attack/testmyids_uid0_response.pcap": {
+   "2100498 GPL ATTACK_RESPONSE id check returned root": 1
+  },
+  "bacnet_whois_iam_readproperty.pcap": {},
+  "bgp_open_update_withdraw_notification.pcap": {},
+  "cleartext_credentials.pcap": {
+   "2260002 SURICATA Applayer Detect protocol only one direction": 4
+  },
+  "coap_discovery_observe_post.pcap": {},
+  "dhcp_dora_and_rogue_offer.pcap": {},
+  "dnp3_read_class0_direct_operate.pcap": {},
+  "dns_axfr_and_dnssec.pcap": {},
+  "dns_tunnelling_exfiltration.pcap": {},
+  "encapsulation/geneve.pcap": {},
+  "encapsulation/gre.pcap": {},
+  "encapsulation/ipsec_esp_tunnel.pcap": {},
+  "encapsulation/mpls.pcap": {},
+  "encapsulation/pppoe.pcap": {},
+  "encapsulation/vxlan.pcap": {},
+  "format/linktype_null.pcap": {},
+  "format/linktype_radiotap_beacon.pcap": {},
+  "format/linktype_raw.pcap": {},
+  "format/linktype_sll.pcap": {},
+  "format/linktype_sll2.pcap": {},
+  "format/nsec_big_endian.pcap": {},
+  "format/nsec_little_endian.pcap": {},
+  "format/pcapng_big_endian.pcapng": {},
+  "format/pcapng_rich.pcapng": {},
+  "format/snaplen_64.pcap": {
+   "2200003 SURICATA IPv4 truncated packet": 18
+  },
+  "format/truncated_mid_record.pcap": {},
+  "format/usec_big_endian.pcap": {},
+  "format/usec_little_endian.pcap": {},
+  "http_request_smuggling.pcap": {
+   "2221013 SURICATA HTTP request header invalid": 1
+  },
+  "ipv6_ndp_slaac_dhcpv6_extension_headers.pcap": {
+   "2200079 SURICATA ICMPv6 invalid checksum": 1,
+   "2200093 SURICATA RH Type 0": 1
+  },
+  "kerberos_preauth_kerberoasting_asreproasting.pcap": {
+   "2200073 SURICATA IPv4 invalid checksum": 1,
+   "2226001 SURICATA Kerberos 5 weak encryption parameters": 1
+  },
+  "malformed_packets.pcap": {
+   "2200000 SURICATA IPv4 packet too small": 1,
+   "2200003 SURICATA IPv4 truncated packet": 1,
+   "2200034 SURICATA TCP header length too small": 1,
+   "2200070 SURICATA FRAG IPv4 Fragmentation overlap": 1,
+   "2200074 SURICATA TCPv4 invalid checksum": 1,
+   "2200120 SURICATA UDP invalid length field in the header": 1
+  },
+  "mdns_llmnr_nbns_poisoning.pcap": {},
+  "modbus_tcp_read_write_exception_device_id.pcap": {},
+  "mqtt_connect_subscribe_publish.pcap": {},
+  "netflow_v5_v9_ipfix.pcap": {},
+  "ntp_client_server.pcap": {},
+  "ospf_hello_simple_password.pcap": {},
+  "quic_http3_session.pcap": {},
+  "s7comm_setup_read_db1.pcap": {},
+  "sip_rtp_call_dtmf.pcap": {},
+  "smb2_ntlmv2_session_setup_tree_connect.pcap": {},
+  "smtp_starttls_stripping.pcap": {
+   "2260002 SURICATA Applayer Detect protocol only one direction": 1
+  },
+  "snmp_v2c_get_walk_set_trap.pcap": {},
+  "ssh_password_login_exec.pcap": {},
+  "stp_rstp_lldp.pcap": {},
+  "syn_port_scan.pcap": {},
+  "syslog_rfc3164_rfc5424.pcap": {},
+  "tls/doh.pcap": {},
+  "tls/doq.pcap": {},
+  "tls/dot.pcap": {},
+  "tls/failed_handshakes_invalid_certificates.pcap": {
+   "2230028 SURICATA TLS certificate invalid subject": 2
+  },
+  "tls/http2_grpc.pcap": {},
+  "tls/mtls_client_certificate.pcap": {},
+  "tls/tls12_rsa_key_exchange.pcap": {},
+  "usb_hid_keyboard_keystrokes.pcap": {},
+  "vlan_802.1q_qinq_double_tagging.pcap": {},
+  "websocket.pcap": {},
+  "wireguard_handshake_ping.pcap": {},
+  "wpa2_psk_4way_handshake_ccmp.pcap": {}
+ },
+ "engine errors": [
+  "E: pcap: datalink type 127 not (yet) supported in module PcapFile.",
+  "E: pcap: datalink type 220 not (yet) supported in module PcapFile.",
+  "E: pcap: datalink type 276 not (yet) supported in module PcapFile.",
+  "E: pcap: error code -1 truncated dump file; tried to read 54 captured bytes, only got 17 for format/truncated_mid_record.pcap",
+  "E: pcap: failed to get first packet timestamp. pcap_next_ex(): -1"
+ ],
+ "mode": "one directory run (-r), files in path order; flow state can carry across files",
+ "rules": "ET Open via suricata-update, fetched 2026-12-20",
+ "suricata": "This is Suricata version 7.0.10 RELEASE"
+}
