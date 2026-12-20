@@ -1,0 +1,33 @@
+# HELP http_requests Requests handled by countryinfo.
+# TYPE http_requests counter
+http_requests_total{code="200",method="GET",pod="countryinfo-7d9f8b6c5d-x2k4p"} 42
+http_requests_created{code="200",method="GET",pod="countryinfo-7d9f8b6c5d-x2k4p"} 1797494400.0
+http_requests_total{code="400",method="GET",pod="countryinfo-7d9f8b6c5d-x2k4p"} 1
+http_requests_created{code="400",method="GET",pod="countryinfo-7d9f8b6c5d-x2k4p"} 1797494400.0
+http_requests_total{code="404",method="GET",pod="countryinfo-7d9f8b6c5d-x2k4p"} 4
+http_requests_created{code="404",method="GET",pod="countryinfo-7d9f8b6c5d-x2k4p"} 1797494400.0
+http_requests_total{code="500",method="GET",pod="countryinfo-7d9f8b6c5d-x2k4p"} 1
+http_requests_created{code="500",method="GET",pod="countryinfo-7d9f8b6c5d-x2k4p"} 1797494400.0
+# HELP http_request_duration_seconds Request latency.
+# TYPE http_request_duration_seconds histogram
+http_request_duration_seconds_bucket{le="0.05"} 40
+http_request_duration_seconds_bucket{le="0.1"} 45
+http_request_duration_seconds_bucket{le="0.5"} 47
+http_request_duration_seconds_bucket{le="2.5"} 48 # {trace_id="545a70019936cf88744185133577a965"} 1.2 1797495125.000
+http_request_duration_seconds_bucket{le="+Inf"} 48
+http_request_duration_seconds_sum 3.71
+http_request_duration_seconds_count 48
+# HELP container_network_transmit_bytes Bytes sent by the pod.
+# TYPE container_network_transmit_bytes counter
+container_network_transmit_bytes_total{namespace="test-files",pod="countryinfo-7d9f8b6c5d-x2k4p",interface="eth0"} 396200
+# HELP process_open_fds Open file descriptors.
+# TYPE process_open_fds gauge
+process_open_fds 23
+# HELP countryinfo_build_info Build information.
+# TYPE countryinfo_build_info gauge
+countryinfo_build_info{version="1.0.0",note="quote \" backslash \\ newline \n"} 1
+# TYPE countryinfo_state stateset
+# HELP countryinfo_state Service state.
+countryinfo_state{countryinfo_state="serving"} 0
+countryinfo_state{countryinfo_state="compromised"} 1
+# EOF
