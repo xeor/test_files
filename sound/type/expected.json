@@ -1,0 +1,97 @@
+{
+ "sine_440hz_1s_amr_nb.amr": {
+  "ffprobe": {
+   "codec_name": "amr_nb",
+   "sample_rate": "8000",
+   "channels": 1,
+   "duration": 1.032
+  },
+  "file": "Adaptive Multi-Rate Codec (GSM telephony)"
+ },
+ "sine_440hz_1s_amr_wb.awb": {
+  "ffprobe": {
+   "codec_name": "amr_wb",
+   "sample_rate": "16000",
+   "channels": 1,
+   "duration": 1.034
+  },
+  "file": "Adaptive Multi-Rate Codec (Wideband)"
+ },
+ "sine_440hz_1s_speex_wideband.spx": {
+  "ffprobe": {
+   "codec_name": "speex",
+   "sample_rate": "16000",
+   "channels": 1,
+   "duration": 1.02
+  },
+  "file": "Ogg data, Speex audio"
+ },
+ "sine_440hz_1s.gsm": {
+  "ffprobe": {
+   "codec_name": "gsm",
+   "sample_rate": "8000",
+   "channels": 1,
+   "duration": 1.0
+  },
+  "file": "data"
+ },
+ "sine_440hz_1s_gsm610.wav": {
+  "ffprobe": {
+   "codec_name": "gsm_ms",
+   "sample_rate": "8000",
+   "channels": 1,
+   "duration": 1.0
+  },
+  "file": "RIFF (little-endian) data, WAVE audio, GSM 6.10, mono 8000 Hz"
+ },
+ "sine_440hz_1s_musepack_sv8.mpc": {
+  "ffprobe": {
+   "codec_name": "musepack8",
+   "sample_rate": "44100",
+   "channels": 2,
+   "duration": NaN
+  },
+  "file": "Musepack audio (MPCK)"
+ },
+ "sine_440hz_1s_opus.webm": {
+  "ffprobe": {
+   "codec_name": "opus",
+   "sample_rate": "48000",
+   "channels": 1,
+   "duration": 1.008
+  },
+  "file": "WebM"
+ },
+ "c_major_scale_format0_sysex.mid": {
+  "type": 0,
+  "tracks": 1,
+  "length s": 4.0,
+  "sysex": [
+   "F0 7E 7F 09 01 F7",
+   "F0 41 10 42 12 40 00 7F 00 41 F7"
+  ]
+ },
+ "c_major_scale_format1_3_tracks_sysex.mid": {
+  "type": 1,
+  "tracks": 3,
+  "length s": 4.0,
+  "sysex": [
+   "F0 7E 7F 09 01 F7",
+   "F0 41 10 42 12 40 00 7F 00 41 F7"
+  ]
+ },
+ "c_major_scale.musicxml": {
+  "notes": [
+   "C4",
+   "D4",
+   "E4",
+   "F4",
+   "G4",
+   "A4",
+   "B4",
+   "C5"
+  ],
+  "measures": 2,
+  "MusicXML": "4.0 partwise"
+ }
+}
