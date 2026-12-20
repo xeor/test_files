@@ -1,4 +1,71 @@
 {
+ "8021x_eap_md5_radius_pap.pcap": {
+  "TShark (Wireshark) 5.0.0 (v5.0.0-0-gf4f95f36ce2f).": {
+   "expert warnings and errors": [
+    "4 Security EAP Vulnerable to MITM attacks. If possible, change EAP type.",
+    "1 Decryption RADIUS non-UTF8, shared secret may be incorrect"
+   ],
+   "fields (distinct)": {
+    "eap.code": [
+     "1",
+     "2",
+     "3"
+    ],
+    "eap.identity": [
+     "jane"
+    ],
+    "eap.type": [
+     "1",
+     "4"
+    ],
+    "radius.Message_Authenticator": [
+     "467e96cf1f4cfd36b794b6295d48f444",
+     "082a064078c274a3697aca750b7204b2",
+     "3c0b94351eeada310cf1815cd94d70e3",
+     "d7c9e93263b0b2f8915c7d7a30e27a91",
+     "eaed123e69db31e1433f43d95538f07c"
+    ],
+    "radius.Reply_Message": [
+     "Authentication failed"
+    ],
+    "radius.Tunnel_Private_Group_Id": [
+     "10"
+    ],
+    "radius.User_Password": [
+     "GnU\ufffdas\u000f\ufffda\ufffd\ufffd>\ufffd\ufffdo\ufffd"
+    ],
+    "radius.authenticator": [
+     "3b44423fbf20cc4db8791682089f5336",
+     "5893b5905f252fd77f637d54b115291c",
+     "344bea695e20a8e0e9ed06de52eb96f5",
+     "9faefef296a06f892273552e661d4694",
+     "974ee081a5e77001c7e863c9ad6f6667",
+     "3f6d7e2c4af4ff307941e8606e490f87"
+    ],
+    "radius.code": [
+     "1",
+     "11",
+     "2",
+     "3"
+    ]
+   }
+  },
+  "password": "p4ssw0rd",
+  "radius shared secret": "radius-s3cret",
+  "user": "jane",
+  "verified by radius_8021x.py": [
+   "request 1: Message-Authenticator ok",
+   "response 1 (code 11): Response Authenticator ok",
+   "EAP-MD5 response matches challenge 1 with p4ssw0rd",
+   "response 1: Message-Authenticator ok",
+   "request 2: Message-Authenticator ok",
+   "response 2 (code 2): Response Authenticator ok",
+   "response 2: Message-Authenticator ok",
+   "request 3: User-Password = p4ssw0rd",
+   "response 3 (code 3): Response Authenticator ok",
+   "response 3: Message-Authenticator ok"
+  ]
+ },
  "bacnet_whois_iam_readproperty.pcap": {
   "TShark (Wireshark) 5.0.0 (v5.0.0-0-gf4f95f36ce2f).": {
    "expert errors": [],
