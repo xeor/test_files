@@ -1,0 +1,12 @@
+cpe:2.3:a:test-files:countryinfo:1.0.0:*:*:*:*:python:*:*
+cpe:2.3:a:f5:nginx:1.26.3:*:*:*:*:*:*:*
+cpe:2.3:o:debian:debian_linux:13.0:*:*:*:*:*:*:*
+cpe:2.3:h:test-files:sensor:-:*:*:*:*:*:*:*
+cpe:2.3:a:test-files:count\:ryinfo:1.0.0:*:*:en-us:*:*:*:*
+cpe:2.3:a:test-files:countryinfo:1.0.*:*:*:*:*:*:*:*
+cpe:2.3:x:test-files:countryinfo:1.0.0:*:*:*:*:*:*:*
+cpe:2.3:a:test-files:countryinfo:1.0.0
+cpe:/a:test-files:countryinfo:1.0.0
+cpe:2.3:a:test files:countryinfo:1.0.0:*:*:*:*:*:*:*
+cpe:2.2:a:test-files:countryinfo:1.0.0:*:*:*:*:*:*:*
+cpe:2.3:a:test-files:countryinfo:1.0.0:*:*:english:*:*:*:*

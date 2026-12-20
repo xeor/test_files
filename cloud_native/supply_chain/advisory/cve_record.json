@@ -1,0 +1,92 @@
+{
+  "dataType": "CVE_RECORD",
+  "dataVersion": "5.1",
+  "cveMetadata": {
+    "cveId": "CVE-2099-0001",
+    "assignerOrgId": "00000000-0000-4000-8000-000000000a01",
+    "assignerShortName": "test-files",
+    "state": "PUBLISHED",
+    "datePublished": "2026-12-18T09:00:00Z",
+    "dateUpdated": "2026-12-19T09:00:00Z",
+    "dateReserved": "2026-12-17T12:00:00Z"
+  },
+  "containers": {
+    "cna": {
+      "providerMetadata": {
+        "orgId": "00000000-0000-4000-8000-000000000a01",
+        "shortName": "test-files",
+        "dateUpdated": "2026-12-19T09:00:00Z"
+      },
+      "title": "Command injection in the /ping endpoint of test-files-countryinfo",
+      "descriptions": [
+        {
+          "lang": "en",
+          "value": "The host parameter of GET /ping is passed to a shell. A remote attacker can run commands as the service user, for example host=127.0.0.1;id. Fictional advisory for test data."
+        }
+      ],
+      "affected": [
+        {
+          "vendor": "Test Files",
+          "product": "countryinfo",
+          "packageName": "test-files-countryinfo",
+          "collectionURL": "https://pypi.org",
+          "defaultStatus": "unaffected",
+          "versions": [
+            {
+              "version": "0",
+              "lessThan": "1.0.1",
+              "versionType": "semver",
+              "status": "affected"
+            }
+          ]
+        }
+      ],
+      "problemTypes": [
+        {
+          "descriptions": [
+            {
+              "lang": "en",
+              "type": "CWE",
+              "cweId": "CWE-78",
+              "description": "CWE-78 Improper Neutralization of Special Elements used in an OS Command"
+            }
+          ]
+        }
+      ],
+      "metrics": [
+        {
+          "cvssV3_1": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+            "baseScore": 9.8,
+            "baseSeverity": "CRITICAL",
+            "attackVector": "NETWORK",
+            "attackComplexity": "LOW",
+            "privilegesRequired": "NONE",
+            "userInteraction": "NONE",
+            "scope": "UNCHANGED",
+            "confidentialityImpact": "HIGH",
+            "integrityImpact": "HIGH",
+            "availabilityImpact": "HIGH"
+          }
+        },
+        {
+          "cvssV4_0": {
+            "version": "4.0",
+            "vectorString": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N",
+            "baseScore": 9.3,
+            "baseSeverity": "CRITICAL"
+          }
+        }
+      ],
+      "references": [
+        {
+          "url": "https://test-files.example/advisories/TEST-2099-0001",
+          "tags": [
+            "vendor-advisory"
+          ]
+        }
+      ]
+    }
+  }
+}

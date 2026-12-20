@@ -112,6 +112,7 @@ Folders starting with `_` hold metadata used to generate the files next to them:
     - cloud: AWS IAM/S3/SCP/OIDC trust, GCP IAM, Azure role, Cedar (least privilege and `*_insecure`)
     - detection: Semgrep, Sigma, YARA, Suricata
   - `supply_chain/` - CycloneDX and SPDX SBOMs and SARIF (trivy), OpenVEX, SLSA provenance as in-toto statement, DSSE envelope and Sigstore bundle (fake signature)
+    - `advisory/` - one fictional bug, CVE-2099-0001 (`cd cloud_native/supply_chain/_script && uv run advisory.py`): OSV, CVE JSON 5, CSAF 2.0 VEX, each valid against its official schema; CVSS v2/3.0/3.1/4.0 vectors valid and invalid with `cvss` scores or errors; purl and CPE 2.3 lists (packageurl-python accepts 3 spec-invalid purls, see `expected.json`)
 - `code/`
   - `edge_case/` - Trojan Source (bidi, CVE-2021-42574), homoglyph and invisible identifiers, BOM, CRLF, TabError, no shebang, sh/Python polyglot, minified JS with source map
   - `repo/` - git bundle (`git clone secret_in_history.bundle`): fake AWS key and password added, then removed in the next commit; branches, annotated tag

@@ -1,0 +1,87 @@
+{
+  "schema_version": "1.7.0",
+  "id": "x_TEST-2099-0001",
+  "modified": "2026-12-19T09:00:00Z",
+  "published": "2026-12-18T09:00:00Z",
+  "aliases": [
+    "CVE-2099-0001"
+  ],
+  "summary": "Command injection in the /ping endpoint of test-files-countryinfo",
+  "details": "The host parameter of GET /ping is passed to a shell. A remote attacker can run commands as the service user, for example host=127.0.0.1;id. Fictional advisory for test data.",
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    },
+    {
+      "type": "CVSS_V4",
+      "score": "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N"
+    }
+  ],
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "PyPI",
+        "name": "test-files-countryinfo",
+        "purl": "pkg:pypi/test-files-countryinfo"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.0.1"
+            }
+          ]
+        }
+      ],
+      "versions": [
+        "1.0.0"
+      ],
+      "ecosystem_specific": {
+        "endpoints": [
+          "/ping"
+        ]
+      }
+    },
+    {
+      "package": {
+        "ecosystem": "GIT",
+        "name": "https://github.test-files.example/test-files/countryinfo"
+      },
+      "ranges": [
+        {
+          "type": "GIT",
+          "repo": "https://github.test-files.example/test-files/countryinfo",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "0f1e2d3c4b5a69788796a5b4c3d2e1f0a9b8c7d6"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "ADVISORY",
+      "url": "https://test-files.example/advisories/TEST-2099-0001"
+    },
+    {
+      "type": "FIX",
+      "url": "https://github.test-files.example/test-files/countryinfo/commit/0f1e2d3c4b5a69788796a5b4c3d2e1f0a9b8c7d6"
+    }
+  ],
+  "database_specific": {
+    "cwe_ids": [
+      "CWE-78"
+    ],
+    "source": "test_files"
+  }
+}

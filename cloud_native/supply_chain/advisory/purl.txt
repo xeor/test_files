@@ -1,0 +1,18 @@
+pkg:pypi/test-files-countryinfo@1.0.0
+pkg:npm/%40test-files/countryinfo@1.0.0
+pkg:maven/com.testfiles/countryinfo@1.0.0?type=jar
+pkg:golang/github.com/test-files/countryinfo@v1.0.0#cmd/server
+pkg:deb/debian/nginx@1.26.3-3?arch=arm64&distro=trixie
+pkg:oci/countryinfo@sha256%3A0000000000000000000000000000000000000000000000000000000000000000?repository_url=registry.test-files.example/test-files
+pkg:github/test-files/countryinfo@0f1e2d3c
+pkg:generic/openssl@3.5.4?download_url=https://test-files.example/openssl.tar.gz
+pkg:cargo/countryinfo@0.1.0
+pkg:docker/library/nginx@1.29?arch=amd64
+pypi/test-files-countryinfo@1.0.0
+pkg:/countryinfo@1.0.0
+pkg:pypi/@1.0.0
+pkg:pypi
+pkg:pypi/countryinfo@1.0.0?=x
+pkg:maven/countryinfo@1.0.0
+pkg:1pypi/countryinfo@1.0.0
+pkg:pypi/count ryinfo@1.0.0

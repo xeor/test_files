@@ -1,0 +1,182 @@
+{
+ "schemas": {
+  "osv.json": "https://raw.githubusercontent.com/ossf/osv-schema/main/validation/schema.json",
+  "cve_record.json": "https://raw.githubusercontent.com/CVEProject/cve-schema/main/schema/CVE_Record_Format.json",
+  "csaf_vex.json": "https://raw.githubusercontent.com/oasis-tcs/csaf/master/csaf_2.0/json_schema/csaf_json_schema.json"
+ },
+ "purl (packageurl-python 0.17.6)": {
+  "valid": {
+   "pkg:pypi/test-files-countryinfo@1.0.0": {
+    "parsed": {
+     "type": "pypi",
+     "namespace": null,
+     "name": "test-files-countryinfo",
+     "version": "1.0.0",
+     "qualifiers": null,
+     "subpath": null
+    }
+   },
+   "pkg:npm/%40test-files/countryinfo@1.0.0": {
+    "parsed": {
+     "type": "npm",
+     "namespace": "@test-files",
+     "name": "countryinfo",
+     "version": "1.0.0",
+     "qualifiers": null,
+     "subpath": null
+    }
+   },
+   "pkg:maven/com.testfiles/countryinfo@1.0.0?type=jar": {
+    "parsed": {
+     "type": "maven",
+     "namespace": "com.testfiles",
+     "name": "countryinfo",
+     "version": "1.0.0",
+     "qualifiers": "type=jar",
+     "subpath": null
+    }
+   },
+   "pkg:golang/github.com/test-files/countryinfo@v1.0.0#cmd/server": {
+    "parsed": {
+     "type": "golang",
+     "namespace": "github.com/test-files",
+     "name": "countryinfo",
+     "version": "v1.0.0",
+     "qualifiers": null,
+     "subpath": "cmd/server"
+    }
+   },
+   "pkg:deb/debian/nginx@1.26.3-3?arch=arm64&distro=trixie": {
+    "parsed": {
+     "type": "deb",
+     "namespace": "debian",
+     "name": "nginx",
+     "version": "1.26.3-3",
+     "qualifiers": "arch=arm64&distro=trixie",
+     "subpath": null
+    }
+   },
+   "pkg:oci/countryinfo@sha256%3A0000000000000000000000000000000000000000000000000000000000000000?repository_url=registry.test-files.example/test-files": {
+    "parsed": {
+     "type": "oci",
+     "namespace": null,
+     "name": "countryinfo",
+     "version": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+     "qualifiers": "repository_url=registry.test-files.example/test-files",
+     "subpath": null
+    }
+   },
+   "pkg:github/test-files/countryinfo@0f1e2d3c": {
+    "parsed": {
+     "type": "github",
+     "namespace": "test-files",
+     "name": "countryinfo",
+     "version": "0f1e2d3c",
+     "qualifiers": null,
+     "subpath": null
+    }
+   },
+   "pkg:generic/openssl@3.5.4?download_url=https://test-files.example/openssl.tar.gz": {
+    "parsed": {
+     "type": "generic",
+     "namespace": null,
+     "name": "openssl",
+     "version": "3.5.4",
+     "qualifiers": "download_url=https://test-files.example/openssl.tar.gz",
+     "subpath": null
+    }
+   },
+   "pkg:cargo/countryinfo@0.1.0": {
+    "parsed": {
+     "type": "cargo",
+     "namespace": null,
+     "name": "countryinfo",
+     "version": "0.1.0",
+     "qualifiers": null,
+     "subpath": null
+    }
+   },
+   "pkg:docker/library/nginx@1.29?arch=amd64": {
+    "parsed": {
+     "type": "docker",
+     "namespace": "library",
+     "name": "nginx",
+     "version": "1.29",
+     "qualifiers": "arch=amd64",
+     "subpath": null
+    }
+   }
+  },
+  "invalid": {
+   "pypi/test-files-countryinfo@1.0.0": {
+    "error": "purl is missing the required \"pkg\" scheme component: 'pypi/test-files-countryinfo@1.0.0'."
+   },
+   "pkg:/countryinfo@1.0.0": {
+    "error": "purl is missing the required type component: 'pkg:/countryinfo@1.0.0'."
+   },
+   "pkg:pypi/@1.0.0": {
+    "error": "purl is missing the required name component: 'pkg:pypi/@1.0.0'"
+   },
+   "pkg:pypi": {
+    "error": "purl is missing the required type component: 'pkg:pypi'."
+   },
+   "pkg:pypi/countryinfo@1.0.0?=x": {
+    "parsed": {
+     "type": "pypi",
+     "namespace": null,
+     "name": "countryinfo",
+     "version": "1.0.0",
+     "qualifiers": null,
+     "subpath": null
+    }
+   },
+   "pkg:maven/countryinfo@1.0.0": {
+    "parsed": {
+     "type": "maven",
+     "namespace": null,
+     "name": "countryinfo",
+     "version": "1.0.0",
+     "qualifiers": null,
+     "subpath": null
+    }
+   },
+   "pkg:1pypi/countryinfo@1.0.0": {
+    "error": "purl type cannot start with a number: '1pypi'."
+   },
+   "pkg:pypi/count ryinfo@1.0.0": {
+    "parsed": {
+     "type": "pypi",
+     "namespace": null,
+     "name": "count ryinfo",
+     "version": "1.0.0",
+     "qualifiers": null,
+     "subpath": null
+    }
+   }
+  }
+ },
+ "cpe (CPE 2.3 formatted-string regex, NISTIR 7695)": {
+  "valid": {
+   "cpe:2.3:a:test-files:countryinfo:1.0.0:*:*:*:*:python:*:*": true,
+   "cpe:2.3:a:f5:nginx:1.26.3:*:*:*:*:*:*:*": true,
+   "cpe:2.3:o:debian:debian_linux:13.0:*:*:*:*:*:*:*": true,
+   "cpe:2.3:h:test-files:sensor:-:*:*:*:*:*:*:*": true,
+   "cpe:2.3:a:test-files:count\\:ryinfo:1.0.0:*:*:en-us:*:*:*:*": true,
+   "cpe:2.3:a:test-files:countryinfo:1.0.*:*:*:*:*:*:*:*": true
+  },
+  "invalid": {
+   "cpe:2.3:x:test-files:countryinfo:1.0.0:*:*:*:*:*:*:*": false,
+   "cpe:2.3:a:test-files:countryinfo:1.0.0": false,
+   "cpe:/a:test-files:countryinfo:1.0.0": false,
+   "cpe:2.3:a:test files:countryinfo:1.0.0:*:*:*:*:*:*:*": false,
+   "cpe:2.2:a:test-files:countryinfo:1.0.0:*:*:*:*:*:*:*": false,
+   "cpe:2.3:a:test-files:countryinfo:1.0.0:*:*:english:*:*:*:*": false
+  }
+ },
+ "cvss not as labelled": [],
+ "purl spec violations packageurl-python accepts": {
+  "pkg:pypi/countryinfo@1.0.0?=x": "empty qualifier key",
+  "pkg:maven/countryinfo@1.0.0": "maven requires a namespace (groupId)",
+  "pkg:pypi/count ryinfo@1.0.0": "space must be percent-encoded"
+ }
+}

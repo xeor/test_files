@@ -1,0 +1,131 @@
+{
+  "document": {
+    "category": "csaf_vex",
+    "csaf_version": "2.0",
+    "title": "Command injection in the /ping endpoint of test-files-countryinfo",
+    "lang": "en",
+    "publisher": {
+      "category": "vendor",
+      "name": "Test Files",
+      "namespace": "https://test-files.example"
+    },
+    "notes": [
+      {
+        "category": "summary",
+        "title": "Summary",
+        "text": "The host parameter of GET /ping is passed to a shell. A remote attacker can run commands as the service user, for example host=127.0.0.1;id. Fictional advisory for test data."
+      }
+    ],
+    "tracking": {
+      "id": "TEST-2099-0001",
+      "status": "final",
+      "version": "2",
+      "initial_release_date": "2026-12-18T09:00:00Z",
+      "current_release_date": "2026-12-19T09:00:00Z",
+      "revision_history": [
+        {
+          "date": "2026-12-18T09:00:00Z",
+          "number": "1",
+          "summary": "Initial"
+        },
+        {
+          "date": "2026-12-19T09:00:00Z",
+          "number": "2",
+          "summary": "CVSS 4.0 added"
+        }
+      ]
+    }
+  },
+  "product_tree": {
+    "branches": [
+      {
+        "category": "vendor",
+        "name": "Test Files",
+        "branches": [
+          {
+            "category": "product_name",
+            "name": "countryinfo",
+            "branches": [
+              {
+                "category": "product_version",
+                "name": "1.0.0",
+                "product": {
+                  "product_id": "CSAFPID-0001",
+                  "name": "countryinfo 1.0.0",
+                  "product_identification_helper": {
+                    "purl": "pkg:pypi/test-files-countryinfo@1.0.0"
+                  }
+                }
+              },
+              {
+                "category": "product_version",
+                "name": "1.0.1",
+                "product": {
+                  "product_id": "CSAFPID-0002",
+                  "name": "countryinfo 1.0.1",
+                  "product_identification_helper": {
+                    "purl": "pkg:pypi/test-files-countryinfo@1.0.1"
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "vulnerabilities": [
+    {
+      "cve": "CVE-2099-0001",
+      "cwe": {
+        "id": "CWE-78",
+        "name": "Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection')"
+      },
+      "notes": [
+        {
+          "category": "description",
+          "text": "The host parameter of GET /ping is passed to a shell. A remote attacker can run commands as the service user, for example host=127.0.0.1;id. Fictional advisory for test data."
+        }
+      ],
+      "product_status": {
+        "known_affected": [
+          "CSAFPID-0001"
+        ],
+        "fixed": [
+          "CSAFPID-0002"
+        ]
+      },
+      "remediations": [
+        {
+          "category": "vendor_fix",
+          "details": "Upgrade to 1.0.1.",
+          "product_ids": [
+            "CSAFPID-0001"
+          ]
+        }
+      ],
+      "scores": [
+        {
+          "products": [
+            "CSAFPID-0001"
+          ],
+          "cvss_v3": {
+            "version": "3.1",
+            "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+            "baseScore": 9.8,
+            "baseSeverity": "CRITICAL"
+          }
+        }
+      ],
+      "threats": [
+        {
+          "category": "impact",
+          "details": "Remote command execution as the service user.",
+          "product_ids": [
+            "CSAFPID-0001"
+          ]
+        }
+      ]
+    }
+  ]
+}

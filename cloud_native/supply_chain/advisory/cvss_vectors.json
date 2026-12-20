@@ -1,0 +1,140 @@
+{
+ "library": "cvss 3.6",
+ "valid": {
+  "AV:N/AC:L/Au:N/C:C/I:C/A:C": {
+   "version": "2.0",
+   "scores (base, temporal, environmental)": [
+    10.0,
+    null,
+    null
+   ]
+  },
+  "AV:L/AC:H/Au:M/C:N/I:P/A:N/E:U/RL:OF/RC:C": {
+   "version": "2.0",
+   "scores (base, temporal, environmental)": [
+    0.8,
+    0.6,
+    null
+   ]
+  },
+  "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H": {
+   "version": "3.0",
+   "scores (base, temporal, environmental)": [
+    9.8,
+    9.8,
+    9.8
+   ],
+   "severities": [
+    "Critical",
+    "Critical",
+    "Critical"
+   ]
+  },
+  "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H": {
+   "version": "3.1",
+   "scores (base, temporal, environmental)": [
+    9.8,
+    9.8,
+    9.8
+   ],
+   "severities": [
+    "Critical",
+    "Critical",
+    "Critical"
+   ]
+  },
+  "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:H/I:H/A:H": {
+   "version": "3.1",
+   "scores (base, temporal, environmental)": [
+    9.9,
+    9.9,
+    10.0
+   ],
+   "severities": [
+    "Critical",
+    "Critical",
+    "Critical"
+   ]
+  },
+  "CVSS:3.1/AV:P/AC:H/PR:H/UI:R/S:U/C:N/I:N/A:N": {
+   "version": "3.1",
+   "scores (base, temporal, environmental)": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "severities": [
+    "None",
+    "None",
+    "None"
+   ]
+  },
+  "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/E:P/RL:O/RC:C/CR:H/MAV:A": {
+   "version": "3.1",
+   "scores (base, temporal, environmental)": [
+    9.8,
+    8.8,
+    7.9
+   ],
+   "severities": [
+    "Critical",
+    "High",
+    "High"
+   ]
+  },
+  "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N": {
+   "version": "4.0",
+   "score": 9.3,
+   "severity": "Critical"
+  },
+  "CVSS:4.0/AV:N/AC:L/AT:P/PR:L/UI:A/VC:H/VI:L/VA:N/SC:L/SI:N/SA:N/E:P": {
+   "version": "4.0",
+   "score": 4.8,
+   "severity": "Medium"
+  },
+  "CVSS:4.0/AV:L/AC:H/AT:N/PR:H/UI:P/VC:N/VI:N/VA:N/SC:N/SI:N/SA:N": {
+   "version": "4.0",
+   "score": 0.0,
+   "severity": "None"
+  }
+ },
+ "invalid": {
+  "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H": {
+   "error": "CVSS3MandatoryError: Missing mandatory metrics \"A\""
+  },
+  "CVSS:3.1/AV:X/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H": {
+   "error": "CVSS3MalformedError: Unknown value \"X\" in field \"AV:X\""
+  },
+  "CVSS:3.1/AV:N/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H": {
+   "error": "CVSS3MalformedError: Duplicate metric \"AV\""
+  },
+  "CVSS:3.2/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H": {
+   "error": "CVSS3MalformedError: Malformed CVSS3 vector \"CVSS:3.2/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H\" is missing mandatory prefix or uses unsupported CVSS version"
+  },
+  "cvss:3.1/av:n/ac:l/pr:n/ui:n/s:u/c:h/i:h/a:h": {
+   "error": "CVSS2MalformedError: Unknown metric \"cvss\" in field \"cvss:3.1\""
+  },
+  "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H/": {
+   "error": "CVSS3MalformedError: Malformed CVSS3 vector, trailing \"/\""
+  },
+  "CVSS:4.0/AV:N/AC:L/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N": {
+   "error": "CVSS4MandatoryError: Missing mandatory metrics \"AT\""
+  },
+  "CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:N/VC:H/VI:H/VA:H/SC:N/SI:N/SA:N/E:Z": {
+   "error": "CVSS4MalformedError: Invalid metric value in CVSS4 vector \"E:Z\""
+  },
+  "AV:N/AC:L/Au:N/C:C/I:C": {
+   "error": "CVSS2MandatoryError: Missing mandatory metrics \"A\""
+  },
+  "AV:N/AC:L/Au:N/C:C/I:C/A:X": {
+   "error": "CVSS2MalformedError: Unknown value \"X\" in field \"A:X\""
+  },
+  "9.8": {
+   "error": "CVSS2MalformedError: Malformed CVSS2 field \"9.8\""
+  },
+  "": {
+   "error": "CVSS2MalformedError: Malformed CVSS2 vector, vector is empty"
+  }
+ },
+ "not as labelled": []
+}
