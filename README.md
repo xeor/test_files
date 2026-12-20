@@ -239,6 +239,7 @@ Folders starting with `_` hold metadata used to generate the files next to them:
     - `gapless/` - `_script/container.sh sound python3 _script/container_build.py gapless`: one 4 s chirp split at 2.000 s as MP3, AAC (M4A) and Opus; decoded lengths and join error in `expected.json` (ffmpeg 7.1 ignores the end of the AAC `elst`: 256 extra samples, ffmpeg 9.1 trims it)
   - `length/` - 440 Hz sine: 0 s, 100 ms, 1 s, 10 s
   - `metadata/` - ID3v2.4 + ID3v1 and ID3v2.3 with cover, FLAC and Ogg Vorbis comments, iTunes tags with cover, RIFF INFO, ID3v2.4 chapters (CTOC/CHAP) with unsynced and synced lyrics (USLT/SYLT)
+    - `_script/container.sh sound python3 _script/container_build.py riff`: BWF with `bext` (timecode 10:00:00:00, loudness) and `iXML`, WAV with 3 cue points and `labl` labels
   - `playlist/` - M3U, extended M3U8 (UTF-8 titles), PLS, XSPF; hostile M3U with path traversal, `file://`, cloud metadata URL, UNC and SMB paths, `C:\con\con`
   - `sample_format/` - WAV as u8, s16, s24, s32, f32, f64, mu-law, A-law, IMA/MS ADPCM; 8, 22.05, 48, 96, 192 kHz
   - `speech/` - `_script/container.sh sound python3 _script/container_build.py speech`, text and timings in `expected.json`: one sentence in English and Norwegian (espeak-ng) clean, white noise at 10 dB SNR, 8 kHz G.711 telephone, word by word with exact word timings; two English speakers taking turns (diarisation truth)

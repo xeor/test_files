@@ -59,5 +59,42 @@
   },
   "ReplayGain 2 reference": "-18 LUFS",
   "R128_TRACK_GAIN": "Q7.8 dB relative to -23 LUFS"
+ },
+ "bwf_bext_ixml_timecode_10h.wav": {
+  "ffprobe tags": {
+   "comment": "test_files BWF description",
+   "encoded_by": "test_files",
+   "originator_reference": "TF-BWF-0001",
+   "date": "2013-06-24",
+   "creation_time": "12:00:00",
+   "time_reference": "1728000000",
+   "coding_history": "A=PCM,F=48000,W=16,M=mono,T=test_files\r\n"
+  },
+  "duration": "2.000000",
+  "bext": {
+   "TimeReference": 1728000000,
+   "timecode": "10:00:00:00",
+   "version": 2,
+   "LoudnessValue": -23.0
+  },
+  "iXML": "project test_files, scene 1A, take 3"
+ },
+ "wav_cue_points_3_labels.wav": {
+  "ffprobe tags": {},
+  "duration": "2.000000",
+  "cue points (sample, label)": [
+   [
+    0,
+    "start"
+   ],
+   [
+    24000,
+    "half a second"
+   ],
+   [
+    72000,
+    "one and a half"
+   ]
+  ]
  }
 }
