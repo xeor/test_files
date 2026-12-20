@@ -1,0 +1,20 @@
+From: Test Files Ed25519 <ed25519@test-files.example>
+To: Test Files RSA 3072 <rsa3072@test-files.example>
+Subject: Inline PGP clearsigned
+Date: Sat, 19 Dec 2026 00:00:00 +0000
+Message-ID: <openpgp-6@test-files.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=us-ascii
+
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Inline PGP: the body is clearsigned text.
+-----BEGIN PGP SIGNATURE-----
+
+iK0EARYKAFUWIQTsFkrrKGq72IjHIS+8xsAAMGEUCAUCayXJABsUgAAAAAAEAA5t
+YW51MiwyLjUrMS4xMiwzLDIbHGVkMjU1MTlAdGVzdC1maWxlcy5leGFtcGxlAAoJ
+ELzGwAAwYRQI5okBAKTyMIFg6WjTtmIL1yrlhad0Gz6ooPM5ceVge3AW85TYAQDP
+sixLC0bfAjy0CLV+b8nYlaZ/DO7KoiRTypFCBxzbDg==
+=g8hp
+-----END PGP SIGNATURE-----

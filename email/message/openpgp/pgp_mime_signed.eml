@@ -1,0 +1,30 @@
+From: Test Files Ed25519 <ed25519@test-files.example>
+To: Test Files RSA 3072 <rsa3072@test-files.example>
+Subject: PGP/MIME signed
+Date: Sat, 19 Dec 2026 00:00:00 +0000
+Message-ID: <openpgp-1@test-files.example>
+MIME-Version: 1.0
+Content-Type: multipart/signed; micalg=pgp-sha512; protocol="application/pgp-signature"; boundary="signed-1"
+
+This is an OpenPGP/MIME signed message (RFC 4880 and 3156)
+--signed-1
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+Signed with the Test Files Ed25519 key. Bl=C3=A5b=C3=A6r.
+
+--signed-1
+Content-Type: application/pgp-signature; name="signature.asc"
+Content-Description: OpenPGP digital signature
+Content-Disposition: attachment; filename="signature.asc"
+
+-----BEGIN PGP SIGNATURE-----
+
+iK0EABYKAFUWIQTsFkrrKGq72IjHIS+8xsAAMGEUCAUCayXJABsUgAAAAAAEAA5t
+YW51MiwyLjUrMS4xMiwzLDIbHGVkMjU1MTlAdGVzdC1maWxlcy5leGFtcGxlAAoJ
+ELzGwAAwYRQIyIYBALROxrmzFHBiLPXKIaEARSsNUtGPcaD8M+ps4grvduTwAQCr
+cE89W+2R/fhiATtlr7JQOeS8/kq3VgRq57HeFxAeDg==
+=40nP
+-----END PGP SIGNATURE-----
+
+--signed-1--

@@ -1,0 +1,29 @@
+From: Test Files Ed25519 <ed25519@test-files.example>
+To: Test Files RSA 3072 <rsa3072@test-files.example>
+Subject: Inline PGP encrypted
+Date: Sat, 19 Dec 2026 00:00:00 +0000
+Message-ID: <openpgp-7@test-files.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=us-ascii
+
+-----BEGIN PGP MESSAGE-----
+
+hQGMA6zFMic5ah2UAQv+Jz+UVXvd+kmt4/cObumXmopeDkkGnJASUhoGukZCAAcP
+BFiM+Q1kVaa0UNg7gAIsZKYOmy36JdptDNAcvXQih9O2e0vI9WczwhDngbliQZ9j
+AOPH5IT0oXJ/BjYeQTDiU1u8SWw1Pb8WMps/05lhXdafMaj9DPt/2XYo7nZEfQg3
+dO3+xLsqNIeELy/Hy7sfIFDQOQOHa4yGkzOTvSldwXEHc4wMNyQxC6bTSTOq2QKK
+h7mslkXEeLrKo8cCUj1zvaEsR0JhVjbRGgKUFzuF0Il9NAFXklfvIeOzmCfaN7sO
+xCFiFWhDkl71hkfYdagYg3Hnokmg7vds7Ko9h9HKvyKdSsaQ8ort0oxIt/fE58hu
+T6jHo+6cvCaMuZ+VVcGGcwnuZplMPFPthsdURKel+y7LJaK/l6OQjvaUZjH9SiIe
+WggJGWIMqSXlDbTKRE7kASM3T9VNurL1UwlUNvnwTsj1vF93jegj1t6aRAkvk6d8
+V95Wg822UFcbjMf/Lf0mhF4DWSH9w77Kkt8SAQdAEa65JfuAtd6SjDAUscO4qzNo
+0mk9LVjPoB360dZ4u38wnQ7RKfLyNzkRlzlKSuEoB+w7uJC6VK6ZEOhlw6rs/6l+
+cd2ILan4j0xzOAbCM1q/0sBjAeEdrtTCjfuWQUzIdf83w+3e3+M6wyeM8+NItIBS
+0IQg83Cr+UdR8Zy/SiXs7y2yegT4Rp+ZYu4nBUcKiks295FLqWpTj8FjsG2hyM3W
+EFCHmEbM63qFEiNeLyGM69vCHzJeW47ghLhfIy47KJL0+wx5DZYgm6iorS3UtJeV
+XxxipICp0CZzcGtSmw2/J+hfl01Ly6yclTEhXkDhvWpklSbH7Jns3vBWgWg+Ogbh
+i2ZI5GM01WQkGKLJICYClD4SdHN3f2+ExcYCwpa7vh+bg/7Ub1Ln8zh8+CTZk/Va
+ZLKi16Tfom6DjjUzabaJEPmyAxgF48n15fXSnlvtAgj8YZjVfij356rzXjZkS775
+7SeFtJWguecYzKEVZU2xTumyYH5u
+=U6U6
+-----END PGP MESSAGE-----

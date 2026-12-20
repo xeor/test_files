@@ -1,0 +1,19 @@
+From: Test Files Ed25519 <ed25519@test-files.example>
+To: Test Files RSA 3072 <rsa3072@test-files.example>
+Subject: Autocrypt
+Date: Sat, 19 Dec 2026 00:00:00 +0000
+Message-ID: <openpgp-8@test-files.example>
+MIME-Version: 1.0
+Autocrypt: addr=ed25519@test-files.example; prefer-encrypt=mutual; keydata=
+ mDMEayWT6BYJKwYBBAHaRw8BAQdAtVJhkoniE0QhZVuNxW44JS1u9Hm+g4gf01cuVl3Gq4C0L1Rl
+ c3QgRmlsZXMgRWQyNTUxOSA8ZWQyNTUxOUB0ZXN0LWZpbGVzLmV4YW1wbGU+iK4EExYKAFYWIQTs
+ FkrrKGq72IjHIS+8xsAAMGEUCAUCayWT6BsUgAAAAAAEAA5tYW51MiwyLjUrMS4xMiwzLDICGwMF
+ CwkIBwICIgIGFQoJCAsCAxYCAQIeBwIXgAAKCRC8xsAAMGEUCPW7AP49jT/88m9i/d7mqTQkgLor
+ 2P4i/tIzglGeMIvr5pYlgQEA/tfvbUQIGw1fW8iOigzY/rVpOWBQLJpz2PqbOIsaRQ24OARrJZPo
+ EgorBgEEAZdVAQUBAQdALsAghllx+iw30uYD1lFcDPKxppprB5ml4bBle/sRTEADAQgHiJQEGBYK
+ ADwWIQTsFkrrKGq72IjHIS+8xsAAMGEUCAUCayWT6BsUgAAAAAAEAA5tYW51MiwyLjUrMS4xMiwz
+ LDICGwwACgkQvMbAADBhFAjcLQEA1zqyQaDJcwzZAY33grVudZbSEzL91xFu1wBMJbFTIHMBAOP8
+ UIXeaVMwPeGBKCYglr4lPEZAmaM8BGkW243QZi4L
+Content-Type: text/plain; charset=us-ascii
+
+The Autocrypt header carries the minimal Ed25519 public key.

@@ -1,0 +1,45 @@
+From: <ed25519@test-files.example>
+To: Test Files RSA 3072 <rsa3072@test-files.example>
+Subject: Autocrypt Setup Message
+Date: Sat, 19 Dec 2026 00:00:00 +0000
+Message-ID: <openpgp-9@test-files.example>
+MIME-Version: 1.0
+Autocrypt-Setup-Message: v1
+Content-Type: multipart/mixed; boundary="setup-9"
+
+--setup-9
+Content-Type: text/plain; charset=us-ascii
+
+This message contains all information to transfer your Autocrypt settings.
+--setup-9
+Content-Type: application/autocrypt-setup
+Content-Disposition: attachment; filename="autocrypt-setup-message.html"
+
+<html><body><p>This is the Autocrypt Setup File used to transfer settings and keys between clients.</p>
+<pre>
+-----BEGIN PGP MESSAGE-----
+Passphrase-Format: numeric9x4
+Passphrase-Begin: 12
+
+jA0EBwMI6N/ZT8hgmcb/0ukBWdYrgEFTPeC303qceNdu7S+n7gXP4FKj9BYr3+o1
+h6vU5zz9IHt8Jhb2O7AKs5Sn7U4zjl5KnhshbIIv4admAybewWxEwJeEw0M02hhL
+T7Kujfe3nTPB5x1emR2x7vOC5GppVOO7q4iB7uUl3h9dcgPsHG55SXtC34RE5jh5
+hDZB63BXcYB32YPdNQGqGNHsBZhlyBI06Hvx4c9S7OXhA1yO9poIjvIfRzB94cgs
+9nutWefaDgmeaSvCJ5mkLwbl5Cr5XFb2ac2ErN0jsSzV3m0Z1YtvUSLssQ9PpitQ
+aFo7i3387nnCRN3OEAOxRSK1bV9mcRS24LOAyhy13EK3k7ftmNp1+sS8EefMzG8H
+3c0l3m80U5DP/eDmN8GgWwu2WRwGIQoZgrsu5Ll/ZcYcr8TuF3nPq6JD4hzyit8p
+36dXlXp4Dj05T9Yqv8iLlmiAU/MPuZ5orj4sfzTNHNVWhqfRkB1xaKJkITwg+OC1
+fL0bRmQyqrbE/+2hq1dRftg53Nt5R9vlcLHB3vztstmu5a6Lf7YMWMH0NMT/I6P9
+eZRYG+Mp6jO/73IovaG7ynmjhDZUGev3+cGLiXijYqYTvNRPqxXrC/LU0YGpFJCS
+/s4l212bq+M+2TEvglzhdB4HELmNhe/cYwxg87onpZ7DGXPF5EJ0w2vyShcSALfI
+JsBwS/ns0TA/igw0heNQHPoIJPW8jXFUODEBCxS6MfzWqwGVe0JlnnC3WrTt7NTz
+D/FPRo36O4Jc6ggchEBqmZ4VFZ4OY1dVCVTL/3NL4v/vhBPY9sJbGTH89MCZaPoC
+lQSiNUpRocL9uQTbcB9gYrQqHJGfM0+vMq6wU/SqQDTKm0VaDbLQLrUVlpooF31e
+Xz9PJ4r0OXkjExeeEPSlQIH2OdeE6uYN6sejduXNN0eBp2VezsuVdFnfaACvt9uI
+g1ex7AEd0GeTDtrvGfEMEa4A+61acKREljku3X3cy9gg46UawDyyqmvF8IXyNtDu
+Rh1diZLAvaF5Z2oYf6nAX5Ovm1pIW4Af5Q0+sZJpgqXL3HqC0U8nrTKAzWXycDtc
+V4r8otXW71IYlgu1fZHNn+ZFcA==
+=jayt
+-----END PGP MESSAGE-----
+</pre></body></html>
+--setup-9--

@@ -1,0 +1,46 @@
+From: Test Files Ed25519 <ed25519@test-files.example>
+To: Test Files RSA 3072 <rsa3072@test-files.example>
+Subject: ...
+Date: Sat, 19 Dec 2026 00:00:00 +0000
+Message-ID: <openpgp-4@test-files.example>
+MIME-Version: 1.0
+Content-Type: multipart/encrypted; protocol="application/pgp-encrypted"; boundary="encrypted-4"
+
+This is an OpenPGP/MIME encrypted message (RFC 4880 and 3156)
+--encrypted-4
+Content-Type: application/pgp-encrypted
+Content-Description: PGP/MIME version identification
+
+Version: 1
+
+--encrypted-4
+Content-Type: application/octet-stream; name="encrypted.asc"
+Content-Description: OpenPGP encrypted message
+Content-Disposition: inline; filename="encrypted.asc"
+
+-----BEGIN PGP MESSAGE-----
+
+hQGMA6zFMic5ah2UAQwAoFFoh4TEY0LHfJWs+mn9v7DOKvT/KowfsbFBrglk1CHv
+T2vyaTixVW8ppJwd2nyc813buIipSOYVJazcPj7cO0nUeoC3tVyBzyJa/Xd/Jj3p
+nlVsIGqzjjMqPPsBVGyUK9WVlkCQ++zGScvWLe6rFk0O6zC5mDcOnGlaSvrptWTT
+xL2ugskcvzkYeV6dSWqSsNVr+NWp6NZV2kHBaPKmv3v17vLUF64sd80Y4zL2CNG0
+Es91e6kPRy5h/LLJouZ1gGNTj3B6KZVaYPloCarzEAapvJVCglb+jJwLlO2Haw8J
+SOa+w2gzysWGxfZHfl8/DhTi2nsVyX5E+I0LzhXuL/kb8Pw2AObaws5sHu/2Kvs2
+1mSesogUpaEp6V2LcnVoNMINvXnK+pzZunrZwNyHQcjGUA6DF+hYIZlXSmTBgHsV
+Jyg0I4q8y1f7BnN+C+Ra1zsRKPJfR+WAyEuVBa7vIYmJ0dYzdr9qTinZQoY054y2
+GQr2WyueL2P6Av4ZHfBahF4DWSH9w77Kkt8SAQdAgXNAKY9prbEGLPgbn2buh4nb
+JM1VnKdgdlEDwtGUPjgwUyTJWC95xCSLp76t56y2zpxZ5QjNjm8L+NnksvpYYvl2
+sNLfliseKgjCUP3WV0T/0sDwAd19eqBKg9hoy8AI+lZxBND7EXe9ozve/DQS0hXZ
+nWic0dpTHB/Fb4L4ziMcM7mzQamm4+d2ZcVtPKF+fmZ43f/WcheSgGPamPMjqdQQ
+WIbxVPeManABj0DI/mTPI2j//3cctq5C5YgBgrshAAINe16C6JvtMLV6LwvT9ky8
+ngEjUyBSN13s+Kra3PWRyCheZBtyCo3yorxwbMI3C8RZoSQjYX4JKiemQkUEdB+U
+unB1niFFmvOR7k5Q6hqLAg6QXP+gL7bZUHC7MQ5ytXRU+1T/BAJQjpfAakLo11iR
+Q7HdQzHbYu7TVrXiAxQ8ICK1nM3eJkptvT7GwVh2K5Wo6QpJBS6TtcVjbA1YdWW8
+pfS1ro6hFvrrN+e/L9DoOdk6GHdqS0uuIqW4HYo9KQdWwJfvG6SyIuHwgVhh+MaL
+KGeo43Ul0RSIEZgaSZ2u85GRH/4woDH/CK5322tD6396MLrj9zWgs4QO2e2R7BHB
+qxXvwF0K5sC4nH7qgHH7lqKRm888wuOSIvtE0BSKEdBxZQW86t6E/Sk18NQYcYUP
+w3AbWt0fA4RUFffA/osWZHOe
+=LX05
+-----END PGP MESSAGE-----
+
+--encrypted-4--

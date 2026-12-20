@@ -1,4 +1,4 @@
-# GnuPG 2.5 for LibrePGP Kyber keys; distros ship 2.4. Run: _script/container.sh crypto/openpgp
+# GnuPG 2.5 for LibrePGP Kyber keys; distros ship 2.4; python3 for email/_script/openpgp_mail.py. Run: _script/container.sh crypto/openpgp
 FROM --platform=$BUILDPLATFORM docker.io/library/debian:trixie-slim AS build
 RUN apt-get update && apt-get install -y --no-install-recommends build-essential bzip2 ca-certificates curl zlib1g-dev \
  && rm -rf /var/lib/apt/lists/*
@@ -31,6 +31,7 @@ RUN set -eu; \
     make install
 
 FROM --platform=$BUILDPLATFORM docker.io/library/debian:trixie-slim
+RUN apt-get update && apt-get install -y --no-install-recommends python3 && rm -rf /var/lib/apt/lists/*
 COPY --from=build /usr/local /usr/local
 RUN ldconfig && gpg --version | head -1
 CMD ["sh", "_script/openpgp.sh"]

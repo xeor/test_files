@@ -1,0 +1,46 @@
+From: Test Files Ed25519 <ed25519@test-files.example>
+To: Test Files RSA 3072 <rsa3072@test-files.example>
+Subject: ...
+Date: Sat, 19 Dec 2026 00:00:00 +0000
+Message-ID: <openpgp-5@test-files.example>
+MIME-Version: 1.0
+Content-Type: multipart/encrypted; protocol="application/pgp-encrypted"; boundary="encrypted-5"
+
+This is an OpenPGP/MIME encrypted message (RFC 4880 and 3156)
+--encrypted-5
+Content-Type: application/pgp-encrypted
+Content-Description: PGP/MIME version identification
+
+Version: 1
+
+--encrypted-5
+Content-Type: application/octet-stream; name="encrypted.asc"
+Content-Description: OpenPGP encrypted message
+Content-Disposition: inline; filename="encrypted.asc"
+
+-----BEGIN PGP MESSAGE-----
+
+hQGMA6zFMic5ah2UAQwAsON4r5GfSblQQ7MbTzztX0N9w7jZUTNQR9SRcCyLgSh+
+rsE7m3QEkkxqw2bFrE1GPedxh8o14EpiFP4NXBLL+4F7wNvX4oIRK1GIiEbtFjYU
+jKvBchny6qbFH9/wmW4BBQZPYcCxOZHTB9wFLFTS1db2ZVd6+D/R77ulTaDJ62bP
+2UFcHG6By2lgJHiiVM1x8gsIgX42kNOgUaQVlRQ2qYJZ3xxYLdJiomX7WPbOFbb4
+l5D+kkq3V0HBUI8nCxKUof6FhCqgRaSWSrwEW2G2MWd/qViumjUEGxgHS7fKsPTp
+7DXsJ0KOmqfX5yTO5GSbGlkM1Zgg0qtLJr52JvP5AfrcUKBKJmoHGg8xxJL/4oqn
+vBwCG4ogRxci+BZ7h6DlKjv3aKSa4Uo96fNK5nOIdBhwWHM4/NlvpkUCSrdtF2W+
+GYTX+pmwC0/I6PFCKwXJylhYRborgXMVtFzwT/WP+jvP9ybO1hTDwPx/X62yz/YU
+e/uiDW3yzgAIJ9Niyyr1hF4DWSH9w77Kkt8SAQdA8Q6YkywEU08JWjRGThTbuCNw
+JsZM4Qn+i8vYd7kQLSAwUv4nj+UlixfcYXod8PX+srlTrkhMQorNdb1iOBRuR/ks
+NqZbdVl5WFx2X2JucpqY1MD6AQkCELWQqUxOeBPxodei+SD8CH9hqV/wQsnbh9rz
+3QhVMHIo4dRDNbFy+PUpwM+evrfcGrPHREuxiLlITDU7vAA/moIGtGDsy5fy5Tsg
+wJSS/EIxaIb+qjJxtbyssxpwM5GrQYF0GljmJOoDcKrC8MKmANGL3YXM7bEExxD6
+OoVCW549td9WEbUNL8dmMZ2+cS1Xko7mHIYaYLhmXAgOOSONGduDuwuRggpUXUhR
+zZQ/zd5s0gCTRnqGU+149u6YN9N3bUO8yEi+XBMVhvwFWtz2M100bYNR49HEgcDC
+c+3cUPew5EdsRdiJcJLNT1OgQcGbInIFEIbtrcqczySR1kpnJYQYFBNZ1ahV97pD
++78MUPwgsZ/8PcLAZFi1eEVSSiG441oAsvD3N6jT7c1vPGdpbjr+kBc798bJe99Q
+aWbCp23bu3CPBiWqbkMWEDq/csJloZKR/knjyNLYNX7fZqIpnXxy001v1kuzC5LC
+DIlkCg5tlFXIRxA+dRkqZrH9VKDs3z29l0F9IVnpvgXeIj9uwJKqRTc40dTkVNhC
+sLaQ/ux4C0/7aZNAo5JXSlcmjKjhCnCa59twBw==
+=QTkK
+-----END PGP MESSAGE-----
+
+--encrypted-5--

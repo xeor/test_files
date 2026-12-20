@@ -1,0 +1,116 @@
+{
+ "gnupg": "gpg (GnuPG) 2.5.25",
+ "autocrypt setup code": "1234-5678-9012-3456-7890-1234-5678-9012-3456",
+ "pgp_mime_signed.eml": {
+  "what": "multipart/signed, Ed25519, micalg=pgp-sha512",
+  "gpg": {
+   "exit": 0,
+   "status": [
+    "GOODSIG BCC6C00030611408 Test Files Ed25519 <ed25519@test-files.example>"
+   ]
+  }
+ },
+ "pgp_mime_signed_body_modified.eml": {
+  "what": "pgp_mime_signed.eml with one byte of the signed part changed: BAD signature",
+  "gpg": {
+   "exit": 1,
+   "status": [
+    "BADSIG BCC6C00030611408 Test Files Ed25519 <ed25519@test-files.example>"
+   ]
+  }
+ },
+ "pgp_mime_signed_uid_not_from.eml": {
+  "what": "good signature from ed25519@test-files.example, From is ceo@example.com",
+  "gpg": {
+   "exit": 0,
+   "status": [
+    "GOODSIG BCC6C00030611408 Test Files Ed25519 <ed25519@test-files.example>"
+   ]
+  }
+ },
+ "pgp_mime_signed_encrypted.eml": {
+  "what": "multipart/encrypted, signed inside, protected headers (outer Subject \"...\"), SEIPDv1 (MDC), readable by RFC 4880/9580 clients",
+  "gpg": {
+   "exit": 0,
+   "status": [
+    "ENC_TO ACC53227396A1D94 1 0",
+    "ENC_TO 5921FDC3BECA92DF 18 0",
+    "BEGIN_DECRYPTION",
+    "DECRYPTION_INFO 2 9 0 0",
+    "GOODSIG BCC6C00030611408 Test Files Ed25519 <ed25519@test-files.example>",
+    "DECRYPTION_OKAY",
+    "GOODMDC"
+   ]
+  }
+ },
+ "pgp_mime_signed_encrypted_librepgp_ocb.eml": {
+  "what": "multipart/encrypted, signed inside, protected headers (outer Subject \"...\"), LibrePGP OCB packet (tag 20), gpg 2.5 default for these keys",
+  "gpg": {
+   "exit": 0,
+   "status": [
+    "ENC_TO ACC53227396A1D94 1 0",
+    "ENC_TO 5921FDC3BECA92DF 18 0",
+    "BEGIN_DECRYPTION",
+    "DECRYPTION_INFO 0 9 2 0",
+    "GOODSIG BCC6C00030611408 Test Files Ed25519 <ed25519@test-files.example>",
+    "DECRYPTION_OKAY",
+    "GOODMDC"
+   ]
+  }
+ },
+ "inline_pgp_clearsigned.eml": {
+  "what": "text/plain body is a clearsigned message",
+  "gpg": {
+   "exit": 0,
+   "status": [
+    "GOODSIG BCC6C00030611408 Test Files Ed25519 <ed25519@test-files.example>"
+   ]
+  }
+ },
+ "inline_pgp_encrypted.eml": {
+  "what": "text/plain body is an armored signed+encrypted message (SEIPDv1)",
+  "gpg": {
+   "exit": 0,
+   "status": [
+    "ENC_TO ACC53227396A1D94 1 0",
+    "ENC_TO 5921FDC3BECA92DF 18 0",
+    "BEGIN_DECRYPTION",
+    "DECRYPTION_INFO 2 9 0 0",
+    "GOODSIG BCC6C00030611408 Test Files Ed25519 <ed25519@test-files.example>",
+    "DECRYPTION_OKAY",
+    "GOODMDC"
+   ]
+  }
+ },
+ "autocrypt_header.eml": {
+  "what": "Autocrypt header, prefer-encrypt=mutual, export-minimal key",
+  "gpg": null
+ },
+ "autocrypt_setup_message.eml": {
+  "what": "Autocrypt Setup Message: secret key (still p4ssw0rd protected) symmetric-encrypted with setup code 1234-5678-9012-3456-7890-1234-5678-9012-3456",
+  "gpg": {
+   "exit": 0,
+   "status": [
+    "BEGIN_DECRYPTION",
+    "DECRYPTION_INFO 2 7 0 0",
+    "DECRYPTION_OKAY",
+    "GOODMDC"
+   ]
+  }
+ },
+ "efail_direct_exfiltration.eml": {
+  "what": "EFAIL (2018) direct exfiltration: unclosed img src in an HTML part before the ciphertext; a vulnerable client puts the plaintext in the URL; SEIPDv1",
+  "gpg": {
+   "exit": 0,
+   "status": [
+    "ENC_TO ACC53227396A1D94 1 0",
+    "ENC_TO 5921FDC3BECA92DF 18 0",
+    "BEGIN_DECRYPTION",
+    "DECRYPTION_INFO 2 9 0 0",
+    "GOODSIG BCC6C00030611408 Test Files Ed25519 <ed25519@test-files.example>",
+    "DECRYPTION_OKAY",
+    "GOODMDC"
+   ]
+  }
+ }
+}
