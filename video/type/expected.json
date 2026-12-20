@@ -31,5 +31,44 @@
    }
   },
   "note": "AUDIO_TS is empty and not stored (git keeps no empty dirs)"
+ },
+ "testsrc_320x240_2s_avif_image_sequence.avif": {
+  "what": "AVIF image sequence (avis brand) of the same 2 s testsrc2 as testsrc_320x240_2s_av1_opus.mp4",
+  "ffprobe": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_name": "av1",
+     "r_frame_rate": "1/1",
+     "nb_read_frames": "1"
+    },
+    {
+     "codec_name": "av1",
+     "r_frame_rate": "25/1",
+     "nb_read_frames": "50"
+    }
+   ],
+   "format": {
+    "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+    "duration": "2.000000"
+   }
+  },
+  "ffprobe of the AV1 MP4": {
+   "programs": [],
+   "stream_groups": [],
+   "streams": [
+    {
+     "codec_name": "av1",
+     "r_frame_rate": "25/1",
+     "nb_read_frames": "50"
+    }
+   ],
+   "format": {
+    "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+    "duration": "2.000000"
+   }
+  },
+  "file": "ISO Media, AVIF Image Sequence"
  }
 }
