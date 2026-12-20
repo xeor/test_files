@@ -74,5 +74,11 @@
   "IDR slices (NAL 5)": 1,
   "recovery point SEI present": true,
   "reading": "one IDR, later I-frames are non-IDR with recovery points: open GOP"
+ },
+ "av1_film_grain_synthesis_8.mp4": {
+  "encoder": "SVT-AV1 film-grain=8 (denoise, then grain parameters in the sequence)",
+  "ffprobe frame 0 side data with -export_side_data film_grain": [
+   "Film grain parameters"
+  ]
  }
 }
