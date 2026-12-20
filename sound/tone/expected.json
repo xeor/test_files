@@ -7,5 +7,19 @@
    "LRA": "0.0 LU",
    "Peak": "-23.0 dBFS"
   }
+ },
+ "ultrasonic_30khz_at_96khz_1s.wav": {
+  "signal": "30 kHz sine, amplitude 0.5, 96 kHz; inaudible, aliases to 18 kHz if resampled to 48 kHz without filtering",
+  "ffmpeg astats": [
+   "DC offset: 0.000000",
+   "Peak level dB: -6.020335"
+  ]
+ },
+ "dc_offset_plus_0.25_sine_440hz_1s.wav": {
+  "signal": "440 Hz sine amplitude 0.5 plus DC 0.25 (peak 0.75, trough -0.25)",
+  "ffmpeg astats": [
+   "DC offset: 0.250008",
+   "Peak level dB: -2.498510"
+  ]
  }
 }
