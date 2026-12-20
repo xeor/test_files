@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.2" baseProfile="tiny-ps" viewBox="0 0 64 64">
+  <title>Test Files</title>
+  <rect width="64" height="64" fill="#1e5aa8"/>
+  <path d="M12 14h40v8H36v28h-8V22H12z" fill="#ffffff"/>
+</svg>

@@ -1,0 +1,23 @@
+Dec 18 09:13:58 mail postfix/smtpd[2201]: connect from attacker.example.invalid[203.0.113.66]
+Dec 18 09:13:59 mail postfix/smtpd[2201]: warning: attacker.example.invalid[203.0.113.66]: SASL LOGIN authentication failed: UGFzc3dvcmQ6, sasl_username=john.doe@test-files.example
+Dec 18 09:14:00 mail postfix/smtpd[2201]: warning: attacker.example.invalid[203.0.113.66]: SASL LOGIN authentication failed: UGFzc3dvcmQ6, sasl_username=jane.doe@test-files.example
+Dec 18 09:14:01 mail postfix/smtpd[2201]: NOQUEUE: reject: RCPT from attacker.example.invalid[203.0.113.66]: 554 5.7.1 Service unavailable; Client host [203.0.113.66] blocked using zen.spamhaus.example; from=<bounce@example.invalid> to=<john.doe@test-files.example> proto=ESMTP helo=<attacker.example.invalid>
+Dec 18 09:14:01 mail postfix/smtpd[2201]: disconnect from attacker.example.invalid[203.0.113.66] ehlo=1 auth=0/2 mail=1 rcpt=0/1 quit=1 commands=3/6
+Dec 18 09:20:00 mail postfix/smtpd[2210]: connect from relay.test-files.example[192.0.2.10]
+Dec 18 09:20:00 mail postfix/smtpd[2210]: Anonymous TLS connection established from relay.test-files.example[192.0.2.10]: TLSv1.3 with cipher TLS_AES_256_GCM_SHA384 (256/256 bits)
+Dec 18 09:20:00 mail postfix/smtpd[2210]: 4cZ1wQ0x3Bz9vM: client=relay.test-files.example[192.0.2.10]
+Dec 18 09:20:00 mail postfix/cleanup[2211]: 4cZ1wQ0x3Bz9vM: message-id=<lorem-1@test-files.example>
+Dec 18 09:20:00 mail postfix/qmgr[1100]: 4cZ1wQ0x3Bz9vM: from=<jane.doe@test-files.example>, size=2048, nrcpt=1 (queue active)
+Dec 18 09:20:01 mail postfix/smtp[2212]: 4cZ1wQ0x3Bz9vM: to=<john.doe@example.org>, relay=mx.example.org[192.0.2.30]:25, delay=1.1, delays=0.1/0/0.5/0.5, dsn=2.0.0, status=sent (250 2.0.0 Ok: queued as 4cZ1x00000z1)
+Dec 18 09:20:01 mail postfix/qmgr[1100]: 4cZ1wQ0x3Bz9vM: removed
+Dec 18 09:25:00 mail postfix/pickup[1101]: 4cZ1wR2y4Cz8wN: uid=1000 from=<john.doe@test-files.example>
+Dec 18 09:25:00 mail postfix/cleanup[2211]: 4cZ1wR2y4Cz8wN: message-id=<lorem-2@test-files.example>
+Dec 18 09:25:00 mail postfix/qmgr[1100]: 4cZ1wR2y4Cz8wN: from=<john.doe@test-files.example>, size=1024, nrcpt=1 (queue active)
+Dec 18 09:25:30 mail postfix/smtp[2220]: 4cZ1wR2y4Cz8wN: to=<nobody@example.org>, relay=mx.example.org[192.0.2.30]:25, delay=30, delays=0/0/0.4/29, dsn=5.1.1, status=bounced (host mx.example.org[192.0.2.30] said: 550 5.1.1 <nobody@example.org>: Recipient address rejected: User unknown (in reply to RCPT TO command))
+Dec 18 09:25:30 mail postfix/bounce[2221]: 4cZ1wR2y4Cz8wN: sender non-delivery notification: 4cZ1wS4z5Dz7xP
+Dec 18 09:25:30 mail postfix/qmgr[1100]: 4cZ1wR2y4Cz8wN: removed
+Dec 18 09:30:00 mail postfix/pickup[1101]: 4cZ1wT6a6Fz6yQ: uid=1000 from=<john.doe@test-files.example>
+Dec 18 09:30:00 mail postfix/qmgr[1100]: 4cZ1wT6a6Fz6yQ: from=<john.doe@test-files.example>, size=1024, nrcpt=1 (queue active)
+Dec 18 09:30:05 mail postfix/smtp[2230]: Untrusted TLS connection established to backup.mx.test-files.example[192.0.2.25]:25: TLSv1.3 with cipher TLS_AES_256_GCM_SHA384 (256/256 bits)
+Dec 18 09:30:05 mail postfix/smtp[2230]: 4cZ1wT6a6Fz6yQ: to=<ops@test-files.example>, relay=backup.mx.test-files.example[192.0.2.25]:25, delay=5, delays=0/0/5/0, dsn=4.7.5, status=deferred (Server certificate not verified)
+Dec 18 09:35:00 mail postfix/anvil[1102]: statistics: max connection rate 12/60s for (smtp:203.0.113.66) at Dec 18 09:13:58

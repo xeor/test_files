@@ -1,0 +1,43 @@
+From: Abuse Desk <abuse@example.org>
+To: abuse@test-files.example
+Subject: FW: Password expires today
+Date: Sat, 19 Dec 2026 06:00:00 +0000
+Message-ID: <arf-1@example.org>
+MIME-Version: 1.0
+Content-Type: multipart/report; report-type=feedback-report; boundary="arf"
+
+--arf
+Content-Type: text/plain; charset=us-ascii
+
+A user marked this message as spam/phishing.
+
+--arf
+Content-Type: message/feedback-report
+
+Feedback-Type: abuse
+User-Agent: test-files/1.0
+Version: 1
+Original-Mail-From: <bounce@example.invalid>
+Original-Rcpt-To: <john.doe@example.org>
+Arrival-Date: Fri, 18 Dec 2026 09:14:00 +0000
+Source-IP: 203.0.113.66
+Reported-Domain: example.invalid
+Reported-URI: https://example.invalid/login
+
+--arf
+Content-Type: message/rfc822
+Content-Disposition: inline
+
+From: "test-files.example IT" <it@test-files.example>
+To: john.doe@example.org
+Subject: Password expires today
+Date: Fri, 18 Dec 2026 09:14:00 +0000
+Message-ID: <attack-1@example.invalid>
+Authentication-Results: mx.example.org; dkim=fail header.d=example.invalid; spf=fail smtp.mailfrom=example.invalid; dmarc=fail (p=reject) header.from=test-files.example
+Received: from attacker.example.invalid (attacker.example.invalid [203.0.113.66]) by mx.example.org; Fri, 18 Dec 2026 09:14:00 +0000
+MIME-Version: 1.0
+Content-Type: text/plain; charset=us-ascii
+
+Your password expires today. Keep it at https://example.invalid/login
+
+--arf--

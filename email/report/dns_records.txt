@@ -1,0 +1,9 @@
+; zone test-files.example; DKIM selector "test" is in message/dkim_dns_record.txt
+test-files.example.                 TXT "v=spf1 ip4:192.0.2.10 -all"
+_dmarc.test-files.example.          TXT "v=DMARC1; p=reject; sp=reject; adkim=r; aspf=r; fo=1; rua=mailto:dmarc@test-files.example; ruf=mailto:dmarc-forensic@test-files.example"
+_mta-sts.test-files.example.        TXT "v=STSv1; id=20261219T000000"
+_smtp._tls.test-files.example.      TXT "v=TLSRPTv1; rua=mailto:tlsrpt@test-files.example,https://tlsrpt.test-files.example/report"
+default._bimi.test-files.example.   TXT "v=BIMI1; l=https://test-files.example/bimi_logo_tiny_ps.svg; a=https://test-files.example/bimi_vmc.pem"
+mta-sts.test-files.example.         A   192.0.2.10
+mail.test-files.example.            A   192.0.2.10
+test-files.example.                 MX  10 mail.test-files.example.

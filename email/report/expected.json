@@ -1,0 +1,285 @@
+{
+ "dmarc_aggregate.xml": {
+  "what": "RFC 7489 aggregate: 120 aligned pass, 7 forwarded (SPF fail, DKIM pass), 42 from 203.0.113.66 rejected",
+  "parsedmarc 11.3.0": {
+   "report_type": "aggregate",
+   "policy": "reject",
+   "records": [
+    {
+     "ip": "192.0.2.10",
+     "count": 120,
+     "disposition": "none",
+     "dkim": "pass",
+     "spf": "pass",
+     "override": []
+    },
+    {
+     "ip": "198.51.100.25",
+     "count": 7,
+     "disposition": "none",
+     "dkim": "pass",
+     "spf": "fail",
+     "override": [
+      "forwarded"
+     ]
+    },
+    {
+     "ip": "203.0.113.66",
+     "count": 42,
+     "disposition": "reject",
+     "dkim": "fail",
+     "spf": "fail",
+     "override": []
+    }
+   ]
+  }
+ },
+ "example.org!test-files.example!1797552000!1797638399.xml.gz": {
+  "what": "the aggregate report gzip-compressed, receiver!domain!begin!end name",
+  "parsedmarc 11.3.0": {
+   "report_type": "aggregate",
+   "policy": "reject",
+   "records": [
+    {
+     "ip": "192.0.2.10",
+     "count": 120,
+     "disposition": "none",
+     "dkim": "pass",
+     "spf": "pass",
+     "override": []
+    },
+    {
+     "ip": "198.51.100.25",
+     "count": 7,
+     "disposition": "none",
+     "dkim": "pass",
+     "spf": "fail",
+     "override": [
+      "forwarded"
+     ]
+    },
+    {
+     "ip": "203.0.113.66",
+     "count": 42,
+     "disposition": "reject",
+     "dkim": "fail",
+     "spf": "fail",
+     "override": []
+    }
+   ]
+  }
+ },
+ "example.org!test-files.example!1797552000!1797638399.zip": {
+  "what": "the aggregate report zipped",
+  "parsedmarc 11.3.0": {
+   "report_type": "aggregate",
+   "policy": "reject",
+   "records": [
+    {
+     "ip": "192.0.2.10",
+     "count": 120,
+     "disposition": "none",
+     "dkim": "pass",
+     "spf": "pass",
+     "override": []
+    },
+    {
+     "ip": "198.51.100.25",
+     "count": 7,
+     "disposition": "none",
+     "dkim": "pass",
+     "spf": "fail",
+     "override": [
+      "forwarded"
+     ]
+    },
+    {
+     "ip": "203.0.113.66",
+     "count": 42,
+     "disposition": "reject",
+     "dkim": "fail",
+     "spf": "fail",
+     "override": []
+    }
+   ]
+  }
+ },
+ "dmarc_aggregate_report.eml": {
+  "what": "aggregate report as delivered to the rua address: application/zip body",
+  "parsedmarc 11.3.0": {
+   "report_type": "aggregate",
+   "policy": "reject",
+   "records": [
+    {
+     "ip": "192.0.2.10",
+     "count": 120,
+     "disposition": "none",
+     "dkim": "pass",
+     "spf": "pass",
+     "override": []
+    },
+    {
+     "ip": "198.51.100.25",
+     "count": 7,
+     "disposition": "none",
+     "dkim": "pass",
+     "spf": "fail",
+     "override": [
+      "forwarded"
+     ]
+    },
+    {
+     "ip": "203.0.113.66",
+     "count": 42,
+     "disposition": "reject",
+     "dkim": "fail",
+     "spf": "fail",
+     "override": []
+    }
+   ]
+  }
+ },
+ "dmarc_failure_report.eml": {
+  "what": "RFC 6591 DMARC failure report (auth-failure, dmarc) with the attack headers",
+  "parsedmarc 11.3.0": {
+   "report_type": "failure",
+   "feedback_type": "auth-failure",
+   "source_ip": "203.0.113.66",
+   "auth_failure": [
+    "dmarc"
+   ],
+   "delivery_result": "reject",
+   "reported_domain": "test-files.example",
+   "sample_headers_only": true
+  }
+ },
+ "arf_abuse_report.eml": {
+  "what": "RFC 5965 ARF abuse report with the whole message (phishing link to example.invalid)",
+  "parsedmarc 11.3.0": {
+   "report_type": "failure",
+   "feedback_type": "abuse",
+   "source_ip": "203.0.113.66",
+   "auth_failure": [
+    "dmarc"
+   ],
+   "delivery_result": "other",
+   "reported_domain": "example.invalid",
+   "sample_headers_only": false
+  }
+ },
+ "tls_rpt.json": {
+  "what": "RFC 8460 report: STS policy with expired-certificate and host-mismatch failures, a domain without policy",
+  "parsedmarc 11.3.0": {
+   "report_type": "smtp_tls",
+   "policies": [
+    {
+     "domain": "test-files.example",
+     "type": "sts",
+     "ok": 120,
+     "failed": 3,
+     "failures": [
+      "certificate-expired",
+      "certificate-host-mismatch"
+     ]
+    },
+    {
+     "domain": "lists.test-files.example",
+     "type": "no-policy-found",
+     "ok": 9,
+     "failed": 1,
+     "failures": [
+      "starttls-not-supported"
+     ]
+    }
+   ]
+  }
+ },
+ "tls_rpt.json.gz": {
+  "what": "the TLS-RPT report gzip-compressed",
+  "parsedmarc 11.3.0": {
+   "report_type": "smtp_tls",
+   "policies": [
+    {
+     "domain": "test-files.example",
+     "type": "sts",
+     "ok": 120,
+     "failed": 3,
+     "failures": [
+      "certificate-expired",
+      "certificate-host-mismatch"
+     ]
+    },
+    {
+     "domain": "lists.test-files.example",
+     "type": "no-policy-found",
+     "ok": 9,
+     "failed": 1,
+     "failures": [
+      "starttls-not-supported"
+     ]
+    }
+   ]
+  }
+ },
+ "tls_rpt_report.eml": {
+  "what": "TLS-RPT as delivered: multipart/report; report-type=tlsrpt with application/tlsrpt+gzip",
+  "parsedmarc 11.3.0": {
+   "report_type": "smtp_tls",
+   "policies": [
+    {
+     "domain": "test-files.example",
+     "type": "sts",
+     "ok": 120,
+     "failed": 3,
+     "failures": [
+      "certificate-expired",
+      "certificate-host-mismatch"
+     ]
+    },
+    {
+     "domain": "lists.test-files.example",
+     "type": "no-policy-found",
+     "ok": 9,
+     "failed": 1,
+     "failures": [
+      "starttls-not-supported"
+     ]
+    }
+   ]
+  }
+ },
+ "dns_records.txt": {
+  "what": "SPF, DMARC (rua, ruf), MTA-STS id, TLS-RPT, BIMI (l=, a= VMC URL, no VMC included)"
+ },
+ "bimi_logo_tiny_ps.svg": {
+  "what": "SVG Tiny PS: version 1.2, baseProfile tiny-ps, title, square viewBox, no x/y, scripts or external references"
+ },
+ "bimi_logo_not_tiny_ps.svg": {
+  "what": "fails Tiny PS: SVG 1.1 without baseProfile, no title, x/y, not square, external image, script"
+ },
+ "filter.sieve": {
+  "what": "RFC 5228 with fileinto, reject, envelope, variables, vacation, imap4flags, body",
+  "sievelib 1.7.0": {
+   "ok": true,
+   "commands": [
+    "require",
+    "if",
+    "if",
+    "if",
+    "if",
+    "if",
+    "vacation"
+   ]
+  }
+ },
+ "filter_broken.sieve": {
+  "what": "missing semicolon after fileinto, unknown tag on redirect",
+  "sievelib 1.7.0": {
+   "ok": false,
+   "error": "line 4: parsing error: unexpected token '}' found near '}'"
+  }
+ },
+ "postfix.log": {
+  "what": "syslog maillog: SASL brute force and RBL reject from 203.0.113.66, sent, bounced (with DSN), deferred on TLS verification (matches tls_rpt.json), anvil stats"
+ }
+}

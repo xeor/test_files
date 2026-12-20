@@ -1,0 +1,40 @@
+From: DMARC Failure Reports <dmarc-failures@example.org>
+To: dmarc-forensic@test-files.example
+Subject: FW: Password expires today
+Date: Sat, 19 Dec 2026 06:00:00 +0000
+Message-ID: <dmarc-failure-1@example.org>
+MIME-Version: 1.0
+Content-Type: multipart/report; report-type=feedback-report; boundary="ruf"
+
+--ruf
+Content-Type: text/plain; charset=us-ascii
+
+This is an authentication failure report for an email message received from IP 203.0.113.66 on Fri, 18 Dec 2026 09:14:00 +0000.
+
+--ruf
+Content-Type: message/feedback-report
+
+Feedback-Type: auth-failure
+User-Agent: test-files/1.0
+Version: 1
+Original-Mail-From: <bounce@example.invalid>
+Original-Rcpt-To: <john.doe@example.org>
+Arrival-Date: Fri, 18 Dec 2026 09:14:00 +0000
+Source-IP: 203.0.113.66
+Reported-Domain: test-files.example
+Authentication-Results: mx.example.org; dmarc=fail (p=reject) header.from=test-files.example
+Auth-Failure: dmarc
+Delivery-Result: reject
+
+--ruf
+Content-Type: text/rfc822-headers
+
+From: "test-files.example IT" <it@test-files.example>
+To: john.doe@example.org
+Subject: Password expires today
+Date: Fri, 18 Dec 2026 09:14:00 +0000
+Message-ID: <attack-1@example.invalid>
+Authentication-Results: mx.example.org; dkim=fail header.d=example.invalid; spf=fail smtp.mailfrom=example.invalid; dmarc=fail (p=reject) header.from=test-files.example
+Received: from attacker.example.invalid (attacker.example.invalid [203.0.113.66]) by mx.example.org; Fri, 18 Dec 2026 09:14:00 +0000
+
+--ruf--
