@@ -1,0 +1,54 @@
+{
+ "cleartext_credentials.pcap": {
+  "TShark (Wireshark) 5.0.0 (v5.0.0-0-gf4f95f36ce2f).": {
+   "-z credentials": [
+    "7 FTP jane Username in packet: 5",
+    "70 SMTP amFuZQ== Username in packet 68",
+    "81 IMAP jane",
+    "96 POP3 jane Username in packet 94"
+   ],
+   "fields": {
+    "ftp.request.arg": [
+     "jane",
+     "p4ssw0rd"
+    ],
+    "imap.request.password": [
+     "p4ssw0rd"
+    ],
+    "imap.request.username": [
+     "jane"
+    ],
+    "ldap.simple": [
+     "p4ssw0rd"
+    ],
+    "pop.request.parameter": [
+     "jane",
+     "p4ssw0rd"
+    ],
+    "smtp.auth.password": [
+     "cDRzc3cwcmQ="
+    ],
+    "smtp.auth.username": [
+     "amFuZQ=="
+    ],
+    "smtp.auth.username_password": [
+     "AGphbmUAcDRzc3cwcmQ="
+    ]
+   }
+  },
+  "password": "p4ssw0rd",
+  "user": "jane"
+ },
+ "smtp_starttls_stripping.pcap": {
+  "TShark (Wireshark) 5.0.0 (v5.0.0-0-gf4f95f36ce2f).": {
+   "-z credentials": [],
+   "fields": {
+    "smtp.auth.username_password": [
+     "AGphbmUAcDRzc3cwcmQ="
+    ]
+   }
+  },
+  "password": "p4ssw0rd",
+  "user": "jane"
+ }
+}
