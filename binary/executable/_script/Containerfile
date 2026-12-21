@@ -1,0 +1,16 @@
+# rcodesign (apple-codesign) for certificate-signed Mach-O and flat package. Run: _script/container.sh binary/executable sh _script/sign_macos.sh
+FROM --platform=$BUILDPLATFORM docker.io/library/debian:trixie-slim
+ARG BUILDARCH
+ARG RCODESIGN=0.29.0
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates curl openssl python3 \
+ && rm -rf /var/lib/apt/lists/*
+WORKDIR /tmp/install
+RUN arch=$(case "$BUILDARCH" in arm64) echo aarch64 ;; *) echo x86_64 ;; esac) \
+ && name="apple-codesign-${RCODESIGN}-${arch}-unknown-linux-musl" \
+ && curl -fsSLO "https://github.com/indygreg/apple-platform-rs/releases/download/apple-codesign%2F${RCODESIGN}/${name}.tar.gz" \
+ && curl -fsSLO "https://github.com/indygreg/apple-platform-rs/releases/download/apple-codesign%2F${RCODESIGN}/${name}.tar.gz.sha256" \
+ && echo "$(cut -d' ' -f1 "${name}.tar.gz.sha256")  ${name}.tar.gz" | sha256sum -c - \
+ && tar xzf "${name}.tar.gz" && install -m 0755 "${name}/rcodesign" /usr/local/bin/rcodesign \
+ && cd / && rm -rf /tmp/install
+WORKDIR /
+CMD ["sh", "_script/sign_macos.sh"]
