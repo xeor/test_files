@@ -1,0 +1,65 @@
+{
+ "versions": [
+  "GNU Make 4.4.1",
+  "cmake version 3.31.6",
+  "1.7.0",
+  "just 1.40.0",
+  "nix-instantiate (Nix) 2.26.3",
+  "cc (Debian 14.2.0-19) 14.2.0"
+ ],
+ "steps": {
+  "make run": {
+   "exit code": 0,
+   "last line": "hello, make (greet 1.0.0)"
+  },
+  "cmake configure": {
+   "exit code": 0,
+   "last line": "-- Build files have been written to: /tmp/tmpo91tvuav/build/out/cmake"
+  },
+  "cmake build": {
+   "exit code": 0,
+   "last line": "[4/4] Linking C executable greet"
+  },
+  "ctest": {
+   "exit code": 0,
+   "last line": "Total Test time (real) =   0.00 sec"
+  },
+  "cmake shared build": {
+   "exit code": 0,
+   "last line": "hello, shared (greet 1.0.0)"
+  },
+  "meson setup": {
+   "exit code": 0,
+   "last line": "Found ninja-1.12.1 at /usr/bin/ninja"
+  },
+  "meson compile": {
+   "exit code": 0,
+   "last line": "INFO: calculating backend command to run: /usr/bin/ninja -C /tmp/tmpo91tvuav/build/out/meson"
+  },
+  "meson test": {
+   "exit code": 0,
+   "last line": "Full log written to /tmp/tmpo91tvuav/build/out/meson/meson-logs/testlog.txt"
+  },
+  "just run": {
+   "exit code": 0,
+   "last line": "./out/just/greet just"
+  },
+  "nix parse default.nix": {
+   "exit code": 0,
+   "last line": "warning: the group 'nixbld' specified in 'build-users-group' does not exist"
+  },
+  "nix parse flake.nix": {
+   "exit code": 0,
+   "last line": "warning: the group 'nixbld' specified in 'build-users-group' does not exist"
+  },
+  "starlark parse MODULE.bazel": {
+   "exit code": 0,
+   "last line": "parsed as Python syntax (Bazel itself needs network)"
+  },
+  "starlark parse BUILD.bazel": {
+   "exit code": 0,
+   "last line": "parsed as Python syntax (Bazel itself needs network)"
+  }
+ },
+ "failed": []
+}

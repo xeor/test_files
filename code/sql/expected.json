@@ -1,0 +1,160 @@
+{
+ "sqlglot": "30.41.0",
+ "files": {
+  "postgres.sql": {
+   "dialect": "postgres",
+   "sqlglot parse by reader dialect": {
+    "postgres": "ok, 4 statements",
+    "mysql": "ParseError: Invalid expression / Unexpected token. Line 13, Col: 95.",
+    "sqlite": "ParseError: Expecting ). Line 5, Col: 20.",
+    "tsql": "ParseError: Expecting ). Line 5, Col: 20.",
+    "oracle": "ParseError: Expecting ). Line 7, Col: 60.",
+    "bigquery": "ParseError: Expecting ). Line 7, Col: 60.",
+    "snowflake": "ParseError: Expecting ). Line 7, Col: 60.",
+    "duckdb": "ParseError: Expecting ). Line 7, Col: 60.",
+    "clickhouse": "ParseError: Expecting ). Line 7, Col: 60.",
+    "spark": "ParseError: Expecting ). Line 7, Col: 60."
+   }
+  },
+  "mysql.sql": {
+   "dialect": "mysql",
+   "sqlglot parse by reader dialect": {
+    "postgres": "ParseError: Required keyword: 'this' missing for <class 'sqlglot.expressions.core.BitwiseXor'>. Line 9, Col: 14.",
+    "mysql": "ok, 4 statements",
+    "sqlite": "ParseError: Invalid expression / Unexpected token. Line 9, Col: 1.",
+    "tsql": "ParseError: Invalid expression / Unexpected token. Line 10, Col: 6.",
+    "oracle": "ParseError: Invalid expression / Unexpected token. Line 9, Col: 1.",
+    "bigquery": "ParseError: Expecting ). Line 12, Col: 52.",
+    "snowflake": "ParseError: Invalid expression / Unexpected token. Line 9, Col: 1.",
+    "duckdb": "ParseError: Invalid expression / Unexpected token. Line 9, Col: 1.",
+    "clickhouse": "ParseError: Required keyword: 'expression' missing for <class 'sqlglot.expressions.core.EQ'>. Line 10, Col: 117.",
+    "spark": "ParseError: Invalid expression / Unexpected token. Line 9, Col: 1."
+   }
+  },
+  "sqlite.sql": {
+   "dialect": "sqlite",
+   "sqlglot parse by reader dialect": {
+    "postgres": "ok, 6 statements, 1 kept as unparsed Command",
+    "mysql": "ok, 6 statements, 1 kept as unparsed Command",
+    "sqlite": "ok, 6 statements",
+    "tsql": "ok, 6 statements, 1 kept as unparsed Command",
+    "oracle": "ok, 6 statements, 1 kept as unparsed Command",
+    "bigquery": "ok, 6 statements, 1 kept as unparsed Command",
+    "snowflake": "ok, 6 statements, 1 kept as unparsed Command",
+    "duckdb": "ok, 6 statements, 1 kept as unparsed Command",
+    "clickhouse": "ok, 6 statements, 1 kept as unparsed Command",
+    "spark": "ok, 6 statements, 1 kept as unparsed Command"
+   }
+  },
+  "tsql.sql": {
+   "dialect": "tsql",
+   "sqlglot parse by reader dialect": {
+    "postgres": "ParseError: Expected table name but got <Token token_type: TokenType.L_BRACKET, text: [, line: 2, col: 14, start: 118, end: 118, comments: []>. Line 2, Col: 14.",
+    "mysql": "ParseError: Expected table name but got <Token token_type: TokenType.L_BRACKET, text: [, line: 2, col: 14, start: 118, end: 118, comments: []>. Line 2, Col: 14.",
+    "sqlite": "ParseError: Invalid expression / Unexpected token. Line 8, Col: 9.",
+    "tsql": "ok, 5 statements, 2 kept as unparsed Command",
+    "oracle": "ParseError: Expected table name but got <Token token_type: TokenType.L_BRACKET, text: [, line: 2, col: 14, start: 118, end: 118, comments: []>. Line 2, Col: 14.",
+    "bigquery": "ParseError: Expected table name but got <Token token_type: TokenType.L_BRACKET, text: [, line: 2, col: 14, start: 118, end: 118, comments: []>. Line 2, Col: 14.",
+    "snowflake": "ParseError: Expected table name but got <Token token_type: TokenType.L_BRACKET, text: [, line: 2, col: 14, start: 118, end: 118, comments: []>. Line 2, Col: 14.",
+    "duckdb": "ParseError: Expected table name but got <Token token_type: TokenType.L_BRACKET, text: [, line: 2, col: 14, start: 118, end: 118, comments: []>. Line 2, Col: 14.",
+    "clickhouse": "TokenError: Error tokenizing 'bo].[country] WITH (NOLOCK) ORDER BY pop DESC;",
+    "spark": "ParseError: Expected table name but got <Token token_type: TokenType.L_BRACKET, text: [, line: 2, col: 14, start: 118, end: 118, comments: []>. Line 2, Col: 14."
+   }
+  },
+  "oracle.sql": {
+   "dialect": "oracle",
+   "sqlglot parse by reader dialect": {
+    "postgres": "TokenError: Error tokenizing 'ORDER BY population DESC FETCH FIRST 3 ROWS ONLY;'",
+    "mysql": "TokenError: Error tokenizing 'ORDER BY population DESC FETCH FIRST 3 ROWS ONLY;'",
+    "sqlite": "TokenError: Error tokenizing 'ORDER BY population DESC FETCH FIRST 3 ROWS ONLY;'",
+    "tsql": "TokenError: Error tokenizing 'ORDER BY population DESC FETCH FIRST 3 ROWS ONLY;'",
+    "oracle": "ok, 5 statements",
+    "bigquery": "TokenError: Error tokenizing 'ORDER BY population DESC FETCH FIRST 3 ROWS ONLY;'",
+    "snowflake": "TokenError: Error tokenizing 'ORDER BY population DESC FETCH FIRST 3 ROWS ONLY;'",
+    "duckdb": "TokenError: Error tokenizing 'ORDER BY population DESC FETCH FIRST 3 ROWS ONLY;'",
+    "clickhouse": "TokenError: Error tokenizing 'ORDER BY population DESC FETCH FIRST 3 ROWS ONLY;'",
+    "spark": "TokenError: Error tokenizing 'ORDER BY population DESC FETCH FIRST 3 ROWS ONLY;'"
+   }
+  },
+  "bigquery.sql": {
+   "dialect": "bigquery",
+   "sqlglot parse by reader dialect": {
+    "postgres": "ParseError: Invalid expression / Unexpected token. Line 3, Col: 11.",
+    "mysql": "ok, 3 statements",
+    "sqlite": "ok, 3 statements",
+    "tsql": "ParseError: Invalid expression / Unexpected token. Line 3, Col: 11.",
+    "oracle": "ParseError: Invalid expression / Unexpected token. Line 3, Col: 11.",
+    "bigquery": "ok, 3 statements",
+    "snowflake": "ParseError: Invalid expression / Unexpected token. Line 3, Col: 11.",
+    "duckdb": "ParseError: Invalid expression / Unexpected token. Line 3, Col: 11.",
+    "clickhouse": "ok, 3 statements",
+    "spark": "ok, 3 statements"
+   }
+  },
+  "snowflake.sql": {
+   "dialect": "snowflake",
+   "sqlglot parse by reader dialect": {
+    "postgres": "ParseError: Invalid expression / Unexpected token. Line 3, Col: 27.",
+    "mysql": "ParseError: Invalid expression / Unexpected token. Line 3, Col: 27.",
+    "sqlite": "ParseError: Invalid expression / Unexpected token. Line 3, Col: 27.",
+    "tsql": "ParseError: Invalid expression / Unexpected token. Line 3, Col: 27.",
+    "oracle": "ParseError: Invalid expression / Unexpected token. Line 3, Col: 27.",
+    "bigquery": "ParseError: Invalid expression / Unexpected token. Line 3, Col: 27.",
+    "snowflake": "ok, 4 statements",
+    "duckdb": "ParseError: Invalid expression / Unexpected token. Line 3, Col: 36.",
+    "clickhouse": "TokenError: Error tokenizing 'ROM @country_stage (FILE_FORMAT => 'csv_format');'",
+    "spark": "ParseError: Invalid expression / Unexpected token. Line 3, Col: 27."
+   }
+  },
+  "duckdb.sql": {
+   "dialect": "duckdb",
+   "sqlglot parse by reader dialect": {
+    "postgres": "ok, 5 statements",
+    "mysql": "ok, 5 statements",
+    "sqlite": "ok, 5 statements",
+    "tsql": "ok, 5 statements",
+    "oracle": "ok, 5 statements",
+    "bigquery": "ok, 5 statements",
+    "snowflake": "ok, 5 statements",
+    "duckdb": "ok, 5 statements",
+    "clickhouse": "ok, 5 statements",
+    "spark": "ParseError: Invalid expression / Unexpected token. Line 4, Col: 69."
+   }
+  },
+  "clickhouse.sql": {
+   "dialect": "clickhouse",
+   "sqlglot parse by reader dialect": {
+    "postgres": "ParseError: Invalid expression / Unexpected token. Line 8, Col: 46.",
+    "mysql": "ParseError: Expecting ). Line 3, Col: 23.",
+    "sqlite": "ParseError: Invalid expression / Unexpected token. Line 8, Col: 46.",
+    "tsql": "ParseError: Invalid expression / Unexpected token. Line 8, Col: 46.",
+    "oracle": "ParseError: Invalid expression / Unexpected token. Line 8, Col: 46.",
+    "bigquery": "ParseError: Expecting ). Line 3, Col: 23.",
+    "snowflake": "ParseError: Expecting ). Line 3, Col: 23.",
+    "duckdb": "ParseError: Invalid expression / Unexpected token. Line 8, Col: 46.",
+    "clickhouse": "ok, 3 statements",
+    "spark": "ParseError: Expecting ). Line 3, Col: 23."
+   }
+  },
+  "spark.sql": {
+   "dialect": "spark",
+   "sqlglot parse by reader dialect": {
+    "postgres": "ParseError: Invalid expression / Unexpected token. Line 3, Col: 13.",
+    "mysql": "ok, 3 statements",
+    "sqlite": "ok, 3 statements",
+    "tsql": "ParseError: Invalid expression / Unexpected token. Line 3, Col: 13.",
+    "oracle": "ParseError: Invalid expression / Unexpected token. Line 3, Col: 13.",
+    "bigquery": "ok, 3 statements",
+    "snowflake": "ParseError: Invalid expression / Unexpected token. Line 3, Col: 13.",
+    "duckdb": "ParseError: Invalid expression / Unexpected token. Line 3, Col: 13.",
+    "clickhouse": "ok, 3 statements",
+    "spark": "ok, 3 statements"
+   }
+  }
+ },
+ "engines": {
+  "sqlite.sql in SQLite": "ok, SQLite 3.46.1",
+  "duckdb.sql in DuckDB": "ok, DuckDB 2.0.1"
+ },
+ "not as expected": []
+}

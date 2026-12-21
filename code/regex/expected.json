@@ -1,0 +1,586 @@
+{
+ "versions": {
+  "python": "3.13.5",
+  "regex": "2026.12.19",
+  "google-re2": "1.1.20261208",
+  "node": "v20.19.2",
+  "perl": "v5.40.1",
+  "grep": "grep (GNU grep) 3.11"
+ },
+ "search semantics": "first match anywhere in the subject; match is the matched text, null for no match",
+ "patterns": {
+  "named_group_python": {
+   "python re": {
+    "compiles": true,
+    "match": "2026-12"
+   },
+   "python regex": {
+    "compiles": true,
+    "match": "2026-12"
+   },
+   "RE2": {
+    "compiles": true,
+    "match": "2026-12"
+   },
+   "JS u": {
+    "compiles": false,
+    "error": "Invalid regular expression: /(?P<year>\\d{4})-(?P<month>\\d{2})/u: Invalid group"
+   },
+   "JS v": {
+    "compiles": false,
+    "error": "Invalid regular expression: /(?P<year>\\d{4})-(?P<month>\\d{2})/v: Invalid group"
+   },
+   "Perl": {
+    "compiles": true,
+    "match": "2026-12"
+   },
+   "grep -E (line based)": {
+    "compiles": true,
+    "match": null
+   }
+  },
+  "named_group_angle": {
+   "python re": {
+    "compiles": false,
+    "error": "unknown extension ?<y at position 1"
+   },
+   "python regex": {
+    "compiles": true,
+    "match": "2026-12"
+   },
+   "RE2": {
+    "compiles": true,
+    "match": "2026-12"
+   },
+   "JS u": {
+    "compiles": true,
+    "match": "2026-12"
+   },
+   "JS v": {
+    "compiles": true,
+    "match": "2026-12"
+   },
+   "Perl": {
+    "compiles": true,
+    "match": "2026-12"
+   },
+   "grep -E (line based)": {
+    "compiles": true,
+    "match": null
+   }
+  },
+  "lookbehind_fixed": {
+   "python re": {
+    "compiles": true,
+    "match": "42"
+   },
+   "python regex": {
+    "compiles": true,
+    "match": "42"
+   },
+   "RE2": {
+    "compiles": false,
+    "error": "b'invalid perl operator: (?<='"
+   },
+   "JS u": {
+    "compiles": true,
+    "match": "42"
+   },
+   "JS v": {
+    "compiles": true,
+    "match": "42"
+   },
+   "Perl": {
+    "compiles": true,
+    "match": "42"
+   },
+   "grep -E (line based)": {
+    "compiles": true,
+    "match": null
+   }
+  },
+  "lookbehind_alternation": {
+   "python re": {
+    "compiles": false,
+    "error": "look-behind requires fixed-width pattern"
+   },
+   "python regex": {
+    "compiles": true,
+    "match": "42"
+   },
+   "RE2": {
+    "compiles": false,
+    "error": "b'invalid perl operator: (?<='"
+   },
+   "JS u": {
+    "compiles": true,
+    "match": "42"
+   },
+   "JS v": {
+    "compiles": true,
+    "match": "42"
+   },
+   "Perl": {
+    "compiles": true,
+    "match": "42"
+   },
+   "grep -E (line based)": {
+    "compiles": true,
+    "match": null
+   }
+  },
+  "lookbehind_unbounded": {
+   "python re": {
+    "compiles": false,
+    "error": "look-behind requires fixed-width pattern"
+   },
+   "python regex": {
+    "compiles": true,
+    "match": "42"
+   },
+   "RE2": {
+    "compiles": false,
+    "error": "b'invalid perl operator: (?<='"
+   },
+   "JS u": {
+    "compiles": true,
+    "match": "42"
+   },
+   "JS v": {
+    "compiles": true,
+    "match": "42"
+   },
+   "Perl": {
+    "compiles": false,
+    "error": "Lookbehind longer than 255 not implemented in regex m/(?<=\\$\\s*)\\d+/"
+   },
+   "grep -E (line based)": {
+    "compiles": true,
+    "match": null
+   }
+  },
+  "possessive": {
+   "python re": {
+    "compiles": true,
+    "match": "aaab"
+   },
+   "python regex": {
+    "compiles": true,
+    "match": "aaab"
+   },
+   "RE2": {
+    "compiles": false,
+    "error": "b'bad repetition operator: ++'"
+   },
+   "JS u": {
+    "compiles": false,
+    "error": "Invalid regular expression: /a++b/u: Nothing to repeat"
+   },
+   "JS v": {
+    "compiles": false,
+    "error": "Invalid regular expression: /a++b/v: Nothing to repeat"
+   },
+   "Perl": {
+    "compiles": true,
+    "match": "aaab"
+   },
+   "grep -E (line based)": {
+    "compiles": true,
+    "match": "aaab"
+   }
+  },
+  "atomic_group": {
+   "python re": {
+    "compiles": true,
+    "match": "aaab"
+   },
+   "python regex": {
+    "compiles": true,
+    "match": "aaab"
+   },
+   "RE2": {
+    "compiles": false,
+    "error": "b'invalid perl operator: (?>'"
+   },
+   "JS u": {
+    "compiles": false,
+    "error": "Invalid regular expression: /(?>a+)b/u: Invalid group"
+   },
+   "JS v": {
+    "compiles": false,
+    "error": "Invalid regular expression: /(?>a+)b/v: Invalid group"
+   },
+   "Perl": {
+    "compiles": true,
+    "match": "aaab"
+   },
+   "grep -E (line based)": {
+    "compiles": true,
+    "match": null
+   }
+  },
+  "backreference": {
+   "python re": {
+    "compiles": true,
+    "match": "ll"
+   },
+   "python regex": {
+    "compiles": true,
+    "match": "ll"
+   },
+   "RE2": {
+    "compiles": false,
+    "error": "b'invalid escape sequence: \\\\1'"
+   },
+   "JS u": {
+    "compiles": true,
+    "match": "ll"
+   },
+   "JS v": {
+    "compiles": true,
+    "match": "ll"
+   },
+   "Perl": {
+    "compiles": true,
+    "match": "ll"
+   },
+   "grep -E (line based)": {
+    "compiles": true,
+    "match": "ll"
+   }
+  },
+  "recursion": {
+   "python re": {
+    "compiles": false,
+    "error": "unknown extension ?R at position 12"
+   },
+   "python regex": {
+    "compiles": true,
+    "match": "(a(b)c)"
+   },
+   "RE2": {
+    "compiles": false,
+    "error": "b'invalid perl operator: (?R'"
+   },
+   "JS u": {
+    "compiles": false,
+    "error": "Invalid regular expression: /\\((?:[^()]|(?R))*\\)/u: Invalid group"
+   },
+   "JS v": {
+    "compiles": false,
+    "error": "Invalid regular expression: /\\((?:[^()]|(?R))*\\)/v: Invalid character in character class"
+   },
+   "Perl": {
+    "compiles": true,
+    "match": "(a(b)c)"
+   },
+   "grep -E (line based)": {
+    "compiles": true,
+    "match": null
+   }
+  },
+  "conditional": {
+   "python re": {
+    "compiles": true,
+    "match": "<tag>"
+   },
+   "python regex": {
+    "compiles": true,
+    "match": "<tag>"
+   },
+   "RE2": {
+    "compiles": false,
+    "error": "b'invalid perl operator: (?('"
+   },
+   "JS u": {
+    "compiles": false,
+    "error": "Invalid regular expression: /^(<)?\\w+(?(1)>)$/u: Invalid group"
+   },
+   "JS v": {
+    "compiles": false,
+    "error": "Invalid regular expression: /^(<)?\\w+(?(1)>)$/v: Invalid group"
+   },
+   "Perl": {
+    "compiles": true,
+    "match": "<tag>"
+   },
+   "grep -E (line based)": {
+    "compiles": true,
+    "match": null
+   }
+  },
+  "unicode_property": {
+   "python re": {
+    "compiles": false,
+    "error": "bad escape \\p at position 0"
+   },
+   "python regex": {
+    "compiles": true,
+    "match": "Øystein"
+   },
+   "RE2": {
+    "compiles": true,
+    "match": "Øystein"
+   },
+   "JS u": {
+    "compiles": true,
+    "match": "Øystein"
+   },
+   "JS v": {
+    "compiles": true,
+    "match": "Øystein"
+   },
+   "Perl": {
+    "compiles": true,
+    "match": "Øystein"
+   },
+   "grep -E (line based)": {
+    "compiles": true,
+    "match": null
+   }
+  },
+  "posix_class": {
+   "python re": {
+    "compiles": true,
+    "match": null,
+    "warning": "FutureWarning: Possible nested set at position 1"
+   },
+   "python regex": {
+    "compiles": true,
+    "match": "abc"
+   },
+   "RE2": {
+    "compiles": true,
+    "match": "abc"
+   },
+   "JS u": {
+    "compiles": false,
+    "error": "Invalid regular expression: /[[:alpha:]]+/u: Lone quantifier brackets"
+   },
+   "JS v": {
+    "compiles": true,
+    "match": "a"
+   },
+   "Perl": {
+    "compiles": true,
+    "match": "abc"
+   },
+   "grep -E (line based)": {
+    "compiles": true,
+    "match": "abc"
+   }
+  },
+  "inline_flag_middle": {
+   "python re": {
+    "compiles": false,
+    "error": "global flags not at the start of the expression at position 1"
+   },
+   "python regex": {
+    "compiles": true,
+    "match": "aB"
+   },
+   "RE2": {
+    "compiles": true,
+    "match": "aB"
+   },
+   "JS u": {
+    "compiles": false,
+    "error": "Invalid regular expression: /a(?i)b/u: Invalid group"
+   },
+   "JS v": {
+    "compiles": false,
+    "error": "Invalid regular expression: /a(?i)b/v: Invalid group"
+   },
+   "Perl": {
+    "compiles": true,
+    "match": "aB"
+   },
+   "grep -E (line based)": {
+    "compiles": true,
+    "match": null
+   }
+  },
+  "scoped_flag": {
+   "python re": {
+    "compiles": true,
+    "match": "aBc"
+   },
+   "python regex": {
+    "compiles": true,
+    "match": "aBc"
+   },
+   "RE2": {
+    "compiles": true,
+    "match": "aBc"
+   },
+   "JS u": {
+    "compiles": false,
+    "error": "Invalid regular expression: /a(?i:b)c/u: Invalid group"
+   },
+   "JS v": {
+    "compiles": false,
+    "error": "Invalid regular expression: /a(?i:b)c/v: Invalid group"
+   },
+   "Perl": {
+    "compiles": true,
+    "match": "aBc"
+   },
+   "grep -E (line based)": {
+    "compiles": true,
+    "match": null
+   }
+  },
+  "dollar_before_final_newline": {
+   "python re": {
+    "compiles": true,
+    "match": "abc"
+   },
+   "python regex": {
+    "compiles": true,
+    "match": "abc"
+   },
+   "RE2": {
+    "compiles": true,
+    "match": null
+   },
+   "JS u": {
+    "compiles": true,
+    "match": null
+   },
+   "JS v": {
+    "compiles": true,
+    "match": null
+   },
+   "Perl": {
+    "compiles": true,
+    "match": "abc"
+   },
+   "grep -E (line based)": {
+    "compiles": true,
+    "match": "abc"
+   }
+  },
+  "dot_newline": {
+   "python re": {
+    "compiles": true,
+    "match": null
+   },
+   "python regex": {
+    "compiles": true,
+    "match": null
+   },
+   "RE2": {
+    "compiles": true,
+    "match": null
+   },
+   "JS u": {
+    "compiles": true,
+    "match": null
+   },
+   "JS v": {
+    "compiles": true,
+    "match": null
+   },
+   "Perl": {
+    "compiles": true,
+    "match": null
+   },
+   "grep -E (line based)": {
+    "compiles": true,
+    "match": null
+   }
+  },
+  "backslash_z": {
+   "python re": {
+    "compiles": true,
+    "match": null
+   },
+   "python regex": {
+    "compiles": true,
+    "match": null
+   },
+   "RE2": {
+    "compiles": false,
+    "error": "b'invalid escape sequence: \\\\Z'"
+   },
+   "JS u": {
+    "compiles": false,
+    "error": "Invalid regular expression: /abc\\Z/u: Invalid escape"
+   },
+   "JS v": {
+    "compiles": false,
+    "error": "Invalid regular expression: /abc\\Z/v: Invalid escape"
+   },
+   "Perl": {
+    "compiles": true,
+    "match": "abc"
+   },
+   "grep -E (line based)": {
+    "compiles": true,
+    "match": null
+   }
+  },
+  "redos_nested_quantifier": {
+   "python re": {
+    "compiles": true,
+    "match": null
+   },
+   "python regex": {
+    "compiles": true,
+    "match": null
+   },
+   "RE2": {
+    "compiles": true,
+    "match": null
+   },
+   "JS u": {
+    "compiles": true,
+    "match": null
+   },
+   "JS v": {
+    "compiles": true,
+    "match": null
+   },
+   "Perl": {
+    "compiles": true,
+    "match": null
+   },
+   "grep -E (line based)": {
+    "compiles": true,
+    "match": null
+   }
+  },
+  "class_subtraction": {
+   "python re": {
+    "compiles": true,
+    "match": null,
+    "warning": "FutureWarning: Possible nested set at position 1"
+   },
+   "python regex": {
+    "compiles": true,
+    "match": null,
+    "warning": "ResourceWarning: unclosed database in <sqlite3.Connection object at 0xffffa8e69120>"
+   },
+   "RE2": {
+    "compiles": true,
+    "match": null
+   },
+   "JS u": {
+    "compiles": false,
+    "error": "Invalid regular expression: /[[a-z]--[aeiou]]+/u: Lone quantifier brackets"
+   },
+   "JS v": {
+    "compiles": true,
+    "match": "bcd"
+   },
+   "Perl": {
+    "compiles": true,
+    "match": null
+   },
+   "grep -E (line based)": {
+    "compiles": true,
+    "match": null
+   }
+  }
+ }
+}

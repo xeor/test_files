@@ -1,0 +1,9 @@
+{
+  "version": 6,
+  "configurePresets": [
+    {"name": "default", "generator": "Ninja", "binaryDir": "${sourceDir}/out/cmake", "cacheVariables": {"CMAKE_BUILD_TYPE": "Release"}},
+    {"name": "shared", "inherits": "default", "binaryDir": "${sourceDir}/out/cmake-shared", "cacheVariables": {"GREET_SHARED": "ON"}}
+  ],
+  "buildPresets": [{"name": "default", "configurePreset": "default"}, {"name": "shared", "configurePreset": "shared"}],
+  "testPresets": [{"name": "default", "configurePreset": "default", "output": {"outputOnFailure": true}}]
+}

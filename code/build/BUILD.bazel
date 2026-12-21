@@ -1,0 +1,22 @@
+# bazel build //:greet && bazel test //:greet_runs
+load("@rules_cc//cc:defs.bzl", "cc_binary", "cc_library")
+
+cc_library(
+    name = "libgreet",
+    srcs = ["src/greet.c"],
+    hdrs = ["include/greet.h"],
+    includes = ["include"],
+    local_defines = ['GREET_VERSION=\\"1.0.0\\"'],
+)
+
+cc_binary(
+    name = "greet",
+    srcs = ["src/main.c"],
+    deps = [":libgreet"],
+)
+
+sh_test(
+    name = "greet_runs",
+    srcs = ["greet_runs.sh"],
+    data = [":greet"],
+)

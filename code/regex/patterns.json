@@ -1,0 +1,116 @@
+[
+ {
+  "name": "named_group_python",
+  "pattern": "(?P<year>\\d{4})-(?P<month>\\d{2})",
+  "subject": "2026-12",
+  "note": "named group, (?P<name>) syntax"
+ },
+ {
+  "name": "named_group_angle",
+  "pattern": "(?<year>\\d{4})-(?<month>\\d{2})",
+  "subject": "2026-12",
+  "note": "named group, (?<name>) syntax"
+ },
+ {
+  "name": "lookbehind_fixed",
+  "pattern": "(?<=\\$)\\d+",
+  "subject": "cost $42",
+  "note": "fixed-width lookbehind"
+ },
+ {
+  "name": "lookbehind_alternation",
+  "pattern": "(?<=\\$|USD )\\d+",
+  "subject": "cost USD 42",
+  "note": "lookbehind with alternatives of different width"
+ },
+ {
+  "name": "lookbehind_unbounded",
+  "pattern": "(?<=\\$\\s*)\\d+",
+  "subject": "cost $   42",
+  "note": "unbounded lookbehind"
+ },
+ {
+  "name": "possessive",
+  "pattern": "a++b",
+  "subject": "aaab",
+  "note": "possessive quantifier"
+ },
+ {
+  "name": "atomic_group",
+  "pattern": "(?>a+)b",
+  "subject": "aaab",
+  "note": "atomic group"
+ },
+ {
+  "name": "backreference",
+  "pattern": "(\\w)\\1",
+  "subject": "hello",
+  "note": "backreference"
+ },
+ {
+  "name": "recursion",
+  "pattern": "\\((?:[^()]|(?R))*\\)",
+  "subject": "f(a(b)c)",
+  "note": "whole-pattern recursion"
+ },
+ {
+  "name": "conditional",
+  "pattern": "^(<)?\\w+(?(1)>)$",
+  "subject": "<tag>",
+  "note": "conditional on a group"
+ },
+ {
+  "name": "unicode_property",
+  "pattern": "\\p{Lu}\\p{Ll}+",
+  "subject": "Øystein",
+  "note": "Unicode property escape"
+ },
+ {
+  "name": "posix_class",
+  "pattern": "[[:alpha:]]+",
+  "subject": "abc",
+  "note": "POSIX bracket class"
+ },
+ {
+  "name": "inline_flag_middle",
+  "pattern": "a(?i)b",
+  "subject": "aB",
+  "note": "global inline flag after the start"
+ },
+ {
+  "name": "scoped_flag",
+  "pattern": "a(?i:b)c",
+  "subject": "aBc",
+  "note": "scoped inline modifier"
+ },
+ {
+  "name": "dollar_before_final_newline",
+  "pattern": "^abc$",
+  "subject": "abc\n",
+  "note": "$ with a final newline in the subject"
+ },
+ {
+  "name": "dot_newline",
+  "pattern": "a.b",
+  "subject": "a\nb",
+  "note": ". against a newline"
+ },
+ {
+  "name": "backslash_z",
+  "pattern": "abc\\Z",
+  "subject": "abc\n",
+  "note": "\\Z with a final newline in the subject"
+ },
+ {
+  "name": "redos_nested_quantifier",
+  "pattern": "^(a+)+$",
+  "subject": "aaaaaaaaaaaaaaaaaaaaaa!",
+  "note": "nested quantifier, exponential backtracking (ReDoS)"
+ },
+ {
+  "name": "class_subtraction",
+  "pattern": "[[a-z]--[aeiou]]+",
+  "subject": "bcd",
+  "note": "character class subtraction"
+ }
+]

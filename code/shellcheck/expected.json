@@ -1,0 +1,212 @@
+{
+ "version": "0.10.0",
+ "scripts": {
+  "clean.sh": {
+   "targets": [],
+   "found": [],
+   "missing": [],
+   "findings": []
+  },
+  "control_flow.bash": {
+   "targets": [
+    "SC2045",
+    "SC2162",
+    "SC2164",
+    "SC2181"
+   ],
+   "found": [
+    "SC2045",
+    "SC2162",
+    "SC2164",
+    "SC2181"
+   ],
+   "missing": [],
+   "findings": [
+    {
+     "line": 3,
+     "code": "SC2164",
+     "level": "warning",
+     "message": "Use 'cd ... || exit' or 'cd ... || return' in case cd fails."
+    },
+    {
+     "line": 4,
+     "code": "SC2045",
+     "level": "error",
+     "message": "Iterating over ls output is fragile. Use globs."
+    },
+    {
+     "line": 7,
+     "code": "SC2162",
+     "level": "info",
+     "message": "read without -r will mangle backslashes."
+    },
+    {
+     "line": 10,
+     "code": "SC2181",
+     "level": "style",
+     "message": "Check exit code directly with e.g. 'if mycmd;', not indirectly with $?."
+    }
+   ]
+  },
+  "legacy_syntax.sh": {
+   "targets": [
+    "SC2003",
+    "SC2006",
+    "SC3010",
+    "SC3020"
+   ],
+   "found": [
+    "SC2003",
+    "SC2006",
+    "SC3010",
+    "SC3020"
+   ],
+   "missing": [],
+   "findings": [
+    {
+     "line": 3,
+     "code": "SC2006",
+     "level": "style",
+     "message": "Use $(...) notation instead of legacy backticks `...`."
+    },
+    {
+     "line": 4,
+     "code": "SC2006",
+     "level": "style",
+     "message": "Use $(...) notation instead of legacy backticks `...`."
+    },
+    {
+     "line": 4,
+     "code": "SC2003",
+     "level": "style",
+     "message": "expr is antiquated. Consider rewriting this using $((..)), ${} or [[ ]]."
+    },
+    {
+     "line": 5,
+     "code": "SC3010",
+     "level": "warning",
+     "message": "In POSIX sh, [[ ]] is undefined."
+    },
+    {
+     "line": 6,
+     "code": "SC3020",
+     "level": "warning",
+     "message": "In POSIX sh, &> is undefined."
+    }
+   ]
+  },
+  "no_shebang.sh": {
+   "targets": [
+    "SC2148"
+   ],
+   "found": [
+    "SC2148"
+   ],
+   "missing": [],
+   "findings": [
+    {
+     "line": 1,
+     "code": "SC2148",
+     "level": "error",
+     "message": "Tips depend on target shell and yours is unknown. Add a shebang or a 'shell' directive."
+    }
+   ]
+  },
+  "quoting.sh": {
+   "targets": [
+    "SC2046",
+    "SC2068",
+    "SC2086"
+   ],
+   "found": [
+    "SC2005",
+    "SC2046",
+    "SC2068",
+    "SC2086"
+   ],
+   "missing": [],
+   "findings": [
+    {
+     "line": 4,
+     "code": "SC2086",
+     "level": "info",
+     "message": "Double quote to prevent globbing and word splitting."
+    },
+    {
+     "line": 5,
+     "code": "SC2046",
+     "level": "warning",
+     "message": "Quote this to prevent word splitting."
+    },
+    {
+     "line": 5,
+     "code": "SC2005",
+     "level": "style",
+     "message": "Useless echo? Instead of 'echo $(cmd)', just use 'cmd'."
+    },
+    {
+     "line": 6,
+     "code": "SC2068",
+     "level": "error",
+     "message": "Double quote array expansions to avoid re-splitting elements."
+    }
+   ]
+  },
+  "variables.bash": {
+   "targets": [
+    "SC2002",
+    "SC2034",
+    "SC2129",
+    "SC2155"
+   ],
+   "found": [
+    "SC2002",
+    "SC2018",
+    "SC2019",
+    "SC2034",
+    "SC2129",
+    "SC2155"
+   ],
+   "missing": [],
+   "findings": [
+    {
+     "line": 3,
+     "code": "SC2155",
+     "level": "warning",
+     "message": "Declare and assign separately to avoid masking return values."
+    },
+    {
+     "line": 4,
+     "code": "SC2034",
+     "level": "warning",
+     "message": "unused appears unused. Verify use (or export if used externally)."
+    },
+    {
+     "line": 5,
+     "code": "SC2002",
+     "level": "style",
+     "message": "Useless cat. Consider 'cmd < file | ..' or 'cmd file | ..' instead."
+    },
+    {
+     "line": 5,
+     "code": "SC2018",
+     "level": "info",
+     "message": "Use '[:lower:]' to support accents and foreign alphabets."
+    },
+    {
+     "line": 5,
+     "code": "SC2019",
+     "level": "info",
+     "message": "Use '[:upper:]' to support accents and foreign alphabets."
+    },
+    {
+     "line": 6,
+     "code": "SC2129",
+     "level": "style",
+     "message": "Consider using { cmd1; cmd2; } >> file instead of individual redirects."
+    }
+   ]
+  }
+ },
+ "not as expected": []
+}

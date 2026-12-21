@@ -127,6 +127,11 @@ Folders starting with `_` hold metadata used to generate the files next to them:
   - `syntax_error/` - one syntax error per `countryinfo` language (32), line and check command in `expected.json`
   - `spdx/` - `reuse_project/` (REUSE 3.3 compliant: OR, WITH, LicenseRef, `.license` sidecar, `REUSE.toml`, snippet) and `invalid/` headers
   - `vulnerable/` - deliberately vulnerable code (SQLi, command injection, path traversal, deserialization, XSS, SSRF, memory bugs) in 8 languages, outdated dependencies with known CVEs, `secrets/` with fake credentials
+  - checked by `_script/container.sh code` (writes each `expected.json`):
+    - `build/` - one small C project (library + program) as Makefile, CMake with presets and CTest, Meson, justfile, Nix (`default.nix`, `flake.nix`) and Bazel (`MODULE.bazel`, `BUILD.bazel`); all but Nix and Bazel are built and run
+    - `shellcheck/` - scripts that each target listed ShellCheck codes, plus `clean.sh` with none; findings per script
+    - `sql/` - dialect-specific SQL for PostgreSQL, MySQL, SQLite, T-SQL, Oracle, BigQuery, Snowflake, DuckDB, ClickHouse, Spark; sqlglot parse with every dialect, SQLite and DuckDB files run in the engines
+    - `regex/patterns.json` - 19 patterns where flavours differ (lookbehind, possessive, recursion, `\p{}`, POSIX classes, `$` and `\Z` before a final newline, ReDoS, set subtraction); result per engine: Python re, regex, RE2, JS `u`/`v`, Perl, `grep -E`
   - `countryinfo/<language>/` - the same program in 32 languages: read `data/countryinfo.{json,csv,sqlite}`, sort by population, print a table. Run from the repo root. Each has its project manifest (`pyproject.toml`/`uv.lock`, `Cargo.toml`/`Cargo.lock`, `package.json`/`package-lock.json`, `go.mod`, `pom.xml`, `build.gradle.kts`, `Gemfile.lock`, `composer.json`, ...)
 - `crypto/`
   - `certificate/` - self-signed certificate, private key and CSR (RSA 2048, PEM)

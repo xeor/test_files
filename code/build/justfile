@@ -1,0 +1,18 @@
+# just build && just run
+set shell := ["sh", "-eu", "-c"]
+
+cc := env("CC", "cc")
+version := "1.0.0"
+out := "out/just"
+
+default: run
+
+build:
+    mkdir -p {{out}}
+    {{cc}} -O2 -Iinclude -DGREET_VERSION='"{{version}}"' -o {{out}}/greet src/main.c src/greet.c
+
+run name="just": build
+    ./{{out}}/greet {{name}}
+
+clean:
+    rm -rf {{out}}
