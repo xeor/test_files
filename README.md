@@ -126,6 +126,7 @@ Folders starting with `_` hold metadata used to generate the files next to them:
   - `merge_conflict/` - the same conflict in `merge`, `diff3` and `zdiff3` style, conflicted `package.json`
   - `syntax_error/` - one syntax error per `countryinfo` language (32), line and check command in `expected.json`
   - `spdx/` - `reuse_project/` (REUSE 3.3 compliant: OR, WITH, LicenseRef, `.license` sidecar, `REUSE.toml`, snippet) and `invalid/` headers
+  - `secret_scanner/` - fake secret per provider format (`uv run code/secret_scanner/_script/secret_corpus.py`, fixed seed): GitHub and npm with valid CRC32 checksum and broken twins, GitLab, Slack, Stripe, PyPI, AWS (incl. documented example), GCP, Azure, OpenAI, Anthropic, Hugging Face, Twilio, SendGrid, Telegram, Shopify, DigitalOcean, JWT, PEM, Docker auth, DB URL; encoded variants (base64, URL, split, hex, JSON escapes, reversed); `manifest.json` per file, gitleaks and trufflehog results in `expected.json` (`_script/container.sh code/secret_scanner`)
   - `vulnerable/` - deliberately vulnerable code (SQLi, command injection, path traversal, deserialization, XSS, SSRF, memory bugs) in 8 languages, outdated dependencies with known CVEs, `secrets/` with fake credentials
   - checked by `_script/container.sh code` (writes each `expected.json`):
     - `build/` - one small C project (library + program) as Makefile, CMake with presets and CTest, Meson, justfile, Nix (`default.nix`, `flake.nix`) and Bazel (`MODULE.bazel`, `BUILD.bazel`); all but Nix and Bazel are built and run

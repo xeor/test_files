@@ -1,0 +1,7 @@
+{
+  "auths": {
+    "registry.test-files.example": {
+      "auth": "dGVzdC1maWxlczpwNHNzdzByZA=="
+    }
+  }
+}

@@ -1,0 +1,260 @@
+{
+ "github_pat_classic.env": {
+  "provider": "GitHub personal access token (classic)",
+  "checksum": "valid CRC32",
+  "encoding": "plain",
+  "documented example value": false
+ },
+ "github_pat_classic_bad_checksum.env": {
+  "provider": "GitHub personal access token (classic)",
+  "checksum": "broken CRC32",
+  "encoding": "plain",
+  "documented example value": false
+ },
+ "github_gho.env": {
+  "provider": "GitHub OAuth access token",
+  "checksum": "valid CRC32",
+  "encoding": "plain",
+  "documented example value": false
+ },
+ "github_ghu.env": {
+  "provider": "GitHub App user-to-server token",
+  "checksum": "valid CRC32",
+  "encoding": "plain",
+  "documented example value": false
+ },
+ "github_ghs.env": {
+  "provider": "GitHub App server-to-server token",
+  "checksum": "valid CRC32",
+  "encoding": "plain",
+  "documented example value": false
+ },
+ "github_ghr.env": {
+  "provider": "GitHub refresh token",
+  "checksum": "valid CRC32",
+  "encoding": "plain",
+  "documented example value": false
+ },
+ "github_pat_fine_grained.env": {
+  "provider": "GitHub fine-grained personal access token",
+  "checksum": "none in format",
+  "encoding": "plain",
+  "documented example value": false
+ },
+ "npm_token.npmrc": {
+  "provider": "npm access token",
+  "checksum": "valid CRC32",
+  "encoding": "plain",
+  "documented example value": false
+ },
+ "npm_token_bad_checksum.npmrc": {
+  "provider": "npm access token",
+  "checksum": "broken CRC32",
+  "encoding": "plain",
+  "documented example value": false
+ },
+ "gitlab_pat.env": {
+  "provider": "GitLab personal access token",
+  "checksum": "none in format",
+  "encoding": "plain",
+  "documented example value": false
+ },
+ "gitlab_runner.toml": {
+  "provider": "GitLab runner authentication token",
+  "checksum": "none in format",
+  "encoding": "plain",
+  "documented example value": false
+ },
+ "slack_bot.env": {
+  "provider": "Slack bot token",
+  "checksum": "none in format",
+  "encoding": "plain",
+  "documented example value": false
+ },
+ "slack_user.env": {
+  "provider": "Slack user token",
+  "checksum": "none in format",
+  "encoding": "plain",
+  "documented example value": false
+ },
+ "slack_webhook.env": {
+  "provider": "Slack incoming webhook",
+  "checksum": "none in format",
+  "encoding": "plain",
+  "documented example value": false
+ },
+ "stripe_test.env": {
+  "provider": "Stripe secret key (test mode)",
+  "checksum": "none in format",
+  "encoding": "plain",
+  "documented example value": false
+ },
+ "stripe_live.env": {
+  "provider": "Stripe secret key (live mode format)",
+  "checksum": "none in format",
+  "encoding": "plain",
+  "documented example value": false
+ },
+ "stripe_restricted.env": {
+  "provider": "Stripe restricted key (test mode)",
+  "checksum": "none in format",
+  "encoding": "plain",
+  "documented example value": false
+ },
+ "pypi_token.pypirc": {
+  "provider": "PyPI API token",
+  "checksum": "none in format",
+  "encoding": "plain",
+  "documented example value": false
+ },
+ "aws_documented_example.credentials": {
+  "provider": "AWS access key (documented example)",
+  "checksum": "none in format",
+  "encoding": "plain",
+  "documented example value": true
+ },
+ "aws_access_key.credentials": {
+  "provider": "AWS access key",
+  "checksum": "none in format",
+  "encoding": "plain",
+  "documented example value": false
+ },
+ "aws_session.credentials": {
+  "provider": "AWS temporary credentials",
+  "checksum": "none in format",
+  "encoding": "plain",
+  "documented example value": false
+ },
+ "gcp_service_account.json": {
+  "provider": "GCP service account key",
+  "checksum": "none in format",
+  "encoding": "plain",
+  "documented example value": false
+ },
+ "gcp_api_key.env": {
+  "provider": "Google API key",
+  "checksum": "none in format",
+  "encoding": "plain",
+  "documented example value": false
+ },
+ "azure_storage.env": {
+  "provider": "Azure storage account key",
+  "checksum": "none in format",
+  "encoding": "plain",
+  "documented example value": false
+ },
+ "azure_sas.env": {
+  "provider": "Azure SAS token",
+  "checksum": "none in format",
+  "encoding": "plain",
+  "documented example value": false
+ },
+ "openai.env": {
+  "provider": "OpenAI project key",
+  "checksum": "none in format",
+  "encoding": "plain",
+  "documented example value": false
+ },
+ "anthropic.env": {
+  "provider": "Anthropic API key",
+  "checksum": "none in format",
+  "encoding": "plain",
+  "documented example value": false
+ },
+ "huggingface.env": {
+  "provider": "Hugging Face access token",
+  "checksum": "none in format",
+  "encoding": "plain",
+  "documented example value": false
+ },
+ "twilio.env": {
+  "provider": "Twilio API key",
+  "checksum": "none in format",
+  "encoding": "plain",
+  "documented example value": false
+ },
+ "sendgrid.env": {
+  "provider": "SendGrid API key",
+  "checksum": "none in format",
+  "encoding": "plain",
+  "documented example value": false
+ },
+ "telegram.env": {
+  "provider": "Telegram bot token",
+  "checksum": "none in format",
+  "encoding": "plain",
+  "documented example value": false
+ },
+ "shopify.env": {
+  "provider": "Shopify access token",
+  "checksum": "none in format",
+  "encoding": "plain",
+  "documented example value": false
+ },
+ "digitalocean.env": {
+  "provider": "DigitalOcean personal access token",
+  "checksum": "none in format",
+  "encoding": "plain",
+  "documented example value": false
+ },
+ "jwt.env": {
+  "provider": "JSON Web Token (HS256, key p4ssw0rd)",
+  "checksum": "none in format",
+  "encoding": "plain",
+  "documented example value": false
+ },
+ "private_key.pem": {
+  "provider": "PEM private key (crypto/key/ec_p256_private.pem)",
+  "checksum": "none in format",
+  "encoding": "plain",
+  "documented example value": false
+ },
+ "docker_config.json": {
+  "provider": "Docker registry auth",
+  "checksum": "none in format",
+  "encoding": "plain",
+  "documented example value": false
+ },
+ "database_url.env": {
+  "provider": "URL with credentials",
+  "checksum": "none in format",
+  "encoding": "plain",
+  "documented example value": false
+ },
+ "encoded_base64.txt": {
+  "provider": "GitHub personal access token (classic)",
+  "checksum": "valid CRC32",
+  "encoding": "base64 of the assignment",
+  "documented example value": false
+ },
+ "encoded_url.txt": {
+  "provider": "GitHub personal access token (classic)",
+  "checksum": "valid CRC32",
+  "encoding": "URL query with the underscore percent-encoded",
+  "documented example value": false
+ },
+ "encoded_split.py": {
+  "provider": "GitHub personal access token (classic)",
+  "checksum": "valid CRC32",
+  "encoding": "split across lines with string concatenation",
+  "documented example value": false
+ },
+ "encoded_hex.txt": {
+  "provider": "AWS access key",
+  "checksum": "none in format",
+  "encoding": "hex of id:secret",
+  "documented example value": false
+ },
+ "encoded_json_unicode.json": {
+  "provider": "AWS access key",
+  "checksum": "none in format",
+  "encoding": "JSON \\u escapes for the id, \\/ in the secret",
+  "documented example value": false
+ },
+ "encoded_reversed.txt": {
+  "provider": "GitHub personal access token (classic)",
+  "checksum": "valid CRC32",
+  "encoding": "reversed",
+  "documented example value": false
+ }
+}

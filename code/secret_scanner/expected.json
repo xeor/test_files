@@ -1,0 +1,502 @@
+{
+ "versions": {
+  "gitleaks": "8.30.1",
+  "trufflehog": "trufflehog 3.100.2"
+ },
+ "options": "gitleaks dir (default config); trufflehog filesystem --no-verification",
+ "summary": {
+  "files": 43,
+  "gitleaks found": 38,
+  "trufflehog found": 29,
+  "missed by both": [
+   "aws_documented_example.credentials",
+   "azure_sas.env",
+   "encoded_reversed.txt",
+   "encoded_split.py"
+  ]
+ },
+ "files": {
+  "github_pat_classic.env": {
+   "provider": "GitHub personal access token (classic)",
+   "checksum": "valid CRC32",
+   "encoding": "plain",
+   "documented example value": false,
+   "gitleaks": [
+    "github-pat (line 1)"
+   ],
+   "trufflehog": [
+    "Github"
+   ]
+  },
+  "github_pat_classic_bad_checksum.env": {
+   "provider": "GitHub personal access token (classic)",
+   "checksum": "broken CRC32",
+   "encoding": "plain",
+   "documented example value": false,
+   "gitleaks": [
+    "github-pat (line 1)"
+   ],
+   "trufflehog": [
+    "Github"
+   ]
+  },
+  "github_gho.env": {
+   "provider": "GitHub OAuth access token",
+   "checksum": "valid CRC32",
+   "encoding": "plain",
+   "documented example value": false,
+   "gitleaks": [
+    "github-oauth (line 1)"
+   ],
+   "trufflehog": [
+    "Github"
+   ]
+  },
+  "github_ghu.env": {
+   "provider": "GitHub App user-to-server token",
+   "checksum": "valid CRC32",
+   "encoding": "plain",
+   "documented example value": false,
+   "gitleaks": [
+    "github-app-token (line 1)"
+   ],
+   "trufflehog": [
+    "Github"
+   ]
+  },
+  "github_ghs.env": {
+   "provider": "GitHub App server-to-server token",
+   "checksum": "valid CRC32",
+   "encoding": "plain",
+   "documented example value": false,
+   "gitleaks": [
+    "github-app-token (line 1)"
+   ],
+   "trufflehog": [
+    "Github"
+   ]
+  },
+  "github_ghr.env": {
+   "provider": "GitHub refresh token",
+   "checksum": "valid CRC32",
+   "encoding": "plain",
+   "documented example value": false,
+   "gitleaks": [
+    "github-refresh-token (line 1)"
+   ],
+   "trufflehog": [
+    "Github"
+   ]
+  },
+  "github_pat_fine_grained.env": {
+   "provider": "GitHub fine-grained personal access token",
+   "checksum": "none in format",
+   "encoding": "plain",
+   "documented example value": false,
+   "gitleaks": [
+    "github-fine-grained-pat (line 1)"
+   ],
+   "trufflehog": [
+    "Github"
+   ]
+  },
+  "npm_token.npmrc": {
+   "provider": "npm access token",
+   "checksum": "valid CRC32",
+   "encoding": "plain",
+   "documented example value": false,
+   "gitleaks": [
+    "npm-access-token (line 1)"
+   ],
+   "trufflehog": [
+    "NpmToken"
+   ]
+  },
+  "npm_token_bad_checksum.npmrc": {
+   "provider": "npm access token",
+   "checksum": "broken CRC32",
+   "encoding": "plain",
+   "documented example value": false,
+   "gitleaks": [
+    "npm-access-token (line 1)"
+   ],
+   "trufflehog": [
+    "NpmToken"
+   ]
+  },
+  "gitlab_pat.env": {
+   "provider": "GitLab personal access token",
+   "checksum": "none in format",
+   "encoding": "plain",
+   "documented example value": false,
+   "gitleaks": [
+    "gitlab-pat (line 1)"
+   ],
+   "trufflehog": [
+    "Gitlab"
+   ]
+  },
+  "gitlab_runner.toml": {
+   "provider": "GitLab runner authentication token",
+   "checksum": "none in format",
+   "encoding": "plain",
+   "documented example value": false,
+   "gitleaks": [
+    "gitlab-runner-authentication-token (line 3)"
+   ],
+   "trufflehog": [
+    "Gitlab"
+   ]
+  },
+  "slack_bot.env": {
+   "provider": "Slack bot token",
+   "checksum": "none in format",
+   "encoding": "plain",
+   "documented example value": false,
+   "gitleaks": [
+    "slack-bot-token (line 1)"
+   ],
+   "trufflehog": [
+    "Slack"
+   ]
+  },
+  "slack_user.env": {
+   "provider": "Slack user token",
+   "checksum": "none in format",
+   "encoding": "plain",
+   "documented example value": false,
+   "gitleaks": [
+    "slack-user-token (line 1)"
+   ],
+   "trufflehog": [
+    "Slack"
+   ]
+  },
+  "slack_webhook.env": {
+   "provider": "Slack incoming webhook",
+   "checksum": "none in format",
+   "encoding": "plain",
+   "documented example value": false,
+   "gitleaks": [
+    "slack-webhook-url (line 1)"
+   ],
+   "trufflehog": [
+    "SlackWebhook"
+   ]
+  },
+  "stripe_test.env": {
+   "provider": "Stripe secret key (test mode)",
+   "checksum": "none in format",
+   "encoding": "plain",
+   "documented example value": false,
+   "gitleaks": [
+    "stripe-access-token (line 1)"
+   ],
+   "trufflehog": []
+  },
+  "stripe_live.env": {
+   "provider": "Stripe secret key (live mode format)",
+   "checksum": "none in format",
+   "encoding": "plain",
+   "documented example value": false,
+   "gitleaks": [
+    "stripe-access-token (line 1)"
+   ],
+   "trufflehog": [
+    "Stripe"
+   ]
+  },
+  "stripe_restricted.env": {
+   "provider": "Stripe restricted key (test mode)",
+   "checksum": "none in format",
+   "encoding": "plain",
+   "documented example value": false,
+   "gitleaks": [
+    "stripe-access-token (line 1)"
+   ],
+   "trufflehog": []
+  },
+  "pypi_token.pypirc": {
+   "provider": "PyPI API token",
+   "checksum": "none in format",
+   "encoding": "plain",
+   "documented example value": false,
+   "gitleaks": [
+    "pypi-upload-token (line 3)"
+   ],
+   "trufflehog": []
+  },
+  "aws_documented_example.credentials": {
+   "provider": "AWS access key (documented example)",
+   "checksum": "none in format",
+   "encoding": "plain",
+   "documented example value": true,
+   "gitleaks": [],
+   "trufflehog": []
+  },
+  "aws_access_key.credentials": {
+   "provider": "AWS access key",
+   "checksum": "none in format",
+   "encoding": "plain",
+   "documented example value": false,
+   "gitleaks": [
+    "aws-access-token (line 2)",
+    "generic-api-key (line 3)"
+   ],
+   "trufflehog": [
+    "AWS"
+   ]
+  },
+  "aws_session.credentials": {
+   "provider": "AWS temporary credentials",
+   "checksum": "none in format",
+   "encoding": "plain",
+   "documented example value": false,
+   "gitleaks": [
+    "aws-access-token (line 2)",
+    "generic-api-key (line 3)",
+    "generic-api-key (line 4)"
+   ],
+   "trufflehog": []
+  },
+  "gcp_service_account.json": {
+   "provider": "GCP service account key",
+   "checksum": "none in format",
+   "encoding": "plain",
+   "documented example value": false,
+   "gitleaks": [
+    "private-key (line 5)"
+   ],
+   "trufflehog": [
+    "PrivateKey"
+   ]
+  },
+  "gcp_api_key.env": {
+   "provider": "Google API key",
+   "checksum": "none in format",
+   "encoding": "plain",
+   "documented example value": false,
+   "gitleaks": [
+    "gcp-api-key (line 1)"
+   ],
+   "trufflehog": []
+  },
+  "azure_storage.env": {
+   "provider": "Azure storage account key",
+   "checksum": "none in format",
+   "encoding": "plain",
+   "documented example value": false,
+   "gitleaks": [
+    "generic-api-key (line 1)"
+   ],
+   "trufflehog": [
+    "AzureStorage"
+   ]
+  },
+  "azure_sas.env": {
+   "provider": "Azure SAS token",
+   "checksum": "none in format",
+   "encoding": "plain",
+   "documented example value": false,
+   "gitleaks": [],
+   "trufflehog": []
+  },
+  "openai.env": {
+   "provider": "OpenAI project key",
+   "checksum": "none in format",
+   "encoding": "plain",
+   "documented example value": false,
+   "gitleaks": [
+    "openai-api-key (line 1)"
+   ],
+   "trufflehog": [
+    "OpenAI"
+   ]
+  },
+  "anthropic.env": {
+   "provider": "Anthropic API key",
+   "checksum": "none in format",
+   "encoding": "plain",
+   "documented example value": false,
+   "gitleaks": [
+    "anthropic-api-key (line 1)"
+   ],
+   "trufflehog": [
+    "Anthropic"
+   ]
+  },
+  "huggingface.env": {
+   "provider": "Hugging Face access token",
+   "checksum": "none in format",
+   "encoding": "plain",
+   "documented example value": false,
+   "gitleaks": [
+    "huggingface-access-token (line 1)"
+   ],
+   "trufflehog": [
+    "HuggingFace"
+   ]
+  },
+  "twilio.env": {
+   "provider": "Twilio API key",
+   "checksum": "none in format",
+   "encoding": "plain",
+   "documented example value": false,
+   "gitleaks": [
+    "twilio-api-key (line 1)"
+   ],
+   "trufflehog": []
+  },
+  "sendgrid.env": {
+   "provider": "SendGrid API key",
+   "checksum": "none in format",
+   "encoding": "plain",
+   "documented example value": false,
+   "gitleaks": [
+    "sendgrid-api-token (line 1)"
+   ],
+   "trufflehog": [
+    "SendGrid"
+   ]
+  },
+  "telegram.env": {
+   "provider": "Telegram bot token",
+   "checksum": "none in format",
+   "encoding": "plain",
+   "documented example value": false,
+   "gitleaks": [
+    "telegram-bot-api-token (line 1)"
+   ],
+   "trufflehog": [
+    "TelegramBotToken"
+   ]
+  },
+  "shopify.env": {
+   "provider": "Shopify access token",
+   "checksum": "none in format",
+   "encoding": "plain",
+   "documented example value": false,
+   "gitleaks": [
+    "shopify-access-token (line 1)"
+   ],
+   "trufflehog": []
+  },
+  "digitalocean.env": {
+   "provider": "DigitalOcean personal access token",
+   "checksum": "none in format",
+   "encoding": "plain",
+   "documented example value": false,
+   "gitleaks": [
+    "digitalocean-pat (line 1)"
+   ],
+   "trufflehog": [
+    "DigitalOceanV2"
+   ]
+  },
+  "jwt.env": {
+   "provider": "JSON Web Token (HS256, key p4ssw0rd)",
+   "checksum": "none in format",
+   "encoding": "plain",
+   "documented example value": false,
+   "gitleaks": [
+    "jwt (line 1)"
+   ],
+   "trufflehog": []
+  },
+  "private_key.pem": {
+   "provider": "PEM private key (crypto/key/ec_p256_private.pem)",
+   "checksum": "none in format",
+   "encoding": "plain",
+   "documented example value": false,
+   "gitleaks": [
+    "private-key (line 1)"
+   ],
+   "trufflehog": [
+    "PrivateKey"
+   ]
+  },
+  "docker_config.json": {
+   "provider": "Docker registry auth",
+   "checksum": "none in format",
+   "encoding": "plain",
+   "documented example value": false,
+   "gitleaks": [
+    "generic-api-key (line 4)"
+   ],
+   "trufflehog": [
+    "Docker"
+   ]
+  },
+  "database_url.env": {
+   "provider": "URL with credentials",
+   "checksum": "none in format",
+   "encoding": "plain",
+   "documented example value": false,
+   "gitleaks": [],
+   "trufflehog": [
+    "Postgres"
+   ]
+  },
+  "encoded_base64.txt": {
+   "provider": "GitHub personal access token (classic)",
+   "checksum": "valid CRC32",
+   "encoding": "base64 of the assignment",
+   "documented example value": false,
+   "gitleaks": [
+    "github-pat (line 1)"
+   ],
+   "trufflehog": [
+    "Github (decoder BASE64)"
+   ]
+  },
+  "encoded_url.txt": {
+   "provider": "GitHub personal access token (classic)",
+   "checksum": "valid CRC32",
+   "encoding": "URL query with the underscore percent-encoded",
+   "documented example value": false,
+   "gitleaks": [
+    "github-pat (line 1)"
+   ],
+   "trufflehog": []
+  },
+  "encoded_split.py": {
+   "provider": "GitHub personal access token (classic)",
+   "checksum": "valid CRC32",
+   "encoding": "split across lines with string concatenation",
+   "documented example value": false,
+   "gitleaks": [],
+   "trufflehog": []
+  },
+  "encoded_hex.txt": {
+   "provider": "AWS access key",
+   "checksum": "none in format",
+   "encoding": "hex of id:secret",
+   "documented example value": false,
+   "gitleaks": [
+    "aws-access-token (line 1)"
+   ],
+   "trufflehog": []
+  },
+  "encoded_json_unicode.json": {
+   "provider": "AWS access key",
+   "checksum": "none in format",
+   "encoding": "JSON \\u escapes for the id, \\/ in the secret",
+   "documented example value": false,
+   "gitleaks": [
+    "aws-access-token (line 1)",
+    "generic-api-key (line 1)"
+   ],
+   "trufflehog": [
+    "AWS (decoder ESCAPED_UNICODE)"
+   ]
+  },
+  "encoded_reversed.txt": {
+   "provider": "GitHub personal access token (classic)",
+   "checksum": "valid CRC32",
+   "encoding": "reversed",
+   "documented example value": false,
+   "gitleaks": [],
+   "trufflehog": []
+  }
+ }
+}
