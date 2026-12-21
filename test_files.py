@@ -321,16 +321,29 @@ class Generator:
                                  'note': f'{type(e).__name__}: {e}'})
 
 
-def gen_file(g, args):
-    name = f'{size_label(args.size)}_{"sparse" if args.sparse else args.fill}.bin'
-    path = g.target(name)
+def write_sized(path, size, fill, sparse, seed):
     with open(path, 'wb') as f:
-        if args.sparse:
-            f.truncate(args.size)
+        if sparse:
+            f.truncate(size)
         else:
-            for chunk in chunks(args.size, args.fill, args.seed):
+            for chunk in chunks(size, fill, seed):
                 f.write(chunk)
+
+
+def gen_file(g, args):
+    path = g.target(f'{size_label(args.size)}_{"sparse" if args.sparse else args.fill}.bin')
+    write_sized(path, args.size, args.fill, args.sparse, args.seed)
     g.done(path, human(args.size))
+
+
+def gen_boundaries(g, args):
+    suffix = 'sparse' if args.sparse else args.fill
+    for bits in args.bits or (31, 32):
+        for delta, label in ((-1, 'minus1'), (0, ''), (1, 'plus1')):
+            size = 2 ** bits + delta
+            path = g.target(f'2pow{bits}{"_" + label if label else ""}_{suffix}.bin')
+            write_sized(path, size, args.fill, args.sparse, 0)
+            g.done(path, f'{size} bytes')
 
 
 def gen_lines(g, args):
@@ -549,6 +562,10 @@ def add_generate(sub):
     k.add_argument('--fill', choices=FILLS, default='offsets', help='offsets: 16-byte "<hex offset>\\n" records (default)')
     k.add_argument('--sparse', action='store_true', help='only a hole: apparent size without disk use')
     k.add_argument('--seed', type=int, default=0)
+    k = kind('boundaries', gen_boundaries, 'files of 2^BITS bytes -1, 0 and +1 for each --bits (default 31 and 32: about 18 GiB unless --sparse)')
+    k.add_argument('--bits', type=int, action='append', choices=range(8, 41), metavar='{8..40}', help='repeatable; default 31 and 32')
+    k.add_argument('--fill', choices=FILLS, default='offsets')
+    k.add_argument('--sparse', action='store_true', help='only holes: apparent size without disk use')
     k = kind('lines', gen_lines, 'text file with COUNT lines')
     k.add_argument('count', type=int)
     k.add_argument('--length', type=int, default=32, help='bytes per line including newline')

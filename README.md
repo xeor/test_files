@@ -33,6 +33,7 @@ Too large or too odd for git, created on demand (deterministic, not in `content.
 
 ```sh
 ./test_files.py generate file 5GiB -o /tmp/t                 # --fill offsets|zero|random, --sparse
+./test_files.py generate boundaries -o /tmp/t                 # 2^31 and 2^32 bytes -1/0/+1; --bits N, --sparse
 ./test_files.py generate lines 10000000 -o /tmp/t
 ./test_files.py generate long-line 100MB -o /tmp/t
 ./test_files.py generate csv 1000000 -o /tmp/t
@@ -275,7 +276,7 @@ Folders starting with `_` hold metadata used to generate the files next to them:
   - `antivirus/spec/` - EICAR spec edges: whitespace to 128 bytes (detect), 129 bytes, trailing data, leading byte, lowercase (must not detect)
   - `detection/` - `testmyids` (text and HTTP response), YARA rule, ClamAV `.ndb`/`.hdb` signatures and Sigma rule, each with a matching file
   - `expected.json` - ClamAV verdict per file next to the EICAR spec (misses RAR without libclamunrar and the PDF attachment), YARA, ClamAV custom and Sigma (pySigma SQLite) results
-- `size/` - files of exact sizes: `0B`, `1KB`, `1KiB`, `1MB`, `1MiB`
+- `size/` - files of exact sizes: `0B`, `1B`, `newline_only`, `1KB`, `1KiB`, `1MB`, `1MiB`, `4095B`/`4096B`/`4097B`, `65535B`/`65536B`/`65537B`
 - `sound/`
   - `cd_image/` - two tracks (440, 880 Hz) with a 5-sector pregap: CUE + BIN (raw CD-DA) and CUE + FLAC
   - `channel/` - 5.1 and 7.1 (each channel its own frequency), 5.1 AC-3, stereo with inverted phase (silent in mono)
