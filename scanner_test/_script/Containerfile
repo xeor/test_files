@@ -1,0 +1,10 @@
+# rar (non-free, x86 only), ClamAV with its official database (downloaded at build), YARA and pySigma for scanner_test/.
+# Run: _script/container.sh scanner_test
+FROM --platform=linux/amd64 docker.io/library/debian:trixie-slim
+RUN sed -i 's/^Components: main$/Components: main non-free/' /etc/apt/sources.list.d/debian.sources \
+ && apt-get update && apt-get install -y --no-install-recommends ca-certificates rar clamav clamav-freshclam yara python3 python3-venv \
+ && rm -rf /var/lib/apt/lists/*
+RUN freshclam --stdout --quiet && ls /var/lib/clamav
+RUN python3 -m venv /opt/venv && /opt/venv/bin/pip install --no-cache-dir pysigma pysigma-backend-sqlite
+ENV PATH=/opt/venv/bin:$PATH
+CMD ["python3", "_script/scan.py"]

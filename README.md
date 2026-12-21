@@ -271,6 +271,10 @@ Folders starting with `_` hold metadata used to generate the files next to them:
 - `scanner_test/` - industry test signatures, harmless but detected on purpose
   - `antivirus/` - EICAR: plain, zip, zip in zip, gzip, tar.gz, ZipCrypto and AES-256 zip (`p4ssw0rd`)
   - `spam/` - GTUBE as `.eml` and plain text
+  - `antivirus/carrier/` - EICAR in 7z, tar, ISO, CAB, RAR, DOCX (OLE Package object), PDF attachment, base64 EML attachment, 10-level nested zip (`uv run scanner_test/_script/carriers.py`, RAR and results by `_script/container.sh scanner_test`)
+  - `antivirus/spec/` - EICAR spec edges: whitespace to 128 bytes (detect), 129 bytes, trailing data, leading byte, lowercase (must not detect)
+  - `detection/` - `testmyids` (text and HTTP response), YARA rule, ClamAV `.ndb`/`.hdb` signatures and Sigma rule, each with a matching file
+  - `expected.json` - ClamAV verdict per file next to the EICAR spec (misses RAR without libclamunrar and the PDF attachment), YARA, ClamAV custom and Sigma (pySigma SQLite) results
 - `size/` - files of exact sizes: `0B`, `1KB`, `1KiB`, `1MB`, `1MiB`
 - `sound/`
   - `cd_image/` - two tracks (440, 880 Hz) with a 5-sector pregap: CUE + BIN (raw CD-DA) and CUE + FLAC

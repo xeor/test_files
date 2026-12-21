@@ -1,0 +1,19 @@
+From: Test Sender <sender@test-files.example>
+To: Test Recipient <recipient@test-files.example>
+Subject: EICAR attachment test
+Date: Mon, 24 Jun 2013 00:00:00 +0000
+Message-ID: <eicar.1@test-files.example>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="eicar-boundary"
+
+--eicar-boundary
+Content-Type: text/plain; charset=us-ascii
+
+The EICAR test file is attached.
+--eicar-boundary
+Content-Type: application/octet-stream; name="eicar.com"
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="eicar.com"
+
+WDVPIVAlQEFQWzRcUFpYNTQoUF4pN0NDKTd9JEVJQ0FSLVNUQU5EQVJELUFOVElWSVJVUy1URVNULUZJTEUhJEgrSCo=
+--eicar-boundary--

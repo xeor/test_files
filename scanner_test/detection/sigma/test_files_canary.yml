@@ -1,0 +1,17 @@
+title: test_files canary command line
+id: 8c2d7c1e-3f4a-4b6e-9d1a-0c5b7e2f9a11
+status: test
+description: Matches the harmless canary process in detection/sigma/match.jsonl
+author: test_files
+date: 2026-12-21
+logsource:
+    category: process_creation
+    product: linux
+detection:
+    selection:
+        Image|endswith: '/echo'
+        CommandLine|contains: 'TEST-FILES-DETECTION-CANARY-7f3a'
+    condition: selection
+falsepositives:
+    - none, the canary is unique
+level: low

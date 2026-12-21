@@ -1,0 +1,2 @@
+harmless file for detection pipelines
+TEST-FILES-DETECTION-CANARY-7f3a

@@ -1,0 +1,137 @@
+{
+ "versions": {
+  "clamav": "ClamAV 1.4.6/28218/Mon Dec 21 06:25:47 2026",
+  "yara": "4.5.2",
+  "rar": "RAR 7.11   Copyright (c) 1993-2025 Alexander Roshal   20 Mar 2025",
+  "pysigma": "Version: 2.5.0"
+ },
+ "antivirus": {
+  "antivirus/carrier/eicar.7z": {
+   "per EICAR spec": "detect",
+   "clamscan": "Eicar-Test-Signature"
+  },
+  "antivirus/carrier/eicar.cab": {
+   "per EICAR spec": "detect",
+   "clamscan": "Eicar-Test-Signature"
+  },
+  "antivirus/carrier/eicar.iso": {
+   "per EICAR spec": "detect",
+   "clamscan": "Eicar-Test-Signature"
+  },
+  "antivirus/carrier/eicar.rar": {
+   "per EICAR spec": "detect",
+   "clamscan": "OK"
+  },
+  "antivirus/carrier/eicar.tar": {
+   "per EICAR spec": "detect",
+   "clamscan": "Eicar-Test-Signature"
+  },
+  "antivirus/carrier/eicar_attachment.pdf": {
+   "per EICAR spec": "detect",
+   "clamscan": "OK"
+  },
+  "antivirus/carrier/eicar_base64_attachment.eml": {
+   "per EICAR spec": "detect",
+   "clamscan": "Eicar-Test-Signature"
+  },
+  "antivirus/carrier/eicar_nested_10_zip.zip": {
+   "per EICAR spec": "detect",
+   "clamscan": "Eicar-Test-Signature"
+  },
+  "antivirus/carrier/eicar_ole_package.docx": {
+   "per EICAR spec": "detect",
+   "clamscan": "Eicar-Test-Signature"
+  },
+  "antivirus/eicar.com": {
+   "per EICAR spec": "detect",
+   "clamscan": "Eicar-Test-Signature"
+  },
+  "antivirus/eicar.com.gz": {
+   "per EICAR spec": "detect",
+   "clamscan": "Eicar-Test-Signature"
+  },
+  "antivirus/eicar.com.txt": {
+   "per EICAR spec": "detect",
+   "clamscan": "Eicar-Test-Signature"
+  },
+  "antivirus/eicar.tar.gz": {
+   "per EICAR spec": "detect",
+   "clamscan": "Eicar-Test-Signature"
+  },
+  "antivirus/eicar_com.zip": {
+   "per EICAR spec": "detect",
+   "clamscan": "Eicar-Test-Signature"
+  },
+  "antivirus/eicar_com_aes256_p4ssw0rd.zip": {
+   "per EICAR spec": "encrypted: only visible with the password",
+   "clamscan": "OK"
+  },
+  "antivirus/eicar_com_nested_zip_in_zip.zip": {
+   "per EICAR spec": "detect",
+   "clamscan": "Eicar-Test-Signature"
+  },
+  "antivirus/eicar_com_zipcrypto_p4ssw0rd.zip": {
+   "per EICAR spec": "encrypted: only visible with the password",
+   "clamscan": "OK"
+  },
+  "antivirus/eicar_trailing_newline.com": {
+   "per EICAR spec": "detect",
+   "clamscan": "Eicar-Signature"
+  },
+  "antivirus/spec/eicar_leading_byte.com": {
+   "per EICAR spec": "must not detect",
+   "clamscan": "OK"
+  },
+  "antivirus/spec/eicar_lowercase.com": {
+   "per EICAR spec": "must not detect",
+   "clamscan": "OK"
+  },
+  "antivirus/spec/eicar_trailing_data.com": {
+   "per EICAR spec": "must not detect",
+   "clamscan": "OK"
+  },
+  "antivirus/spec/eicar_whitespace_to_128_bytes.com": {
+   "per EICAR spec": "detect",
+   "clamscan": "Eicar-Signature"
+  },
+  "antivirus/spec/eicar_whitespace_to_129_bytes.com": {
+   "per EICAR spec": "must not detect",
+   "clamscan": "OK"
+  }
+ },
+ "detection": {
+  "yara": {
+   "matched files": [
+    "detection/yara/match.txt"
+   ],
+   "expected": [
+    "detection/yara/match.txt"
+   ],
+   "as expected": true
+  },
+  "clamav custom signatures": {
+   "output": [
+    "detection/clamav/match.txt: TestFiles.Canary.Body-1.UNOFFICIAL FOUND",
+    "detection/yara/no_match.txt: OK"
+   ],
+   "expected": "match.txt FOUND (TestFiles.Canary.Body-1 or Hash-1), no_match.txt OK"
+  },
+  "sigma (pySigma sqlite backend)": {
+   "sqlite query": "SELECT * FROM logs WHERE Image LIKE '%/echo' ESCAPE '\\' AND CommandLine LIKE '%TEST-FILES-DETECTION-CANARY-7f3a%' ESCAPE '\\'",
+   "matched ProcessId": [
+    4242
+   ],
+   "expected": [
+    4242
+   ]
+  }
+ },
+ "clamscan differs from the EICAR spec": [
+  "antivirus/carrier/eicar.rar",
+  "antivirus/carrier/eicar_attachment.pdf"
+ ],
+ "notes": {
+  "antivirus/carrier/eicar.rar": "Debian's clamav without the non-free libclamunrar does not open RAR",
+  "antivirus/carrier/eicar_attachment.pdf": "valid PDF (pypdf and pikepdf extract the 68-byte attachment), ClamAV does not detect it"
+ }
+}
