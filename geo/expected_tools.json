@@ -1,0 +1,30 @@
+{
+ "versions": {
+  "pdal": "pdal 2.10.2 (git-version: 11cc07)",
+  "node": "v24.24.0"
+ },
+ "results": {
+  "pointcloud/oslo_epsg25833.copc.laz": {
+   "pdal translate exit code": 0,
+   "output": "",
+   "points": 500
+  },
+  "3d_tiles/tileset.json": {
+   "exit code": 0,
+   "errors": 0,
+   "warnings": 0,
+   "issues": [],
+   "output": "Validating tileset 3d_tiles/tileset.json"
+  },
+  "style/countryinfo_capitals_style.json": {
+   "gl-style-validate exit code": 0,
+   "output": ""
+  },
+  "stac/oslo_elevation_item.json": {
+   "schema errors": {
+    "https://schemas.stacspec.org/v1.1.0/item-spec/json-schema/item.json": [],
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json": []
+   }
+  }
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "version": 8,
+ "name": "countryinfo capitals",
+ "sources": {
+  "capitals": {
+   "type": "vector",
+   "url": "pmtiles://../tiles/countryinfo_capitals.pmtiles",
+   "minzoom": 0,
+   "maxzoom": 2
+  },
+  "oslo_walk": {
+   "type": "geojson",
+   "data": "../oslo_walk_epsg25833_crs_member.geojson"
+  }
+ },
+ "glyphs": "https://fonts.test-files.example/{fontstack}/{range}.pbf",
+ "layers": [
+  {
+   "id": "background",
+   "type": "background",
+   "paint": {
+    "background-color": "#f4f1ea"
+   }
+  },
+  {
+   "id": "capitals",
+   "type": "circle",
+   "source": "capitals",
+   "source-layer": "capitals",
+   "paint": {
+    "circle-radius": [
+     "interpolate",
+     [
+      "linear"
+     ],
+     [
+      "zoom"
+     ],
+     0,
+     3,
+     2,
+     8
+    ],
+    "circle-color": "#c0392b"
+   }
+  },
+  {
+   "id": "capital-labels",
+   "type": "symbol",
+   "source": "capitals",
+   "source-layer": "capitals",
+   "layout": {
+    "text-field": [
+     "get",
+     "capital"
+    ],
+    "text-font": [
+     "Noto Sans Regular"
+    ],
+    "text-offset": [
+     0,
+     1.2
+    ]
+   }
+  },
+  {
+   "id": "oslo-walk",
+   "type": "line",
+   "source": "oslo_walk",
+   "paint": {
+    "line-color": "#2c3e50",
+    "line-width": 2
+   }
+  }
+ ]
+}

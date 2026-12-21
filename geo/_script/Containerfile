@@ -1,0 +1,14 @@
+# PDAL (COPC), 3D Tiles and MapLibre style validators from conda-forge and npm; STAC schemas fetched at build. Run: _script/container.sh geo
+FROM docker.io/mambaorg/micromamba:latest
+ENV PATH=/opt/conda/bin:$PATH
+RUN micromamba install -y -n base -c conda-forge pdal python jsonschema referencing 'nodejs=24' \
+ && micromamba clean -a -y
+USER root
+RUN apt-get update && apt-get install -y --no-install-recommends build-essential && rm -rf /var/lib/apt/lists/*
+RUN npm install -g --no-audit --no-fund --allow-scripts=sharp,better-sqlite3 3d-tiles-validator @maplibre/maplibre-gl-style-spec
+COPY fetch_schemas.py /opt/fetch_schemas.py
+RUN python /opt/fetch_schemas.py /opt/schemas \
+      https://schemas.stacspec.org/v1.1.0/item-spec/json-schema/item.json \
+      https://stac-extensions.github.io/projection/v2.0.0/schema.json
+ENTRYPOINT []
+CMD ["python", "_script/validate.py"]

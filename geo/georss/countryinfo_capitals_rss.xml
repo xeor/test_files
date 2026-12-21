@@ -1,0 +1,45 @@
+<?xml version="1.0"?>
+<rss version="2.0" xmlns:georss="http://www.georss.org/georss">
+  <channel>
+    <title>title</title>
+    <description>channel_description</description>
+    <link>channel_link</link>
+    <item>
+      <title>Beijing</title>
+      <description>capital of china</description>
+      <georss:point>39.9042 116.4074</georss:point>
+    </item>
+    <item>
+      <title>New Delhi</title>
+      <description>capital of india</description>
+      <georss:point>28.6139 77.209</georss:point>
+    </item>
+    <item>
+      <title>Washington, D.C.</title>
+      <description>capital of usa</description>
+      <georss:point>38.9072 -77.0369</georss:point>
+    </item>
+    <item>
+      <title>Jakarta</title>
+      <description>capital of indonesia</description>
+      <georss:point>-6.2088 106.8456</georss:point>
+    </item>
+    <item>
+      <title>Brasília</title>
+      <description>capital of brazil</description>
+      <georss:point>-15.7939 -47.8828</georss:point>
+    </item>
+    <item>
+      <title>Oslo walk</title>
+      <description>Oslo walk and area</description>
+      <georss:line>
+59.9139 10.7522 59.9116 10.7461 59.9075 10.7531 59.9093 10.7627 59.9139 10.7522 </georss:line>
+    </item>
+    <item>
+      <title>Oslo area</title>
+      <description>Oslo walk and area</description>
+      <georss:polygon>
+59.9 10.7 59.9 10.8 59.95 10.8 59.95 10.7 59.9 10.7 </georss:polygon>
+    </item>
+  </channel>
+</rss>

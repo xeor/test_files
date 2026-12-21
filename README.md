@@ -206,9 +206,16 @@ Folders starting with `_` hold metadata used to generate the files next to them:
   - `linux/` - `utmp`, `wtmp`, `btmp`, `lastlog`, `wtmp.db` (wtmpdb), timestamped bash history, crontab and `cron.d` persistence, `authorized_keys` with forced command, binary systemd journal (`journalctl --file`), ELF core dump of the hello world stopped in `main`
   - `browser/` - Chrome History/Cookies/Login Data (Linux `v10` encryption, key `peanuts`), Firefox `places.sqlite`/`cookies.sqlite`, Netscape `cookies.txt`
   - `macos/` - `.DS_Store` listing sensitive names, `.webloc` (https and smb)
-- `geo/` - capitals from `data/countryinfo` and an Oslo walk: GeoJSON, GeoJSON lines, KML, KMZ, GPX (waypoints, track), WKT, CSV, Shapefile (`.shp`, `.shx`, `.dbf`, `.prj`, `.cpg`), GeoPackage (EPSG:4326 and EPSG:25833 layers), FlatGeobuf, GeoParquet, TopoJSON (shared arc), GeoJSON with a 2008 `crs` member (EPSG:25833), OSM XML and PBF, NMEA 0183, TCX, FIT
-  - `raster/` - GeoTIFF and COG, Float32 elevation with nodata, EPSG:25833
-  - `pointcloud/` - LAS 1.4 point format 6 and LAZ, ground and building classes, EPSG:25833
+- `geo/` - capitals from `data/countryinfo` and an Oslo walk: GeoJSON, GeoJSON lines, KML, KMZ, GPX (waypoints, track), WKT, CSV, Shapefile (`.shp`, `.shx`, `.dbf`, `.prj`, `.cpg`), GeoPackage (EPSG:4326 and EPSG:25833 layers), FlatGeobuf, GeoParquet, TopoJSON (shared arc), GeoJSON with a 2008 `crs` member (EPSG:25833), OSM XML and PBF, NMEA 0183, TCX, FIT, File Geodatabase (`countryinfo_capitals.gdb`, 3 layers); `expected.json` (GDAL/pyais/aerofiles reads), `expected_tools.json` (PDAL, 3d-tiles-validator, gl-style-validate, STAC schemas; `_script/container.sh geo`)
+  - `raster/` - GeoTIFF and COG, Float32 elevation with nodata, EPSG:25833; ASCII grid, NetCDF, GRIB2, PNG with world file
+  - `pointcloud/` - LAS 1.4 point format 6, LAZ and COPC, ground and building classes, EPSG:25833
+  - `wkb/` - ISO WKB little and big endian, with Z, PostGIS EWKB with SRID, hex
+  - `gml/`, `georss/`, `mapinfo/` - GML 3.2 with XSD, GeoRSS, MapInfo TAB and MIF
+  - `stac/` - STAC 1.1 item with the projection extension, pointing at the COG
+  - `style/` - MapLibre style over the PMTiles and the walk
+  - `3d_tiles/` - 3D Tiles 1.1 tileset with a glTF cube
+  - `ais/` - AIVDM messages 1, 5 and 18; `igc/` - IGC flight log of the walk
+  - `hostile/` - KML NetworkLink to the cloud metadata address, KMZ with a `../` zip-slip entry
   - `tiles/` - capitals as gzipped MVT, zoom 0-2: MBTiles (TMS rows) and PMTiles v3
   - `edge_case/` - antimeridian crossing, self-intersecting, clockwise exterior ring, unclosed ring, lat/lon swapped, out of range, north pole cap, Null Island and empty geometry, 17 decimals and elevation
 - `image/`

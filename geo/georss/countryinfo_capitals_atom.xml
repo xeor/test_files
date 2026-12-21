@@ -1,0 +1,7 @@
+<?xml version="1.0"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:georss="http://www.georss.org/georss">
+  <title>title</title>
+  <updated>2009-01-01T00:00:00Z</updated>
+  <author><name>author</name></author>
+  <id>id</id>
+</feed>

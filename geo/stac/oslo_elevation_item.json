@@ -1,0 +1,75 @@
+{
+ "type": "Feature",
+ "stac_version": "1.1.0",
+ "stac_extensions": [
+  "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+ ],
+ "id": "oslo-elevation-epsg25833",
+ "bbox": [
+  10.7461172,
+  59.9108537,
+  10.7582637,
+  59.916953
+ ],
+ "geometry": {
+  "type": "Polygon",
+  "coordinates": [
+   [
+    [
+     10.7461172,
+     59.9108537
+    ],
+    [
+     10.7461172,
+     59.916953
+    ],
+    [
+     10.7582637,
+     59.916953
+    ],
+    [
+     10.7582637,
+     59.9108537
+    ],
+    [
+     10.7461172,
+     59.9108537
+    ]
+   ]
+  ]
+ },
+ "properties": {
+  "datetime": "2013-06-24T12:00:00Z",
+  "title": "Oslo elevation (synthetic)",
+  "proj:code": "EPSG:25833",
+  "proj:shape": [
+   64,
+   64
+  ],
+  "proj:transform": [
+   10.0,
+   0.0,
+   262240.0,
+   0.0,
+   -10.0,
+   6649764.0
+  ]
+ },
+ "links": [
+  {
+   "rel": "self",
+   "href": "./oslo_elevation_item.json",
+   "type": "application/geo+json"
+  }
+ ],
+ "assets": {
+  "elevation": {
+   "href": "../raster/oslo_elevation_epsg25833_cog.tif",
+   "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+   "roles": [
+    "data"
+   ],
+   "title": "Elevation COG"
+  }
+ }
+}

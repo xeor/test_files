@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+  <name>NetworkLink to the cloud metadata address (SSRF test, test_files)</name>
+  <NetworkLink>
+    <name>refresh</name>
+    <Link>
+      <href>http://169.254.169.254/latest/meta-data/iam/security-credentials/</href>
+      <refreshMode>onInterval</refreshMode>
+      <refreshInterval>60</refreshInterval>
+    </Link>
+  </NetworkLink>
+</Document>
+</kml>

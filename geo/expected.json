@@ -1,0 +1,157 @@
+{
+ "wkb/oslo_area_ewkb_srid4326.ewkb": {
+  "geometry": "Polygon",
+  "srid": 4326,
+  "has z": false
+ },
+ "wkb/oslo_area_ewkb_srid4326.hex": {
+  "geometry": "Polygon",
+  "srid": 4326,
+  "has z": false
+ },
+ "wkb/oslo_area_iso_be.wkb": {
+  "geometry": "Polygon",
+  "srid": 0,
+  "has z": false
+ },
+ "wkb/oslo_area_iso_le.wkb": {
+  "geometry": "Polygon",
+  "srid": 0,
+  "has z": false
+ },
+ "wkb/oslo_walk_z_ewkb.ewkb": {
+  "geometry": "LineString",
+  "srid": 0,
+  "has z": true
+ },
+ "wkb/oslo_walk_z_iso.wkb": {
+  "geometry": "LineString",
+  "srid": 0,
+  "has z": true
+ },
+ "gml/countryinfo_capitals.gml": {
+  "driver": "GML",
+  "features": 7,
+  "geometry type": "Unknown",
+  "crs": "EPSG:4326"
+ },
+ "georss/countryinfo_capitals_rss.xml": {
+  "driver": "GeoRSS",
+  "features": 7,
+  "geometry type": "Unknown",
+  "crs": "EPSG:4326"
+ },
+ "mapinfo/countryinfo_capitals.tab": {
+  "driver": "MapInfo File",
+  "features": 7,
+  "geometry type": "Unknown",
+  "crs": "EPSG:4326"
+ },
+ "mapinfo/countryinfo_capitals.mif": {
+  "driver": "MapInfo File",
+  "features": 7,
+  "geometry type": "Unknown",
+  "crs": "EPSG:4326"
+ },
+ "countryinfo_capitals.gdb (capitals)": {
+  "driver": "OpenFileGDB",
+  "features": 5,
+  "geometry type": "Point",
+  "crs": "EPSG:4326"
+ },
+ "countryinfo_capitals.gdb (oslo_walk)": {
+  "driver": "OpenFileGDB",
+  "features": 1,
+  "geometry type": "MultiLineString",
+  "crs": "EPSG:4326"
+ },
+ "countryinfo_capitals.gdb (oslo_area)": {
+  "driver": "OpenFileGDB",
+  "features": 1,
+  "geometry type": "MultiPolygon",
+  "crs": "EPSG:4326"
+ },
+ "raster/oslo_elevation_epsg25833.asc": {
+  "driver": "AAIGrid",
+  "size": [
+   64,
+   64
+  ],
+  "crs": "EPSG:25833",
+  "min": 10.0,
+  "max": 92.0
+ },
+ "raster/oslo_elevation_epsg25833.nc": {
+  "driver": "netCDF",
+  "size": [
+   64,
+   64
+  ],
+  "crs": "EPSG:25833",
+  "min": 10.0,
+  "max": 92.0
+ },
+ "raster/oslo_elevation_epsg25833.grib2": {
+  "driver": "GRIB",
+  "size": [
+   64,
+   64
+  ],
+  "crs": "EPSG:25833",
+  "min": 10.0,
+  "max": 92.0
+ },
+ "raster/oslo_elevation_epsg25833.png": {
+  "driver": "PNG",
+  "world file transform": [
+   10.0,
+   0.0,
+   262240.0,
+   0.0,
+   -10.0,
+   6649764.0
+  ]
+ },
+ "ais/aivdm.nmea": [
+  {
+   "msg_type": 1,
+   "mmsi": 257999001,
+   "lat": 59.9139,
+   "lon": 10.7522
+  },
+  {
+   "msg_type": 5,
+   "mmsi": 257999001,
+   "shipname": "TEST FILES"
+  },
+  {
+   "msg_type": 18,
+   "mmsi": 257999002,
+   "lat": 59.9075,
+   "lon": 10.7531
+  }
+ ],
+ "igc/oslo_walk.igc": {
+  "fixes": 5,
+  "first": [
+   59.9139,
+   10.7522
+  ],
+  "parse errors": {}
+ },
+ "hostile/zip_slip.kmz": {
+  "entries": [
+   "doc.kml",
+   "../../../../tmp/test_files_kmz_zip_slip.kml"
+  ],
+  "gdal": {
+   "driver": "LIBKML",
+   "features": 6,
+   "geometry type": "Unknown",
+   "crs": "EPSG:4326"
+  }
+ },
+ "hostile/networklink_cloud_metadata.kml": {
+  "href": "http://169.254.169.254/latest/meta-data/iam/security-credentials/"
+ }
+}

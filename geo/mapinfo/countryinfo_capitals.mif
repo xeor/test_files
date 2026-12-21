@@ -1,0 +1,36 @@
+Version 300
+Charset "Neutral"
+Delimiter ","
+CoordSys Earth Projection 1, 104
+Columns 3
+  country Char(254)
+  capital Char(254)
+  name Char(254)
+Data
+
+Point 116.4074 39.9042
+    Symbol (35,0,12)
+Point 77.209 28.6139
+    Symbol (35,0,12)
+Point -77.0369 38.9072
+    Symbol (35,0,12)
+Point 106.8456 -6.2088
+    Symbol (35,0,12)
+Point -47.8828 -15.7939
+    Symbol (35,0,12)
+Pline 5
+10.7522 59.9139
+10.7461 59.9116
+10.7531 59.9075
+10.7627 59.9093
+10.7522 59.9139
+    Pen (1,2,0)
+Region 1
+  5
+10.7 59.9
+10.8 59.9
+10.8 59.95
+10.7 59.95
+10.7 59.9
+    Pen (1,2,0)
+    Brush (1,0,16777215)
