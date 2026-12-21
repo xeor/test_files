@@ -1,0 +1,152 @@
+{
+ "checker": "cryptsetup 2.7.5 flags: UDEV BLKID KEYRING KERNEL_CAPI HW_OPAL",
+ "results": {
+  "veracrypt_aes_sha512_p4ssw0rd_fat12.hc": [
+   {
+    "options": "",
+    "exit code": 0,
+    "output": [
+     "VERACRYPT header information for /work/disk_image/veracrypt_aes_sha512_p4ssw0rd_fat12.hc",
+     "Version:       \t5",
+     "Driver req.:\t1.b",
+     "Sector size:\t512",
+     "MK offset:\t131072",
+     "PBKDF2 hash:\tsha512",
+     "Cipher chain:\taes",
+     "Cipher mode:\txts-plain64",
+     "MK bits:       \t512"
+    ]
+   },
+   {
+    "options": "--tcrypt-backup",
+    "exit code": 0,
+    "output": [
+     "VERACRYPT header information for /work/disk_image/veracrypt_aes_sha512_p4ssw0rd_fat12.hc",
+     "Version:       \t5",
+     "Driver req.:\t1.b",
+     "Sector size:\t512",
+     "MK offset:\t131072",
+     "PBKDF2 hash:\tsha512",
+     "Cipher chain:\taes",
+     "Cipher mode:\txts-plain64",
+     "MK bits:       \t512"
+    ]
+   },
+   {
+    "options": "",
+    "exit code": 2,
+    "output": [
+     "No device header detected with this passphrase."
+    ]
+   }
+  ],
+  "veracrypt_aes_sha256_pim1_p4ssw0rd_fat12.hc": [
+   {
+    "options": "--veracrypt-pim 1",
+    "exit code": 0,
+    "output": [
+     "VERACRYPT header information for /work/disk_image/veracrypt_aes_sha256_pim1_p4ssw0rd_fat12.hc",
+     "Version:       \t5",
+     "Driver req.:\t1.b",
+     "Sector size:\t512",
+     "MK offset:\t131072",
+     "PBKDF2 hash:\tsha256",
+     "Cipher chain:\taes",
+     "Cipher mode:\txts-plain64",
+     "MK bits:       \t512"
+    ]
+   },
+   {
+    "options": "--veracrypt-pim 1 --tcrypt-backup",
+    "exit code": 0,
+    "output": [
+     "VERACRYPT header information for /work/disk_image/veracrypt_aes_sha256_pim1_p4ssw0rd_fat12.hc",
+     "Version:       \t5",
+     "Driver req.:\t1.b",
+     "Sector size:\t512",
+     "MK offset:\t131072",
+     "PBKDF2 hash:\tsha256",
+     "Cipher chain:\taes",
+     "Cipher mode:\txts-plain64",
+     "MK bits:       \t512"
+    ]
+   },
+   {
+    "options": "--veracrypt-pim 1",
+    "exit code": 2,
+    "output": [
+     "No device header detected with this passphrase."
+    ]
+   }
+  ],
+  "veracrypt_hidden_outer_p4ssw0rd_hidden_h1dd3n.hc": [
+   {
+    "options": "",
+    "exit code": 0,
+    "output": [
+     "VERACRYPT header information for /work/disk_image/veracrypt_hidden_outer_p4ssw0rd_hidden_h1dd3n.hc",
+     "Version:       \t5",
+     "Driver req.:\t1.b",
+     "Sector size:\t512",
+     "MK offset:\t131072",
+     "PBKDF2 hash:\tsha512",
+     "Cipher chain:\taes",
+     "Cipher mode:\txts-plain64",
+     "MK bits:       \t512"
+    ]
+   },
+   {
+    "options": "--tcrypt-backup",
+    "exit code": 0,
+    "output": [
+     "VERACRYPT header information for /work/disk_image/veracrypt_hidden_outer_p4ssw0rd_hidden_h1dd3n.hc",
+     "Version:       \t5",
+     "Driver req.:\t1.b",
+     "Sector size:\t512",
+     "MK offset:\t131072",
+     "PBKDF2 hash:\tsha512",
+     "Cipher chain:\taes",
+     "Cipher mode:\txts-plain64",
+     "MK bits:       \t512"
+    ]
+   },
+   {
+    "options": "",
+    "exit code": 2,
+    "output": [
+     "No device header detected with this passphrase."
+    ]
+   },
+   {
+    "options": "--tcrypt-hidden",
+    "exit code": 0,
+    "output": [
+     "VERACRYPT header information for /work/disk_image/veracrypt_hidden_outer_p4ssw0rd_hidden_h1dd3n.hc",
+     "Version:       \t5",
+     "Driver req.:\t1.b",
+     "Sector size:\t512",
+     "MK offset:\t524288",
+     "PBKDF2 hash:\tsha512",
+     "Cipher chain:\taes",
+     "Cipher mode:\txts-plain64",
+     "MK bits:       \t512"
+    ]
+   },
+   {
+    "options": "--tcrypt-hidden --tcrypt-backup",
+    "exit code": 0,
+    "output": [
+     "VERACRYPT header information for /work/disk_image/veracrypt_hidden_outer_p4ssw0rd_hidden_h1dd3n.hc",
+     "Version:       \t5",
+     "Driver req.:\t1.b",
+     "Sector size:\t512",
+     "MK offset:\t524288",
+     "PBKDF2 hash:\tsha512",
+     "Cipher chain:\taes",
+     "Cipher mode:\txts-plain64",
+     "MK bits:       \t512"
+    ]
+   }
+  ]
+ }
+}
