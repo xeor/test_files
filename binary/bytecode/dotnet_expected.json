@@ -1,0 +1,5 @@
+{
+ "sdk": "10.0.405",
+ "reproducible": true,
+ "dotnet Hello.dll": "Hello from .NET"
+}
