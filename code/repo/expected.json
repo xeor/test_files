@@ -1,0 +1,112 @@
+{
+ "versions": [
+  "git version 2.47.3",
+  "gpg (GnuPG) 2.4.7",
+  "OpenSSH_10.0p2 Debian-7+deb13u4, OpenSSL 3.5.10 1 Dec 2026",
+  "Mercurial Distributed SCM (version 7.0.1)",
+  "1.14.5"
+ ],
+ "checks": {
+  "bundle verify incremental": {
+   "expected exit code": "*",
+   "exit code": 1,
+   "last line": "error: 54bf2368e8e6c6dd4f879f19a0ae9f88d3c1693f "
+  },
+  "bundle verify shallow_depth2": {
+   "expected exit code": "*",
+   "exit code": 0,
+   "last line": "The bundle uses this hash algorithm: sha1"
+  },
+  "bundle verify features": {
+   "expected exit code": "*",
+   "exit code": 0,
+   "last line": "The bundle uses this hash algorithm: sha1"
+  },
+  "bundle verify signed": {
+   "expected exit code": "*",
+   "exit code": 0,
+   "last line": "The bundle uses this hash algorithm: sha1"
+  },
+  "bundle verify history_5000": {
+   "expected exit code": "*",
+   "exit code": 0,
+   "last line": "The bundle uses this hash algorithm: sha1"
+  },
+  "bundle verify sha256": {
+   "expected exit code": 0,
+   "exit code": 0,
+   "last line": "The bundle uses this hash algorithm: sha256"
+  },
+  "clone shallow_depth2 then fsck": {
+   "expected exit code": "*",
+   "exit code": 128,
+   "last line": "fatal: remote did not send all necessary objects"
+  },
+  "verify-pack pack": {
+   "expected exit code": 0,
+   "exit code": 0,
+   "last line": "non delta: 18 objects"
+  },
+  "verify-commit unsigned": {
+   "expected exit code": 1,
+   "exit code": 1,
+   "last line": ""
+  },
+  "verify-commit ssh-valid": {
+   "expected exit code": 0,
+   "exit code": 0,
+   "last line": "Good \"git\" signature for dev@test-files.example with ED25519 key SHA256:LK/t4+eYt/n3xdufF8arxZN5SdCrMcr09TrRsInuwkg"
+  },
+  "verify-commit ssh-untrusted": {
+   "expected exit code": 1,
+   "exit code": 1,
+   "last line": "No principal matched."
+  },
+  "verify-commit ssh-tampered": {
+   "expected exit code": 1,
+   "exit code": 1,
+   "last line": "Signature verification failed: incorrect signature"
+  },
+  "verify-commit openpgp-valid": {
+   "expected exit code": 0,
+   "exit code": 0,
+   "last line": "gpg: Good signature from \"Test Files <dev@test-files.example>\" [ultimate]"
+  },
+  "verify-commit openpgp-tampered": {
+   "expected exit code": 1,
+   "exit code": 1,
+   "last line": "gpg: BAD signature from \"Test Files <dev@test-files.example>\" [ultimate]"
+  },
+  "verify-tag v1.0-ssh": {
+   "expected exit code": 0,
+   "exit code": 0,
+   "last line": "Good \"git\" signature for dev@test-files.example with ED25519 key SHA256:LK/t4+eYt/n3xdufF8arxZN5SdCrMcr09TrRsInuwkg"
+  },
+  "verify-tag v1.0-openpgp": {
+   "expected exit code": 0,
+   "exit code": 0,
+   "last line": "gpg: Good signature from \"Test Files <dev@test-files.example>\" [ultimate]"
+  },
+  "verify-tag v1.0-openpgp-tampered": {
+   "expected exit code": 1,
+   "exit code": 1,
+   "last line": "gpg: BAD signature from \"Test Files <dev@test-files.example>\" [ultimate]"
+  },
+  "hg unbundle": {
+   "expected exit code": 0,
+   "exit code": 0,
+   "last line": ""
+  },
+  "hg verify": {
+   "expected exit code": 0,
+   "exit code": 0,
+   "last line": ""
+  },
+  "svnadmin load": {
+   "expected exit code": 0,
+   "exit code": 0,
+   "last line": ""
+  }
+ },
+ "not as expected": []
+}

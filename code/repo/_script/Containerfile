@@ -1,0 +1,5 @@
+# git, gpg, ssh-keygen, Mercurial and Subversion for code/repo/. Run: _script/container.sh code/repo
+FROM docker.io/library/debian:trixie-slim
+RUN apt-get update && apt-get install -y --no-install-recommends git gnupg openssh-client mercurial subversion python3 python3-cryptography \
+ && rm -rf /var/lib/apt/lists/*
+CMD ["sh", "_script/git_objects.sh"]
