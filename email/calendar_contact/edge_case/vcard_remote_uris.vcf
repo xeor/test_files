@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION:4.0
+FN:Remote
+PHOTO:https://test-files.example/canary/photo.png
+LOGO:https://test-files.example/canary/logo.png
+SOUND:https://test-files.example/canary/sound.ogg
+KEY:https://test-files.example/canary/key.asc
+PHOTO:file:///etc/passwd
+URL:javascript:alert(1)
+SOURCE:https://test-files.example/canary/card.vcf
+FBURL:https://test-files.example/canary/freebusy.ifb
+CALURI:https://test-files.example/canary/calendar.ics
+END:VCARD

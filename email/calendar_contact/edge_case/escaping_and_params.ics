@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//test_files//calendar edge case//EN
+BEGIN:VEVENT
+UID:escaping@test-files.example
+DTSTAMP:20260101T000000Z
+DTSTART:20260105T090000Z
+DURATION:PT1H
+SUMMARY:Colon: in summary; semicolon
+DESCRIPTION:comma\, semicolon\; backslash\\ newline\nN\Nend
+LOCATION;ALTREP="https://test-files.example/map?a=1;b=2":Room 1\, floor 2
+X-PARAM-QUOTES;X-A="value with ^"caret^" quotes ^n and ^^ caret":RFC 6868
+CATEGORIES:a,b\,c,d
+RESOURCES:projector,"quoted"
+COMMENT;LANGUAGE=nb:Kommentar
+END:VEVENT
+END:VCALENDAR

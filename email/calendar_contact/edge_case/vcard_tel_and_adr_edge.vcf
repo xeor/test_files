@@ -1,0 +1,15 @@
+BEGIN:VCARD
+VERSION:4.0
+FN:Odd values
+TEL;VALUE=uri:tel:+47-555-00000;ext=123
+TEL;VALUE=text:call me maybe
+TEL:sip:jane@test-files.example
+TEL:tel:*21*%2B4755500000%23
+ADR:;;;;;;
+ADR;GEO="geo:999,999";TZ=Mars/Olympus_Mons:;;Street\;with\,separators;Oslo;
+ ;;
+GEO:geo:91.0,181.0
+TZ:+99:99
+EMAIL:not-an-email
+URL:http://[::1]:99999/
+END:VCARD

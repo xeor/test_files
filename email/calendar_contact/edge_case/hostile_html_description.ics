@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//test_files//calendar edge case//EN
+BEGIN:VEVENT
+UID:hostile-html@test-files.example
+DTSTAMP:20260101T000000Z
+DTSTART:20260105T090000Z
+DURATION:PT1H
+SUMMARY:<script>alert('test_files')</script>
+DESCRIPTION:plain text part
+X-ALT-DESC;FMTTYPE=text/html:<html><body><script>alert('test_files')</scrip
+ t><img src="https://test-files.example/canary/pixel.gif"></body></html>
+END:VEVENT
+END:VCALENDAR

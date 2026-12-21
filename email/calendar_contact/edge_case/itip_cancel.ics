@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//test_files//calendar edge case//EN
+METHOD:CANCEL
+BEGIN:VEVENT
+UID:itip@test-files.example
+DTSTAMP:20260101T000000Z
+DTSTART:20260105T090000Z
+DURATION:PT1H
+SUMMARY:itip
+ORGANIZER;CN=Test Files:mailto:organizer@test-files.example
+ATTENDEE;CN=Jane Doe;PARTSTAT=NEEDS-ACTION:mailto:jane.doe@test-files.examp
+ le
+SEQUENCE:1
+STATUS:CANCELLED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<icalendar xmlns="urn:ietf:params:xml:ns:icalendar-2.0">
+ <vcalendar>
+  <properties><version><text>2.0</text></version><prodid><text>-//test_files//EN</text></prodid></properties>
+  <components>
+   <vevent>
+    <properties>
+     <uid><text>xcal@test-files.example</text></uid>
+     <dtstamp><date-time>2026-01-01T00:00:00Z</date-time></dtstamp>
+     <dtstart><parameters><tzid><text>Europe/Oslo</text></tzid></parameters><date-time>2026-01-05T09:00:00</date-time></dtstart>
+     <duration><duration>PT1H</duration></duration>
+     <rrule><recur><freq>WEEKLY</freq><count>4</count><byday>MO</byday><byday>WE</byday></recur></rrule>
+     <summary><text>xCal event</text></summary>
+    </properties>
+   </vevent>
+  </components>
+ </vcalendar>
+</icalendar>

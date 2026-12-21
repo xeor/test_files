@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//test_files//calendar edge case//EN
+METHOD:REPLY
+BEGIN:VEVENT
+UID:itip@test-files.example
+DTSTAMP:20260101T000000Z
+DTSTART:20260105T090000Z
+DURATION:PT1H
+SUMMARY:itip
+ORGANIZER;CN=Test Files:mailto:organizer@test-files.example
+ATTENDEE;PARTSTAT=ACCEPTED:mailto:stranger@test-files.example
+END:VEVENT
+END:VCALENDAR

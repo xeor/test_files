@@ -1,0 +1,76 @@
+[
+ "vcalendar",
+ [
+  [
+   "version",
+   {},
+   "text",
+   "2.0"
+  ],
+  [
+   "prodid",
+   {},
+   "text",
+   "-//test_files//EN"
+  ]
+ ],
+ [
+  [
+   "vevent",
+   [
+    [
+     "uid",
+     {},
+     "text",
+     "jcal@test-files.example"
+    ],
+    [
+     "dtstamp",
+     {},
+     "date-time",
+     "2026-01-01T00:00:00Z"
+    ],
+    [
+     "dtstart",
+     {
+      "tzid": "Europe/Oslo"
+     },
+     "date-time",
+     "2026-01-05T09:00:00"
+    ],
+    [
+     "duration",
+     {},
+     "duration",
+     "PT1H"
+    ],
+    [
+     "rrule",
+     {},
+     "recur",
+     {
+      "freq": "WEEKLY",
+      "byday": [
+       "MO",
+       "WE"
+      ],
+      "count": 4
+     }
+    ],
+    [
+     "summary",
+     {},
+     "text",
+     "jCal event"
+    ],
+    [
+     "x-test-files",
+     {},
+     "unknown",
+     "raw"
+    ]
+   ],
+   []
+  ]
+ ]
+]

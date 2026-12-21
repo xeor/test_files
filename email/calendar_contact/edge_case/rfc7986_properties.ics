@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//test_files//calendar edge case//EN
+NAME:test_files
+COLOR:turquoise
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+SOURCE;VALUE=URI:https://test-files.example/canary/calendar.ics
+BEGIN:VEVENT
+UID:rfc7986@test-files.example
+DTSTAMP:20260101T000000Z
+DTSTART:20260105T090000Z
+DURATION:PT1H
+SUMMARY:rfc7986
+COLOR:red
+IMAGE;VALUE=URI;DISPLAY=BADGE;FMTTYPE=image/png:https://test-files.example/
+ canary/image.png
+CONFERENCE;VALUE=URI;FEATURE=AUDIO,VIDEO;LABEL=Join:https://test-files.exam
+ ple/canary/meeting
+END:VEVENT
+END:VCALENDAR

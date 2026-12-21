@@ -1,0 +1,31 @@
+BEGIN:VCARD
+VERSION:4.0
+KIND:group
+FN:Test Files team
+MEMBER:urn:uuid:03a0e51f-d1aa-4385-8a53-e29025acd8af
+MEMBER:mailto:jane.doe@test-files.example
+MEMBER:urn:uuid:ffffffff-0000-0000-0000-000000000000
+END:VCARD
+BEGIN:VCARD
+VERSION:4.0
+UID:urn:uuid:03a0e51f-d1aa-4385-8a53-e29025acd8af
+FN:John Doe
+KIND:individual
+RELATED;TYPE=co-worker:urn:uuid:03a0e51f-d1aa-4385-8a53-e29025acd8af
+END:VCARD
+BEGIN:VCARD
+VERSION:4.0
+KIND:org
+FN:Test Files
+ORG:Test Files
+END:VCARD
+BEGIN:VCARD
+VERSION:4.0
+KIND:location
+FN:Meeting room
+END:VCARD
+BEGIN:VCARD
+VERSION:4.0
+KIND:x-robot
+FN:Unknown kind
+END:VCARD

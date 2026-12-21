@@ -1,0 +1,15 @@
+BEGIN:VCARD
+VERSION:3.0
+N:OnlyFamily
+FN:Only family
+END:VCARD
+BEGIN:VCARD
+VERSION:3.0
+N:A;B;C;D;E;F;G;H
+FN:Eight components
+END:VCARD
+BEGIN:VCARD
+VERSION:4.0
+N:Doe,Smith;Jane,J.;Ann\,Marie;Dr.;Jr.
+FN:Lists in N
+END:VCARD

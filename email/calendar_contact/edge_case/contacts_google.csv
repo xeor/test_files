@@ -1,0 +1,5 @@
+Name,Given Name,Family Name,E-mail 1 - Type,E-mail 1 - Value,Phone 1 - Type,Phone 1 - Value,Notes
+Jane Doe,Jane,Doe,* Work,jane.doe@test-files.example,Mobile,+47-555-00000,"multi
+line, with comma"
+"=HYPERLINK(""https://test-files.example/canary/csv"",""x"")",Formula,Injection,,formula@test-files.example,,,"@SUM(1+1)"
+Jøran Æsøy,Jøran,Æsøy,* Home,joran@test-files.example ::: joran2@test-files.example,,,

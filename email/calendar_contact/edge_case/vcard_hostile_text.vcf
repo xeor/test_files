@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+N:<script>alert(1)</script>;Jane;;;
+FN:<img src=x onerror=alert('test_files')>
+ORG:=HYPERLINK("https://test-files.example/canary/csv","x")
+NOTE:+cmd|' /C echo test_files'!A0
+TITLE:‮exe.txt
+EMAIL:"<script>"@test-files.example
+END:VCARD

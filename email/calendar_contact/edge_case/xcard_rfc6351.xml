@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<vcards xmlns="urn:ietf:params:xml:ns:vcard-4.0">
+ <vcard>
+  <fn><text>Jane Doe</text></fn>
+  <n><surname>Doe</surname><given>Jane</given><additional/><prefix/><suffix/></n>
+  <tel><parameters><type><text>work</text><text>voice</text></type></parameters><uri>tel:+47-555-00000</uri></tel>
+  <email><text>jane.doe@test-files.example</text></email>
+  <bday><date>--0412</date></bday>
+ </vcard>
+</vcards>

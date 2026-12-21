@@ -1,0 +1,10 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//test_files//calendar edge case//EN
+BEGIN:VEVENT
+UID:allday-only-start@test-files.example
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20260105
+SUMMARY:allday-only-start
+END:VEVENT
+END:VCALENDAR

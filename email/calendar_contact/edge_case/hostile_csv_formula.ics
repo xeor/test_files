@@ -1,0 +1,13 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//test_files//calendar edge case//EN
+BEGIN:VEVENT
+UID:formula@test-files.example
+DTSTAMP:20260101T000000Z
+DTSTART:20260105T090000Z
+DURATION:PT1H
+SUMMARY:=HYPERLINK("https://test-files.example/canary/csv","click")
+LOCATION:@SUM(1+1)*cmd|' /C echo test_files'!A0
+DESCRIPTION:+1+1
+END:VEVENT
+END:VCALENDAR

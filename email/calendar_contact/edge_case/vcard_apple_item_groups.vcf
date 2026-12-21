@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Doe;Jane;;;
+FN:Jane Doe
+item1.TEL:+47-555-00000
+item1.X-ABLabel:_$!<Mobile>!$_
+item2.EMAIL;type=INTERNET:jane.doe@test-files.example
+item2.X-ABLabel:Custom label
+item3.ADR;type=HOME;type=pref:;;Testveien 1;Oslo;;0150;Norway
+item3.X-ABADR:no
+X-ABShowAs:COMPANY
+X-SOCIALPROFILE;type=twitter:https://test-files.example/jane
+END:VCARD

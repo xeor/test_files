@@ -1,0 +1,2498 @@
+{
+ "versions": {
+  "icalendar": "7.3.3",
+  "recurring-ical-events": "3.10.3",
+  "vobject": "0.9.13"
+ },
+ "window": "2026, UTC",
+ "occurrence cap": 100000,
+ "results": {
+  "allday_no_dtend.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 1,
+    "first": [
+     "2026-01-05"
+    ]
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "allday_zero_length.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 1,
+    "first": [
+     "2026-01-05"
+    ]
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "attach_binary_512KiB.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 1,
+    "first": [
+     "2026-01-05 09:00:00+00:00"
+    ]
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "attendees_2000.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 1,
+    "first": [
+     "2026-01-05 09:00:00+00:00"
+    ]
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "contacts_google.csv": {},
+  "contacts_outlook.csv": {},
+  "contacts_thunderbird.ldif": {},
+  "date_and_datetime_mixed.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 1,
+    "first": [
+     "2026-01-05 00:00:00+00:00"
+    ]
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "description_1MiB.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 1,
+    "first": [
+     "2026-01-05 09:00:00+00:00"
+    ]
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "dst_daily_0230_across_both.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "DAYLIGHT",
+     "STANDARD",
+     "VCALENDAR",
+     "VEVENT",
+     "VTIMEZONE"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 214,
+    "first": [
+     "2026-03-27 02:30:00+01:00",
+     "2026-03-28 02:30:00+01:00",
+     "2026-03-29 02:30:00+01:00",
+     "2026-03-30 02:30:00+02:00",
+     "2026-03-31 02:30:00+02:00",
+     "2026-04-01 02:30:00+02:00",
+     "2026-04-02 02:30:00+02:00",
+     "2026-04-03 02:30:00+02:00"
+    ]
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "dst_duration_vs_dtend.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "DAYLIGHT",
+     "STANDARD",
+     "VCALENDAR",
+     "VEVENT",
+     "VTIMEZONE"
+    ],
+    "events": 2,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 2,
+    "first": [
+     "2026-03-29 01:00:00+01:00",
+     "2026-03-29 01:00:00+01:00"
+    ]
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "dst_gap_new_york_no_vtimezone.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 1,
+    "first": [
+     "2026-03-08 02:30:00-05:00"
+    ]
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "dst_gap_oslo_0230.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "DAYLIGHT",
+     "STANDARD",
+     "VCALENDAR",
+     "VEVENT",
+     "VTIMEZONE"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 1,
+    "first": [
+     "2026-03-29 02:30:00+01:00"
+    ]
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "dst_overlap_oslo_0230.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "DAYLIGHT",
+     "STANDARD",
+     "VCALENDAR",
+     "VEVENT",
+     "VTIMEZONE"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 1,
+    "first": [
+     "2026-10-25 02:30:00+02:00"
+    ]
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "dtend_and_duration.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 1,
+    "first": [
+     "2026-01-05 09:00:00+00:00"
+    ]
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "dtend_before_dtstart.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 1,
+    "first": [
+     "2026-01-05 09:00:00+00:00"
+    ]
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "duplicate_uid_different_events.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 2,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 1,
+    "first": [
+     "2026-01-05 09:00:00+00:00"
+    ]
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "empty_vcalendar.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR"
+    ],
+    "events": 0,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 0,
+    "first": []
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "end_mismatch.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 1,
+    "first": [
+     "2026-01-05 09:00:00+00:00"
+    ]
+   },
+   "vobject": {
+    "error": "vobject.base.ParseError: At line 10: VEVENT component wasn't closed"
+   }
+  },
+  "escaping_and_params.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 1,
+    "errors": [
+     "(None, 'Content line could not be parsed into parts: \\'X-PARAM-QUOTES;X-A=\"value with ^\"caret^\" quotes ^n and ^^ caret\":RFC 6868\\': \\'X-A=\"value with ^\"caret^\" quotes ^n and ^^ caret\"\\' is not a valid parameter string: value with ^\"caret^\" quotes ^n and ^^ caret')"
+    ]
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 1,
+    "first": [
+     "2026-01-05 09:00:00+00:00"
+    ]
+   },
+   "vobject": {
+    "error": "vobject.base.ParseError: At line 12: Failed to parse line: X-PARAM-QUOTES;X-A=\"value with ^\"caret^\" quotes ^n and ^^ caret\":RFC 6868"
+   }
+  },
+  "exdate_wrong_timezone.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "DAYLIGHT",
+     "STANDARD",
+     "VCALENDAR",
+     "VEVENT",
+     "VTIMEZONE"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 2,
+    "first": [
+     "2026-01-05 09:00:00+01:00",
+     "2026-01-07 09:00:00+01:00"
+    ]
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "floating_start_utc_end.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 1,
+    "first": [
+     "2026-01-05 09:00:00+00:00"
+    ]
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "folding_inside_utf8_sequence.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 1,
+    "first": [
+     "2026-01-05 09:00:00+00:00"
+    ]
+   },
+   "vobject": {
+    "error": "UnicodeDecodeError: 'utf-8' codec can't decode bytes in position 216-217: invalid continuation byte"
+   }
+  },
+  "folding_with_tab.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 1,
+    "first": [
+     "2026-01-05 09:00:00+00:00"
+    ]
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "half_hour_dst_lord_howe.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 1,
+    "first": [
+     "2026-10-04 02:15:00+10:30"
+    ]
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "hostile_alarms.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VALARM",
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 1,
+    "first": [
+     "2026-01-05 09:00:00+00:00"
+    ]
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "hostile_attach_and_url.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 1,
+    "first": [
+     "2026-01-05 09:00:00+00:00"
+    ]
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "hostile_csv_formula.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 1,
+    "first": [
+     "2026-01-05 09:00:00+00:00"
+    ]
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "hostile_html_description.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 1,
+    "first": [
+     "2026-01-05 09:00:00+00:00"
+    ]
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "hostile_ics_injection_in_value.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 1,
+    "first": [
+     "2026-01-05 09:00:00+00:00"
+    ]
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "hostile_raw_crlf_in_summary.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 1,
+    "first": [
+     "2026-01-05 09:00:00+00:00"
+    ]
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "invalid_dates.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 3,
+    "errors": [
+     "('DTSTART', \"Expected datetime, date, or time. Got: '2026-01-05T09:00:00Z'\")",
+     "('DTSTART', 'Wrong datetime format: 20260105T250000Z')",
+     "('DTSTART', 'Wrong datetime format: 20260230T090000Z')"
+    ]
+   },
+   "recurring_ical_events": {
+    "error": "icalendar.error.BrokenCalendarProperty: Cannot access 'dt' on broken property 'DTSTART' (expected 'vDDDTypes'): Wrong datetime format: 20260230T090000Z"
+   },
+   "vobject": {
+    "error": "vobject.base.ParseError: At line 7: In transformToNative, unhandled exception on line 7: <class 'ValueError'>: day is out of range for month (<DTSTART{}[]20260230T090000Z>)"
+   }
+  },
+  "itip_cancel.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 1,
+    "first": [
+     "2026-01-05 09:00:00+00:00"
+    ]
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "itip_counter.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 1,
+    "first": [
+     "2026-01-05 14:00:00+00:00"
+    ]
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "itip_reply_accepted.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 1,
+    "first": [
+     "2026-01-05 09:00:00+00:00"
+    ]
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "itip_reply_from_non_attendee.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 1,
+    "first": [
+     "2026-01-05 09:00:00+00:00"
+    ]
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "itip_request_sequence_regression.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 1,
+    "first": [
+     "2026-01-05 09:00:00+00:00"
+    ]
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "jcal_rfc7265.json": {},
+  "jcard_rfc7095.json": {},
+  "latin1_not_utf8.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 1,
+    "first": [
+     "2026-01-05 09:00:00+00:00"
+    ]
+   },
+   "vobject": {
+    "error": "UnicodeDecodeError: 'utf-8' codec can't decode byte 0xe5 in position 178: invalid continuation byte"
+   }
+  },
+  "leap_second.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 1,
+    "errors": [
+     "('DTSTART', 'Wrong datetime format: 20161231T235960Z')"
+    ]
+   },
+   "recurring_ical_events": {
+    "error": "icalendar.error.BrokenCalendarProperty: Cannot access 'dt' on broken property 'DTSTART' (expected 'vDDDTypes'): Wrong datetime format: 20161231T235960Z"
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "line_endings_cr_only.ics": {
+   "icalendar": {
+    "calendars": 0,
+    "components": [],
+    "events": 0,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "error": "ValueError: Found no components where exactly one is required: b'BEGIN:VCALENDAR\\rVERSION:2.0\\rPRODID:-//test_' [...]"
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "line_endings_lf_only.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "DAYLIGHT",
+     "STANDARD",
+     "VCALENDAR",
+     "VEVENT",
+     "VTIMEZONE"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 1,
+    "first": [
+     "2026-01-05 09:00:00+00:00"
+    ]
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "many_events_5000.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 5000,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 5000,
+    "first": [
+     "2026-01-01 00:00:00+00:00",
+     "2026-01-01 00:00:00+00:00",
+     "2026-01-01 00:00:00+00:00",
+     "2026-01-01 00:00:00+00:00",
+     "2026-01-01 00:00:00+00:00",
+     "2026-01-01 00:00:00+00:00",
+     "2026-01-01 00:00:00+00:00",
+     "2026-01-01 00:00:00+00:00"
+    ]
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "missing_end_vcalendar.ics": {
+   "icalendar": {
+    "calendars": 0,
+    "components": [],
+    "events": 0,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "error": "ValueError: Found no components where exactly one is required: b'BEGIN:VCALENDAR\\r\\nVERSION:2.0\\r\\nPRODID:-//tes' [...]"
+   },
+   "vobject": {
+    "error": "vobject.base.ParseError: At line 10: Component VCALENDAR was never closed"
+   }
+  },
+  "negative_duration.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 1,
+    "first": [
+     "2026-01-05 08:00:00+00:00"
+    ]
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "nested_valarm_10000_deep.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VALARM",
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 1,
+    "first": [
+     "2026-01-05 09:00:00+00:00"
+    ]
+   },
+   "vobject": {
+    "error": "vobject.base.ParseError: At line 402: Component nesting depth exceeds requested maximum of 100 levels"
+   }
+  },
+  "no_dtstart.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "error": "KeyError: 'DTSTART'"
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "no_version_no_prodid.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 1,
+    "first": [
+     "2026-01-05 09:00:00+00:00"
+    ]
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "null_and_control_chars.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 1,
+    "first": [
+     "2026-01-05 09:00:00+00:00"
+    ]
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "offset_0545_kathmandu.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 1,
+    "first": [
+     "2026-01-05 09:00:00+05:45"
+    ]
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "rdate_period_and_exdate_overlap.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 5,
+    "first": [
+     "2026-01-05 09:00:00+00:00",
+     "2026-01-06 09:00:00+00:00",
+     "2026-01-09 09:00:00+00:00",
+     "2026-01-10 09:00:00+00:00",
+     "2026-01-11 09:00:00+00:00"
+    ]
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "recurrence_id_only_no_master.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 1,
+    "first": [
+     "2026-01-07 09:00:00+00:00"
+    ]
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "recurrence_id_override_and_orphan.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 5,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 6,
+    "first": [
+     "2026-01-05 09:00:00+00:00",
+     "2026-01-06 09:00:00+00:00",
+     "2026-01-07 15:00:00+00:00",
+     "2026-01-08 10:00:00+00:00",
+     "2026-01-09 10:00:00+00:00",
+     "2026-03-01 09:00:00+00:00"
+    ]
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "rfc7986_properties.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 1,
+    "first": [
+     "2026-01-05 09:00:00+00:00"
+    ]
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "rrule_byweekno_1_wkst_su.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 1,
+    "first": [
+     "2026-01-05 09:00:00+00:00"
+    ]
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "rrule_byweekno_53_wkst_mo.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 2,
+    "first": [
+     "2026-01-05 09:00:00+00:00",
+     "2026-12-28 09:00:00+00:00"
+    ]
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "rrule_byyearday_negative.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 2,
+    "first": [
+     "2026-01-05 09:00:00+00:00",
+     "2026-12-31 09:00:00+00:00"
+    ]
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "rrule_combinatorial_by_rules.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "timeout": "30 s"
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "rrule_count_and_until.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 5,
+    "first": [
+     "2026-01-05 09:00:00+00:00",
+     "2026-01-06 09:00:00+00:00",
+     "2026-01-07 09:00:00+00:00",
+     "2026-01-08 09:00:00+00:00",
+     "2026-01-09 09:00:00+00:00"
+    ]
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "rrule_count_int32_max_minutely.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": "more than 100000",
+    "first": [
+     "2026-01-05 09:00:00+00:00",
+     "2026-01-05 09:01:00+00:00",
+     "2026-01-05 09:02:00+00:00",
+     "2026-01-05 09:03:00+00:00",
+     "2026-01-05 09:04:00+00:00",
+     "2026-01-05 09:05:00+00:00",
+     "2026-01-05 09:06:00+00:00",
+     "2026-01-05 09:07:00+00:00"
+    ]
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "rrule_fifth_friday.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 5,
+    "first": [
+     "2026-01-05 09:00:00+00:00",
+     "2026-01-30 09:00:00+00:00",
+     "2026-05-29 09:00:00+00:00",
+     "2026-07-31 09:00:00+00:00",
+     "2026-10-30 09:00:00+00:00"
+    ]
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "rrule_invalid_freq.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 1,
+    "errors": [
+     "('RRULE', 'Expected frequency, got: FORTNIGHTLY')"
+    ]
+   },
+   "recurring_ical_events": {
+    "error": "recurring_ical_events.errors.BadRuleStringFormat: UNTIL parameter is missing: FREQ=FORTNIGHTLY\\;COUNT=3"
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "rrule_last_workday_bysetpos.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 13,
+    "first": [
+     "2026-01-05 09:00:00+00:00",
+     "2026-01-30 09:00:00+00:00",
+     "2026-02-27 09:00:00+00:00",
+     "2026-03-31 09:00:00+00:00",
+     "2026-04-30 09:00:00+00:00",
+     "2026-05-29 09:00:00+00:00",
+     "2026-06-30 09:00:00+00:00",
+     "2026-07-31 09:00:00+00:00"
+    ]
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "rrule_lowercase_and_spaces.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "error": "recurring_ical_events.errors.BadRuleStringFormat: UNTIL parameter is missing: FREQ=DAILY; COUNT=3"
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "rrule_monthly_31st.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 7,
+    "first": [
+     "2026-01-31 09:00:00+00:00",
+     "2026-03-31 09:00:00+00:00",
+     "2026-05-31 09:00:00+00:00",
+     "2026-07-31 09:00:00+00:00",
+     "2026-08-31 09:00:00+00:00",
+     "2026-10-31 09:00:00+00:00",
+     "2026-12-31 09:00:00+00:00"
+    ]
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "rrule_monthly_31st_date_overflow.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 6,
+    "first": [
+     "2026-01-31 09:00:00+00:00",
+     "2026-03-31 09:00:00+00:00",
+     "2026-05-31 09:00:00+00:00",
+     "2026-07-31 09:00:00+00:00",
+     "2026-08-31 09:00:00+00:00",
+     "2026-10-31 09:00:00+00:00"
+    ]
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "rrule_never_matches_feb30.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 1,
+    "first": [
+     "2026-01-05 09:00:00+00:00"
+    ]
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "rrule_rscale_hebrew_leap_month.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "error": "recurring_ical_events.errors.BadRuleStringFormat: UNTIL parameter is missing: RSCALE=HEBREW;FREQ=YEARLY;COUNT=5;BYMONTHDAY=8;BYMONTH=5L;SKIP=FORWARD"
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "rrule_secondly_unbounded.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "timeout": "30 s"
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "rrule_two_rrules.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 8,
+    "first": [
+     "2026-01-05 09:00:00+00:00",
+     "2026-01-08 09:00:00+00:00",
+     "2026-01-12 09:00:00+00:00",
+     "2026-01-15 09:00:00+00:00",
+     "2026-01-19 09:00:00+00:00",
+     "2026-01-22 09:00:00+00:00",
+     "2026-01-26 09:00:00+00:00",
+     "2026-01-29 09:00:00+00:00"
+    ]
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "rrule_unknown_part.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "error": "recurring_ical_events.errors.BadRuleStringFormat: UNTIL parameter is missing: FREQ=DAILY;COUNT=3;X-FOO=BAR"
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "rrule_until_before_dtstart.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 0,
+    "first": []
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "rrule_until_date_with_datetime_dtstart.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 5,
+    "first": [
+     "2026-01-05 09:00:00+00:00",
+     "2026-01-06 09:00:00+00:00",
+     "2026-01-07 09:00:00+00:00",
+     "2026-01-08 09:00:00+00:00",
+     "2026-01-09 09:00:00+00:00"
+    ]
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "rrule_weekly_interval_wkst.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 6,
+    "first": [
+     "2026-01-06 09:00:00+00:00",
+     "2026-01-18 09:00:00+00:00",
+     "2026-01-20 09:00:00+00:00",
+     "2026-02-01 09:00:00+00:00",
+     "2026-02-03 09:00:00+00:00",
+     "2026-02-15 09:00:00+00:00"
+    ]
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "rrule_yearly_feb29.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 0,
+    "first": []
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "skipped_day_pacific_apia_2011.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 0,
+    "first": []
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "two_vcalendars_one_file.ics": {
+   "icalendar": {
+    "calendars": 2,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 2,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "error": "ValueError: Found multiple components where only one is allowed: b'BEGIN:VCALENDAR\\r\\nVERSION:2.0\\r\\nPRODID:-//t' [...]"
+   },
+   "vobject": {
+    "components": 2,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "tzid_unknown_no_vtimezone.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 1,
+    "first": [
+     "2026-01-05 09:00:00"
+    ]
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "tzid_windows_name.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 1,
+    "first": [
+     "2026-01-05 09:00:00+01:00"
+    ]
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "tzid_with_slash_prefix.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 1,
+    "first": [
+     "2026-01-05 09:00:00+01:00"
+    ]
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "uid_missing.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 1,
+    "first": [
+     "2026-01-05 09:00:00+00:00"
+    ]
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "unfolded_line_100KiB.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 1,
+    "first": [
+     "2026-01-05 09:00:00+00:00"
+    ]
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "unknown_components_and_properties.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT",
+     "VFUTURE",
+     "X-TEST-FILES-COMPONENT"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 1,
+    "first": [
+     "2026-01-05 09:00:00+00:00"
+    ]
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "utc_with_tzid.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "DAYLIGHT",
+     "STANDARD",
+     "VCALENDAR",
+     "VEVENT",
+     "VTIMEZONE"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 1,
+    "first": [
+     "2026-01-05 09:00:00+01:00"
+    ]
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "utf16le_bom.ics": {
+   "icalendar": {
+    "error": "\u0000': ��B\u0000E\u0000G\u0000I\u0000N\u0000"
+   },
+   "recurring_ical_events": {
+    "error": "\u0000': ��B\u0000E\u0000G\u0000I\u0000N\u0000"
+   },
+   "vobject": {
+    "error": "UnicodeDecodeError: 'utf-8' codec can't decode byte 0xff in position 0: invalid start byte"
+   }
+  },
+  "utf8_bom.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 1,
+    "first": [
+     "2026-01-05 09:00:00+00:00"
+    ]
+   },
+   "vobject": {
+    "error": "vobject.base.ParseError: At line 1: Failed to parse line: ﻿BEGIN:VCALENDAR"
+   }
+  },
+  "vavailability.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "AVAILABLE",
+     "DAYLIGHT",
+     "STANDARD",
+     "VAVAILABILITY",
+     "VCALENDAR",
+     "VTIMEZONE"
+    ],
+    "events": 0,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 0,
+    "first": []
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "vcalendar_1_0.vcs": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 1,
+    "first": [
+     "2026-01-05 08:00:00+00:00"
+    ]
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "vcard_2_1_latin1.vcf": {
+   "vobject": {
+    "error": "UnicodeDecodeError: 'utf-8' codec can't decode byte 0xf8 in position 49: invalid start byte"
+   }
+  },
+  "vcard_2_1_quoted_printable.vcf": {
+   "vobject": {
+    "error": "vobject.base.ParseError: At line 6: Failed to parse line: second line with soft break"
+   }
+  },
+  "vcard_3_agent_nested.vcf": {
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCARD"
+    ],
+    "fn": [
+     "Boss"
+    ]
+   }
+  },
+  "vcard_4_group_and_kind.vcf": {
+   "vobject": {
+    "components": 5,
+    "names": [
+     "VCARD"
+    ],
+    "fn": [
+     "Test Files team",
+     "John Doe",
+     "Test Files",
+     "Meeting room",
+     "Unknown kind"
+    ]
+   }
+  },
+  "vcard_apple_item_groups.vcf": {
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCARD"
+    ],
+    "fn": [
+     "Jane Doe"
+    ]
+   }
+  },
+  "vcard_bday_variants.vcf": {
+   "vobject": {
+    "components": 9,
+    "names": [
+     "VCARD"
+    ],
+    "fn": [
+     "Bday 0",
+     "Bday 1",
+     "Bday 2",
+     "Bday 3",
+     "Bday 4"
+    ]
+   }
+  },
+  "vcard_contacts_2000.vcf": {
+   "vobject": {
+    "components": 2000,
+    "names": [
+     "VCARD"
+    ],
+    "fn": [
+     "Test Person0",
+     "Test Person1",
+     "Test Person2",
+     "Test Person3",
+     "Test Person4"
+    ]
+   }
+  },
+  "vcard_emails_10000.vcf": {
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCARD"
+    ],
+    "fn": [
+     "Many emails"
+    ]
+   }
+  },
+  "vcard_hostile_text.vcf": {
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCARD"
+    ],
+    "fn": [
+     "<img src=x onerror=alert('test_files')>"
+    ]
+   }
+  },
+  "vcard_huge_photo_3MiB.vcf": {
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCARD"
+    ],
+    "fn": [
+     "Huge Photo"
+    ]
+   }
+  },
+  "vcard_ldap_reference.vcf": {
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCARD"
+    ],
+    "fn": [
+     "LDAP"
+    ]
+   }
+  },
+  "vcard_line_endings_lf.vcf": {
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCARD"
+    ],
+    "fn": [
+     "LF only"
+    ]
+   }
+  },
+  "vcard_n_field_counts.vcf": {
+   "vobject": {
+    "components": 3,
+    "names": [
+     "VCARD"
+    ],
+    "fn": [
+     "Only family",
+     "Eight components",
+     "Lists in N"
+    ]
+   }
+  },
+  "vcard_photo_decompression_bomb.vcf": {
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCARD"
+    ],
+    "fn": [
+     "Photo Bomb"
+    ]
+   }
+  },
+  "vcard_photo_mediatype_mismatch.vcf": {
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCARD"
+    ],
+    "fn": [
+     "Mismatch"
+    ]
+   }
+  },
+  "vcard_photo_svg_script.vcf": {
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCARD"
+    ],
+    "fn": [
+     "SVG Photo"
+    ]
+   }
+  },
+  "vcard_remote_uris.vcf": {
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCARD"
+    ],
+    "fn": [
+     "Remote"
+    ]
+   }
+  },
+  "vcard_structure_errors.vcf": {
+   "vobject": {
+    "error": "vobject.base.ParseError: At line 18: Component VCARD was never closed"
+   }
+  },
+  "vcard_tel_and_adr_edge.vcf": {
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCARD"
+    ],
+    "fn": [
+     "Odd values"
+    ]
+   }
+  },
+  "vcard_unfolded_line_1MiB.vcf": {
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCARD"
+    ],
+    "fn": [
+     "Long note"
+    ]
+   }
+  },
+  "vcard_unicode_names.vcf": {
+   "vobject": {
+    "components": 7,
+    "names": [
+     "VCARD"
+    ],
+    "fn": [
+     "محمد عبد الله",
+     "Zoë Zoë",
+     "👩‍👩‍👧‍👦 Family",
+     "Ｆｕｌｌｗｉｄｔｈ",
+     "Z̶a̶l̶g̶o̶"
+    ]
+   }
+  },
+  "version_1_0_in_2_0_syntax.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 1,
+    "first": [
+     "2026-01-05 09:00:00+00:00"
+    ]
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "vevent_inside_vevent.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 2,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 2,
+    "first": [
+     "2026-01-05 09:00:00+00:00",
+     "2026-01-05 09:00:00+00:00"
+    ]
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "vfreebusy.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VFREEBUSY"
+    ],
+    "events": 0,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 0,
+    "first": []
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "vjournal.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VJOURNAL"
+    ],
+    "events": 0,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 1,
+    "first": [
+     "2026-01-05"
+    ]
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "vtimezone_conflicts_with_iana.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "STANDARD",
+     "VCALENDAR",
+     "VEVENT",
+     "VTIMEZONE"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 1,
+    "first": [
+     "2026-01-05 09:00:00+01:00"
+    ]
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "vtimezone_offset_with_seconds.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "STANDARD",
+     "VCALENDAR",
+     "VEVENT",
+     "VTIMEZONE"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 0,
+    "first": []
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "vtodo_edge.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VTODO"
+    ],
+    "events": 0,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 3,
+    "first": [
+     "2026-01-05 09:00:00+00:00",
+     "2026-01-12 09:00:00+00:00",
+     "2026-01-19 09:00:00+00:00"
+    ]
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "x_wr_timezone_floating.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 1,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "occurrences in 2026": 1,
+    "first": [
+     "2026-01-05 09:00:00+01:00"
+    ]
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  },
+  "xcal_rfc6321.xml": {},
+  "xcard_rfc6351.xml": {},
+  "year_bounds.ics": {
+   "icalendar": {
+    "calendars": 1,
+    "components": [
+     "VCALENDAR",
+     "VEVENT"
+    ],
+    "events": 4,
+    "errors": []
+   },
+   "recurring_ical_events": {
+    "error": "OverflowError: date value out of range"
+   },
+   "vobject": {
+    "components": 1,
+    "names": [
+     "VCALENDAR"
+    ],
+    "fn": []
+   }
+  }
+ }
+}

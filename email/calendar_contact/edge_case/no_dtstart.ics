@@ -1,0 +1,9 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//test_files//calendar edge case//EN
+BEGIN:VEVENT
+UID:no-start@test-files.example
+DTSTAMP:20260101T000000Z
+SUMMARY:no-start
+END:VEVENT
+END:VCALENDAR

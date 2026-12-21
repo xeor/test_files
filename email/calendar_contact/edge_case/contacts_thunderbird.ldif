@@ -1,0 +1,18 @@
+dn: cn=Jane Doe,mail=jane.doe@test-files.example
+objectclass: top
+objectclass: person
+objectclass: inetOrgPerson
+objectclass: mozillaAbPersonAlpha
+cn: Jane Doe
+givenName: Jane
+sn: Doe
+mail: jane.doe@test-files.example
+telephoneNumber: +47-555-00000
+
+dn:: Y249SsO4cmFuIMOGc8O4eSxtYWlsPWpvcmFuQHRlc3QtZmlsZXMuZXhhbXBsZQ==
+objectclass: top
+objectclass: person
+cn:: SsO4cmFuIMOGc8O4eQ==
+mail: joran@test-files.example
+description: folded
+ continuation line

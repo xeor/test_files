@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//test_files//calendar edge case//EN
+BEGIN:VEVENT
+UID:hostile-uri@test-files.example
+DTSTAMP:20260101T000000Z
+DTSTART:20260105T090000Z
+DURATION:PT1H
+SUMMARY:hostile-uri
+ATTACH:file:///etc/passwd
+ATTACH:smb://test-files.example/share/canary.txt
+ATTACH;FMTTYPE=text/html:https://test-files.example/canary/attach.html
+URL:javascript:alert(document.domain)
+LOCATION;ALTREP="file:///C:/Windows/win.ini":Room
+ATTENDEE;CN="<img src=x onerror=alert(1)>":mailto:attendee@test-files.examp
+ le
+END:VEVENT
+END:VCALENDAR

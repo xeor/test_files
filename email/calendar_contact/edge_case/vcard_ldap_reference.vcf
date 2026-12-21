@@ -1,0 +1,6 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:LDAP
+SOURCE:ldap://ldap.test-files.example/cn=Jane%20Doe,o=Test%20Files
+KEY;ENCODING=b;TYPE=X509:bm90IHJlYWxseSBhIGNlcnRpZmljYXRl
+END:VCARD
