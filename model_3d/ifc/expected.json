@@ -1,0 +1,13 @@
+{
+ "validator": "ifcopenshell.validate 0.9.0.post1",
+ "schema": "IFC4",
+ "entities": 48,
+ "products": [
+  "IfcBuilding",
+  "IfcBuildingStorey",
+  "IfcSite",
+  "IfcSlab",
+  "IfcWall"
+ ],
+ "issues": []
+}

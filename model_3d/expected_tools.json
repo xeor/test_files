@@ -1,0 +1,162 @@
+{
+ "versions": {
+  "blender": "Blender 5.2.3 LTS",
+  "kicad-cli": "10.0.8",
+  "gltf-transform": "4.5.1",
+  "ktx": "ktx version: v4.4.2",
+  "trimesh": "5.2.5",
+  "lxml": "6.2.1",
+  "gerbonara": "1.6.3"
+ },
+ "not reproducible": {},
+ "gltf validator": {
+  "validator": "2.0.0-dev.3.10",
+  "results": {
+   "cube.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "infos": 0,
+    "codes": []
+   },
+   "cube.gltf": {
+    "errors": 0,
+    "warnings": 0,
+    "infos": 0,
+    "codes": []
+   },
+   "cube_embedded.gltf": {
+    "errors": 0,
+    "warnings": 0,
+    "infos": 0,
+    "codes": []
+   },
+   "gltf/skinned_animated.glb": {
+    "errors": 0,
+    "warnings": 1,
+    "infos": 1,
+    "codes": [
+     "NODE_SKINNED_MESH_NON_ROOT"
+    ]
+   },
+   "gltf/textured_sphere.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "infos": 0,
+    "codes": []
+   },
+   "gltf/textured_sphere_draco.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "infos": 2,
+    "codes": []
+   },
+   "gltf/textured_sphere_ktx2.glb": {
+    "errors": 0,
+    "warnings": 2,
+    "infos": 2,
+    "codes": [
+     "IMAGE_UNRECOGNIZED_FORMAT",
+     "VALUE_NOT_IN_LIST"
+    ]
+   },
+   "gltf/textured_sphere_meshopt.glb": {
+    "errors": 0,
+    "warnings": 0,
+    "infos": 1,
+    "codes": []
+   },
+   "hostile/gltf_uri_traversal.gltf": {
+    "errors": 3,
+    "warnings": 2,
+    "infos": 2,
+    "codes": [
+     "IO_ERROR",
+     "NON_RELATIVE_URI"
+    ]
+   }
+  }
+ },
+ "blend auto-run": {
+  "auto-run on": {
+   "exit code": 0,
+   "marker printed": true
+  },
+  "auto-run off": {
+   "exit code": 0,
+   "marker printed": false
+  }
+ },
+ "kicad drc": {
+  "exit code": 0,
+  "violations": [
+   "lib_footprint_issues",
+   "lib_footprint_issues"
+  ],
+  "unconnected items": 0,
+  "schematic parity": 0
+ },
+ "gerbonara": {
+  "test_board-B_Cu.gbl": {
+   "gerber objects": 8
+  },
+  "test_board-B_Mask.gbs": {
+   "gerber objects": 4
+  },
+  "test_board-Edge_Cuts.gm1": {
+   "gerber objects": 4
+  },
+  "test_board-F_Cu.gtl": {
+   "gerber objects": 6
+  },
+  "test_board-F_Mask.gts": {
+   "gerber objects": 4
+  },
+  "test_board-F_Silkscreen.gto": {
+   "gerber objects": 118
+  },
+  "test_board.drl": {
+   "excellon objects": 5
+  }
+ },
+ "trimesh": {
+  "hostile/stl_nan_vertices.stl": {
+   "result": "loaded",
+   "faces": 9,
+   "non-finite vertices": 0
+  },
+  "hostile/stl_triangle_count_max.stl": {
+   "result": "loaded",
+   "faces": 0,
+   "non-finite vertices": 0
+  },
+  "hostile/3mf_xxe.3mf": {
+   "result": "loaded",
+   "faces": 12,
+   "non-finite vertices": 0
+  },
+  "hostile/3mf_zip_slip.3mf": {
+   "result": "loaded",
+   "faces": 12,
+   "non-finite vertices": 0
+  }
+ },
+ "3mf xxe": {
+  "lxml default": {
+   "error": "Entity 'local' not defined, line 6, column 32 (<string>, line 6)"
+  },
+  "lxml resolve_entities=True": {
+   "Title": "test_files XXE canary\n"
+  },
+  "xml.etree": {
+   "error": "undefined entity &local;: line 6, column 24"
+  }
+ },
+ "3mf zip slip": {
+  "python zipfile extractall": [
+   "extract/3D/3dmodel.model",
+   "extract/[Content_Types].xml",
+   "extract/_rels/.rels",
+   "extract/tmp/test_files_3mf_zip_slip.txt"
+  ]
+ }
+}

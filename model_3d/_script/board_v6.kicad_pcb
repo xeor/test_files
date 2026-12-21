@@ -1,0 +1,59 @@
+(kicad_pcb (version 20211014) (generator test_files)
+
+  (general
+    (thickness 1.6)
+  )
+
+  (paper "A4")
+  (title_block
+    (title "test_files board")
+    (company "test-files.example")
+  )
+
+  (layers
+    (0 "F.Cu" signal)
+    (31 "B.Cu" signal)
+    (36 "B.SilkS" user "B.Silkscreen")
+    (37 "F.SilkS" user "F.Silkscreen")
+    (38 "B.Mask" user)
+    (39 "F.Mask" user)
+    (44 "Edge.Cuts" user)
+    (49 "F.Fab" user)
+  )
+
+  (setup
+    (pad_to_mask_clearance 0)
+  )
+
+  (net 0 "")
+  (net 1 "VIN")
+  (net 2 "VOUT")
+  (net 3 "GND")
+
+  (footprint "test_files:R_THT_P7.62mm" (layer "F.Cu") (tstamp 00000000-0000-4000-8000-000000000001) (at 10 6)
+    (fp_text reference "R1" (at 0 -2) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
+    (fp_text value "10k" (at 0 2) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+    (fp_line (start -2.5 -1) (end 2.5 -1) (layer "F.SilkS") (width 0.12))
+    (fp_line (start -2.5 1) (end 2.5 1) (layer "F.SilkS") (width 0.12))
+    (pad "1" thru_hole circle (at -3.81 0) (size 1.6 1.6) (drill 0.8) (layers *.Cu *.Mask) (net 1 "VIN"))
+    (pad "2" thru_hole circle (at 3.81 0) (size 1.6 1.6) (drill 0.8) (layers *.Cu *.Mask) (net 2 "VOUT"))
+  )
+
+  (footprint "test_files:R_THT_P7.62mm" (layer "F.Cu") (tstamp 00000000-0000-4000-8000-000000000002) (at 10 11)
+    (fp_text reference "R2" (at 0 -2) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
+    (fp_text value "10k" (at 0 2) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+    (pad "1" thru_hole circle (at -3.81 0) (size 1.6 1.6) (drill 0.8) (layers *.Cu *.Mask) (net 2 "VOUT"))
+    (pad "2" thru_hole rect (at 3.81 0) (size 1.6 1.6) (drill 0.8) (layers *.Cu *.Mask) (net 3 "GND"))
+  )
+
+  (gr_rect (start 0 0) (end 25 15) (layer "Edge.Cuts") (width 0.1) (fill none) (tstamp 00000000-0000-4000-8000-000000000010))
+  (gr_text "test_files" (at 20 13.5) (layer "F.SilkS") (tstamp 00000000-0000-4000-8000-000000000011)
+    (effects (font (size 0.8 0.8) (thickness 0.12)))
+  )
+
+  (segment (start 13.81 6) (end 18 6) (width 0.3) (layer "F.Cu") (net 2) (tstamp 00000000-0000-4000-8000-000000000020))
+  (via (at 18 6) (size 0.8) (drill 0.4) (layers "F.Cu" "B.Cu") (net 2) (tstamp 00000000-0000-4000-8000-000000000021))
+  (segment (start 18 6) (end 18 9) (width 0.3) (layer "B.Cu") (net 2) (tstamp 00000000-0000-4000-8000-000000000022))
+  (segment (start 18 9) (end 6.19 9) (width 0.3) (layer "B.Cu") (net 2) (tstamp 00000000-0000-4000-8000-000000000023))
+  (segment (start 6.19 9) (end 6.19 11) (width 0.3) (layer "B.Cu") (net 2) (tstamp 00000000-0000-4000-8000-000000000024))
+)
