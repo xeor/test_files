@@ -1,0 +1,23 @@
+# AppImage magic ("AI\2" at ELF offset 8) is zeroed in appimagetool: qemu/Rosetta binfmt matches those bytes as 0.
+# AppImage, snap, Flatpak bundle, Android DEX and AAB from the static x86_64 hello world. Run: _script/container.sh binary/package
+FROM --platform=linux/amd64 docker.io/library/debian:trixie-slim
+ARG BUILD_TOOLS=build-tools_r37_linux.zip BUILD_TOOLS_SHA1=70954e99f4c3d9d46ee70fa32624672fe7cd6ebe
+ARG PLATFORM=platform-37.0_r02.zip PLATFORM_SHA1=ed8ebf7f8822a4de5686d427f237d2fa30ff7410
+ARG BUNDLETOOL=1.18.3
+ENV PYTHONDONTWRITEBYTECODE=1 APPIMAGE_EXTRACT_AND_RUN=1 PATH=/opt/build-tools:$PATH
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates curl unzip file python3 \
+      squashfs-tools flatpak ostree default-jdk-headless desktop-file-utils \
+ && rm -rf /var/lib/apt/lists/*
+WORKDIR /tmp/install
+RUN curl -fsSLO "https://dl.google.com/android/repository/${BUILD_TOOLS}" && echo "${BUILD_TOOLS_SHA1}  ${BUILD_TOOLS}" | sha1sum -c - \
+ && unzip -q "${BUILD_TOOLS}" -d tools && mv tools/* /opt/build-tools \
+ && curl -fsSLO "https://dl.google.com/android/repository/${PLATFORM}" && echo "${PLATFORM_SHA1}  ${PLATFORM}" | sha1sum -c - \
+ && unzip -q "${PLATFORM}" -d platform && mkdir /opt/platform && mv platform/*/android.jar /opt/platform/ \
+ && curl -fsSL -o /opt/bundletool.jar "https://github.com/google/bundletool/releases/download/${BUNDLETOOL}/bundletool-all-${BUNDLETOOL}.jar" \
+ && curl -fsSL -o /opt/appimagetool "https://github.com/AppImage/appimagetool/releases/download/continuous/appimagetool-x86_64.AppImage" \
+ && curl -fsSL -o /opt/runtime-x86_64 "https://github.com/AppImage/type2-runtime/releases/download/continuous/runtime-x86_64" \
+ && chmod +x /opt/appimagetool \
+ && printf '\0\0\0' | dd of=/opt/appimagetool bs=1 seek=8 conv=notrunc status=none \
+ && cd / && rm -rf /tmp/install
+WORKDIR /
+CMD ["sh", "_script/bundles.sh"]

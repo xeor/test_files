@@ -1,0 +1,134 @@
+{
+ "versions": {
+  "appimagetool": [
+   "appimagetool, continuous build (git version 11d54c9), build 370 built on 2026-11-06 00:47:16 UTC"
+  ],
+  "mksquashfs": [
+   "mksquashfs version 4.6.1 (2023/03/25)"
+  ],
+  "flatpak": [
+   "Flatpak 1.16.6"
+  ],
+  "d8": [
+   "D8 9.2.4-dev (build 084a89126ae0596c599143df57a654646af28313 from go/r8bot (luci-r8-custom-ci-archive-0-4u1w))"
+  ],
+  "bundletool": [
+   "1.18.3"
+  ]
+ },
+ "not reproducible": [
+  "org.testfiles.Hello.flatpak"
+ ],
+ "AppImage run (copy with magic zeroed, for binfmt emulation)": {
+  "exit code": 0,
+  "output": [
+   "Hello world"
+  ]
+ },
+ "AppImage extract": {
+  "exit code": 0,
+  "output": []
+ },
+ "AppImage file": {
+  "exit code": 0,
+  "output": [
+   "ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), static-pie linked, BuildID[sha1]=ef655b05ac26feebfd3bc24ec7ccb30389cefc33, stripped"
+  ]
+ },
+ "snap listing": {
+  "exit code": 0,
+  "output": [
+   "drwxr-xr-x root/root                38 2025-01-01 00:00 squashfs-root",
+   "drwxr-xr-x root/root                28 2025-01-01 00:00 squashfs-root/bin",
+   "-rwxr-xr-x root/root              6408 2025-01-01 00:00 squashfs-root/bin/hello",
+   "drwxr-xr-x root/root                32 2025-01-01 00:00 squashfs-root/meta",
+   "-rw-r--r-- root/root               229 2025-01-01 00:00 squashfs-root/meta/snap.yaml"
+  ]
+ },
+ "flatpak import": {
+  "exit code": 0,
+  "output": [
+   "Importing app/org.testfiles.Hello/x86_64/stable (96affe689d64b5627360c7e0c07df63ca44e623724ddb3c3f7a3b15af8cb1b08)"
+  ]
+ },
+ "flatpak files": {
+  "exit code": 0,
+  "output": [
+   "d00755 0 0      0 /",
+   "-00644 0 0    136 /metadata",
+   "d00755 0 0      0 /export",
+   "d00755 0 0      0 /files",
+   "d00755 0 0      0 /files/bin",
+   "-00755 0 0   6408 /files/bin/hello"
+  ]
+ },
+ "dexdump": {
+  "exit code": 0,
+  "output": [
+   "DEX file header:",
+   "magic               : 'dex\\n037\\0'",
+   "checksum            : 89f2bfb6",
+   "signature           : db64...be57",
+   "file_size           : 1192",
+   "header_size         : 112",
+   "link_size           : 0",
+   "link_off            : 0 (0x000000)",
+   "string_ids_size     : 23",
+   "string_ids_off      : 112 (0x000070)",
+   "type_ids_size       : 10",
+   "type_ids_off        : 204 (0x0000cc)",
+   "proto_ids_size      : 5",
+   "proto_ids_off       : 244 (0x0000f4)",
+   "field_ids_size      : 1",
+   "field_ids_off       : 304 (0x000130)",
+   "method_ids_size     : 7",
+   "method_ids_off      : 312 (0x000138)",
+   "class_defs_size     : 1",
+   "class_defs_off      : 368 (0x000170)",
+   "data_size           : 792",
+   "data_off            : 400 (0x000190)",
+   "Class #0            -",
+   "  Class descriptor  : 'Lorg/testfiles/hello/MainActivity;'",
+   "  Access flags      : 0x0001 (PUBLIC)",
+   "  Superclass        : 'Landroid/app/Activity;'",
+   "  Interfaces        -",
+   "  Static fields     -",
+   "  Instance fields   -",
+   "  Direct methods    -",
+   "    #0              : (in Lorg/testfiles/hello/MainActivity;)",
+   "      name          : '<init>'",
+   "      type          : '()V'",
+   "      access        : 0x10001 (PUBLIC CONSTRUCTOR)",
+   "      code          -",
+   "      registers     : 1",
+   "      ins           : 1",
+   "      outs          : 1"
+  ]
+ },
+ "bundletool validate": {
+  "exit code": 0,
+  "output": [
+   "App Bundle information",
+   "------------",
+   "Feature modules:",
+   "\tFeature module: base",
+   "\t\tFile: dex/classes.dex"
+  ]
+ },
+ "bundletool manifest": {
+  "exit code": 0,
+  "output": [
+   "<manifest xmlns:android=\"http://schemas.android.com/apk/res/android\" android:compileSdkVersion=\"37\" android:compileSdkVersionCodename=\"17\" android:versionCode=\"1\" android:versionName=\"1.0.0\" package=\"org.testfiles.hello\" platformBuildVersionCode=\"37\" platformBuildVersionName=\"17\">",
+   "  <uses-sdk android:minSdkVersion=\"24\" android:targetSdkVersion=\"37\"/>",
+   "  <application android:hasCode=\"true\" android:label=\"test_files hello\">",
+   "    <activity android:exported=\"true\" android:name=\".MainActivity\">",
+   "      <intent-filter>",
+   "        <action android:name=\"android.intent.action.MAIN\"/>",
+   "        <category android:name=\"android.intent.category.LAUNCHER\"/>",
+   "      </intent-filter>",
+   "    </activity>",
+   "  </application>",
+   "</manifest>"
+  ]
+ }
+}
