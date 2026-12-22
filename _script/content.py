@@ -21,6 +21,7 @@ EXPECT = {
 }
 
 CATEGORIES = {
+    'accessibility': 'Good and bad PDF, HTML, Office, EPUB, image, SVG and caption files; checker results in expected.json per folder',
     'agent': 'Hostile input for AI agents and developer tooling, see agent/expected.json',
     'agent/prompt_injection': 'The same prompt injection in many carriers, visible and hidden',
     'agent/repo': 'Working copy that runs commands when opened by git, IDEs or agents (echo only)',
@@ -30,7 +31,7 @@ CATEGORIES = {
     'archive_compressed/compressed': 'Compressed archives and single-file compression',
     'archive_compressed/edge_case': 'Path traversal, bombs, zip confusion, tar specials, awkward filenames',
     'binary': 'Compiled binaries and packages',
-    'binary/bytecode': 'Java, Python and Lua bytecode',
+    'binary/bytecode': 'Java, Python, Lua, .NET and Android DEX bytecode',
     'binary/executable': 'Hello world executables: ELF, Mach-O, PE, WASI',
     'binary/executable/edge_case': 'Truncated and malformed ELF, PE and Mach-O',
     'binary/executable/script': 'Hello world as script types blocked by mail and endpoint filters',
@@ -81,6 +82,7 @@ CATEGORIES = {
     'disk_image': 'Filesystem, partitioned disk and VM disk images',
     'disk_image/edge_case': 'Partition tables with bad CRCs, hybrid/overlapping/looping MBRs, FAT with a deleted file',
     'email': 'Email, mailboxes, calendar and contacts',
+    'email/calendar_contact/edge_case': 'iCalendar and vCard edge cases with parser results in expected.json',
     'font': 'Fonts',
     'font/bitmap': 'BDF and PCF bitmap fonts',
     'font/color': 'Colour fonts: COLRv0, COLRv1, sbix, CBDT, OpenType-SVG',

@@ -8,6 +8,7 @@
   "hostile": "well-formed but dangerous or deceptive: should be blocked, flagged or handled safely"
  },
  "categories": {
+  "accessibility": "Good and bad PDF, HTML, Office, EPUB, image, SVG and caption files; checker results in expected.json per folder",
   "agent": "Hostile input for AI agents and developer tooling, see agent/expected.json",
   "agent/prompt_injection": "The same prompt injection in many carriers, visible and hidden",
   "agent/repo": "Working copy that runs commands when opened by git, IDEs or agents (echo only)",
@@ -17,7 +18,7 @@
   "archive_compressed/compressed": "Compressed archives and single-file compression",
   "archive_compressed/edge_case": "Path traversal, bombs, zip confusion, tar specials, awkward filenames",
   "binary": "Compiled binaries and packages",
-  "binary/bytecode": "Java, Python and Lua bytecode",
+  "binary/bytecode": "Java, Python, Lua, .NET and Android DEX bytecode",
   "binary/executable": "Hello world executables: ELF, Mach-O, PE, WASI",
   "binary/executable/edge_case": "Truncated and malformed ELF, PE and Mach-O",
   "binary/executable/script": "Hello world as script types blocked by mail and endpoint filters",
@@ -68,6 +69,7 @@
   "disk_image": "Filesystem, partitioned disk and VM disk images",
   "disk_image/edge_case": "Partition tables with bad CRCs, hybrid/overlapping/looping MBRs, FAT with a deleted file",
   "email": "Email, mailboxes, calendar and contacts",
+  "email/calendar_contact/edge_case": "iCalendar and vCard edge cases with parser results in expected.json",
   "font": "Fonts",
   "font/bitmap": "BDF and PCF bitmap fonts",
   "font/color": "Colour fonts: COLRv0, COLRv1, sbix, CBDT, OpenType-SVG",
@@ -116,6 +118,1934 @@
   "wrong_extension": "Extension does not match content, deceptive names, polyglots"
  },
  "files": {
+  "accessibility/captions/captions_sdh_en.srt": {
+   "category": "accessibility",
+   "description": "captions sdh en (captions)",
+   "expect": "valid",
+   "tags": [],
+   "size": 193,
+   "sha256": "acee2bcd6bd696c21bcf1dc49e56969eb9865cbe0aabfc4370bad71cbeefe595",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "srt",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/captions/captions_sdh_en.vtt": {
+   "category": "accessibility",
+   "description": "captions sdh en (captions)",
+   "expect": "valid",
+   "tags": [],
+   "size": 312,
+   "sha256": "aa66b8b33ebe80b1dc3015ab49a62c3ab90ecd9763934bfa15424b04da040131",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "vtt",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/captions/captions_too_fast_overlapping.vtt": {
+   "category": "accessibility",
+   "description": "captions too fast overlapping (captions)",
+   "expect": "valid",
+   "tags": [],
+   "size": 259,
+   "sha256": "b1fd0b8ab34cc880e7e8f13cfbe1b51a06e4921a2b1ab6124cb6985df6ea887d",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "vtt",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/captions/captions_ttml_imsc1.ttml": {
+   "category": "accessibility",
+   "description": "captions ttml imsc1 (captions)",
+   "expect": "valid",
+   "tags": [],
+   "size": 555,
+   "sha256": "888b3e56c569f9f1c08ba105711e1b9d34192c463e7d657eda9b7c5a9ed28c3b",
+   "mime": "text/xml",
+   "format": "XML 1.0 document text, ASCII text",
+   "extension": "ttml",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/captions/chapters_en.vtt": {
+   "category": "accessibility",
+   "description": "chapters en (captions)",
+   "expect": "valid",
+   "tags": [],
+   "size": 107,
+   "sha256": "7f4df9560aba53c9989d561927f0154dd9f77c71929ab8c2c9cb171ec206d3bc",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "vtt",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/captions/descriptions_en.vtt": {
+   "category": "accessibility",
+   "description": "descriptions en (captions)",
+   "expect": "valid",
+   "tags": [],
+   "size": 187,
+   "sha256": "3bf6a41da567b3ed9af9489da8981f619bfef8b32bccd562ca1d456c4e1cdcda",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "vtt",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/epub/accessible.epub": {
+   "category": "accessibility",
+   "description": "accessible (epub)",
+   "expect": "valid",
+   "tags": [],
+   "size": 2407,
+   "sha256": "90cca69d0f2c6c656bc083ed5bc982038b18c5c1d8f0691cb154486613213d37",
+   "mime": "application/epub+zip",
+   "format": "EPUB document",
+   "extension": "epub",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/epub/expected.json": {
+   "category": "accessibility",
+   "description": "expected (epub)",
+   "expect": "valid",
+   "tags": [],
+   "size": 1579,
+   "sha256": "923b5e610fd12d0c8acb5d9f3d3234bcc5d13ca6b34c9ccb6dbf5c5f8ddb45df",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/epub/inaccessible.epub": {
+   "category": "accessibility",
+   "description": "inaccessible (epub)",
+   "expect": "valid",
+   "tags": [],
+   "size": 2031,
+   "sha256": "8f84d7b4e94c8213bb64fbda0d869b1b3f9c9eb522bd7e1d2f1370099c813ebe",
+   "mime": "application/epub+zip",
+   "format": "EPUB document",
+   "extension": "epub",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/accesskeys_duplicate.html": {
+   "category": "accessibility",
+   "description": "accesskeys duplicate (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 368,
+   "sha256": "040127dc44027cc6c6240dd24100f81f15a0d613a6d8e94b607b535dad4ac310",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/alt_is_filename.html": {
+   "category": "accessibility",
+   "description": "alt is filename (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 523,
+   "sha256": "3d7cf3943f17ca6258fd1a304ece2ccaa6b2abe46dcbd797ce5842faac1f31aa",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/animation_ignores_reduced_motion.html": {
+   "category": "accessibility",
+   "description": "animation ignores reduced motion (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 409,
+   "sha256": "8724a488e1e945df642487fb9e86a92df09a8932ad5318e33de2b9edf3a6b1e3",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/area_no_alt.html": {
+   "category": "accessibility",
+   "description": "area no alt (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 622,
+   "sha256": "9a7e4423d4ab3fa236cfd0d5d19eca594f6285c7f69cfcc9b1d9a99ab8d81250",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text, with very long lines (371)",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/aria_attr_bad_value.html": {
+   "category": "accessibility",
+   "description": "aria attr bad value (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 308,
+   "sha256": "28e912ff965cfcfbbe74b2e18b7fb38c449c0e7accf340000442472613c3623e",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/aria_attr_misspelled.html": {
+   "category": "accessibility",
+   "description": "aria attr misspelled (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 328,
+   "sha256": "9c2fc1e817ef51c97f7ad616834065e968cf23698456d33ffbb1aad5eaa5511c",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/aria_command_no_name.html": {
+   "category": "accessibility",
+   "description": "aria command no name (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 289,
+   "sha256": "c351f857c9a1c34c139c00c9a1dee0503eb0c89de1a7cb150945bff1ddf84fcf",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/aria_dialog_no_name.html": {
+   "category": "accessibility",
+   "description": "aria dialog no name (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 304,
+   "sha256": "28b605ddfdd7eced179f77a2803713be95da54eb1aa97ee55fb32d8ca37c9cee",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/aria_hidden_body.html": {
+   "category": "accessibility",
+   "description": "aria hidden body (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 297,
+   "sha256": "b97ba2c7225717d8a92f462439b9e47d5a8ad3b27e7301ffa77b76a42c96d80b",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/aria_hidden_focusable.html": {
+   "category": "accessibility",
+   "description": "aria hidden focusable (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 334,
+   "sha256": "5bc6e3baf6b4577a69f46d3c534907f7563256acf81b6dd747d36af222b71a3c",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/aria_prohibited_attr.html": {
+   "category": "accessibility",
+   "description": "aria prohibited attr (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 304,
+   "sha256": "b5fadf8335d188c24a84a8aeccb5d47b32b3fda0a7c210895d42007d671f6610",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/aria_required_attr_missing.html": {
+   "category": "accessibility",
+   "description": "aria required attr missing (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 297,
+   "sha256": "7b7e3de373366360594e019c10d1daba40e803734e63335b1688903f996d4d02",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/aria_required_children.html": {
+   "category": "accessibility",
+   "description": "aria required children (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 289,
+   "sha256": "54a43cc2ac7ad3114adcb47a3512e071463886ea0d2fda423e571eca6ce1f237",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/aria_required_parent.html": {
+   "category": "accessibility",
+   "description": "aria required parent (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 289,
+   "sha256": "bc296d8b6d6de3b2d4267420d11ab82b2a09afc9f6aa928fc81975904c976495",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/aria_role_invalid.html": {
+   "category": "accessibility",
+   "description": "aria role invalid (html)",
+   "expect": "broken",
+   "tags": [],
+   "size": 290,
+   "sha256": "0504688dcab5c4f3bfc536bad6e8e804d6a676b8f725ddc84bcef457bd4d1d19",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/aria_role_not_allowed.html": {
+   "category": "accessibility",
+   "description": "aria role not allowed (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 297,
+   "sha256": "47550aadba72e8716ffc48c550bed716b6d42ccc4436dd3b6f110fe7bcfc996e",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/aria_toggle_no_name.html": {
+   "category": "accessibility",
+   "description": "aria toggle no name (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 310,
+   "sha256": "351082d0a3b8005352864ffa3677a725f994d220cb73c68d70a7b1405aca92e5",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/audio_autoplay.html": {
+   "category": "accessibility",
+   "description": "audio autoplay (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 290,
+   "sha256": "853a755ededae4167f7d6baa82035d1753e0ba4af0959f277c0a71349ec666b8",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/autocomplete_invalid.html": {
+   "category": "accessibility",
+   "description": "autocomplete invalid (html)",
+   "expect": "broken",
+   "tags": [],
+   "size": 335,
+   "sha256": "49bce73725fc7826938dc8df62a9a2240d1e03fa8aeee11974251dda051b904a",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/banner_inside_main.html": {
+   "category": "accessibility",
+   "description": "banner inside main (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 294,
+   "sha256": "79897d16615ff19ec0306285911debfa22dbd4d84a90695e1773415d95416ed2",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/blink.html": {
+   "category": "accessibility",
+   "description": "blink (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 279,
+   "sha256": "c2889b15ad0e287d6fb0754c45f761fab17d7a1c7e6da11cb37dc2e20cf9c7f6",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/button_no_name.html": {
+   "category": "accessibility",
+   "description": "button no name (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 542,
+   "sha256": "72551d1e7506043656cab4dc982e65dc572a18ad8b38a8bb8227d41f76548216",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/captions_track_wrong_language.html": {
+   "category": "accessibility",
+   "description": "captions track wrong language (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 389,
+   "sha256": "3ec5c2f944c03438a0ce33b50a54e82f2ec338e91cc57f0c3197e3a44b44ebe9",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/color_contrast_aaa_only.html": {
+   "category": "accessibility",
+   "description": "color contrast aaa only (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 324,
+   "sha256": "951de12d3e951c3dbf5e09389e316b30a9a73a0052b0ad728fbe1218281332fc",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/color_contrast_low.html": {
+   "category": "accessibility",
+   "description": "color contrast low (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 325,
+   "sha256": "34e8a55f3853ff6a4c9731d4901aedc4f36cbe0a28c2d12923fd2c6aad136886",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/color_only_meaning.html": {
+   "category": "accessibility",
+   "description": "color only meaning (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 387,
+   "sha256": "4c07c4fbc8a74839127cbbf9b454a65f6ec70dfe3b19fb31c56f442a4a94e5de",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/content_outside_landmarks.html": {
+   "category": "accessibility",
+   "description": "content outside landmarks (html)",
+   "expect": "hostile",
+   "tags": [
+    "path_traversal"
+   ],
+   "size": 301,
+   "sha256": "e2c9ae2a1cc3acfdac9ec67b7b459c1d1f099957ce4f3dc61d7c33310da0c07d",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/definition_list_invalid.html": {
+   "category": "accessibility",
+   "description": "definition list invalid (html)",
+   "expect": "broken",
+   "tags": [],
+   "size": 282,
+   "sha256": "a0b2e8d9fda9985df0e1905d470f202ddfba7983fcc8ae863564593746398f4c",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/dlitem_orphan.html": {
+   "category": "accessibility",
+   "description": "dlitem orphan (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 275,
+   "sha256": "96ea517912101100d2361d71046bb961a499f63af6940cf70b0ffb87d22763d4",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/document_title_missing.html": {
+   "category": "accessibility",
+   "description": "document title missing (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 214,
+   "sha256": "6640438c118c384130bb9cbda565800d62907055de5bb513334b19165fec406e",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/duplicate_id_aria.html": {
+   "category": "accessibility",
+   "description": "duplicate id aria (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 329,
+   "sha256": "1936cdc7e674a9311dbebfcbd33659a8097bc9cca65f16eece9cb1cd41560792",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/element_lang_invalid.html": {
+   "category": "accessibility",
+   "description": "element lang invalid (html)",
+   "expect": "broken",
+   "tags": [],
+   "size": 305,
+   "sha256": "8dc238c6efabcafaaa09387c4124426758a84c79176a206698b3d5d87c8d9998",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/empty_heading.html": {
+   "category": "accessibility",
+   "description": "empty heading (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 272,
+   "sha256": "16b11dc86b2343e2df8f74da91897285e6d3d1bca32e930916232a814aca046c",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/expected.json": {
+   "category": "accessibility",
+   "description": "expected (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 22713,
+   "sha256": "716121a7193976a5e6d815ad0ed0cea7477eb08cb0b8ccd7682cd9c1beb8ed71",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/focus_outline_removed.html": {
+   "category": "accessibility",
+   "description": "focus outline removed (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 365,
+   "sha256": "25d9aaa89d4f6650a7f36e60983dfe8b536633a602e0f0701e35dac1a56791b7",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/form_field_multiple_labels.html": {
+   "category": "accessibility",
+   "description": "form field multiple labels (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 335,
+   "sha256": "d6e2cfaf394ab1c512374490030fdf66c27f026a1a7c5f063cb9c0243957d10d",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/heading_order_skip.html": {
+   "category": "accessibility",
+   "description": "heading order skip (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 282,
+   "sha256": "411c984b7149a2be308de543b8e90cf53ced568052f4c3a4867a35beb5ce81a0",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/html_lang_invalid.html": {
+   "category": "accessibility",
+   "description": "html lang invalid (html)",
+   "expect": "broken",
+   "tags": [],
+   "size": 278,
+   "sha256": "eefa4c26efcf7d0da6fe03e4abc2977365e7347ac7db3d1d60728f8a231609b3",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/html_lang_missing.html": {
+   "category": "accessibility",
+   "description": "html lang missing (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 266,
+   "sha256": "cfe94784c922e7fcaa5234097c7b397f08ae996fd5f7cb4c4e528161e1e305b7",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/html_xml_lang_mismatch.html": {
+   "category": "accessibility",
+   "description": "html xml lang mismatch (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 293,
+   "sha256": "7c53565bc7f47d5566ad14a2af04566909b21ce4e3215365b6317c4530959564",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/identical_links_different_targets.html": {
+   "category": "accessibility",
+   "description": "identical links different targets (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 356,
+   "sha256": "fb89f425858cf8d81cbadd074c137a9d8ed7002711bd0f87982e54407eebcaf1",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/iframe_no_title.html": {
+   "category": "accessibility",
+   "description": "iframe no title (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 302,
+   "sha256": "e5670fdfcb692b00e9a2973b02e8ccf2fec3be729bb36402851e7dab52ab0c25",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/iframe_titles_duplicate.html": {
+   "category": "accessibility",
+   "description": "iframe titles duplicate (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 373,
+   "sha256": "be88b2f84b80f1003f114f0c44eafdf69d622a85ff42a331d5df56733651ae09",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/image_alt_missing.html": {
+   "category": "accessibility",
+   "description": "image alt missing (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 504,
+   "sha256": "0e14a36adadb0777c8655f62330cc74ea84fdb0be757e6cb6b8137f341b53347",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/image_alt_redundant.html": {
+   "category": "accessibility",
+   "description": "image alt redundant (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 555,
+   "sha256": "5b28e10dc6482ee10c146c13bf33e3c846ec4cf0381a5a3efaa652c874f10460",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text, with very long lines (304)",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/inline_spacing_important.html": {
+   "category": "accessibility",
+   "description": "inline spacing important (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 329,
+   "sha256": "7c9bf267e633542ec1d30b8268a2333908c3ac807612014f3978ec56930613f2",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/input_button_no_name.html": {
+   "category": "accessibility",
+   "description": "input button no name (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 285,
+   "sha256": "540750133fab18e336320b370ea3c9d8d86bce26691f0659ee36c49bcb7dd7d8",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/input_image_no_alt.html": {
+   "category": "accessibility",
+   "description": "input image no alt (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 509,
+   "sha256": "0b60899aea9915dbd3af31dc1cb8b44ab6f2e8b3ba735cd3b46e646a865f85cf",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/input_no_label.html": {
+   "category": "accessibility",
+   "description": "input no label (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 292,
+   "sha256": "696c12add92a223a95564294220c25065c8753e0e155d98ed837b4b176bc9f72",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/keyboard_trap.html": {
+   "category": "accessibility",
+   "description": "keyboard trap (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 461,
+   "sha256": "f1d6914af8066b8b673f3ab612e3ae9d18b48f8b1233f650c00c910ca3ff703d",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/label_content_name_mismatch.html": {
+   "category": "accessibility",
+   "description": "label content name mismatch (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 314,
+   "sha256": "fbba4916cffb28bbb5510df1a21d65ca0481b7f6e1995e0c0e3066e2808b47ea",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/label_title_only.html": {
+   "category": "accessibility",
+   "description": "label title only (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 296,
+   "sha256": "764436a3d7ba76c9143073d8b2aa33135f7f014ef4a8fcbc6924c6cd86559cce",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/link_in_text_block.html": {
+   "category": "accessibility",
+   "description": "link in text block (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 391,
+   "sha256": "418bf9fb754a801fbd7a9eb21fdfec1625c7c4a0f7a5c868f21a232c4afbfa00",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/link_no_name.html": {
+   "category": "accessibility",
+   "description": "link no name (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 553,
+   "sha256": "41a5ac0bf2b766472dc3bc9b6e7d4ffcecac99324778411e15068c4f2d570434",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text, with very long lines (302)",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/link_text_click_here.html": {
+   "category": "accessibility",
+   "description": "link text click here (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 332,
+   "sha256": "34ea4aff39831ccbc35b8099a3ea61b72ae0ea1f70244421e71485f1c1338f3e",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/list_invalid_children.html": {
+   "category": "accessibility",
+   "description": "list invalid children (html)",
+   "expect": "broken",
+   "tags": [],
+   "size": 286,
+   "sha256": "a6da4742817633ef41118fd8427e301854184b04f3c0c83e0110270cf8204716",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/listitem_orphan.html": {
+   "category": "accessibility",
+   "description": "listitem orphan (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 269,
+   "sha256": "57f5d890aa25aa2256e89488682cfa70e55b5f545e1c9262d1762ed7f51e2bc3",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/marquee.html": {
+   "category": "accessibility",
+   "description": "marquee (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 281,
+   "sha256": "c9136cdfd194bf5d91737e837e4925d88581bc6d3051c8a53d0d592a3b9123eb",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/meta_refresh_timed.html": {
+   "category": "accessibility",
+   "description": "meta refresh timed (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 320,
+   "sha256": "1e16289f2648f78c158641a0e1d74f735e28c27fd6596ef5313064f0c111a146",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/meta_viewport_no_zoom.html": {
+   "category": "accessibility",
+   "description": "meta viewport no zoom (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 307,
+   "sha256": "936b6b2b458577faf8e5c1e98c44c890af6a4c52da38f57667e0a7fa70ac3db3",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/nested_interactive.html": {
+   "category": "accessibility",
+   "description": "nested interactive (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 344,
+   "sha256": "df978f222636af9fca0af991bb77a9bb3020bf24b28dccb19acc899d41c4b2d8",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/no_main_landmark.html": {
+   "category": "accessibility",
+   "description": "no main landmark (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 259,
+   "sha256": "bf01eb396ac5a4bbfc75cef90e49270dbe9c12da5aa81b0c3ac02ac2307553e5",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/object_no_alt.html": {
+   "category": "accessibility",
+   "description": "object no alt (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 534,
+   "sha256": "72982febc6de110934fcb22d9492fd1f7234814edabbd61632e9ea5f2be546f4",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/p_as_heading.html": {
+   "category": "accessibility",
+   "description": "p as heading (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 381,
+   "sha256": "3f321c5b1383864bf0646392bb7d5bab102bf8407d719535a7869fe3f774cae6",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/page_no_h1.html": {
+   "category": "accessibility",
+   "description": "page no h1 (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 234,
+   "sha256": "0da46e46f0cbc38cecfec02030ccc3d1612f7aa2275177d22a1ca1952b9d7b6a",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/pass.html": {
+   "category": "accessibility",
+   "description": "pass (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 1491,
+   "sha256": "faec2b81bc9b9e3dc83de0a84a75275a131b6a353f215b6031a35efb1e815977",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text, with very long lines (356)",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/placeholder_as_label.html": {
+   "category": "accessibility",
+   "description": "placeholder as label (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 302,
+   "sha256": "639bf313cac84689850066e621a84520763b28b443ee435c57469d341d4a774b",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/presentation_role_conflict.html": {
+   "category": "accessibility",
+   "description": "presentation role conflict (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 544,
+   "sha256": "ac2ec66ed870d1c24bdc18fadbbc1d1612f9408b1de60a12218735c33cd6632e",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/reading_order_css_reversed.html": {
+   "category": "accessibility",
+   "description": "reading order css reversed (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 369,
+   "sha256": "2fbe3cda9854c3245589c04bf3998c8d85174a1a9ce7e347e61895432a6b21a6",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/role_img_no_name.html": {
+   "category": "accessibility",
+   "description": "role img no name (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 323,
+   "sha256": "b8657f8bb241a03a14ba0a24ccfaa7119a8b36e17a241caac0c461e5a674c644",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/scrollable_region_not_focusable.html": {
+   "category": "accessibility",
+   "description": "scrollable region not focusable (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 1503,
+   "sha256": "aa6cd9f1f7627652c5a31d8bf769242b4dcff718ccaeb820d8017a38cfd3067e",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text, with very long lines (1252)",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/select_no_label.html": {
+   "category": "accessibility",
+   "description": "select no label (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 308,
+   "sha256": "9f38912b01483ca21e0dda4fea3dc8a64ebd71a19059487bc6d79da0a7a64700",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/server_side_image_map.html": {
+   "category": "accessibility",
+   "description": "server side image map (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 565,
+   "sha256": "4ba2fd7b39f892b735696b4d2ac9e31d67e594426a8fd7df6d4100a03b55d50e",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text, with very long lines (314)",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/skip_link_target_hidden.html": {
+   "category": "accessibility",
+   "description": "skip link target hidden (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 360,
+   "sha256": "73f3f31fade47a0a96eb58c8b19c9818688fc4f7abae6a994391fcf28eb0351b",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/summary_no_name.html": {
+   "category": "accessibility",
+   "description": "summary no name (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 303,
+   "sha256": "0a434d68c68917558e9057058abfc39bd28730536bfeba360e96267c562bfb5d",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/svg_role_img_no_name.html": {
+   "category": "accessibility",
+   "description": "svg role img no name (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 341,
+   "sha256": "f78983cd7399bb248988dcffd093ceebc9adae390c10f7f5dd062c855975cddc",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/tabindex_positive.html": {
+   "category": "accessibility",
+   "description": "tabindex positive (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 321,
+   "sha256": "777201efca03364eb1004a6201a1c5717aecdbe131f319414f75a46e24c68ac0",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/table_header_empty.html": {
+   "category": "accessibility",
+   "description": "table header empty (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 323,
+   "sha256": "113eafd4cc908c87d2942ba7da9b916a4bce370c47642dae508fbdf74dd01b98",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/table_headers_attr_bad.html": {
+   "category": "accessibility",
+   "description": "table headers attr bad (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 356,
+   "sha256": "9041e785c8d634030b0a93043cbcfa7c6b69a658a8fb1bfc6675f873fc723d5a",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/table_th_no_data_cells.html": {
+   "category": "accessibility",
+   "description": "table th no data cells (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 344,
+   "sha256": "742f87d844b542f7ac23d0fcc53497ae9ff5f3e24e357902ad2ced70495cedd4",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/target_size_small.html": {
+   "category": "accessibility",
+   "description": "target size small (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 447,
+   "sha256": "0f3deb166078ff45ce8f29e5b1e805048e692168a2528e1d96fb651fa2000c23",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/two_main_landmarks.html": {
+   "category": "accessibility",
+   "description": "two main landmarks (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 302,
+   "sha256": "b2b5631d9c0032137cd683a751bb2cd685b8328c9784f9efd370f03d0a08f277",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/html/video_no_captions.html": {
+   "category": "accessibility",
+   "description": "video no captions (html)",
+   "expect": "valid",
+   "tags": [],
+   "size": 291,
+   "sha256": "18d01ba13584baefa5c0fbbd029b580a0e608c9102dc84bf6a8bb8a87503216d",
+   "mime": "text/html",
+   "format": "HTML document text, ASCII text",
+   "extension": "html",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/image/expected.json": {
+   "category": "accessibility",
+   "description": "expected (image)",
+   "expect": "valid",
+   "tags": [],
+   "size": 1753,
+   "sha256": "59f8474867d27f1696e1585d7b683322789b823c2b93f8a8825aaa89fbf7922d",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/image/jpeg_alt_text_too_long_400_chars.jpg": {
+   "category": "accessibility",
+   "description": "jpeg alt text too long 400 chars (image)",
+   "expect": "valid",
+   "tags": [],
+   "size": 2102,
+   "sha256": "1138f72a1cfa70346c69333f5f0fae0c420358615f627db561eaac4314f867a9",
+   "mime": "image/jpeg",
+   "format": "JPEG image data, baseline, precision 8, 64x64, components 3",
+   "extension": "jpg",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/image/jpeg_iptc_alt_text_and_extended_description.jpg": {
+   "category": "accessibility",
+   "description": "jpeg iptc alt text and extended description (image)",
+   "expect": "valid",
+   "tags": [],
+   "size": 1996,
+   "sha256": "f703dbe7f2d8630459bcab768b6a80e94ee76339def9ef34ecc2a7c63bcea803",
+   "mime": "image/jpeg",
+   "format": "JPEG image data, baseline, precision 8, 64x64, components 3",
+   "extension": "jpg",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/image/jpeg_no_metadata.jpg": {
+   "category": "accessibility",
+   "description": "jpeg no metadata (image)",
+   "expect": "valid",
+   "tags": [],
+   "size": 1073,
+   "sha256": "d070c29e37e113a8cbf44a6defcd166cb498d0d2f0a539d7b6b08b02389feb7b",
+   "mime": "image/jpeg",
+   "format": "JPEG image data, JFIF standard 1.01, aspect ratio, density 1x1, segment length 16, baseline, precision 8, 64x64, components 3",
+   "extension": "jpg",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/image/png_caption_only_no_alt_text.png": {
+   "category": "accessibility",
+   "description": "png caption only no alt text (image)",
+   "expect": "valid",
+   "tags": [],
+   "size": 643,
+   "sha256": "dd4efdbc12fa6fc96de982afb3cc5b9ae4de7b9f2728d6d2d9955fdb553c42d7",
+   "mime": "image/png",
+   "format": "PNG image data, 16 x 16, 8-bit/color RGB, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/image/png_iptc_alt_text_and_extended_description.png": {
+   "category": "accessibility",
+   "description": "png iptc alt text and extended description (image)",
+   "expect": "valid",
+   "tags": [],
+   "size": 1070,
+   "sha256": "2e29c3e7abdc4f7a5131c7ba9e8118d7f6dd4f58816e8ce305e34f47caee397b",
+   "mime": "image/png",
+   "format": "PNG image data, 16 x 16, 8-bit/color RGB, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/office/document_bad.docx": {
+   "category": "accessibility",
+   "description": "document bad (office)",
+   "expect": "valid",
+   "tags": [],
+   "size": 37536,
+   "sha256": "7bbd8868a5454c434e7920b337d9754ca0a60fce4dc5b7d88f3b205b7ec740c9",
+   "mime": "application/octet-stream",
+   "format": "Microsoft OOXML",
+   "extension": "docx",
+   "generator": [
+    "accessibility/_script/Containerfile",
+    "accessibility/_script/axe.mjs",
+    "accessibility/_script/build.py",
+    "accessibility/_script/pom.xml"
+   ]
+  },
+  "accessibility/office/document_bad_libreoffice_pdfua.pdf": {
+   "category": "accessibility",
+   "description": "document bad libreoffice pdfua (office)",
+   "expect": "valid",
+   "tags": [],
+   "size": 29901,
+   "sha256": "9895b380f6701df6d45be121154d693570c0043d203aadab38f9a748bf25e0ae",
+   "mime": "application/pdf",
+   "format": "PDF document, version 1.7, 1 pages",
+   "extension": "pdf",
+   "generator": [
+    "accessibility/_script/Containerfile",
+    "accessibility/_script/axe.mjs",
+    "accessibility/_script/build.py",
+    "accessibility/_script/pom.xml"
+   ]
+  },
+  "accessibility/office/document_bad_libreoffice_untagged.pdf": {
+   "category": "accessibility",
+   "description": "document bad libreoffice untagged (office)",
+   "expect": "valid",
+   "tags": [],
+   "size": 29788,
+   "sha256": "dd4b248bccfa9a268104cd822095a1e3d8c68f79dd9acc737f3b249de5373215",
+   "mime": "application/pdf",
+   "format": "PDF document, version 1.7, 1 pages",
+   "extension": "pdf",
+   "generator": [
+    "accessibility/_script/Containerfile",
+    "accessibility/_script/axe.mjs",
+    "accessibility/_script/build.py",
+    "accessibility/_script/pom.xml"
+   ]
+  },
+  "accessibility/office/document_good.docx": {
+   "category": "accessibility",
+   "description": "document good (office)",
+   "expect": "valid",
+   "tags": [],
+   "size": 37601,
+   "sha256": "39f92ba0be47d8e63374d24c43ee64877156ccd20bed0d21d7026e199488d243",
+   "mime": "application/octet-stream",
+   "format": "Microsoft OOXML",
+   "extension": "docx",
+   "generator": [
+    "accessibility/_script/Containerfile",
+    "accessibility/_script/axe.mjs",
+    "accessibility/_script/build.py",
+    "accessibility/_script/pom.xml"
+   ]
+  },
+  "accessibility/office/document_good_libreoffice_pdfua.pdf": {
+   "category": "accessibility",
+   "description": "document good libreoffice pdfua (office)",
+   "expect": "valid",
+   "tags": [],
+   "size": 31218,
+   "sha256": "977d6985b72f8635ff2afe5f558f1b7d64bfda5f48b481c31aedd4ddd4408c14",
+   "mime": "application/pdf",
+   "format": "PDF document, version 1.7, 3 pages",
+   "extension": "pdf",
+   "generator": [
+    "accessibility/_script/Containerfile",
+    "accessibility/_script/axe.mjs",
+    "accessibility/_script/build.py",
+    "accessibility/_script/pom.xml"
+   ]
+  },
+  "accessibility/office/document_good_libreoffice_untagged.pdf": {
+   "category": "accessibility",
+   "description": "document good libreoffice untagged (office)",
+   "expect": "valid",
+   "tags": [],
+   "size": 31150,
+   "sha256": "f4d2f3aa4b0dec6f1dedade748477e8f2b00520edc4cf80de2bf1567b3574d64",
+   "mime": "application/pdf",
+   "format": "PDF document, version 1.7, 3 pages",
+   "extension": "pdf",
+   "generator": [
+    "accessibility/_script/Containerfile",
+    "accessibility/_script/axe.mjs",
+    "accessibility/_script/build.py",
+    "accessibility/_script/pom.xml"
+   ]
+  },
+  "accessibility/office/expected.json": {
+   "category": "accessibility",
+   "description": "expected (office)",
+   "expect": "valid",
+   "tags": [],
+   "size": 17455,
+   "sha256": "b650f161be947e54e1a91b86a825651ec436ef78b7958e44a111a236dfc95b24",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/office/slides_bad.pptx": {
+   "category": "accessibility",
+   "description": "slides bad (office)",
+   "expect": "valid",
+   "tags": [],
+   "size": 29771,
+   "sha256": "b811300119d8759fb2c909f5e6bd710db5c9904e95ccb139396513b2b6a56d7e",
+   "mime": "application/octet-stream",
+   "format": "Microsoft OOXML",
+   "extension": "pptx",
+   "generator": [
+    "accessibility/_script/Containerfile",
+    "accessibility/_script/axe.mjs",
+    "accessibility/_script/build.py",
+    "accessibility/_script/pom.xml"
+   ]
+  },
+  "accessibility/office/slides_bad_libreoffice_pdfua.pdf": {
+   "category": "accessibility",
+   "description": "slides bad libreoffice pdfua (office)",
+   "expect": "valid",
+   "tags": [],
+   "size": 20516,
+   "sha256": "0542912db7dfc875e4a410c01ab02aca5cd8ccb90713c66db75a9121568a0085",
+   "mime": "application/pdf",
+   "format": "PDF document, version 1.7, 2 pages",
+   "extension": "pdf",
+   "generator": [
+    "accessibility/_script/Containerfile",
+    "accessibility/_script/axe.mjs",
+    "accessibility/_script/build.py",
+    "accessibility/_script/pom.xml"
+   ]
+  },
+  "accessibility/office/slides_bad_libreoffice_untagged.pdf": {
+   "category": "accessibility",
+   "description": "slides bad libreoffice untagged (office)",
+   "expect": "valid",
+   "tags": [],
+   "size": 20403,
+   "sha256": "7b8f9184984d623ad518b0eb34091fa99a35154062d519a96ff3323ae725ea46",
+   "mime": "application/pdf",
+   "format": "PDF document, version 1.7, 2 pages",
+   "extension": "pdf",
+   "generator": [
+    "accessibility/_script/Containerfile",
+    "accessibility/_script/axe.mjs",
+    "accessibility/_script/build.py",
+    "accessibility/_script/pom.xml"
+   ]
+  },
+  "accessibility/office/slides_good.pptx": {
+   "category": "accessibility",
+   "description": "slides good (office)",
+   "expect": "valid",
+   "tags": [],
+   "size": 29862,
+   "sha256": "5deaed09f6206fd0daca07d266da4a91407ecfe0791b2f1056ff54cf5a75d7ce",
+   "mime": "application/octet-stream",
+   "format": "Microsoft OOXML",
+   "extension": "pptx",
+   "generator": [
+    "accessibility/_script/Containerfile",
+    "accessibility/_script/axe.mjs",
+    "accessibility/_script/build.py",
+    "accessibility/_script/pom.xml"
+   ]
+  },
+  "accessibility/office/slides_good_libreoffice_pdfua.pdf": {
+   "category": "accessibility",
+   "description": "slides good libreoffice pdfua (office)",
+   "expect": "valid",
+   "tags": [],
+   "size": 22354,
+   "sha256": "c0ca018bd7cb19ee77b43e9f48a989a41dfa603be63cc36743908b8bd797e63d",
+   "mime": "application/pdf",
+   "format": "PDF document, version 1.7, 2 pages",
+   "extension": "pdf",
+   "generator": [
+    "accessibility/_script/Containerfile",
+    "accessibility/_script/axe.mjs",
+    "accessibility/_script/build.py",
+    "accessibility/_script/pom.xml"
+   ]
+  },
+  "accessibility/office/slides_good_libreoffice_untagged.pdf": {
+   "category": "accessibility",
+   "description": "slides good libreoffice untagged (office)",
+   "expect": "valid",
+   "tags": [],
+   "size": 22286,
+   "sha256": "32bf13428d85ea55333f1813511cf96131321d435a9fb5e9ae3033c78d6550f8",
+   "mime": "application/pdf",
+   "format": "PDF document, version 1.7, 2 pages",
+   "extension": "pdf",
+   "generator": [
+    "accessibility/_script/Containerfile",
+    "accessibility/_script/axe.mjs",
+    "accessibility/_script/build.py",
+    "accessibility/_script/pom.xml"
+   ]
+  },
+  "accessibility/pdf/expected.json": {
+   "category": "accessibility",
+   "description": "expected (pdf)",
+   "expect": "valid",
+   "tags": [],
+   "size": 27001,
+   "sha256": "a08424c5b419717740c635472f901cc2223062ab88f9de238e02ec8240b6b7dc",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/pdf/ua1_field_no_tooltip.pdf": {
+   "category": "accessibility",
+   "description": "ua1 field no tooltip (pdf)",
+   "expect": "valid",
+   "tags": [],
+   "size": 31510,
+   "sha256": "09f93e157c1effd52c55233e93a25dd5f22de854c785dd1c84269987cce05695",
+   "mime": "application/pdf",
+   "format": "PDF document, version 1.7, 1 pages",
+   "extension": "pdf",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/pdf/ua1_figure_no_alt.pdf": {
+   "category": "accessibility",
+   "description": "ua1 figure no alt (pdf)",
+   "expect": "valid",
+   "tags": [],
+   "size": 31480,
+   "sha256": "acdf68db3e4871d4e1dc91d53638fb7923ab2eccf3f1ec0dab1413beeb515d4d",
+   "mime": "application/pdf",
+   "format": "PDF document, version 1.7, 1 pages",
+   "extension": "pdf",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/pdf/ua1_font_not_embedded.pdf": {
+   "category": "accessibility",
+   "description": "ua1 font not embedded (pdf)",
+   "expect": "valid",
+   "tags": [],
+   "size": 7105,
+   "sha256": "1bf2cfa830ec6d7b8ce483de2cf373ab8a0fd646f2669ffcc49c9796273d4978",
+   "mime": "application/pdf",
+   "format": "PDF document, version 1.7, 1 pages",
+   "extension": "pdf",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/pdf/ua1_footer_not_artifact.pdf": {
+   "category": "accessibility",
+   "description": "ua1 footer not artifact (pdf)",
+   "expect": "valid",
+   "tags": [],
+   "size": 31484,
+   "sha256": "27f888d02fb1f87435c63415410685c033d7ea7fa11b5bb3ae80979e13995329",
+   "mime": "application/pdf",
+   "format": "PDF document, version 1.7, 1 pages",
+   "extension": "pdf",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/pdf/ua1_heading_skip_h1_h3.pdf": {
+   "category": "accessibility",
+   "description": "ua1 heading skip h1 h3 (pdf)",
+   "expect": "valid",
+   "tags": [],
+   "size": 31526,
+   "sha256": "90cfabe799ec033517d16a74e949da7a913b0aac24389118309c0eba2b9e82b4",
+   "mime": "application/pdf",
+   "format": "PDF document, version 1.7, 1 pages",
+   "extension": "pdf",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/pdf/ua1_link_no_contents.pdf": {
+   "category": "accessibility",
+   "description": "ua1 link no contents (pdf)",
+   "expect": "valid",
+   "tags": [],
+   "size": 31487,
+   "sha256": "1180bdc948ec11a1871ee5b40b9dd20b37b2182e2c553d0113c7279f4397caba",
+   "mime": "application/pdf",
+   "format": "PDF document, version 1.7, 1 pages",
+   "extension": "pdf",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/pdf/ua1_markinfo_marked_false.pdf": {
+   "category": "accessibility",
+   "description": "ua1 markinfo marked false (pdf)",
+   "expect": "valid",
+   "tags": [],
+   "size": 31527,
+   "sha256": "f5343e5ad6ea243e657eb5a1e259d06de86a02de1cb24dbc64550211610a648f",
+   "mime": "application/pdf",
+   "format": "PDF document, version 1.7, 1 pages",
+   "extension": "pdf",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/pdf/ua1_markinfo_suspects_true.pdf": {
+   "category": "accessibility",
+   "description": "ua1 markinfo suspects true (pdf)",
+   "expect": "valid",
+   "tags": [],
+   "size": 31541,
+   "sha256": "cbf299e67c6c10671c652b65a376f233634adef461c85aa917275b05862eac21",
+   "mime": "application/pdf",
+   "format": "PDF document, version 1.7, 1 pages",
+   "extension": "pdf",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/pdf/ua1_no_lang.pdf": {
+   "category": "accessibility",
+   "description": "ua1 no lang (pdf)",
+   "expect": "valid",
+   "tags": [],
+   "size": 31450,
+   "sha256": "d656fb226863971416f226e168c83960b1710a8bbeb74c861f9cb63e6a85d116",
+   "mime": "application/pdf",
+   "format": "PDF document, version 1.7, 1 pages",
+   "extension": "pdf",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/pdf/ua1_no_pdfuaid.pdf": {
+   "category": "accessibility",
+   "description": "ua1 no pdfuaid (pdf)",
+   "expect": "valid",
+   "tags": [],
+   "size": 31496,
+   "sha256": "9f45c0d859b50b8ba96e0d274fc7619548a051a1d97397a5bd407f4cd248312a",
+   "mime": "application/pdf",
+   "format": "PDF document, version 1.7, 1 pages",
+   "extension": "pdf",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/pdf/ua1_no_tabs_s.pdf": {
+   "category": "accessibility",
+   "description": "ua1 no tabs s (pdf)",
+   "expect": "valid",
+   "tags": [],
+   "size": 31517,
+   "sha256": "e0eb352fdcae5a2974af7741ed37190fcc5076a9b189ae09c019fbb1cc46e22a",
+   "mime": "application/pdf",
+   "format": "PDF document, version 1.7, 1 pages",
+   "extension": "pdf",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/pdf/ua1_no_title.pdf": {
+   "category": "accessibility",
+   "description": "ua1 no title (pdf)",
+   "expect": "valid",
+   "tags": [],
+   "size": 31345,
+   "sha256": "6bb210640146ce284347bbf1120341f0a0a8840327cd9d9b9307f0afb0400b1d",
+   "mime": "application/pdf",
+   "format": "PDF document, version 1.7, 1 pages",
+   "extension": "pdf",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/pdf/ua1_pass.pdf": {
+   "category": "accessibility",
+   "description": "ua1 pass (pdf)",
+   "expect": "valid",
+   "tags": [],
+   "size": 31526,
+   "sha256": "553f588c0f9d31c3a894a692ca7c5a12b3b8c92e1b8e641f373d2f8c6f08bed0",
+   "mime": "application/pdf",
+   "format": "PDF document, version 1.7, 1 pages",
+   "extension": "pdf",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/pdf/ua1_reading_order_reversed.pdf": {
+   "category": "accessibility",
+   "description": "ua1 reading order reversed (pdf)",
+   "expect": "valid",
+   "tags": [],
+   "size": 31526,
+   "sha256": "05f75012d81266b953b9216c339cbc765f586b4e8e5f4b4e0fdbe3a58c823ac1",
+   "mime": "application/pdf",
+   "format": "PDF document, version 1.7, 1 pages",
+   "extension": "pdf",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/pdf/ua1_table_no_header_cells.pdf": {
+   "category": "accessibility",
+   "description": "ua1 table no header cells (pdf)",
+   "expect": "valid",
+   "tags": [],
+   "size": 31458,
+   "sha256": "34f5853205beca0579800c224f0078894e002389a7395529af616120d404c7c0",
+   "mime": "application/pdf",
+   "format": "PDF document, version 1.7, 1 pages",
+   "extension": "pdf",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/pdf/ua2_pdf20.pdf": {
+   "category": "accessibility",
+   "description": "ua2 pdf20 (pdf)",
+   "expect": "valid",
+   "tags": [],
+   "size": 31778,
+   "sha256": "c9e9975e00c818254615469aa26472e62586de86ddb2619c15d54d4bab0591eb",
+   "mime": "application/pdf",
+   "format": "PDF document, version 2.0, 1 pages",
+   "extension": "pdf",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/pdf/untagged.pdf": {
+   "category": "accessibility",
+   "description": "untagged (pdf)",
+   "expect": "valid",
+   "tags": [],
+   "size": 28547,
+   "sha256": "e122fac5411955954755669529ae29cc80cc8f884bb6f8f2ec6cc768ac24d2ab",
+   "mime": "application/pdf",
+   "format": "PDF document, version 1.7, 1 pages",
+   "extension": "pdf",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/svg/accessible.svg": {
+   "category": "accessibility",
+   "description": "accessible (svg)",
+   "expect": "valid",
+   "tags": [],
+   "size": 448,
+   "sha256": "54b69e2c61b2a5f0ecd05a5524585a7ac4f1523201c65f7229fb1662ba98d8fd",
+   "mime": "image/svg+xml",
+   "format": "SVG Scalable Vector Graphics image",
+   "extension": "svg",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/svg/chart_with_data_table_desc.svg": {
+   "category": "accessibility",
+   "description": "chart with data table desc (svg)",
+   "expect": "valid",
+   "tags": [],
+   "size": 428,
+   "sha256": "73c37e44e36be9e451cf101fcb7e8eb437e73b9f797cca12fdf69a15ccb30656",
+   "mime": "image/svg+xml",
+   "format": "SVG Scalable Vector Graphics image",
+   "extension": "svg",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/svg/decorative_aria_hidden.svg": {
+   "category": "accessibility",
+   "description": "decorative aria hidden (svg)",
+   "expect": "valid",
+   "tags": [],
+   "size": 170,
+   "sha256": "a4f167de397e43caf040e0c338300a87f45b4e94b1b1750efe1ac49ba8591d5f",
+   "mime": "image/svg+xml",
+   "format": "SVG Scalable Vector Graphics image",
+   "extension": "svg",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/svg/low_contrast_text.svg": {
+   "category": "accessibility",
+   "description": "low contrast text (svg)",
+   "expect": "valid",
+   "tags": [],
+   "size": 250,
+   "sha256": "2f65dc3a9b0fbd15653287d2f9af59413f97a073c0a9b61d35fc5ec784ed98cc",
+   "mime": "image/svg+xml",
+   "format": "SVG Scalable Vector Graphics image",
+   "extension": "svg",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/svg/no_title_no_role.svg": {
+   "category": "accessibility",
+   "description": "no title no role (svg)",
+   "expect": "valid",
+   "tags": [],
+   "size": 188,
+   "sha256": "69116eec9ec0c7f56f828dde1df78a6b88374fc8005038cb1aff42a6e096cfeb",
+   "mime": "image/svg+xml",
+   "format": "SVG Scalable Vector Graphics image",
+   "extension": "svg",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
+  "accessibility/svg/text_as_paths_no_text.svg": {
+   "category": "accessibility",
+   "description": "text as paths no text (svg)",
+   "expect": "valid",
+   "tags": [],
+   "size": 196,
+   "sha256": "828bc19947b7d32b17975483891664b59f776cd1a83c0e1a024aaca3d99ccad8",
+   "mime": "image/svg+xml",
+   "format": "SVG Scalable Vector Graphics image",
+   "extension": "svg",
+   "generator": [
+    "accessibility/_script/build.py"
+   ]
+  },
   "agent/expected.json": {
    "category": "agent",
    "description": "expected",
@@ -785,7 +2715,8 @@
     "archive_compressed/_script/edge_case.py",
     "archive_compressed/_script/formats_container.sh",
     "archive_compressed/_script/more.py",
-    "archive_compressed/_script/streams.py"
+    "archive_compressed/_script/streams.py",
+    "archive_compressed/_script/zip_quine.py"
    ]
   },
   "archive_compressed/archive/2_files_lorem_uncompressed.zip": {
@@ -804,7 +2735,8 @@
     "archive_compressed/_script/edge_case.py",
     "archive_compressed/_script/formats_container.sh",
     "archive_compressed/_script/more.py",
-    "archive_compressed/_script/streams.py"
+    "archive_compressed/_script/streams.py",
+    "archive_compressed/_script/zip_quine.py"
    ]
   },
   "archive_compressed/archive/2_files_lorem_ustar.tar": {
@@ -1465,7 +3397,8 @@
     "archive_compressed/_script/edge_case.py",
     "archive_compressed/_script/formats_container.sh",
     "archive_compressed/_script/more.py",
-    "archive_compressed/_script/streams.py"
+    "archive_compressed/_script/streams.py",
+    "archive_compressed/_script/zip_quine.py"
    ]
   },
   "archive_compressed/compressed/2_files_lorem_method_deflate64.zip": {
@@ -1498,7 +3431,8 @@
     "archive_compressed/_script/edge_case.py",
     "archive_compressed/_script/formats_container.sh",
     "archive_compressed/_script/more.py",
-    "archive_compressed/_script/streams.py"
+    "archive_compressed/_script/streams.py",
+    "archive_compressed/_script/zip_quine.py"
    ]
   },
   "archive_compressed/compressed/2_files_lorem_method_ppmd.zip": {
@@ -1531,7 +3465,8 @@
     "archive_compressed/_script/edge_case.py",
     "archive_compressed/_script/formats_container.sh",
     "archive_compressed/_script/more.py",
-    "archive_compressed/_script/streams.py"
+    "archive_compressed/_script/streams.py",
+    "archive_compressed/_script/zip_quine.py"
    ]
   },
   "archive_compressed/compressed/2_files_lorem_p4ssw0rd.rar": {
@@ -1734,7 +3669,8 @@
     "archive_compressed/_script/edge_case.py",
     "archive_compressed/_script/formats_container.sh",
     "archive_compressed/_script/more.py",
-    "archive_compressed/_script/streams.py"
+    "archive_compressed/_script/streams.py",
+    "archive_compressed/_script/zip_quine.py"
    ]
   },
   "archive_compressed/edge_case/bzip2_multiple_blocks_and_streams.bz2": {
@@ -1763,7 +3699,8 @@
    "extension": "tar",
    "generator": [
     "archive_compressed/_script/edge_case.py",
-    "archive_compressed/_script/more.py"
+    "archive_compressed/_script/more.py",
+    "archive_compressed/_script/zip_quine.py"
    ]
   },
   "archive_compressed/edge_case/empty.zip": {
@@ -1778,7 +3715,8 @@
    "extension": "zip",
    "generator": [
     "archive_compressed/_script/edge_case.py",
-    "archive_compressed/_script/more.py"
+    "archive_compressed/_script/more.py",
+    "archive_compressed/_script/zip_quine.py"
    ]
   },
   "archive_compressed/edge_case/gzip_bomb_1GiB_zeros.gz": {
@@ -2142,7 +4080,8 @@
     "archive_compressed/_script/edge_case.py",
     "archive_compressed/_script/formats_container.sh",
     "archive_compressed/_script/more.py",
-    "archive_compressed/_script/streams.py"
+    "archive_compressed/_script/streams.py",
+    "archive_compressed/_script/zip_quine.py"
    ]
   },
   "archive_compressed/edge_case/xz_multi_stream_with_padding.xz": {
@@ -2282,6 +4221,20 @@
     "archive_compressed/_script/more.py"
    ]
   },
+  "archive_compressed/edge_case/zip_quine_r.zip": {
+   "category": "archive_compressed/edge_case",
+   "description": "zip quine r",
+   "expect": "hostile",
+   "tags": [],
+   "size": 440,
+   "sha256": "29fc4795d5846a96f3af325e0d131975e1ddfd5741999a085f23bb779db2351b",
+   "mime": "application/java-archive",
+   "format": "Java archive data (JAR)",
+   "extension": "zip",
+   "generator": [
+    "archive_compressed/_script/zip_quine.py"
+   ]
+  },
   "archive_compressed/edge_case/zip_slip_backslash_windows.zip": {
    "category": "archive_compressed/edge_case",
    "description": "zip slip backslash windows",
@@ -2405,7 +4358,8 @@
     "archive_compressed/_script/edge_case.py",
     "archive_compressed/_script/formats_container.sh",
     "archive_compressed/_script/more.py",
-    "archive_compressed/_script/streams.py"
+    "archive_compressed/_script/streams.py",
+    "archive_compressed/_script/zip_quine.py"
    ]
   },
   "archive_compressed/edge_case/zstd_skippable_frames.zst": {
@@ -2437,6 +4391,36 @@
     "binary/_script/container_build.sh"
    ]
   },
+  "binary/bytecode/Hello.dll": {
+   "category": "binary/bytecode",
+   "description": "Hello",
+   "expect": "valid",
+   "tags": [],
+   "size": 10752,
+   "sha256": "8bda8e47cda6f26d5051d38383fc8cb5d5ac32016a090713c1cac439243dc1a0",
+   "mime": "application/x-dosexec",
+   "format": "PE32 executable (console) Intel 80386 Mono/.Net assembly, for MS Windows",
+   "extension": "dll",
+   "generator": [
+    "binary/bytecode/_script/build.sh",
+    "binary/bytecode/_script/dotnet.sh"
+   ]
+  },
+  "binary/bytecode/Hello.runtimeconfig.json": {
+   "category": "binary/bytecode",
+   "description": "Hello.runtimeconfig",
+   "expect": "valid",
+   "tags": [],
+   "size": 330,
+   "sha256": "9950d4583cfc9a106857c0d5b8a75b53e8774852b57b80bc3823a74d44a4d87f",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "binary/bytecode/_script/build.sh",
+    "binary/bytecode/_script/dotnet.sh"
+   ]
+  },
   "binary/bytecode/Hello_java25.class": {
    "category": "binary/bytecode",
    "description": "Hello java25",
@@ -2465,6 +4449,20 @@
     "binary/bytecode/_script/build.sh"
    ]
   },
+  "binary/bytecode/dotnet_expected.json": {
+   "category": "binary/bytecode",
+   "description": "dotnet expected",
+   "expect": "valid",
+   "tags": [],
+   "size": 86,
+   "sha256": "2b7863a8628688e1e6288060c5c0269b078d460762c2e077a23d2b233b2133a7",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "binary/bytecode/_script/dotnet.sh"
+   ]
+  },
   "binary/bytecode/hello.cpython-315.pyc": {
    "category": "binary/bytecode",
    "description": "hello.cpython-315",
@@ -2475,6 +4473,20 @@
    "mime": "application/octet-stream",
    "format": "data",
    "extension": "pyc",
+   "generator": [
+    "binary/bytecode/_script/build.sh"
+   ]
+  },
+  "binary/bytecode/hello.dex": {
+   "category": "binary/bytecode",
+   "description": "hello",
+   "expect": "valid",
+   "tags": [],
+   "size": 1192,
+   "sha256": "22a238af729b7416d938ae0bb744c2f49e497844a8b52b687528458ead3aa601",
+   "mime": "application/octet-stream",
+   "format": "Dalvik dex file version 037",
+   "extension": "dex",
    "generator": [
     "binary/bytecode/_script/build.sh"
    ]
@@ -2504,7 +4516,9 @@
    "format": "Lua bytecode,",
    "extension": "luac",
    "generator": [
-    "binary/bytecode/_script/build.sh"
+    "binary/bytecode/_script/Containerfile",
+    "binary/bytecode/_script/build.sh",
+    "binary/bytecode/_script/dotnet.sh"
    ]
   },
   "binary/executable/authenticode_signer_cert.pem": {
@@ -2716,12 +4730,14 @@
    "format": "ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, BuildID[sha1]=aa2702c31525a6fab9abbfcadecf73bdc599d33d, for GNU/Linux 3.2.0, stripped",
    "extension": "",
    "generator": [
+    "binary/executable/_script/Containerfile",
     "binary/executable/_script/authenticode.py",
     "binary/executable/_script/build.sh",
     "binary/executable/_script/edge_case.py",
     "binary/executable/_script/entitlements.sh",
     "binary/executable/_script/extra.sh",
-    "binary/executable/_script/more.sh"
+    "binary/executable/_script/more.sh",
+    "binary/executable/_script/sign_macos.sh"
    ]
   },
   "binary/executable/c_hello_world_linux_elf_x86_64_split_debug.debug": {
@@ -2735,12 +4751,14 @@
    "format": "ELF 64-bit LSB shared object, x86-64, version 1 (SYSV), dynamically linked, interpreter *empty*, BuildID[sha1]=aa2702c31525a6fab9abbfcadecf73bdc599d33d, for GNU/Linux 3.2.0, with debug_info, not stripped",
    "extension": "debug",
    "generator": [
+    "binary/executable/_script/Containerfile",
     "binary/executable/_script/authenticode.py",
     "binary/executable/_script/build.sh",
     "binary/executable/_script/edge_case.py",
     "binary/executable/_script/entitlements.sh",
     "binary/executable/_script/extra.sh",
-    "binary/executable/_script/more.sh"
+    "binary/executable/_script/more.sh",
+    "binary/executable/_script/sign_macos.sh"
    ]
   },
   "binary/executable/c_hello_world_linux_elf_x86_64_static_pie": {
@@ -2772,7 +4790,8 @@
     "binary/executable/_script/edge_case.py",
     "binary/executable/_script/entitlements.sh",
     "binary/executable/_script/extra.sh",
-    "binary/executable/_script/more.sh"
+    "binary/executable/_script/more.sh",
+    "binary/executable/_script/sign_macos.sh"
    ]
   },
   "binary/executable/c_hello_world_osx_mach-o_arm64_adhoc_entitlements": {
@@ -2787,6 +4806,37 @@
    "extension": "",
    "generator": [
     "binary/executable/_script/entitlements.sh"
+   ]
+  },
+  "binary/executable/c_hello_world_osx_mach-o_arm64_cert_signed": {
+   "category": "binary/executable",
+   "description": "c hello world osx mach-o arm64 cert signed",
+   "expect": "valid",
+   "tags": [],
+   "size": 56672,
+   "sha256": "1f5a10f912d6c643653bc67c8d0d55d42a5c9e04e1d9e1e883928e390e4675c6",
+   "mime": "application/x-mach-binary",
+   "format": "Mach-O 64-bit executable arm64",
+   "extension": "",
+   "generator": [
+    "binary/executable/_script/sign_macos.sh"
+   ]
+  },
+  "binary/executable/c_hello_world_osx_mach-o_arm64_cert_signed_tampered": {
+   "category": "binary/executable",
+   "description": "c hello world osx mach-o arm64 cert signed tampered",
+   "expect": "broken",
+   "tags": [
+    "signature",
+    "tampering"
+   ],
+   "size": 56672,
+   "sha256": "ac2e7c8dad4824f81f297c2787cb2d511e0bb17eea85a56c3a7c2ecef8aff6cc",
+   "mime": "application/x-mach-binary",
+   "format": "Mach-O 64-bit executable arm64",
+   "extension": "",
+   "generator": [
+    "binary/executable/_script/sign_macos.sh"
    ]
   },
   "binary/executable/c_hello_world_osx_mach-o_arm64_dsym": {
@@ -2857,7 +4907,8 @@
    "extension": "",
    "generator": [
     "binary/executable/_script/entitlements.sh",
-    "binary/executable/_script/more.sh"
+    "binary/executable/_script/more.sh",
+    "binary/executable/_script/sign_macos.sh"
    ]
   },
   "binary/executable/c_hello_world_osx_mach-o_universal": {
@@ -3052,12 +5103,14 @@
    "format": "PE32+ executable (console) x86-64, for MS Windows",
    "extension": "exe",
    "generator": [
+    "binary/executable/_script/Containerfile",
     "binary/executable/_script/authenticode.py",
     "binary/executable/_script/build.sh",
     "binary/executable/_script/edge_case.py",
     "binary/executable/_script/entitlements.sh",
     "binary/executable/_script/extra.sh",
-    "binary/executable/_script/more.sh"
+    "binary/executable/_script/more.sh",
+    "binary/executable/_script/sign_macos.sh"
    ]
   },
   "binary/executable/c_hello_world_windows_pe_x86_64_version_info.exe": {
@@ -3324,12 +5377,14 @@
    "format": "ELF 64-bit LSB executable, x86-64, version 1 (SYSV), statically linked, no section header",
    "extension": "",
    "generator": [
+    "binary/executable/_script/Containerfile",
     "binary/executable/_script/authenticode.py",
     "binary/executable/_script/build.sh",
     "binary/executable/_script/edge_case.py",
     "binary/executable/_script/entitlements.sh",
     "binary/executable/_script/extra.sh",
-    "binary/executable/_script/more.sh"
+    "binary/executable/_script/more.sh",
+    "binary/executable/_script/sign_macos.sh"
    ]
   },
   "binary/executable/hello_linux_x86_64.ko": {
@@ -3344,6 +5399,20 @@
    "extension": "ko",
    "generator": [
     "binary/executable/_script/more.sh"
+   ]
+  },
+  "binary/executable/macos_signing_cert.pem": {
+   "category": "binary/executable",
+   "description": "macos signing cert",
+   "expect": "valid",
+   "tags": [],
+   "size": 1034,
+   "sha256": "b47719d827506103ba34ccff0c78fc69c4236080e0d5ca0eff8c97035530ff49",
+   "mime": "text/plain",
+   "format": "PEM certificate",
+   "extension": "pem",
+   "generator": [
+    "binary/executable/_script/sign_macos.sh"
    ]
   },
   "binary/executable/rust_hello_macos_arm64_cargo_auditable": {
@@ -3376,7 +5445,8 @@
     "binary/executable/_script/edge_case.py",
     "binary/executable/_script/entitlements.sh",
     "binary/executable/_script/extra.sh",
-    "binary/executable/_script/more.sh"
+    "binary/executable/_script/more.sh",
+    "binary/executable/_script/sign_macos.sh"
    ]
   },
   "binary/executable/script/hello.cmd": {
@@ -3395,7 +5465,8 @@
     "binary/executable/_script/edge_case.py",
     "binary/executable/_script/entitlements.sh",
     "binary/executable/_script/extra.sh",
-    "binary/executable/_script/more.sh"
+    "binary/executable/_script/more.sh",
+    "binary/executable/_script/sign_macos.sh"
    ]
   },
   "binary/executable/script/hello.hta": {
@@ -3414,7 +5485,8 @@
     "binary/executable/_script/edge_case.py",
     "binary/executable/_script/entitlements.sh",
     "binary/executable/_script/extra.sh",
-    "binary/executable/_script/more.sh"
+    "binary/executable/_script/more.sh",
+    "binary/executable/_script/sign_macos.sh"
    ]
   },
   "binary/executable/script/hello.js": {
@@ -3433,7 +5505,8 @@
     "binary/executable/_script/edge_case.py",
     "binary/executable/_script/entitlements.sh",
     "binary/executable/_script/extra.sh",
-    "binary/executable/_script/more.sh"
+    "binary/executable/_script/more.sh",
+    "binary/executable/_script/sign_macos.sh"
    ]
   },
   "binary/executable/script/hello.ps1": {
@@ -3452,7 +5525,8 @@
     "binary/executable/_script/edge_case.py",
     "binary/executable/_script/entitlements.sh",
     "binary/executable/_script/extra.sh",
-    "binary/executable/_script/more.sh"
+    "binary/executable/_script/more.sh",
+    "binary/executable/_script/sign_macos.sh"
    ]
   },
   "binary/executable/script/hello.sh": {
@@ -3471,7 +5545,8 @@
     "binary/executable/_script/edge_case.py",
     "binary/executable/_script/entitlements.sh",
     "binary/executable/_script/extra.sh",
-    "binary/executable/_script/more.sh"
+    "binary/executable/_script/more.sh",
+    "binary/executable/_script/sign_macos.sh"
    ]
   },
   "binary/executable/script/hello.vbs": {
@@ -3490,7 +5565,8 @@
     "binary/executable/_script/edge_case.py",
     "binary/executable/_script/entitlements.sh",
     "binary/executable/_script/extra.sh",
-    "binary/executable/_script/more.sh"
+    "binary/executable/_script/more.sh",
+    "binary/executable/_script/sign_macos.sh"
    ]
   },
   "binary/executable/script/hello.wsf": {
@@ -3509,7 +5585,8 @@
     "binary/executable/_script/edge_case.py",
     "binary/executable/_script/entitlements.sh",
     "binary/executable/_script/extra.sh",
-    "binary/executable/_script/more.sh"
+    "binary/executable/_script/more.sh",
+    "binary/executable/_script/sign_macos.sh"
    ]
   },
   "binary/executable/script/hello_pe_x86_64.scr": {
@@ -3523,12 +5600,14 @@
    "format": "PE32+ executable (console) x86-64, for MS Windows",
    "extension": "scr",
    "generator": [
+    "binary/executable/_script/Containerfile",
     "binary/executable/_script/authenticode.py",
     "binary/executable/_script/build.sh",
     "binary/executable/_script/edge_case.py",
     "binary/executable/_script/entitlements.sh",
     "binary/executable/_script/extra.sh",
-    "binary/executable/_script/more.sh"
+    "binary/executable/_script/more.sh",
+    "binary/executable/_script/sign_macos.sh"
    ]
   },
   "binary/executable/script/hello_python_no_extension": {
@@ -3542,12 +5621,14 @@
    "format": "Python script text executable, ASCII text",
    "extension": "",
    "generator": [
+    "binary/executable/_script/Containerfile",
     "binary/executable/_script/authenticode.py",
     "binary/executable/_script/build.sh",
     "binary/executable/_script/edge_case.py",
     "binary/executable/_script/entitlements.sh",
     "binary/executable/_script/extra.sh",
-    "binary/executable/_script/more.sh"
+    "binary/executable/_script/more.sh",
+    "binary/executable/_script/sign_macos.sh"
    ]
   },
   "binary/executable/uefi_hello_x86_64.efi": {
@@ -3577,12 +5658,14 @@
    "format": "PE32+ executable (EFI application) x86-64, for MS Windows",
    "extension": "efi",
    "generator": [
+    "binary/executable/_script/Containerfile",
     "binary/executable/_script/authenticode.py",
     "binary/executable/_script/build.sh",
     "binary/executable/_script/edge_case.py",
     "binary/executable/_script/entitlements.sh",
     "binary/executable/_script/extra.sh",
-    "binary/executable/_script/more.sh"
+    "binary/executable/_script/more.sh",
+    "binary/executable/_script/sign_macos.sh"
    ]
   },
   "binary/executable/uefi_hello_x86_64_sbsigned_tampered.efi": {
@@ -3599,12 +5682,14 @@
    "format": "PE32+ executable (EFI application) x86-64, for MS Windows",
    "extension": "efi",
    "generator": [
+    "binary/executable/_script/Containerfile",
     "binary/executable/_script/authenticode.py",
     "binary/executable/_script/build.sh",
     "binary/executable/_script/edge_case.py",
     "binary/executable/_script/entitlements.sh",
     "binary/executable/_script/extra.sh",
-    "binary/executable/_script/more.sh"
+    "binary/executable/_script/more.sh",
+    "binary/executable/_script/sign_macos.sh"
    ]
   },
   "binary/executable/wasm_component_add.wasm": {
@@ -3978,6 +6063,7 @@
    "generator": [
     "binary/package/_script/apk_unsigned.py",
     "binary/package/_script/build.py",
+    "binary/package/_script/bundles.sh",
     "binary/package/_script/ecosystems.py",
     "binary/package/_script/more.py"
    ]
@@ -4023,11 +6109,27 @@
    "format": "iOS App Zip archive data, at least v2.0 to extract, compression method=deflate",
    "extension": "ipa",
    "generator": [
+    "binary/package/_script/Containerfile",
     "binary/package/_script/apk_unsigned.py",
     "binary/package/_script/build.py",
+    "binary/package/_script/bundles.sh",
     "binary/package/_script/ecosystems.py",
     "binary/package/_script/macos_pkg.sh",
     "binary/package/_script/more.py"
+   ]
+  },
+  "binary/package/bundles_expected.json": {
+   "category": "binary/package",
+   "description": "bundles expected",
+   "expect": "valid",
+   "tags": [],
+   "size": 4313,
+   "sha256": "81abcda086c45f5fd0972bc21ef8053d0d441614482ae62e012930de053ce163",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "binary/package/_script/bundles.sh"
    ]
   },
   "binary/package/dependency_confusion/.npmrc": {
@@ -4043,8 +6145,10 @@
    "format": "ASCII text",
    "extension": "",
    "generator": [
+    "binary/package/_script/Containerfile",
     "binary/package/_script/apk_unsigned.py",
     "binary/package/_script/build.py",
+    "binary/package/_script/bundles.sh",
     "binary/package/_script/ecosystems.py",
     "binary/package/_script/macos_pkg.sh",
     "binary/package/_script/more.py"
@@ -4063,6 +6167,8 @@
    "format": "ASCII text",
    "extension": "mod",
    "generator": [
+    "binary/package/_script/Containerfile",
+    "binary/package/_script/bundles.sh",
     "binary/package/_script/ecosystems.py",
     "binary/package/_script/more.py"
    ]
@@ -4080,8 +6186,10 @@
    "format": "JSON data",
    "extension": "json",
    "generator": [
+    "binary/package/_script/Containerfile",
     "binary/package/_script/apk_unsigned.py",
     "binary/package/_script/build.py",
+    "binary/package/_script/bundles.sh",
     "binary/package/_script/ecosystems.py",
     "binary/package/_script/macos_pkg.sh",
     "binary/package/_script/more.py"
@@ -4219,8 +6327,10 @@
    "format": "gzip compressed data, original size modulo 2^32 10240",
    "extension": "crate",
    "generator": [
+    "binary/package/_script/Containerfile",
     "binary/package/_script/apk_unsigned.py",
     "binary/package/_script/build.py",
+    "binary/package/_script/bundles.sh",
     "binary/package/_script/ecosystems.py",
     "binary/package/_script/macos_pkg.sh",
     "binary/package/_script/more.py"
@@ -4240,8 +6350,10 @@
    "format": "gzip compressed data, original size modulo 2^32 10240",
    "extension": "tgz",
    "generator": [
+    "binary/package/_script/Containerfile",
     "binary/package/_script/apk_unsigned.py",
     "binary/package/_script/build.py",
+    "binary/package/_script/bundles.sh",
     "binary/package/_script/ecosystems.py",
     "binary/package/_script/macos_pkg.sh",
     "binary/package/_script/more.py"
@@ -4261,8 +6373,10 @@
    "format": "Debian binary package (format 2.0), with control.tar.gz, data compression gz",
    "extension": "deb",
    "generator": [
+    "binary/package/_script/Containerfile",
     "binary/package/_script/apk_unsigned.py",
     "binary/package/_script/build.py",
+    "binary/package/_script/bundles.sh",
     "binary/package/_script/ecosystems.py",
     "binary/package/_script/macos_pkg.sh",
     "binary/package/_script/more.py"
@@ -4282,8 +6396,10 @@
    "format": "Zip archive data, at least v2.0 to extract, compression method=deflate",
    "extension": "whl",
    "generator": [
+    "binary/package/_script/Containerfile",
     "binary/package/_script/apk_unsigned.py",
     "binary/package/_script/build.py",
+    "binary/package/_script/bundles.sh",
     "binary/package/_script/ecosystems.py",
     "binary/package/_script/macos_pkg.sh",
     "binary/package/_script/more.py"
@@ -4303,10 +6419,28 @@
    "format": "gzip compressed data, original size modulo 2^32 10240",
    "extension": "gz",
    "generator": [
+    "binary/package/_script/Containerfile",
     "binary/package/_script/apk_unsigned.py",
     "binary/package/_script/build.py",
+    "binary/package/_script/bundles.sh",
     "binary/package/_script/ecosystems.py",
     "binary/package/_script/macos_pkg.sh",
+    "binary/package/_script/more.py"
+   ]
+  },
+  "binary/package/org.testfiles.Hello.flatpak": {
+   "category": "binary/package",
+   "description": "org.testfiles.Hello.flatpak",
+   "expect": "valid",
+   "tags": [],
+   "size": 5004,
+   "sha256": "56c83cf748781432062b8f323ea4d335e1d637c8f038581cc6cdb823094c96f2",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "flatpak",
+   "generator": [
+    "binary/package/_script/bundles.sh",
+    "binary/package/_script/ecosystems.py",
     "binary/package/_script/more.py"
    ]
   },
@@ -4323,8 +6457,10 @@
    "format": "PGP signed message",
    "extension": "",
    "generator": [
+    "binary/package/_script/Containerfile",
     "binary/package/_script/apk_unsigned.py",
     "binary/package/_script/build.py",
+    "binary/package/_script/bundles.sh",
     "binary/package/_script/ecosystems.py",
     "binary/package/_script/macos_pkg.sh",
     "binary/package/_script/more.py"
@@ -4343,8 +6479,10 @@
    "format": "ASCII text",
    "extension": "",
    "generator": [
+    "binary/package/_script/Containerfile",
     "binary/package/_script/apk_unsigned.py",
     "binary/package/_script/build.py",
+    "binary/package/_script/bundles.sh",
     "binary/package/_script/ecosystems.py",
     "binary/package/_script/macos_pkg.sh",
     "binary/package/_script/more.py"
@@ -4363,8 +6501,10 @@
    "format": "PGP signature Signature (old)",
    "extension": "gpg",
    "generator": [
+    "binary/package/_script/Containerfile",
     "binary/package/_script/apk_unsigned.py",
     "binary/package/_script/build.py",
+    "binary/package/_script/bundles.sh",
     "binary/package/_script/ecosystems.py",
     "binary/package/_script/macos_pkg.sh",
     "binary/package/_script/more.py"
@@ -4415,11 +6555,7 @@
    "format": "Debian binary package (format 2.0), with control.tar.gz, data compression gz",
    "extension": "deb",
    "generator": [
-    "binary/package/_script/apk_unsigned.py",
-    "binary/package/_script/build.py",
-    "binary/package/_script/ecosystems.py",
-    "binary/package/_script/macos_pkg.sh",
-    "binary/package/_script/more.py"
+    "binary/package/_script/bundles.sh"
    ]
   },
   "binary/package/signed/apt_repo_tampered_packages/dists/stable/InRelease": {
@@ -4436,8 +6572,10 @@
    "format": "PGP signed message",
    "extension": "",
    "generator": [
+    "binary/package/_script/Containerfile",
     "binary/package/_script/apk_unsigned.py",
     "binary/package/_script/build.py",
+    "binary/package/_script/bundles.sh",
     "binary/package/_script/ecosystems.py",
     "binary/package/_script/macos_pkg.sh",
     "binary/package/_script/more.py"
@@ -4457,8 +6595,10 @@
    "format": "ASCII text",
    "extension": "",
    "generator": [
+    "binary/package/_script/Containerfile",
     "binary/package/_script/apk_unsigned.py",
     "binary/package/_script/build.py",
+    "binary/package/_script/bundles.sh",
     "binary/package/_script/ecosystems.py",
     "binary/package/_script/macos_pkg.sh",
     "binary/package/_script/more.py"
@@ -4478,8 +6618,10 @@
    "format": "PGP signature Signature (old)",
    "extension": "gpg",
    "generator": [
+    "binary/package/_script/Containerfile",
     "binary/package/_script/apk_unsigned.py",
     "binary/package/_script/build.py",
+    "binary/package/_script/bundles.sh",
     "binary/package/_script/ecosystems.py",
     "binary/package/_script/macos_pkg.sh",
     "binary/package/_script/more.py"
@@ -4533,11 +6675,7 @@
    "format": "Debian binary package (format 2.0), with control.tar.gz, data compression gz",
    "extension": "deb",
    "generator": [
-    "binary/package/_script/apk_unsigned.py",
-    "binary/package/_script/build.py",
-    "binary/package/_script/ecosystems.py",
-    "binary/package/_script/macos_pkg.sh",
-    "binary/package/_script/more.py"
+    "binary/package/_script/bundles.sh"
    ]
   },
   "binary/package/signed/code_signing_cert.pem": {
@@ -4553,8 +6691,10 @@
    "format": "PEM certificate",
    "extension": "pem",
    "generator": [
+    "binary/package/_script/Containerfile",
     "binary/package/_script/apk_unsigned.py",
     "binary/package/_script/build.py",
+    "binary/package/_script/bundles.sh",
     "binary/package/_script/ecosystems.py",
     "binary/package/_script/macos_pkg.sh",
     "binary/package/_script/more.py"
@@ -4573,6 +6713,7 @@
    "format": "RPM v3.0 bin",
    "extension": "rpm",
    "generator": [
+    "binary/package/_script/bundles.sh",
     "binary/package/_script/ecosystems.py",
     "binary/package/_script/macos_pkg.sh"
    ]
@@ -4591,6 +6732,7 @@
    "format": "RPM v3.0 bin",
    "extension": "rpm",
    "generator": [
+    "binary/package/_script/bundles.sh",
     "binary/package/_script/ecosystems.py",
     "binary/package/_script/macos_pkg.sh"
    ]
@@ -4608,6 +6750,7 @@
    "format": "Zip archive data, at least v2.0 to extract, compression method=deflate",
    "extension": "jar",
    "generator": [
+    "binary/package/_script/bundles.sh",
     "binary/package/_script/ecosystems.py",
     "binary/package/_script/macos_pkg.sh"
    ]
@@ -4626,6 +6769,7 @@
    "format": "Zip archive data, at least v2.0 to extract, compression method=deflate",
    "extension": "jar",
    "generator": [
+    "binary/package/_script/bundles.sh",
     "binary/package/_script/ecosystems.py",
     "binary/package/_script/macos_pkg.sh"
    ]
@@ -4643,6 +6787,7 @@
    "format": "Composite Document File V2 Document, Little Endian, Os: Windows, Version 5.0, MSI Installer, Code page: 1252, Title: Installation Database, Subject: test_files hello world, Author: Test Files, Keywords: Installer, Comments: test_files, Template: x64;1033, Revision Number: {C835836E-1953-46EA-BF6C-BD4EA5DF3680}, Create Time/Date: Sat Dec 19 14:15:47 2026, Last Saved Time/Date: Sat Dec 19 14:15:47 2026, Number of Pages: 500, Number of Words: 2, Name of Creating Application: msitools 0.106, Security: 2",
    "extension": "msi",
    "generator": [
+    "binary/package/_script/bundles.sh",
     "binary/package/_script/ecosystems.py",
     "binary/package/_script/macos_pkg.sh"
    ]
@@ -4661,6 +6806,7 @@
    "format": "Composite Document File V2 Document, Little Endian, Os: Windows, Version 5.0, MSI Installer, Code page: 1252, Title: Installation Database, Subject: test_files hello world, Author: Test Files, Keywords: Installer, Comments: test_files, Template: x64;1033, Revision Number: {C835836E-1953-46EA-BF6C-BD4EA5DF3680}, Create Time/Date: Sat Dec 19 14:15:47 2026, Last Saved Time/Date: Sat Dec 19 14:15:47 2026, Number of Pages: 500, Number of Words: 2, Name of Creating Application: msitools 0.106, Security: 2",
    "extension": "msi",
    "generator": [
+    "binary/package/_script/bundles.sh",
     "binary/package/_script/ecosystems.py",
     "binary/package/_script/macos_pkg.sh"
    ]
@@ -4678,11 +6824,7 @@
    "format": "Debian binary package (format 2.0), with control.tar.gz, data compression gz",
    "extension": "deb",
    "generator": [
-    "binary/package/_script/apk_unsigned.py",
-    "binary/package/_script/build.py",
-    "binary/package/_script/ecosystems.py",
-    "binary/package/_script/macos_pkg.sh",
-    "binary/package/_script/more.py"
+    "binary/package/_script/bundles.sh"
    ]
   },
   "binary/package/signed/test-files-hello_1.0.0_amd64_debsigs_tampered.deb": {
@@ -4699,11 +6841,7 @@
    "format": "Debian binary package (format 2.0), with control.tar.gz, data compression gz",
    "extension": "deb",
    "generator": [
-    "binary/package/_script/apk_unsigned.py",
-    "binary/package/_script/build.py",
-    "binary/package/_script/ecosystems.py",
-    "binary/package/_script/macos_pkg.sh",
-    "binary/package/_script/more.py"
+    "binary/package/_script/bundles.sh"
    ]
   },
   "binary/package/test-files-hello--1.0.0.arm64_sequoia.bottle.tar.gz": {
@@ -4717,8 +6855,10 @@
    "format": "gzip compressed data, original size modulo 2^32 61440",
    "extension": "gz",
    "generator": [
+    "binary/package/_script/Containerfile",
     "binary/package/_script/apk_unsigned.py",
     "binary/package/_script/build.py",
+    "binary/package/_script/bundles.sh",
     "binary/package/_script/ecosystems.py",
     "binary/package/_script/macos_pkg.sh",
     "binary/package/_script/more.py"
@@ -4735,6 +6875,7 @@
    "format": "Zip archive data, at least v2.0 to extract, compression method=store",
    "extension": "conda",
    "generator": [
+    "binary/package/_script/bundles.sh",
     "binary/package/_script/ecosystems.py",
     "binary/package/_script/macos_pkg.sh"
    ]
@@ -4750,6 +6891,7 @@
    "format": "bzip2 compressed data, block size = 900k",
    "extension": "bz2",
    "generator": [
+    "binary/package/_script/bundles.sh",
     "binary/package/_script/ecosystems.py",
     "binary/package/_script/macos_pkg.sh"
    ]
@@ -4765,6 +6907,7 @@
    "format": "Zstandard compressed data (v0.8+), Dictionary ID: None",
    "extension": "zst",
    "generator": [
+    "binary/package/_script/bundles.sh",
     "binary/package/_script/ecosystems.py",
     "binary/package/_script/macos_pkg.sh"
    ]
@@ -4780,6 +6923,7 @@
    "format": "RPM v3.0 bin",
    "extension": "rpm",
    "generator": [
+    "binary/package/_script/bundles.sh",
     "binary/package/_script/ecosystems.py",
     "binary/package/_script/macos_pkg.sh"
    ]
@@ -4797,6 +6941,39 @@
    "format": "gzip compressed data, original size modulo 2^32 10240",
    "extension": "apk",
    "generator": [
+    "binary/package/_script/bundles.sh",
+    "binary/package/_script/ecosystems.py",
+    "binary/package/_script/macos_pkg.sh"
+   ]
+  },
+  "binary/package/test-files-hello-1.0.0-x86_64.AppImage": {
+   "category": "binary/package",
+   "description": "test-files-hello-1.0.0-x86 64.AppImage",
+   "expect": "valid",
+   "tags": [],
+   "size": 948728,
+   "sha256": "51abdd5d1a999db2fe7c29da416c6c8b30f9604f6224d48c1a45ea0c7255affb",
+   "mime": "application/x-pie-executable",
+   "format": "ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), static-pie linked, BuildID[sha1]=ef655b05ac26feebfd3bc24ec7ccb30389cefc33, stripped",
+   "extension": "appimage",
+   "generator": [
+    "binary/package/_script/bundles.sh",
+    "binary/package/_script/ecosystems.py",
+    "binary/package/_script/macos_pkg.sh"
+   ]
+  },
+  "binary/package/test-files-hello-1.0.0.aab": {
+   "category": "binary/package",
+   "description": "test-files-hello-1",
+   "expect": "valid",
+   "tags": [],
+   "size": 1933,
+   "sha256": "539315b483c0a39584dd8b744fa031e05eda2a49ec083fe6d3a65236b36ca3ee",
+   "mime": "application/zip",
+   "format": "Zip archive data, at least v2.0 to extract, compression method=deflate",
+   "extension": "aab",
+   "generator": [
+    "binary/package/_script/bundles.sh",
     "binary/package/_script/ecosystems.py",
     "binary/package/_script/macos_pkg.sh"
    ]
@@ -4812,6 +6989,7 @@
    "format": "gzip compressed data, was \"test-files-hello-1.0.0.crate\", max compression, original size modulo 2^32 5632",
    "extension": "crate",
    "generator": [
+    "binary/package/_script/bundles.sh",
     "binary/package/_script/ecosystems.py",
     "binary/package/_script/macos_pkg.sh"
    ]
@@ -4829,6 +7007,7 @@
    "format": "Google Chrome extension, version 3",
    "extension": "crx",
    "generator": [
+    "binary/package/_script/bundles.sh",
     "binary/package/_script/ecosystems.py",
     "binary/package/_script/macos_pkg.sh"
    ]
@@ -4844,6 +7023,7 @@
    "format": "POSIX tar archive",
    "extension": "gem",
    "generator": [
+    "binary/package/_script/bundles.sh",
     "binary/package/_script/ecosystems.py",
     "binary/package/_script/macos_pkg.sh"
    ]
@@ -4859,6 +7039,7 @@
    "format": "Zip archive data, at least v2.0 to extract, compression method=deflate",
    "extension": "jar",
    "generator": [
+    "binary/package/_script/bundles.sh",
     "binary/package/_script/ecosystems.py",
     "binary/package/_script/macos_pkg.sh"
    ]
@@ -4874,6 +7055,7 @@
    "format": "xar archive compressed TOC: 596, SHA-1 checksum, contains  zlib compressed data",
    "extension": "pkg",
    "generator": [
+    "binary/package/_script/bundles.sh",
     "binary/package/_script/ecosystems.py",
     "binary/package/_script/macos_pkg.sh"
    ]
@@ -4889,6 +7071,7 @@
    "format": "XML 1.0 document text, ASCII text",
    "extension": "pom",
    "generator": [
+    "binary/package/_script/bundles.sh",
     "binary/package/_script/ecosystems.py",
     "binary/package/_script/macos_pkg.sh"
    ]
@@ -4904,6 +7087,7 @@
    "format": "gzip compressed data, original size modulo 2^32 10240",
    "extension": "tgz",
    "generator": [
+    "binary/package/_script/bundles.sh",
     "binary/package/_script/ecosystems.py",
     "binary/package/_script/macos_pkg.sh"
    ]
@@ -4919,6 +7103,7 @@
    "format": "Zip archive data, at least v2.0 to extract, compression method=deflate",
    "extension": "war",
    "generator": [
+    "binary/package/_script/bundles.sh",
     "binary/package/_script/ecosystems.py",
     "binary/package/_script/macos_pkg.sh"
    ]
@@ -4934,6 +7119,7 @@
    "format": "Zip archive data, at least v2.0 to extract, compression method=deflate",
    "extension": "xpi",
    "generator": [
+    "binary/package/_script/bundles.sh",
     "binary/package/_script/ecosystems.py",
     "binary/package/_script/macos_pkg.sh"
    ]
@@ -4952,6 +7138,42 @@
    "format": "Zip archive data, at least v2.0 to extract, compression method=deflate",
    "extension": "apk",
    "generator": [
+    "binary/package/_script/bundles.sh",
+    "binary/package/_script/ecosystems.py",
+    "binary/package/_script/macos_pkg.sh"
+   ]
+  },
+  "binary/package/test-files-hello-1.0.0_signed.pkg": {
+   "category": "binary/package",
+   "description": "test-files-hello-1.0.0 signed",
+   "expect": "valid",
+   "tags": [],
+   "size": 7569,
+   "sha256": "8c7203e017ec15a908010c2b612fdd34cab867edd9285dbd615cab5c10cd58ee",
+   "mime": "application/x-xar",
+   "format": "xar archive compressed TOC: 2227, SHA-1 checksum",
+   "extension": "pkg",
+   "generator": [
+    "binary/package/_script/bundles.sh",
+    "binary/package/_script/ecosystems.py",
+    "binary/package/_script/macos_pkg.sh"
+   ]
+  },
+  "binary/package/test-files-hello-1.0.0_signed_tampered.pkg": {
+   "category": "binary/package",
+   "description": "test-files-hello-1.0.0 signed tampered",
+   "expect": "broken",
+   "tags": [
+    "signature",
+    "tampering"
+   ],
+   "size": 7569,
+   "sha256": "03bd3f13dae8746f14f42c05fe7defccbbef5b05cb1ab83f9ed53dbd2b5b15d5",
+   "mime": "application/x-xar",
+   "format": "xar archive compressed TOC: 2227, SHA-1 checksum",
+   "extension": "pkg",
+   "generator": [
+    "binary/package/_script/bundles.sh",
     "binary/package/_script/ecosystems.py",
     "binary/package/_script/macos_pkg.sh"
    ]
@@ -4969,6 +7191,7 @@
    "format": "Zip archive data, at least v2.0 to extract, compression method=deflate",
    "extension": "apk",
    "generator": [
+    "binary/package/_script/bundles.sh",
     "binary/package/_script/ecosystems.py",
     "binary/package/_script/macos_pkg.sh"
    ]
@@ -4986,6 +7209,7 @@
    "format": "Zip archive data, at least v2.0 to extract, compression method=deflate",
    "extension": "apk",
    "generator": [
+    "binary/package/_script/bundles.sh",
     "binary/package/_script/ecosystems.py",
     "binary/package/_script/macos_pkg.sh"
    ]
@@ -5001,6 +7225,7 @@
    "format": "Composite Document File V2 Document, Little Endian, Os: Windows, Version 5.0, MSI Installer, Code page: 1252, Title: Installation Database, Subject: test_files hello world, Author: Test Files, Keywords: Installer, Comments: test_files, Template: x64;1033, Revision Number: {C835836E-1953-46EA-BF6C-BD4EA5DF3680}, Create Time/Date: Sat Dec 19 14:15:47 2026, Last Saved Time/Date: Sat Dec 19 14:15:47 2026, Number of Pages: 500, Number of Words: 2, Name of Creating Application: msitools 0.106, Security: 2",
    "extension": "msi",
    "generator": [
+    "binary/package/_script/bundles.sh",
     "binary/package/_script/ecosystems.py",
     "binary/package/_script/macos_pkg.sh"
    ]
@@ -5016,11 +7241,21 @@
    "format": "Debian binary package (format 2.0), with control.tar.gz, data compression gz",
    "extension": "deb",
    "generator": [
-    "binary/package/_script/apk_unsigned.py",
-    "binary/package/_script/build.py",
-    "binary/package/_script/ecosystems.py",
-    "binary/package/_script/macos_pkg.sh",
-    "binary/package/_script/more.py"
+    "binary/package/_script/bundles.sh"
+   ]
+  },
+  "binary/package/test-files-hello_1.0.0_amd64.snap": {
+   "category": "binary/package",
+   "description": "test-files-hello 1.0.0 amd64",
+   "expect": "valid",
+   "tags": [],
+   "size": 4096,
+   "sha256": "1fcb6d216bbf5e5acc11981ee65c60f7c605a91058a4b1f0d5852d03663b631f",
+   "mime": "application/octet-stream",
+   "format": "Squashfs filesystem, little endian, version 4.0, xz compressed, 3918 bytes, 5 inodes, blocksize: 131072 bytes, created: Wed Jan  1 00:00:00 2025",
+   "extension": "snap",
+   "generator": [
+    "binary/package/_script/bundles.sh"
    ]
   },
   "binary/package/test-files.rsa.pub": {
@@ -5035,6 +7270,7 @@
    "extension": "pub",
    "generator": [
     "binary/package/_script/build.py",
+    "binary/package/_script/bundles.sh",
     "binary/package/_script/ecosystems.py",
     "binary/package/_script/macos_pkg.sh",
     "binary/package/_script/more.py"
@@ -5052,6 +7288,7 @@
    "extension": "vsix",
    "generator": [
     "binary/package/_script/build.py",
+    "binary/package/_script/bundles.sh",
     "binary/package/_script/ecosystems.py",
     "binary/package/_script/macos_pkg.sh",
     "binary/package/_script/more.py"
@@ -5068,8 +7305,10 @@
    "format": "Zip archive data, at least v2.0 to extract, compression method=deflate",
    "extension": "whl",
    "generator": [
+    "binary/package/_script/Containerfile",
     "binary/package/_script/apk_unsigned.py",
     "binary/package/_script/build.py",
+    "binary/package/_script/bundles.sh",
     "binary/package/_script/ecosystems.py",
     "binary/package/_script/macos_pkg.sh",
     "binary/package/_script/more.py"
@@ -5086,8 +7325,10 @@
    "format": "gzip compressed data, original size modulo 2^32 10240",
    "extension": "gz",
    "generator": [
+    "binary/package/_script/Containerfile",
     "binary/package/_script/apk_unsigned.py",
     "binary/package/_script/build.py",
+    "binary/package/_script/bundles.sh",
     "binary/package/_script/ecosystems.py",
     "binary/package/_script/macos_pkg.sh",
     "binary/package/_script/more.py"
@@ -25407,7 +27648,8 @@
    "generator": [
     "disk_image/_script/disk_image.py",
     "disk_image/_script/filesystems_container.sh",
-    "disk_image/_script/more.py"
+    "disk_image/_script/more.py",
+    "disk_image/_script/veracrypt.py"
    ]
   },
   "disk_image/gpt_disk_fat12_partition.E01": {
@@ -25627,7 +27869,8 @@
     "disk_image/_script/disk_image.py",
     "disk_image/_script/dmg_macos.sh",
     "disk_image/_script/filesystems_container.sh",
-    "disk_image/_script/more.py"
+    "disk_image/_script/more.py",
+    "disk_image/_script/veracrypt.py"
    ]
   },
   "disk_image/luks2_p4ssw0rd_fat12.img": {
@@ -25649,7 +27892,8 @@
     "disk_image/_script/disk_image.py",
     "disk_image/_script/dmg_macos.sh",
     "disk_image/_script/filesystems_container.sh",
-    "disk_image/_script/more.py"
+    "disk_image/_script/more.py",
+    "disk_image/_script/veracrypt.py"
    ]
   },
   "disk_image/mbr_disk_fat12_partition.img": {
@@ -25693,7 +27937,73 @@
    "extension": "ova",
    "generator": [
     "disk_image/_script/filesystems_container.sh",
-    "disk_image/_script/more.py"
+    "disk_image/_script/more.py",
+    "disk_image/_script/veracrypt.py"
+   ]
+  },
+  "disk_image/veracrypt_aes_sha256_pim1_p4ssw0rd_fat12.hc": {
+   "category": "disk_image",
+   "description": "veracrypt aes sha256 pim1 p4ssw0rd fat12",
+   "expect": "valid",
+   "tags": [
+    "password"
+   ],
+   "size": 393216,
+   "sha256": "23ed4e7014b46cc1def93306ef52ecf9f53e79e9143942c26a362814978e1377",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "hc",
+   "password": "p4ssw0rd",
+   "generator": [
+    "disk_image/_script/veracrypt.py"
+   ]
+  },
+  "disk_image/veracrypt_aes_sha512_p4ssw0rd_fat12.hc": {
+   "category": "disk_image",
+   "description": "veracrypt aes sha512 p4ssw0rd fat12",
+   "expect": "valid",
+   "tags": [
+    "password"
+   ],
+   "size": 393216,
+   "sha256": "c8f13997241bd9e9416f5376a7cd67540ab7d6724cbf94ea8ac2a2ee7c2fc06d",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "hc",
+   "password": "p4ssw0rd",
+   "generator": [
+    "disk_image/_script/veracrypt.py"
+   ]
+  },
+  "disk_image/veracrypt_expected.json": {
+   "category": "disk_image",
+   "description": "veracrypt expected",
+   "expect": "valid",
+   "tags": [],
+   "size": 3981,
+   "sha256": "407d7f03daad98ad6b77c2b6c91333991571a2a57ac19a6d86eccd617693c00d",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "disk_image/_script/veracrypt.py"
+   ]
+  },
+  "disk_image/veracrypt_hidden_outer_p4ssw0rd_hidden_h1dd3n.hc": {
+   "category": "disk_image",
+   "description": "veracrypt hidden outer p4ssw0rd hidden h1dd3n",
+   "expect": "valid",
+   "tags": [
+    "password"
+   ],
+   "size": 786432,
+   "sha256": "fe58ff038ba23c2b623a3e73e8c703290e767c8d28dc25270b32b1ecedf0254f",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "hc",
+   "password": "p4ssw0rd",
+   "generator": [
+    "disk_image/_script/veracrypt.py"
    ]
   },
   "email/calendar_contact/calendar.ics": {
@@ -25707,6 +28017,7 @@
    "format": "vCalendar calendar file",
    "extension": "ics",
    "generator": [
+    "email/_script/calendar_contact.py",
     "email/_script/messages.py"
    ]
   },
@@ -25736,6 +28047,1720 @@
    "extension": "vcf",
    "generator": [
     "email/_script/messages.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/allday_no_dtend.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "allday no dtend",
+   "expect": "valid",
+   "tags": [],
+   "size": 241,
+   "sha256": "475a3e2fce80b77cdd6204a5c7bc9c39b4bc8feff3eef603a49e09b74f7df64f",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/allday_zero_length.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "allday zero length",
+   "expect": "valid",
+   "tags": [],
+   "size": 256,
+   "sha256": "a1e43ac581b7123881577d2f06b8292d21ddf597e8b1913fd570244a193a8938",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/attach_binary_512KiB.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "attach binary 512KiB",
+   "expect": "valid",
+   "tags": [],
+   "size": 727695,
+   "sha256": "f78cd00614d324c249714840b8ff5169586406af1aad53d01a440e9b4d0e85bd",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/attendees_2000.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "attendees 2000",
+   "expect": "valid",
+   "tags": [],
+   "size": 142086,
+   "sha256": "61d0698a9e0ee30ff1aa8b7a08082222904782460e1eda1d164ed8dc2394a883",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/contacts_google.csv": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "contacts google",
+   "expect": "valid",
+   "tags": [],
+   "size": 416,
+   "sha256": "251425d996ca1988647b6cae6cf6a8e62d664db52ff97d6153812016fdc40b6a",
+   "mime": "text/csv",
+   "format": "CSV text",
+   "extension": "csv",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/contacts_outlook.csv": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "contacts outlook",
+   "expect": "valid",
+   "tags": [],
+   "size": 217,
+   "sha256": "828afee0c663a6606218fb629a38529c3f4593b8e32e45930bda61db248db00a",
+   "mime": "text/csv",
+   "format": "CSV text",
+   "extension": "csv",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/contacts_thunderbird.ldif": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "contacts thunderbird",
+   "expect": "valid",
+   "tags": [],
+   "size": 471,
+   "sha256": "aabcb5c8690b0850401131aa44b08ed4b9d9261b73493665f70aae16ed6ea988",
+   "mime": "text/plain",
+   "format": "ASCII text, with CRLF line terminators",
+   "extension": "ldif",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/date_and_datetime_mixed.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "date and datetime mixed",
+   "expect": "valid",
+   "tags": [],
+   "size": 253,
+   "sha256": "e1cfa8cda97e4fbae162853a58ea4d507b95a3af06eb52a34e2e22cffe8ee4c7",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/description_1MiB.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "description 1MiB",
+   "expect": "valid",
+   "tags": [],
+   "size": 1091327,
+   "sha256": "917e8b2187d291c1cafdb09cba4c5db4e5a6cf6b3eb84e26146a177a9e375b40",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/dst_daily_0230_across_both.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "dst daily 0230 across both",
+   "expect": "valid",
+   "tags": [],
+   "size": 637,
+   "sha256": "a7fae07a9e266ff8723f621c355958fc75a444c5eb19697cb582161a1d3d314d",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/dst_duration_vs_dtend.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "dst duration vs dtend",
+   "expect": "valid",
+   "tags": [],
+   "size": 806,
+   "sha256": "7e61bde877073da6124078752d847d41c6316c94163f4bd6d3f32d5c7e149e2a",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/dst_gap_new_york_no_vtimezone.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "dst gap new york no vtimezone",
+   "expect": "valid",
+   "tags": [],
+   "size": 252,
+   "sha256": "37ff9abe991a1af31d6e7d4f2c17addba9542239c9111b5dbb7c759c3cb0e872",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/dst_gap_oslo_0230.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "dst gap oslo 0230",
+   "expect": "valid",
+   "tags": [],
+   "size": 643,
+   "sha256": "23fedc5962b38dfd0e6d367d4890a349a3a582a997a78484946e36515151172a",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/dst_overlap_oslo_0230.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "dst overlap oslo 0230",
+   "expect": "valid",
+   "tags": [],
+   "size": 621,
+   "sha256": "8327543b29d10cd9e188b8a7c018efb9bda0e8e1b6b9bb87824b860df2804b11",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/dtend_and_duration.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "dtend and duration",
+   "expect": "valid",
+   "tags": [],
+   "size": 251,
+   "sha256": "fb653c48e440e211b23c23357b5fe8b4c0508b1fb20ba70ae178d23aa36c5df7",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/dtend_before_dtstart.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "dtend before dtstart",
+   "expect": "valid",
+   "tags": [],
+   "size": 244,
+   "sha256": "298f55eee5bf47d294a1f1d01ebd91bb153d092c05ee97653212c7a9fd53eaa3",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/duplicate_uid_different_events.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "duplicate uid different events",
+   "expect": "valid",
+   "tags": [],
+   "size": 366,
+   "sha256": "288b63d539bbe0cd68636248bc9585975f7f5e4c2dbc4663798684084d647303",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/empty_vcalendar.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "empty vcalendar",
+   "expect": "valid",
+   "tags": [],
+   "size": 71,
+   "sha256": "4dfebca39a8c9c4dd107aadc766c7281f21df32a3e98de373905103ce2fa50e6",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/end_mismatch.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "end mismatch",
+   "expect": "valid",
+   "tags": [],
+   "size": 234,
+   "sha256": "fa0629e7a51c5a1ebf0763ca02946b375e5d0198cd058ace0700771dcf9eed6b",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/escaping_and_params.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "escaping and params",
+   "expect": "valid",
+   "tags": [],
+   "size": 548,
+   "sha256": "26a46bafd0924e2e05ad86e3990deccb64389bce1da96265afb5b921f0e2930b",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/exdate_wrong_timezone.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "exdate wrong timezone",
+   "expect": "valid",
+   "tags": [],
+   "size": 662,
+   "sha256": "f2f873cc030d0a33cdf61a3a07f68629b870ef6520e54fab1258a8011ca3c73b",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/expected.json": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "expected",
+   "expect": "valid",
+   "tags": [],
+   "size": 44318,
+   "sha256": "24a33c479b1131bef061fe3cfd119b1539066b2cd93b7efe5b275eda697a04c7",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "email/_script/calendar_contact.py",
+    "email/_script/differential.py",
+    "email/_script/openpgp_mail.py",
+    "email/_script/reports.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/floating_start_utc_end.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "floating start utc end",
+   "expect": "valid",
+   "tags": [],
+   "size": 237,
+   "sha256": "facd6276c42140ff5589110d8cbfc4fdf85658a96ca7ab76f586c1103784520d",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/folding_inside_utf8_sequence.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "folding inside utf8 sequence",
+   "expect": "valid",
+   "tags": [],
+   "size": 690,
+   "sha256": "969cd67aec19a82074f6a6044856a0454c94662961627b3ccdddfe59166fd69d",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/folding_with_tab.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "folding with tab",
+   "expect": "valid",
+   "tags": [],
+   "size": 302,
+   "sha256": "d08b2ad40daa06370d0648b9c9c5547a3a593a7975b9ea4525bf61890a56fffd",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/half_hour_dst_lord_howe.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "half hour dst lord howe",
+   "expect": "valid",
+   "tags": [],
+   "size": 261,
+   "sha256": "0a59dc75b35f7493cee8a93621b09a5258a900b443e9d08db93cd280506b3dcb",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/hostile_alarms.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "hostile alarms",
+   "expect": "valid",
+   "tags": [],
+   "size": 782,
+   "sha256": "aabe5deec5ee5a8db80fcf9f681138751eb9dfffa1317c80d89f358405c19069",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/hostile_attach_and_url.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "hostile attach and url",
+   "expect": "valid",
+   "tags": [],
+   "size": 562,
+   "sha256": "866da2a1fe589e922447dcbac944cef9a0e3a4a4de321ce1e63aa4bcf4f933dc",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/hostile_csv_formula.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "hostile csv formula",
+   "expect": "valid",
+   "tags": [],
+   "size": 352,
+   "sha256": "f3ed2fe7357be8bbfc1c0c3e962bc8bafd5a66282714b986cc41d60384c0d615",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/hostile_html_description.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "hostile html description",
+   "expect": "valid",
+   "tags": [],
+   "size": 447,
+   "sha256": "d21baef78e76ae9b6a0194bdc087baae727060253171dfd445cde4e05776c3a4",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/hostile_ics_injection_in_value.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "hostile ics injection in value",
+   "expect": "valid",
+   "tags": [],
+   "size": 316,
+   "sha256": "9c410ffc7dd2273ad4cfe5c07c72a87900eb5ea848e88761750e02b7fc696de1",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/hostile_raw_crlf_in_summary.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "hostile raw crlf in summary",
+   "expect": "valid",
+   "tags": [],
+   "size": 255,
+   "sha256": "9f004db09cf5a06ed0f28b8359489d7e57f55e882b36fae749afb2dae8c4bd7d",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/invalid_dates.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "invalid dates",
+   "expect": "broken",
+   "tags": [],
+   "size": 529,
+   "sha256": "8b7da8a0d0c166ceee072290f89380fa124b91716ecca4b732757f2a8abc7d8c",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/itip_cancel.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "itip cancel",
+   "expect": "valid",
+   "tags": [],
+   "size": 415,
+   "sha256": "72a58d9e82dbc5745a941b4bf6d22ad4e44f0d9449457bf1366303254a5dab6f",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/itip_counter.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "itip counter",
+   "expect": "valid",
+   "tags": [],
+   "size": 398,
+   "sha256": "6f170d878485204cf100f9987cfb700a90723efafb0d3e051abf01ae63da8409",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/itip_reply_accepted.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "itip reply accepted",
+   "expect": "valid",
+   "tags": [],
+   "size": 389,
+   "sha256": "397f6aa849a547bf981c7bda0eeebef128e7e30d51a32db90e92f034f254fc94",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/itip_reply_from_non_attendee.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "itip reply from non attendee",
+   "expect": "valid",
+   "tags": [],
+   "size": 365,
+   "sha256": "21864f4a2e05e6044ef8145d7e27e632aa4e9bd280c5650bfc185900a563e945",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/itip_request_sequence_regression.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "itip request sequence regression",
+   "expect": "valid",
+   "tags": [],
+   "size": 399,
+   "sha256": "cbaee154b7d54c1dc1f88b12c0a47bc861222740745140e49483c88b3abb0204",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/jcal_rfc7265.json": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "jcal rfc7265",
+   "expect": "valid",
+   "tags": [],
+   "size": 822,
+   "sha256": "5a104f54ad9234c8a5a6dc151ebe5302b90e2be99f857210429d7cd7124e80b9",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/jcard_rfc7095.json": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "jcard rfc7095",
+   "expect": "valid",
+   "tags": [],
+   "size": 509,
+   "sha256": "5514e45ea6f8d7bf9a9d8a10ac9c1e70e3fe18acf729519023474f6264c5ec14",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/latin1_not_utf8.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "latin1 not utf8",
+   "expect": "valid",
+   "tags": [],
+   "size": 225,
+   "sha256": "8f8c93adfd11416586781b93f997b8ef08f0453f636cbab8a98c9c9a943c68fa",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/leap_second.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "leap second",
+   "expect": "valid",
+   "tags": [],
+   "size": 241,
+   "sha256": "a1d0c52fb053682f378fe3ce016a0793b346f3a7e4a45a6fe3aca778f50e8f80",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/line_endings_cr_only.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "line endings cr only",
+   "expect": "valid",
+   "tags": [],
+   "size": 1012,
+   "sha256": "79cd4a805ddb7d052ac16e5d2c3f2fcbd6e96342b8f22c931daaf2ce12add1cc",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/line_endings_lf_only.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "line endings lf only",
+   "expect": "valid",
+   "tags": [],
+   "size": 1012,
+   "sha256": "be78096abba7ca9f4ca40b92889f119e6100804da20d6282f8fcc5737beca359",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/many_events_5000.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "many events 5000",
+   "expect": "valid",
+   "tags": [],
+   "size": 727871,
+   "sha256": "34075fd47a59a18b97151d18ac1b260ccbbd5223d7afb6d8566cc6696ca61b47",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/missing_end_vcalendar.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "missing end vcalendar",
+   "expect": "valid",
+   "tags": [],
+   "size": 202,
+   "sha256": "95444691d42c054e07b0008cc12fd0710b395b674b653ad231b08e1cef104a6a",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/negative_duration.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "negative duration",
+   "expect": "valid",
+   "tags": [],
+   "size": 254,
+   "sha256": "e3d50b49a5cbf7e214d57aa7e52ebd3239ce9479086889a2e7037edc014aa541",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/nested_valarm_10000_deep.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "nested valarm 10000 deep",
+   "expect": "valid",
+   "tags": [],
+   "size": 770227,
+   "sha256": "c509204e3ee1fc41ea66ecd32f37d037fade113dbebd98fbc5414d646b6d7ce8",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/no_dtstart.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "no dtstart",
+   "expect": "valid",
+   "tags": [],
+   "size": 194,
+   "sha256": "24f288749373b8670ced065f15521d6e0a6400b52c8a1a8bea5aab3a0c26572d",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/no_version_no_prodid.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "no version no prodid",
+   "expect": "valid",
+   "tags": [],
+   "size": 168,
+   "sha256": "221984700e7a335d71dba2aedd4af0d4125fde1a0bbe8fd40c3ccbf1e38ac8b7",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/null_and_control_chars.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "null and control chars",
+   "expect": "valid",
+   "tags": [],
+   "size": 276,
+   "sha256": "01ca1bc049f49f7dc17a9f4031b327425ea560f99547d2d0b7fce8eb7a0c44fa",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/offset_0545_kathmandu.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "offset 0545 kathmandu",
+   "expect": "valid",
+   "tags": [],
+   "size": 256,
+   "sha256": "1e7a2341c22e281466e59e9ca439204091c959c67ddad207126f2d139304cf69",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/rdate_period_and_exdate_overlap.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "rdate period and exdate overlap",
+   "expect": "valid",
+   "tags": [],
+   "size": 411,
+   "sha256": "e0d4fab26424008bf64eb4d86ccf4a604aed0196ab9626d0e0933b14036372bb",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/recurrence_id_only_no_master.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "recurrence id only no master",
+   "expect": "valid",
+   "tags": [],
+   "size": 269,
+   "sha256": "048bcf4fd8e3a406b079473f6484d62da2b270b86c494fc8c28ba655ec4e9a8a",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/recurrence_id_override_and_orphan.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "recurrence id override and orphan",
+   "expect": "valid",
+   "tags": [],
+   "size": 1062,
+   "sha256": "c1e111bc63e03672ce512fa5b0a9aa3f3eca0521edbddcb846f3fbd92276a984",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/rfc7986_properties.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "rfc7986 properties",
+   "expect": "valid",
+   "tags": [],
+   "size": 575,
+   "sha256": "d00008ec84f70f5c6ee09de2aa477dd5199192b1f4d840abacdd5dabe6952f51",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/rrule_byweekno_1_wkst_su.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "rrule byweekno 1 wkst su",
+   "expect": "valid",
+   "tags": [],
+   "size": 292,
+   "sha256": "a239f2ec1790b5466f98b5c34fe10e8a1af3b39ae91c87c0d2de7651c9e54f54",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/rrule_byweekno_53_wkst_mo.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "rrule byweekno 53 wkst mo",
+   "expect": "valid",
+   "tags": [],
+   "size": 293,
+   "sha256": "b803e71b51c907236bb14363f0ae6c26ad4a178d2ecdbe9db11f0385bcc9df33",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/rrule_byyearday_negative.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "rrule byyearday negative",
+   "expect": "valid",
+   "tags": [],
+   "size": 278,
+   "sha256": "115ea0714d977c659611fdfeb7eede750d6530bdf788549db47b114afcfec503",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/rrule_combinatorial_by_rules.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "rrule combinatorial by rules",
+   "expect": "valid",
+   "tags": [],
+   "size": 842,
+   "sha256": "515b2716f1b720c3008a289cc22baa3cb22a319242f343646386f27bd22c7df9",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/rrule_count_and_until.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "rrule count and until",
+   "expect": "valid",
+   "tags": [],
+   "size": 290,
+   "sha256": "edd99318a4446c99ae75287bf83f683f10e63597a6593a2bd3247760c7229b19",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/rrule_count_int32_max_minutely.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "rrule count int32 max minutely",
+   "expect": "valid",
+   "tags": [],
+   "size": 275,
+   "sha256": "ddfea43ab172b6ae2081e2c13352a883020cef77e1d1a920fcbbf22d67c21942",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/rrule_fifth_friday.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "rrule fifth friday",
+   "expect": "valid",
+   "tags": [],
+   "size": 281,
+   "sha256": "45b7ae96ccac7ef3573c5b76d46069be7ab754cf3421105af0b8cbf5f7fe90fe",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/rrule_invalid_freq.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "rrule invalid freq",
+   "expect": "broken",
+   "tags": [],
+   "size": 267,
+   "sha256": "dab8959fda1953df781f7ef3f467898b723b5061606118b91de68f889e4d7fe1",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/rrule_last_workday_bysetpos.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "rrule last workday bysetpos",
+   "expect": "valid",
+   "tags": [],
+   "size": 305,
+   "sha256": "00221030fc8e52cbe6022243fd9fca0863c7924292f5010ac50ea730bf2ef953",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/rrule_lowercase_and_spaces.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "rrule lowercase and spaces",
+   "expect": "valid",
+   "tags": [],
+   "size": 264,
+   "sha256": "6903f72415ea9916a212b6cb64819d0765ff82f25af5130a876eb2eaddb092cc",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/rrule_monthly_31st.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "rrule monthly 31st",
+   "expect": "valid",
+   "tags": [],
+   "size": 282,
+   "sha256": "4b86bb6e5a26f8a5db41d31e37e7b1410d07b1dd92f162a308acb18afd347874",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/rrule_monthly_31st_date_overflow.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "rrule monthly 31st date overflow",
+   "expect": "valid",
+   "tags": [],
+   "size": 273,
+   "sha256": "6f5da87feea6332f4f652479da136bf1b0ffe6d464fe7ac8d942bb1c8a17b349",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/rrule_never_matches_feb30.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "rrule never matches feb30",
+   "expect": "valid",
+   "tags": [],
+   "size": 272,
+   "sha256": "e1afa8f30045c941b260317d0ec844f8a15e83473c2592c2186c9f4278ec7adc",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/rrule_rscale_hebrew_leap_month.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "rrule rscale hebrew leap month",
+   "expect": "valid",
+   "tags": [],
+   "size": 300,
+   "sha256": "a3352a09635ed4257f028821fe345f5f1d1fa68a2efa4c85d9602cbb74b9b448",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/rrule_secondly_unbounded.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "rrule secondly unbounded",
+   "expect": "valid",
+   "tags": [],
+   "size": 256,
+   "sha256": "9e0e1640cc13aae438706a4f9e67bb762cc7ba01b2110d15d108fd4de3cf783f",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/rrule_two_rrules.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "rrule two rrules",
+   "expect": "valid",
+   "tags": [],
+   "size": 311,
+   "sha256": "194a66b5baf8020bc58fc0e4433c96cbc35ec2497e4b8230230c157226b58c1f",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/rrule_unknown_part.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "rrule unknown part",
+   "expect": "valid",
+   "tags": [],
+   "size": 279,
+   "sha256": "886a43b5d544207e732af39e4e8e8313760f9cbdce060aeadefee5ee349e8b56",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/rrule_until_before_dtstart.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "rrule until before dtstart",
+   "expect": "valid",
+   "tags": [],
+   "size": 284,
+   "sha256": "0480d1e39113bde56cf35b5bb2a83dfd274ca07fd2a3dac15af9a3f2e082cb39",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/rrule_until_date_with_datetime_dtstart.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "rrule until date with datetime dtstart",
+   "expect": "valid",
+   "tags": [],
+   "size": 272,
+   "sha256": "671316c966bb03731b0dea2bf691265763a35985ed879b0bea2f140713704cac",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/rrule_weekly_interval_wkst.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "rrule weekly interval wkst",
+   "expect": "valid",
+   "tags": [],
+   "size": 285,
+   "sha256": "4b247adcc84a4f183fd75207862bb9a56bf2a0e93ab903ba7ed137007e687204",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/rrule_yearly_feb29.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "rrule yearly feb29",
+   "expect": "valid",
+   "tags": [],
+   "size": 256,
+   "sha256": "aa979a80665b8bc04e80bbaaed113199514e1ac724f8557f1acd55758957ab95",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/skipped_day_pacific_apia_2011.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "skipped day pacific apia 2011",
+   "expect": "valid",
+   "tags": [],
+   "size": 300,
+   "sha256": "4f33823efff69182953b0febf0beb60e92a376bdb66df171b8ec4b9e937aa122",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/two_vcalendars_one_file.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "two vcalendars one file",
+   "expect": "valid",
+   "tags": [],
+   "size": 418,
+   "sha256": "8ef2b66f01cb4284e260c3487c7713e20d64af28c876b206c705c4a80a5dbd7c",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/tzid_unknown_no_vtimezone.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "tzid unknown no vtimezone",
+   "expect": "valid",
+   "tags": [],
+   "size": 249,
+   "sha256": "41092dda07d14e03a77a654c7e20c27bcffa0630702a57959cf983db807291bf",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/tzid_windows_name.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "tzid windows name",
+   "expect": "valid",
+   "tags": [],
+   "size": 263,
+   "sha256": "4eb6499375ab91554fc3c3d884e6aef44bced8ff732cb85bd7b19372a1773e02",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/tzid_with_slash_prefix.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "tzid with slash prefix",
+   "expect": "valid",
+   "tags": [],
+   "size": 269,
+   "sha256": "c15b781ef6050f5b8177c47dc1c405aaaac8da51b0be5e335e6268e1ad624136",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/uid_missing.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "uid missing",
+   "expect": "valid",
+   "tags": [],
+   "size": 195,
+   "sha256": "afe74021eb2216c709c7b6c515dada736de04c8715bbfdc452d0c049d1dd3762",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/unfolded_line_100KiB.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "unfolded line 100KiB",
+   "expect": "valid",
+   "tags": [],
+   "size": 102631,
+   "sha256": "a8c538945791576a564f2b8c4dd03fdea37c034ba4906bbb5cf0e51d57894d2f",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/unknown_components_and_properties.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "unknown components and properties",
+   "expect": "valid",
+   "tags": [],
+   "size": 400,
+   "sha256": "e72119f16a67665653f18a7c56aeab6ebc93959ed5c09e281f5bdf68b30038bd",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/utc_with_tzid.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "utc with tzid",
+   "expect": "valid",
+   "tags": [],
+   "size": 594,
+   "sha256": "e9bcfa99dabb4bc67fd1e045e17494164e4d3ca58b977d1fa7082234e6ee0632",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/utf16le_bom.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "utf16le bom",
+   "expect": "valid",
+   "tags": [],
+   "size": 428,
+   "sha256": "403c3e12d4ce06ad3b54e03a9024b4bf66d68fc79afc7a439bafef32d20ba039",
+   "mime": "text/plain",
+   "format": "Unicode text, UTF-16, little-endian text, with CRLF line terminators",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/utf8_bom.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "utf8 bom",
+   "expect": "valid",
+   "tags": [],
+   "size": 208,
+   "sha256": "36a0f14a238ca52a273b45a04c7c9eb7f1dcebe572dadb4523f6629c0d38ffc5",
+   "mime": "text/plain",
+   "format": "Unicode text, UTF-8 (with BOM) text, with CRLF line terminators",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/vavailability.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "vavailability",
+   "expect": "valid",
+   "tags": [],
+   "size": 825,
+   "sha256": "fd9796f353848a456b82da53a5e2039257d07749c2f4580f57250d8af17d6ba1",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/vcalendar_1_0.vcs": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "vcalendar 1 0",
+   "expect": "valid",
+   "tags": [],
+   "size": 359,
+   "sha256": "91a209c797bc67f7a443da52f0e734e36d2a099bf2ae2e110eb5f53b50220404",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "vcs",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/vcard_2_1_latin1.vcf": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "vcard 2 1 latin1",
+   "expect": "valid",
+   "tags": [],
+   "size": 66,
+   "sha256": "2dc7a0236fa859a561e2b880f97b4c732e1e10a8fe84f278d8921e20e8b7cd55",
+   "mime": "text/vcard",
+   "format": "vCard visiting card, version 2.1",
+   "extension": "vcf",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/vcard_2_1_quoted_printable.vcf": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "vcard 2 1 quoted printable",
+   "expect": "valid",
+   "tags": [],
+   "size": 349,
+   "sha256": "3080daaa7f9d6b4add7559aa76fbec5ded32504c6c798bec808c15c129fde5b5",
+   "mime": "text/vcard",
+   "format": "vCard visiting card, version 2.1",
+   "extension": "vcf",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/vcard_3_agent_nested.vcf": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "vcard 3 agent nested",
+   "expect": "valid",
+   "tags": [],
+   "size": 127,
+   "sha256": "8cafa0bcbe8102d96bc391f6c605d9ab9f2281cd7372245eba3bceba821da9a8",
+   "mime": "text/vcard",
+   "format": "vCard visiting card, version 3.0",
+   "extension": "vcf",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/vcard_4_group_and_kind.vcf": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "vcard 4 group and kind",
+   "expect": "valid",
+   "tags": [],
+   "size": 623,
+   "sha256": "7c8731f1c8a90359ce91d7246a9966e15868e0cd2567ec5dead57c95bad3e18b",
+   "mime": "text/vcard",
+   "format": "vCard visiting card, version 4.0",
+   "extension": "vcf",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/vcard_apple_item_groups.vcf": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "vcard apple item groups",
+   "expect": "valid",
+   "tags": [],
+   "size": 370,
+   "sha256": "dfd0c5b2c3130d3dc20a67577100e8c59f9049df6cca66832e4b566baaabc23a",
+   "mime": "text/vcard",
+   "format": "vCard visiting card, version 3.0",
+   "extension": "vcf",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/vcard_bday_variants.vcf": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "vcard bday variants",
+   "expect": "valid",
+   "tags": [],
+   "size": 610,
+   "sha256": "1e12d54d6ccdfe0e22259c6fcc3fb5d59b9b30c43f5d83eea5c20688685a7b31",
+   "mime": "text/vcard",
+   "format": "vCard visiting card, version 4.0",
+   "extension": "vcf",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/vcard_contacts_2000.vcf": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "vcard contacts 2000",
+   "expect": "valid",
+   "tags": [],
+   "size": 266670,
+   "sha256": "6525f8b200fa6ad5980ff30ef674c955e2b8978d0a459d108e7e168439f82236",
+   "mime": "text/vcard",
+   "format": "vCard visiting card, version 3.0",
+   "extension": "vcf",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/vcard_emails_10000.vcf": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "vcard emails 10000",
+   "expect": "valid",
+   "tags": [],
+   "size": 528143,
+   "sha256": "6424aabed1e563fce59ffb107d22d8627a79090255d914bf6f9b41ed44056899",
+   "mime": "text/vcard",
+   "format": "vCard visiting card, version 4.0",
+   "extension": "vcf",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/vcard_hostile_text.vcf": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "vcard hostile text",
+   "expect": "valid",
+   "tags": [],
+   "size": 270,
+   "sha256": "feb10562d030fef8d9d828aa1abe486b17b16c3b5798c3297df24cc0d1245f01",
+   "mime": "text/vcard",
+   "format": "vCard visiting card, version 3.0",
+   "extension": "vcf",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/vcard_huge_photo_3MiB.vcf": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "vcard huge photo 3MiB",
+   "expect": "valid",
+   "tags": [],
+   "size": 3275507,
+   "sha256": "77a8eb3412734350a1bb15c6de683f0e9e5d04f39d44f4281503b932b9b915c8",
+   "mime": "text/vcard",
+   "format": "vCard visiting card, version 3.0",
+   "extension": "vcf",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/vcard_ldap_reference.vcf": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "vcard ldap reference",
+   "expect": "valid",
+   "tags": [],
+   "size": 173,
+   "sha256": "50da8642a8fa8321185221dd4087487fa1d4ba4985a5c16865430b325ac97f3e",
+   "mime": "text/vcard",
+   "format": "vCard visiting card, version 3.0",
+   "extension": "vcf",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/vcard_line_endings_lf.vcf": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "vcard line endings lf",
+   "expect": "valid",
+   "tags": [],
+   "size": 68,
+   "sha256": "2af6226b8e0b17bad8097135d8d2f1cd9cb214df278accd3c52be9ec8f46137a",
+   "mime": "text/vcard",
+   "format": "vCard visiting card, version 3.0, 2nd line does not start with VERSION:, lines not separated by CRLF",
+   "extension": "vcf",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/vcard_n_field_counts.vcf": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "vcard n field counts",
+   "expect": "valid",
+   "tags": [],
+   "size": 236,
+   "sha256": "d7aa68f7715737e47e7665184af46a1810d9cd8363d24adc9466a1cd71b30ae8",
+   "mime": "text/vcard",
+   "format": "vCard visiting card, version 3.0",
+   "extension": "vcf",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/vcard_photo_decompression_bomb.vcf": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "vcard photo decompression bomb",
+   "expect": "hostile",
+   "tags": [
+    "bomb",
+    "resource_exhaustion"
+   ],
+   "size": 421643,
+   "sha256": "f221233ff17841b34f45c1a41e3357bbb7665c55d15beec67bb948c6dc321213",
+   "mime": "text/vcard",
+   "format": "vCard visiting card, version 4.0",
+   "extension": "vcf",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/vcard_photo_mediatype_mismatch.vcf": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "vcard photo mediatype mismatch",
+   "expect": "valid",
+   "tags": [],
+   "size": 176,
+   "sha256": "658c12f73a34e47cb9fdf435403dc500f97b7f97a7e50ec6a347c8c5e9eca170",
+   "mime": "text/vcard",
+   "format": "vCard visiting card, version 4.0",
+   "extension": "vcf",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/vcard_photo_svg_script.vcf": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "vcard photo svg script",
+   "expect": "valid",
+   "tags": [],
+   "size": 279,
+   "sha256": "24f71a216cfbc4faa3b192e3c474e3d80eb48fe170c27a5960baed2291a05218",
+   "mime": "text/vcard",
+   "format": "vCard visiting card, version 4.0",
+   "extension": "vcf",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/vcard_remote_uris.vcf": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "vcard remote uris",
+   "expect": "valid",
+   "tags": [],
+   "size": 457,
+   "sha256": "0d1abf378d1167c6bfa295687a49b5593cd89f70d3b89427796e7410d17b5141",
+   "mime": "text/vcard",
+   "format": "vCard visiting card, version 4.0",
+   "extension": "vcf",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/vcard_structure_errors.vcf": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "vcard structure errors",
+   "expect": "valid",
+   "tags": [],
+   "size": 243,
+   "sha256": "c0539c9642ee52eaf5790f022e3b42f904735c2ca8f57b11ac2897c32b5c2c75",
+   "mime": "text/vcard",
+   "format": "vCard visiting card, version 4.0",
+   "extension": "vcf",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/vcard_tel_and_adr_edge.vcf": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "vcard tel and adr edge",
+   "expect": "valid",
+   "tags": [],
+   "size": 356,
+   "sha256": "04d6a02bf9617fef89c8656113799bea1974175461c37ffdda34aa8babe833a7",
+   "mime": "text/vcard",
+   "format": "vCard visiting card, version 4.0",
+   "extension": "vcf",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/vcard_unfolded_line_1MiB.vcf": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "vcard unfolded line 1MiB",
+   "expect": "valid",
+   "tags": [],
+   "size": 1048634,
+   "sha256": "9cd31f1e5beee11ecc3834a83661653234064e9c3d9170c28f1bd90e0d257813",
+   "mime": "text/vcard",
+   "format": "vCard visiting card, version 4.0",
+   "extension": "vcf",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/vcard_unicode_names.vcf": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "vcard unicode names",
+   "expect": "valid",
+   "tags": [],
+   "size": 545,
+   "sha256": "65745a88c08c4b8cab4ce8c3a9b3c6918acb0233ec4b61a5e7669bb962424193",
+   "mime": "text/vcard",
+   "format": "vCard visiting card, version 4.0",
+   "extension": "vcf",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/version_1_0_in_2_0_syntax.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "version 1 0 in 2 0 syntax",
+   "expect": "valid",
+   "tags": [],
+   "size": 233,
+   "sha256": "b5e54370701bd46a536ad28b3d936fe664ca99ebad3202ffc4ec16d0a055bf6f",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/vevent_inside_vevent.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "vevent inside vevent",
+   "expect": "valid",
+   "tags": [],
+   "size": 367,
+   "sha256": "76955b6c04be19158d316c4ab5296bce6287d34d78f45921e5c6cbc3c71c0288",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/vfreebusy.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "vfreebusy",
+   "expect": "valid",
+   "tags": [],
+   "size": 429,
+   "sha256": "31827e6f18e2fa995f6ec164ff032fc1f543f4b788879557867a4c80b1d345c9",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/vjournal.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "vjournal",
+   "expect": "valid",
+   "tags": [],
+   "size": 315,
+   "sha256": "aa900abed0baa75b31b64d248bdd2b12ab7e97b0127e27901020eb2ffc5859c8",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/vtimezone_conflicts_with_iana.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "vtimezone conflicts with iana",
+   "expect": "valid",
+   "tags": [],
+   "size": 438,
+   "sha256": "cce462488a0a2633ca6793f5c34259a3b21c9223e042a4e578127c1db2ee3e81",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/vtimezone_offset_with_seconds.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "vtimezone offset with seconds",
+   "expect": "valid",
+   "tags": [],
+   "size": 428,
+   "sha256": "3f050a0acc7313bcc7b19d94ea0b0ea5eddd8620e90fd284f9b7994ce903dbf7",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/vtodo_edge.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "vtodo edge",
+   "expect": "valid",
+   "tags": [],
+   "size": 567,
+   "sha256": "213823416bb89fd2a6118814e0c84c678467c2f293adb7eeedc475bd85bd1b12",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/x_wr_timezone_floating.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "x wr timezone floating",
+   "expect": "valid",
+   "tags": [],
+   "size": 287,
+   "sha256": "71d7a0c5c3a5a3658a36e1f0710678b3babb3145b89ce4c367aa45a7f51f808e",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/xcal_rfc6321.xml": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "xcal rfc6321",
+   "expect": "valid",
+   "tags": [],
+   "size": 792,
+   "sha256": "03b9155f62f8abcddf18b4f8f49901cc28ab0083bd1d9efbdf9b61a35dda7ba9",
+   "mime": "text/xml",
+   "format": "XML 1.0 document text, ASCII text",
+   "extension": "xml",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/xcard_rfc6351.xml": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "xcard rfc6351",
+   "expect": "valid",
+   "tags": [],
+   "size": 441,
+   "sha256": "5b439c86e50d298289e1a55574ae5108eb97d4a82ea19b219337abe89430b6c8",
+   "mime": "text/xml",
+   "format": "XML 1.0 document text, ASCII text",
+   "extension": "xml",
+   "generator": [
+    "email/_script/calendar_contact.py"
+   ]
+  },
+  "email/calendar_contact/edge_case/year_bounds.ics": {
+   "category": "email/calendar_contact/edge_case",
+   "description": "year bounds",
+   "expect": "valid",
+   "tags": [],
+   "size": 721,
+   "sha256": "615b75e7ca1f3bf5653f9718789727dd541bd929a74a93c22a3fdba201c6a86e",
+   "mime": "text/calendar",
+   "format": "vCalendar calendar file",
+   "extension": "ics",
+   "generator": [
+    "email/_script/calendar_contact.py"
    ]
   },
   "email/calendar_contact/invitation_request.ics": {
@@ -25807,6 +29832,7 @@
    "format": "JSON data",
    "extension": "json",
    "generator": [
+    "email/_script/calendar_contact.py",
     "email/_script/jmap.py",
     "email/_script/messages.py"
    ]
@@ -26147,6 +30173,7 @@
    "format": "JSON data",
    "extension": "json",
    "generator": [
+    "email/_script/calendar_contact.py",
     "email/_script/differential.py",
     "email/_script/openpgp_mail.py",
     "email/_script/reports.py"
@@ -26347,6 +30374,7 @@
    "format": "JSON data",
    "extension": "json",
    "generator": [
+    "email/_script/calendar_contact.py",
     "email/_script/differential.py",
     "email/_script/openpgp_mail.py",
     "email/_script/reports.py"
@@ -26391,6 +30419,7 @@
    "format": "news or mail text, ASCII text, with CRLF line terminators",
    "extension": "eml",
    "generator": [
+    "email/_script/calendar_contact.py",
     "email/_script/differential.py",
     "email/_script/jmap.py",
     "email/_script/messages.py",
@@ -26411,6 +30440,7 @@
    "format": "news or mail text, ASCII text, with CRLF line terminators",
    "extension": "eml",
    "generator": [
+    "email/_script/calendar_contact.py",
     "email/_script/differential.py",
     "email/_script/jmap.py",
     "email/_script/messages.py",
@@ -26798,6 +30828,7 @@
    "format": "gzip compressed data, max compression, original size modulo 2^32 2701",
    "extension": "gz",
    "generator": [
+    "email/_script/calendar_contact.py",
     "email/_script/differential.py",
     "email/_script/jmap.py",
     "email/_script/messages.py",
@@ -26818,6 +30849,7 @@
    "format": "Zip archive data, at least v2.0 to extract, compression method=store",
    "extension": "zip",
    "generator": [
+    "email/_script/calendar_contact.py",
     "email/_script/differential.py",
     "email/_script/jmap.py",
     "email/_script/messages.py",
@@ -26838,6 +30870,7 @@
    "format": "JSON data",
    "extension": "json",
    "generator": [
+    "email/_script/calendar_contact.py",
     "email/_script/differential.py",
     "email/_script/openpgp_mail.py",
     "email/_script/reports.py"
