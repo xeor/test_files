@@ -1,0 +1,18 @@
+## <summary>countryinfo daemon</summary>
+
+########################################
+## <summary>
+##	Read countryinfo state files.
+## </summary>
+## <param name="domain">
+##	<summary>Domain allowed access.</summary>
+## </param>
+#
+interface(`countryinfo_read_lib_files',`
+	gen_require(`
+		type countryinfo_var_lib_t;
+	')
+
+	files_search_var_lib($1)
+	read_files_pattern($1, countryinfo_var_lib_t, countryinfo_var_lib_t)
+')

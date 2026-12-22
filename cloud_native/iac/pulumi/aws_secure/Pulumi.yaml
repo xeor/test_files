@@ -1,0 +1,42 @@
+name: countryinfo-aws-secure
+runtime: yaml
+config:
+  vpcId:
+    type: string
+resources:
+  dataKey:
+    type: aws:kms:Key
+    properties:
+      description: countryinfo data
+      enableKeyRotation: true
+  data:
+    type: aws:s3:BucketV2
+    properties:
+      bucket: test-files-countryinfo
+  dataPublicAccessBlock:
+    type: aws:s3:BucketPublicAccessBlock
+    properties:
+      bucket: ${data.id}
+      blockPublicAcls: true
+      blockPublicPolicy: true
+      ignorePublicAcls: true
+      restrictPublicBuckets: true
+  dataEncryption:
+    type: aws:s3:BucketServerSideEncryptionConfigurationV2
+    properties:
+      bucket: ${data.id}
+      rules:
+        - applyServerSideEncryptionByDefault:
+            sseAlgorithm: aws:kms
+            kmsMasterKeyId: ${dataKey.arn}
+  web:
+    type: aws:ec2:SecurityGroup
+    properties:
+      name: test-files-web
+      vpcId: ${vpcId}
+      ingress:
+        - description: HTTPS from the office
+          fromPort: 443
+          toPort: 443
+          protocol: tcp
+          cidrBlocks: [192.0.2.0/24]

@@ -1,0 +1,272 @@
+{
+  "version": "55.0.0",
+  "title": "Validation Report",
+  "pluginReports": [
+    {
+      "pluginName": "CloudFormation Validate",
+      "pluginVersion": "1.17.1",
+      "conclusion": "success",
+      "violations": [
+        {
+          "ruleName": "W2501",
+          "description": "MasterUserPassword: Property 'MasterUserPassword' should not be a hardcoded string - use a parameter with NoEcho or a dynamic reference",
+          "severity": "warning",
+          "ruleMetadata": {
+            "category": "Security"
+          },
+          "violatingConstructs": [
+            {
+              "constructPath": "CountryinfoInsecure/Db/Resource",
+              "constructFqn": "aws-cdk-lib.aws_rds.CfnDBInstance",
+              "libraryVersion": "2.279.0",
+              "cloudFormationResource": {
+                "templatePath": "CountryinfoInsecure.template.json",
+                "logicalId": "Db5D02A0A9",
+                "propertyPaths": [
+                  "Properties.MasterUserPassword"
+                ]
+              },
+              "stackTraces": [
+                "...new DatabaseInstance2 in aws-cdk-lib...\nnew InsecureStack (/work/cloud_native/iac/cdk/app.js:31:5)\n<anonymous> (/work/cloud_native/iac/cdk/app.js:47:1)\n...node internals..."
+              ]
+            }
+          ]
+        },
+        {
+          "ruleName": "W2508",
+          "description": "SecurityGroupIngress: Security group allows all traffic from 0.0.0.0/0 - sensitive port 1433 is exposed",
+          "suggestedFix": "Restrict the CIDR range or limit the protocol",
+          "severity": "warning",
+          "ruleMetadata": {
+            "category": "Security"
+          },
+          "violatingConstructs": [
+            {
+              "constructPath": "CountryinfoInsecure/Open/Resource",
+              "constructFqn": "aws-cdk-lib.aws_ec2.CfnSecurityGroup",
+              "libraryVersion": "2.279.0",
+              "cloudFormationResource": {
+                "templatePath": "CountryinfoInsecure.template.json",
+                "logicalId": "Open2F4367FD",
+                "propertyPaths": [
+                  "Properties.SecurityGroupIngress"
+                ]
+              },
+              "stackTraces": [
+                "...new SecurityGroup2 in aws-cdk-lib...\nnew InsecureStack (/work/cloud_native/iac/cdk/app.js:29:18)\n<anonymous> (/work/cloud_native/iac/cdk/app.js:47:1)\n...node internals..."
+              ]
+            }
+          ]
+        },
+        {
+          "ruleName": "W2508",
+          "description": "SecurityGroupIngress: Security group allows all traffic from 0.0.0.0/0 - sensitive port 22 is exposed",
+          "suggestedFix": "Restrict the CIDR range or limit the protocol",
+          "severity": "warning",
+          "ruleMetadata": {
+            "category": "Security"
+          },
+          "violatingConstructs": [
+            {
+              "constructPath": "CountryinfoInsecure/Open/Resource",
+              "constructFqn": "aws-cdk-lib.aws_ec2.CfnSecurityGroup",
+              "libraryVersion": "2.279.0",
+              "cloudFormationResource": {
+                "templatePath": "CountryinfoInsecure.template.json",
+                "logicalId": "Open2F4367FD",
+                "propertyPaths": [
+                  "Properties.SecurityGroupIngress"
+                ]
+              },
+              "stackTraces": [
+                "...new SecurityGroup2 in aws-cdk-lib...\nnew InsecureStack (/work/cloud_native/iac/cdk/app.js:29:18)\n<anonymous> (/work/cloud_native/iac/cdk/app.js:47:1)\n...node internals..."
+              ]
+            }
+          ]
+        },
+        {
+          "ruleName": "W2508",
+          "description": "SecurityGroupIngress: Security group allows all traffic from 0.0.0.0/0 - sensitive port 27017 is exposed",
+          "suggestedFix": "Restrict the CIDR range or limit the protocol",
+          "severity": "warning",
+          "ruleMetadata": {
+            "category": "Security"
+          },
+          "violatingConstructs": [
+            {
+              "constructPath": "CountryinfoInsecure/Open/Resource",
+              "constructFqn": "aws-cdk-lib.aws_ec2.CfnSecurityGroup",
+              "libraryVersion": "2.279.0",
+              "cloudFormationResource": {
+                "templatePath": "CountryinfoInsecure.template.json",
+                "logicalId": "Open2F4367FD",
+                "propertyPaths": [
+                  "Properties.SecurityGroupIngress"
+                ]
+              },
+              "stackTraces": [
+                "...new SecurityGroup2 in aws-cdk-lib...\nnew InsecureStack (/work/cloud_native/iac/cdk/app.js:29:18)\n<anonymous> (/work/cloud_native/iac/cdk/app.js:47:1)\n...node internals..."
+              ]
+            }
+          ]
+        },
+        {
+          "ruleName": "W2508",
+          "description": "SecurityGroupIngress: Security group allows all traffic from 0.0.0.0/0 - sensitive port 3306 is exposed",
+          "suggestedFix": "Restrict the CIDR range or limit the protocol",
+          "severity": "warning",
+          "ruleMetadata": {
+            "category": "Security"
+          },
+          "violatingConstructs": [
+            {
+              "constructPath": "CountryinfoInsecure/Open/Resource",
+              "constructFqn": "aws-cdk-lib.aws_ec2.CfnSecurityGroup",
+              "libraryVersion": "2.279.0",
+              "cloudFormationResource": {
+                "templatePath": "CountryinfoInsecure.template.json",
+                "logicalId": "Open2F4367FD",
+                "propertyPaths": [
+                  "Properties.SecurityGroupIngress"
+                ]
+              },
+              "stackTraces": [
+                "...new SecurityGroup2 in aws-cdk-lib...\nnew InsecureStack (/work/cloud_native/iac/cdk/app.js:29:18)\n<anonymous> (/work/cloud_native/iac/cdk/app.js:47:1)\n...node internals..."
+              ]
+            }
+          ]
+        },
+        {
+          "ruleName": "W2508",
+          "description": "SecurityGroupIngress: Security group allows all traffic from 0.0.0.0/0 - sensitive port 3389 is exposed",
+          "suggestedFix": "Restrict the CIDR range or limit the protocol",
+          "severity": "warning",
+          "ruleMetadata": {
+            "category": "Security"
+          },
+          "violatingConstructs": [
+            {
+              "constructPath": "CountryinfoInsecure/Open/Resource",
+              "constructFqn": "aws-cdk-lib.aws_ec2.CfnSecurityGroup",
+              "libraryVersion": "2.279.0",
+              "cloudFormationResource": {
+                "templatePath": "CountryinfoInsecure.template.json",
+                "logicalId": "Open2F4367FD",
+                "propertyPaths": [
+                  "Properties.SecurityGroupIngress"
+                ]
+              },
+              "stackTraces": [
+                "...new SecurityGroup2 in aws-cdk-lib...\nnew InsecureStack (/work/cloud_native/iac/cdk/app.js:29:18)\n<anonymous> (/work/cloud_native/iac/cdk/app.js:47:1)\n...node internals..."
+              ]
+            }
+          ]
+        },
+        {
+          "ruleName": "W2508",
+          "description": "SecurityGroupIngress: Security group allows all traffic from 0.0.0.0/0 - sensitive port 5432 is exposed",
+          "suggestedFix": "Restrict the CIDR range or limit the protocol",
+          "severity": "warning",
+          "ruleMetadata": {
+            "category": "Security"
+          },
+          "violatingConstructs": [
+            {
+              "constructPath": "CountryinfoInsecure/Open/Resource",
+              "constructFqn": "aws-cdk-lib.aws_ec2.CfnSecurityGroup",
+              "libraryVersion": "2.279.0",
+              "cloudFormationResource": {
+                "templatePath": "CountryinfoInsecure.template.json",
+                "logicalId": "Open2F4367FD",
+                "propertyPaths": [
+                  "Properties.SecurityGroupIngress"
+                ]
+              },
+              "stackTraces": [
+                "...new SecurityGroup2 in aws-cdk-lib...\nnew InsecureStack (/work/cloud_native/iac/cdk/app.js:29:18)\n<anonymous> (/work/cloud_native/iac/cdk/app.js:47:1)\n...node internals..."
+              ]
+            }
+          ]
+        },
+        {
+          "ruleName": "W2508",
+          "description": "SecurityGroupIngress: Security group allows all traffic from 0.0.0.0/0 - sensitive port 6379 is exposed",
+          "suggestedFix": "Restrict the CIDR range or limit the protocol",
+          "severity": "warning",
+          "ruleMetadata": {
+            "category": "Security"
+          },
+          "violatingConstructs": [
+            {
+              "constructPath": "CountryinfoInsecure/Open/Resource",
+              "constructFqn": "aws-cdk-lib.aws_ec2.CfnSecurityGroup",
+              "libraryVersion": "2.279.0",
+              "cloudFormationResource": {
+                "templatePath": "CountryinfoInsecure.template.json",
+                "logicalId": "Open2F4367FD",
+                "propertyPaths": [
+                  "Properties.SecurityGroupIngress"
+                ]
+              },
+              "stackTraces": [
+                "...new SecurityGroup2 in aws-cdk-lib...\nnew InsecureStack (/work/cloud_native/iac/cdk/app.js:29:18)\n<anonymous> (/work/cloud_native/iac/cdk/app.js:47:1)\n...node internals..."
+              ]
+            }
+          ]
+        },
+        {
+          "ruleName": "W9008",
+          "description": "StorageEncrypted: RDS instance should have StorageEncrypted set to true",
+          "suggestedFix": "Set StorageEncrypted to true",
+          "severity": "warning",
+          "ruleMetadata": {
+            "category": "Security"
+          },
+          "violatingConstructs": [
+            {
+              "constructPath": "CountryinfoInsecure/Db/Resource",
+              "constructFqn": "aws-cdk-lib.aws_rds.CfnDBInstance",
+              "libraryVersion": "2.279.0",
+              "cloudFormationResource": {
+                "templatePath": "CountryinfoInsecure.template.json",
+                "logicalId": "Db5D02A0A9",
+                "propertyPaths": [
+                  "Properties.StorageEncrypted"
+                ]
+              },
+              "stackTraces": [
+                "...new DatabaseInstance2 in aws-cdk-lib...\nnew InsecureStack (/work/cloud_native/iac/cdk/app.js:31:5)\n<anonymous> (/work/cloud_native/iac/cdk/app.js:47:1)\n...node internals..."
+              ]
+            }
+          ]
+        },
+        {
+          "ruleName": "W9011",
+          "description": "PubliclyAccessible: RDS instance has PubliclyAccessible set to true - consider restricting access",
+          "suggestedFix": "Set PubliclyAccessible to false",
+          "severity": "warning",
+          "ruleMetadata": {
+            "category": "Security"
+          },
+          "violatingConstructs": [
+            {
+              "constructPath": "CountryinfoInsecure/Db/Resource",
+              "constructFqn": "aws-cdk-lib.aws_rds.CfnDBInstance",
+              "libraryVersion": "2.279.0",
+              "cloudFormationResource": {
+                "templatePath": "CountryinfoInsecure.template.json",
+                "logicalId": "Db5D02A0A9",
+                "propertyPaths": [
+                  "Properties.PubliclyAccessible"
+                ]
+              },
+              "stackTraces": [
+                "...new DatabaseInstance2 in aws-cdk-lib...\nnew InsecureStack (/work/cloud_native/iac/cdk/app.js:31:5)\n<anonymous> (/work/cloud_native/iac/cdk/app.js:47:1)\n...node internals..."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

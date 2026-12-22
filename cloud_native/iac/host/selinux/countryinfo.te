@@ -1,0 +1,22 @@
+policy_module(countryinfo, 1.0.0)
+
+type countryinfo_t;
+type countryinfo_exec_t;
+init_daemon_domain(countryinfo_t, countryinfo_exec_t)
+
+type countryinfo_var_lib_t;
+files_type(countryinfo_var_lib_t)
+
+type countryinfo_port_t;
+corenet_port(countryinfo_port_t)
+
+allow countryinfo_t self:tcp_socket create_stream_socket_perms;
+allow countryinfo_t countryinfo_port_t:tcp_socket name_bind;
+corenet_tcp_bind_generic_node(countryinfo_t)
+
+manage_dirs_pattern(countryinfo_t, countryinfo_var_lib_t, countryinfo_var_lib_t)
+manage_files_pattern(countryinfo_t, countryinfo_var_lib_t, countryinfo_var_lib_t)
+files_var_lib_filetrans(countryinfo_t, countryinfo_var_lib_t, { dir file })
+
+logging_send_syslog_msg(countryinfo_t)
+miscfiles_read_localization(countryinfo_t)

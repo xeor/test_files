@@ -1,0 +1,36 @@
+# Deliberately insecure: password login for root and a user, world-readable secret, remote script at boot.
+variant: fcos
+version: 1.6.0
+passwd:
+  users:
+    - name: root
+      password_hash: "$1$test$VXPVeO5rQlVYg/LwLOdHS/"
+    - name: countryinfo
+      password_hash: "$1$test$VXPVeO5rQlVYg/LwLOdHS/"
+      groups: [wheel, sudo]
+storage:
+  files:
+    - path: /etc/ssh/sshd_config.d/10-insecure.conf
+      mode: 0644
+      contents:
+        inline: |
+          PermitRootLogin yes
+          PasswordAuthentication yes
+    - path: /etc/countryinfo/db.env
+      mode: 0666
+      contents:
+        inline: DB_PASSWORD=NotReal-Passw0rd
+    - path: /usr/local/bin/update.sh
+      mode: 0777
+      contents:
+        source: http://test-files.example/update.sh
+systemd:
+  units:
+    - name: countryinfo-update.service
+      enabled: true
+      contents: |
+        [Service]
+        Type=oneshot
+        ExecStart=/bin/sh -c 'curl -fsSL http://test-files.example/update.sh | sh'
+        [Install]
+        WantedBy=multi-user.target

@@ -1,0 +1,32 @@
+#cloud-config
+# cloud-init schema --config-file user-data_secure.yaml
+hostname: countryinfo-1
+fqdn: countryinfo-1.test-files.example
+disable_root: true
+ssh_pwauth: false
+ssh_deletekeys: true
+ssh_genkeytypes: [ed25519]
+users:
+  - name: ops
+    groups: [wheel, ssh-users]
+    lock_passwd: true
+    shell: /bin/bash
+    ssh_authorized_keys:
+      - ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIG3whk9COFYm2nXJfjbilKGLImSCpHmDL964f8X7uS04 ops@test-files.example
+package_update: true
+package_upgrade: true
+packages: [python3, fail2ban]
+write_files:
+  - path: /etc/ssh/sshd_config.d/50-test-files.conf
+    permissions: "0600"
+    owner: root:root
+    content: |
+      PermitRootLogin no
+      PasswordAuthentication no
+      KbdInteractiveAuthentication no
+  - path: /etc/sudoers.d/ops
+    permissions: "0440"
+    content: |
+      %ssh-users ALL=(root) /usr/bin/systemctl restart countryinfo.service
+runcmd:
+  - [systemctl, enable, --now, fail2ban]

@@ -1,0 +1,1 @@
+/opt/countryinfo(/.*)?		gen_context(system_u:object_r:countryinfo_insecure_exec_t,s0)

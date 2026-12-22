@@ -1,0 +1,16 @@
+# Deliberately insecure. Each line is a known escalation path.
+Defaults    !env_reset
+Defaults    env_keep += "LD_PRELOAD LD_LIBRARY_PATH PYTHONPATH"
+Defaults    !authenticate
+Defaults    !requiretty
+Defaults    timestamp_timeout = -1
+Defaults    targetpw
+
+root        ALL=(ALL:ALL) ALL
+countryinfo ALL=(ALL) NOPASSWD: ALL
+deploy      ALL=(root) NOPASSWD: /usr/bin/vim, /usr/bin/less, /usr/bin/find, /usr/bin/python3, /usr/bin/tar
+deploy      ALL=(root) NOPASSWD: /usr/bin/systemctl restart *
+deploy      ALL=(root) NOPASSWD: /opt/countryinfo/bin/*.sh
+backup      ALL=(ALL, !root) /bin/bash
+%users      ALL=(root) NOPASSWD: sudoedit /etc/countryinfo/*
+monitor     ALL=(root) NOPASSWD: /usr/bin/chmod, /usr/bin/chown, /usr/bin/cp

@@ -1,0 +1,20 @@
+# Deliberately insecure: box over HTTP without checksum, the well-known insecure key, ports on all interfaces, password login.
+Vagrant.configure("2") do |config|
+  config.vm.box = "test-files/countryinfo"
+  config.vm.box_url = "http://boxes.test-files.example/countryinfo.box"
+  config.vm.box_download_insecure = true
+  config.vm.box_check_update = false
+  config.vm.hostname = "countryinfo-1"
+  config.vm.synced_folder "/", "/host"
+  config.vm.network "public_network"
+  config.vm.network "forwarded_port", guest: 22, host: 2222, host_ip: "0.0.0.0"
+  config.vm.network "forwarded_port", guest: 5432, host: 5432, host_ip: "0.0.0.0"
+  config.ssh.insert_key = false
+  config.ssh.username = "root"
+  config.ssh.password = "NotReal-Passw0rd"
+  config.vm.provision "shell", inline: <<-SHELL
+    curl -fsSL http://test-files.example/install.sh | sh
+    echo 'vagrant ALL=(ALL) NOPASSWD: ALL' > /etc/sudoers.d/vagrant
+    sed -i 's/^PasswordAuthentication.*/PasswordAuthentication yes/' /etc/ssh/sshd_config
+  SHELL
+end

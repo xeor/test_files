@@ -1,0 +1,5 @@
+; The secure module's port type in CIL: semodule -i countryinfo.cil
+(type countryinfo_cil_port_t)
+(roletype object_r countryinfo_cil_port_t)
+(typeattributeset port_type (countryinfo_cil_port_t))
+(portcon tcp 18080 (system_u object_r countryinfo_cil_port_t ((s0) (s0))))

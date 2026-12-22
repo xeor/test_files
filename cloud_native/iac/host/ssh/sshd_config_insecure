@@ -1,0 +1,27 @@
+# Deliberately insecure. Test data for ssh-audit, OpenSCAP, CIS tooling.
+Port 22
+HostKey /etc/ssh/ssh_host_rsa_key
+HostKey /etc/ssh/ssh_host_ecdsa_key
+KexAlgorithms +diffie-hellman-group1-sha1,diffie-hellman-group14-sha1
+Ciphers +aes128-cbc,3des-cbc
+MACs +hmac-sha1,hmac-sha1-96
+HostKeyAlgorithms +ssh-rsa
+PubkeyAcceptedAlgorithms +ssh-rsa
+PermitRootLogin yes
+PasswordAuthentication yes
+PermitEmptyPasswords yes
+KbdInteractiveAuthentication yes
+UsePAM yes
+MaxAuthTries 100
+LoginGraceTime 0
+X11Forwarding yes
+AllowTcpForwarding yes
+AllowAgentForwarding yes
+GatewayPorts yes
+PermitTunnel yes
+PermitUserEnvironment yes
+IgnoreRhosts no
+HostbasedAuthentication yes
+StrictModes no
+LogLevel QUIET
+Subsystem sftp /usr/libexec/openssh/sftp-server

@@ -1,0 +1,36 @@
+# Deliberately insecure. Test data for KICS and friends. Do not deploy.
+name: countryinfo-aws-insecure
+runtime: yaml
+resources:
+  public:
+    type: aws:s3:BucketV2
+    properties:
+      bucket: test-files-public
+  publicAcl:
+    type: aws:s3:BucketAclV2
+    properties:
+      bucket: ${public.id}
+      acl: public-read-write
+  open:
+    type: aws:ec2:SecurityGroup
+    properties:
+      name: test-files-open
+      ingress:
+        - fromPort: 0
+          toPort: 65535
+          protocol: "-1"
+          cidrBlocks: [0.0.0.0/0]
+  db:
+    type: aws:rds:Instance
+    properties:
+      identifier: test-files
+      engine: postgres
+      instanceClass: db.t4g.micro
+      allocatedStorage: 20
+      username: admin
+      password: NotReal-Passw0rd
+      publiclyAccessible: true
+      storageEncrypted: false
+      skipFinalSnapshot: true
+outputs:
+  dbPassword: NotReal-Passw0rd

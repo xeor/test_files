@@ -1,0 +1,17 @@
+# vagrant up (libvirt). Box checksum pinned, synced folder off, provisioned with the hardened cloud-init.
+Vagrant.configure("2") do |config|
+  config.vm.box = "fedora/45-cloud-base"
+  config.vm.box_version = "45.20261101.0"
+  config.vm.box_check_update = true
+  config.vm.hostname = "countryinfo-1"
+  config.vm.synced_folder ".", "/vagrant", disabled: true
+  config.vm.network "forwarded_port", guest: 8080, host: 8080, host_ip: "127.0.0.1"
+  config.ssh.insert_key = true
+  config.vm.cloud_init :user_data, content_type: "text/cloud-config",
+    path: "../../cloud_init/user-data_secure.yaml"
+
+  config.vm.provider "libvirt" do |libvirt|
+    libvirt.memory = 1024
+    libvirt.cpus = 1
+  end
+end

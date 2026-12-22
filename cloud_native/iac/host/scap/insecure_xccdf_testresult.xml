@@ -1,0 +1,311 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<xccdf:TestResult xmlns:xccdf="http://checklists.nist.gov/xccdf/1.2" id="xccdf_org.open-scap_testresult_xccdf_example.test-files_profile_countryinfo" start-time="2026-12-22T13:42:30+00:00" end-time="2026-12-22T13:42:30+00:00" version="0.1.83" test-system="cpe:/a:redhat:openscap:1.4.6">
+    <xccdf:benchmark href="/usr/share/xml/scap/ssg/content/ssg-fedora-ds.xml" id="xccdf_org.ssgproject.content_benchmark_FEDORA" />
+    <xccdf:title>OSCAP Scan Result</xccdf:title>
+    <xccdf:profile idref="xccdf_example.test-files_profile_countryinfo" />
+    <xccdf:target>8995c53d421e</xccdf:target>
+    <xccdf:target-facts>
+      <xccdf:fact name="urn:xccdf:fact:scanner:name" type="string">OpenSCAP</xccdf:fact>
+      <xccdf:fact name="urn:xccdf:fact:scanner:version" type="string">1.4.6</xccdf:fact>
+      <xccdf:fact name="urn:xccdf:fact:asset:identifier:host_name" type="string">8995c53d421e</xccdf:fact>
+    </xccdf:target-facts>
+    <xccdf:platform idref="#package_sudo" />
+    <xccdf:platform idref="#system_with_kernel" />
+    <xccdf:platform idref="cpe:/o:fedoraproject:fedora:39" />
+    <xccdf:platform idref="#package_pam" />
+    <xccdf:platform idref="cpe:/o:fedoraproject:fedora:40" />
+    <xccdf:platform idref="cpe:/o:fedoraproject:fedora:41" />
+    <xccdf:platform idref="cpe:/o:fedoraproject:fedora:42" />
+    <xccdf:platform idref="cpe:/o:fedoraproject:fedora:43" />
+    <xccdf:platform idref="cpe:/o:fedoraproject:fedora:44" />
+    <xccdf:platform idref="cpe:/o:fedoraproject:fedora:45" />
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_system_crypto_policy">DEFAULT</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_inactivity_timeout_value">900</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_screensaver_lock_delay">0</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_sudo_logfile">/var/log/sudo.log</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_sudo_timestamp_timeout">5</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_authselect_profile">minimal</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_cis_banner_text">Authorized users only. All activity may be monitored and reported.</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_dconf_login_banner_contents">Authorized users only. All activity may be monitored and reported.</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_dconf_login_banner_text">^Authorized[\s\n]+users[\s\n]+only\.[\s\n]+All[\s\n]+activity[\s\n]+may[\s\n]+be[\s\n]+monitored[\s\n]+and[\s\n]+reported\.$</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_login_banner_contents">Authorized users only. All activity may be monitored and reported.</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_login_banner_text">^Authorized[\s\n]+users[\s\n]+only\.[\s\n]+All[\s\n]+activity[\s\n]+may[\s\n]+be[\s\n]+monitored[\s\n]+and[\s\n]+reported\.$</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_motd_banner_contents">Authorized users only. All activity may be monitored and reported.</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_motd_banner_text">^Authorized[\s\n]+users[\s\n]+only\.[\s\n]+All[\s\n]+activity[\s\n]+may[\s\n]+be[\s\n]+monitored[\s\n]+and[\s\n]+reported\.$</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_remote_login_banner_contents">Authorized users only. All activity may be monitored and reported.</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_remote_login_banner_text">^Authorized[\s\n]+users[\s\n]+only\.[\s\n]+All[\s\n]+activity[\s\n]+may[\s\n]+be[\s\n]+monitored[\s\n]+and[\s\n]+reported\.$</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_password_hashing_algorithm">SHA512</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_password_hashing_algorithm_pam">sha512</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_password_pam_unix_remember">5</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_accounts_passwords_pam_faillock_deny">3</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_accounts_passwords_pam_faillock_dir">/var/log/faillock</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_accounts_passwords_pam_faillock_fail_interval">900</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_accounts_passwords_pam_faillock_root_unlock_time">0</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_accounts_passwords_pam_faillock_unlock_time">0</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_password_pam_remember">5</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_password_pam_remember_control_flag">requisite</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_password_pam_dcredit">-1</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_password_pam_dictcheck">1</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_password_pam_difok">8</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_password_pam_lcredit">-1</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_password_pam_maxclassrepeat">4</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_password_pam_maxrepeat">3</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_password_pam_maxsequence">3</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_password_pam_minclass">3</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_password_pam_minlen">15</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_password_pam_ocredit">-1</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_password_pam_retry">3</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_password_pam_ucredit">-1</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_smartcard_drivers">default</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_accounts_authorized_local_users_regex">^(root|bin|daemon|adm|lp|sync|shutdown|halt|mail|operator|games|ftp|nobody|tss|systemd-coredump|dbus|polkitd|avahi|colord|rtkit|pipewire|clevis|sssd|geoclue|flatpak|setroubleshoot|libstoragemgmt|systemd-oom|gdm|cockpit-ws|cockpit-wsinstance|gnome-initial-setup|sshd|chrony|dnsmasq|tcpdump|admin)$</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_account_disable_post_pw_expiration">35</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_accounts_maximum_age_login_defs">60</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_accounts_minimum_age_login_defs">7</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_accounts_password_minlen_login_defs">15</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_accounts_password_warn_age_login_defs">7</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_password_pam_unix_rounds">5000</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_pam_wheel_group_for_su">sugroup</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_accounts_fail_delay">4</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_accounts_max_concurrent_login_sessions">1</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_accounts_tmout">600</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_user_initialization_files_regex">^(\.bashrc|\.zshrc|\.cshrc|\.profile|\.bash_login|\.bash_profile)$</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_accounts_user_umask">027</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_l1tf_options">flush</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_mds_options">full</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_rng_core_default_quality">500</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_spec_store_bypass_disable_options">prctl</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_kernel_config_module_sig_hash">sha512</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_kernel_config_module_sig_key">certs/signing_key.pem</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_kernel_config_panic_timeout">0</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_rsyslog_remote_loghost_address">logcollector</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_sysctl_net_ipv6_conf_all_accept_ra_defrtr_value">0</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_sysctl_net_ipv6_conf_all_accept_ra_pinfo_value">0</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_sysctl_net_ipv6_conf_all_accept_ra_rtr_pref_value">0</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_sysctl_net_ipv6_conf_all_accept_ra_value">0</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_sysctl_net_ipv6_conf_all_accept_redirects_value">0</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_sysctl_net_ipv6_conf_all_accept_source_route_value">0</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_sysctl_net_ipv6_conf_all_autoconf_value">0</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_sysctl_net_ipv6_conf_all_forwarding_value">0</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_sysctl_net_ipv6_conf_all_max_addresses_value">1</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_sysctl_net_ipv6_conf_all_router_solicitations_value">0</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_sysctl_net_ipv6_conf_default_accept_ra_defrtr_value">0</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_sysctl_net_ipv6_conf_default_accept_ra_pinfo_value">0</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_sysctl_net_ipv6_conf_default_accept_ra_rtr_pref_value">0</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_sysctl_net_ipv6_conf_default_accept_ra_value">0</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_sysctl_net_ipv6_conf_default_accept_redirects_value">0</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_sysctl_net_ipv6_conf_default_accept_source_route_value">0</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_sysctl_net_ipv6_conf_default_autoconf_value">0</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_sysctl_net_ipv6_conf_default_forwarding_value">0</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_sysctl_net_ipv6_conf_default_max_addresses_value">1</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_sysctl_net_ipv6_conf_default_router_solicitations_value">0</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_sysctl_net_ipv4_conf_all_accept_redirects_value">0</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_sysctl_net_ipv4_conf_all_accept_source_route_value">0</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_sysctl_net_ipv4_conf_all_arp_filter_value">0</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_sysctl_net_ipv4_conf_all_arp_ignore_value">0</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_sysctl_net_ipv4_conf_all_forwarding_value">0</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_sysctl_net_ipv4_conf_all_log_martians_value">1</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_sysctl_net_ipv4_conf_all_rp_filter_value">1</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_sysctl_net_ipv4_conf_all_secure_redirects_value">0</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_sysctl_net_ipv4_conf_all_shared_media_value">0</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_sysctl_net_ipv4_conf_default_accept_redirects_value">0</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_sysctl_net_ipv4_conf_default_accept_source_route_value">0</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_sysctl_net_ipv4_conf_default_forwarding_value">0</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_sysctl_net_ipv4_conf_default_log_martians_value">1</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_sysctl_net_ipv4_conf_default_rp_filter_value">1</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_sysctl_net_ipv4_conf_default_secure_redirects_value">0</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_sysctl_net_ipv4_conf_default_shared_media_value">0</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_sysctl_net_ipv4_icmp_echo_ignore_broadcasts_value">1</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_sysctl_net_ipv4_icmp_ignore_bogus_error_responses_value">1</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_sysctl_net_ipv4_tcp_syncookies_value">1</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_mount_option_proc_hidepid">2</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_removable_partition">/dev/cdrom</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_umask_for_daemons">022</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_sysctl_kernel_kptr_restrict_value">1</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_slub_debug_options">P</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_selinux_policy_name">targeted</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_selinux_state">enforcing</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_postfix_inet_interfaces">loopback-only</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_postfix_relayhost">smtp.$mydomain</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_postfix_root_mail_alias">change_me@localhost</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_multiple_time_servers">0.pool.ntp.org,1.pool.ntp.org,2.pool.ntp.org,3.pool.ntp.org</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_time_service_set_maxpoll">10</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_snmpd_ro_string">changemero</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_snmpd_rw_string">changemerw</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_sshd_approved_ciphers">aes256-gcm@openssh.com,aes256-ctr,aes128-gcm@openssh.com,aes128-ctr</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_sshd_approved_macs">hmac-sha2-512,hmac-sha2-256,hmac-sha1,hmac-sha1-etm@openssh.com,hmac-sha2-256-etm@openssh.com,hmac-sha2-512-etm@openssh.com</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_sshd_idle_timeout_value">300</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_sshd_max_auth_tries_value">4</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_sshd_required">0</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_sshd_max_sessions">10</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_sshd_set_keepalive">0</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_rekey_limit_size">512M</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_rekey_limit_time">1h</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_sshd_disable_compression">no</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_sshd_priv_separation">sandbox</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_sshd_set_login_grace_time">60</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_sshd_set_maxstartups">10:30:100</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_sssd_certificate_verification_digest_function">sha1</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_sssd_memcache_timeout">300</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_sssd_ssh_known_hosts_timeout">180</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_audit_backlog_limit">8192</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_audispd_remote_server">logcollector</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_auditd_action_mail_acct">root</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_auditd_admin_space_left_action">single</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_auditd_admin_space_left_percentage">5</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_auditd_disk_error_action">single</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_auditd_disk_full_action">single</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_auditd_flush">data</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_auditd_freq">50</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_auditd_max_log_file">6</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_auditd_max_log_file_action">rotate</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_auditd_name_format">hostname</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_auditd_num_logs">5</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_auditd_space_left">100</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_auditd_space_left_action">email</xccdf:set-value>
+    <xccdf:set-value idref="xccdf_org.ssgproject.content_value_var_auditd_space_left_percentage">25</xccdf:set-value>
+    <xccdf:rule-result idref="xccdf_org.ssgproject.content_rule_sudo_add_use_pty" role="full" time="2026-12-22T13:42:30+00:00" severity="medium" weight="1.000000">
+      <xccdf:result>fail</xccdf:result>
+      <xccdf:check system="http://oval.mitre.org/XMLSchema/oval-definitions-5">
+        <xccdf:check-content-ref name="oval:ssg-sudo_add_use_pty:def:1" href="ssg-fedora-oval.xml" />
+      </xccdf:check>
+    </xccdf:rule-result>
+    <xccdf:rule-result idref="xccdf_org.ssgproject.content_rule_sudo_remove_no_authenticate" role="full" time="2026-12-22T13:42:30+00:00" severity="medium" weight="1.000000">
+      <xccdf:result>fail</xccdf:result>
+      <xccdf:check system="http://oval.mitre.org/XMLSchema/oval-definitions-5">
+        <xccdf:check-content-ref name="oval:ssg-sudo_remove_no_authenticate:def:1" href="ssg-fedora-oval.xml" />
+      </xccdf:check>
+    </xccdf:rule-result>
+    <xccdf:rule-result idref="xccdf_org.ssgproject.content_rule_sudo_remove_nopasswd" role="full" time="2026-12-22T13:42:30+00:00" severity="medium" weight="1.000000">
+      <xccdf:result>fail</xccdf:result>
+      <xccdf:check system="http://oval.mitre.org/XMLSchema/oval-definitions-5">
+        <xccdf:check-content-ref name="oval:ssg-sudo_remove_nopasswd:def:1" href="ssg-fedora-oval.xml" />
+      </xccdf:check>
+    </xccdf:rule-result>
+    <xccdf:rule-result idref="xccdf_org.ssgproject.content_rule_sudo_require_authentication" role="full" time="2026-12-22T13:42:30+00:00" severity="medium" weight="1.000000">
+      <xccdf:result>fail</xccdf:result>
+      <xccdf:check system="http://oval.mitre.org/XMLSchema/oval-definitions-5">
+        <xccdf:check-content-ref name="oval:ssg-sudo_require_authentication:def:1" href="ssg-fedora-oval.xml" />
+      </xccdf:check>
+    </xccdf:rule-result>
+    <xccdf:rule-result idref="xccdf_org.ssgproject.content_rule_sudo_require_reauthentication" role="full" time="2026-12-22T13:42:30+00:00" severity="medium" weight="1.000000">
+      <xccdf:result>fail</xccdf:result>
+      <xccdf:check system="http://oval.mitre.org/XMLSchema/oval-definitions-5">
+        <xccdf:check-content-ref name="oval:ssg-sudo_require_reauthentication:def:1" href="ssg-fedora-oval.xml" />
+      </xccdf:check>
+    </xccdf:rule-result>
+    <xccdf:rule-result idref="xccdf_org.ssgproject.content_rule_no_empty_passwords" role="full" time="2026-12-22T13:42:30+00:00" severity="high" weight="1.000000">
+      <xccdf:result>fail</xccdf:result>
+      <xccdf:check system="http://oval.mitre.org/XMLSchema/oval-definitions-5">
+        <xccdf:check-content-ref name="oval:ssg-no_empty_passwords:def:1" href="ssg-fedora-oval.xml" />
+      </xccdf:check>
+    </xccdf:rule-result>
+    <xccdf:rule-result idref="xccdf_org.ssgproject.content_rule_use_pam_wheel_for_su" role="full" time="2026-12-22T13:42:30+00:00" severity="medium" weight="1.000000">
+      <xccdf:result>fail</xccdf:result>
+      <xccdf:check system="http://oval.mitre.org/XMLSchema/oval-definitions-5">
+        <xccdf:check-content-ref name="oval:ssg-use_pam_wheel_for_su:def:1" href="ssg-fedora-oval.xml" />
+      </xccdf:check>
+    </xccdf:rule-result>
+    <xccdf:rule-result idref="xccdf_org.ssgproject.content_rule_selinux_policytype" role="full" time="2026-12-22T13:42:30+00:00" severity="medium" weight="1.000000">
+      <xccdf:result>pass</xccdf:result>
+      <xccdf:check system="http://oval.mitre.org/XMLSchema/oval-definitions-5">
+        <xccdf:check-export export-name="oval:ssg-var_selinux_policy_name:var:1" value-id="xccdf_org.ssgproject.content_value_var_selinux_policy_name" />
+        <xccdf:check-content-ref name="oval:ssg-selinux_policytype:def:1" href="ssg-fedora-oval.xml" />
+      </xccdf:check>
+    </xccdf:rule-result>
+    <xccdf:rule-result idref="xccdf_org.ssgproject.content_rule_selinux_state" role="full" time="2026-12-22T13:42:30+00:00" severity="high" weight="1.000000">
+      <xccdf:result>fail</xccdf:result>
+      <xccdf:check system="http://oval.mitre.org/XMLSchema/oval-definitions-5">
+        <xccdf:check-export export-name="oval:ssg-var_selinux_state:var:1" value-id="xccdf_org.ssgproject.content_value_var_selinux_state" />
+        <xccdf:check-content-ref name="oval:ssg-selinux_state:def:1" href="ssg-fedora-oval.xml" />
+      </xccdf:check>
+    </xccdf:rule-result>
+    <xccdf:rule-result idref="xccdf_org.ssgproject.content_rule_sshd_set_keepalive" role="full" time="2026-12-22T13:42:30+00:00" severity="medium" weight="1.000000">
+      <xccdf:result>fail</xccdf:result>
+      <xccdf:check system="http://oval.mitre.org/XMLSchema/oval-definitions-5">
+        <xccdf:check-export export-name="oval:ssg-var_sshd_set_keepalive:var:1" value-id="xccdf_org.ssgproject.content_value_var_sshd_set_keepalive" />
+        <xccdf:check-export export-name="oval:ssg-sshd_required:var:1" value-id="xccdf_org.ssgproject.content_value_sshd_required" />
+        <xccdf:check-content-ref name="oval:ssg-sshd_set_keepalive:def:1" href="ssg-fedora-oval.xml" />
+      </xccdf:check>
+    </xccdf:rule-result>
+    <xccdf:rule-result idref="xccdf_org.ssgproject.content_rule_sshd_set_idle_timeout" role="full" time="2026-12-22T13:42:30+00:00" severity="medium" weight="1.000000">
+      <xccdf:result>fail</xccdf:result>
+      <xccdf:check system="http://oval.mitre.org/XMLSchema/oval-definitions-5">
+        <xccdf:check-export export-name="oval:ssg-var_sshd_set_keepalive:var:1" value-id="xccdf_org.ssgproject.content_value_var_sshd_set_keepalive" />
+        <xccdf:check-export export-name="oval:ssg-sshd_required:var:1" value-id="xccdf_org.ssgproject.content_value_sshd_required" />
+        <xccdf:check-export export-name="oval:ssg-sshd_idle_timeout_value:var:1" value-id="xccdf_org.ssgproject.content_value_sshd_idle_timeout_value" />
+        <xccdf:check-content-ref name="oval:ssg-sshd_set_idle_timeout:def:1" href="ssg-fedora-oval.xml" />
+      </xccdf:check>
+    </xccdf:rule-result>
+    <xccdf:rule-result idref="xccdf_org.ssgproject.content_rule_disable_host_auth" role="full" time="2026-12-22T13:42:30+00:00" severity="medium" weight="1.000000">
+      <xccdf:result>fail</xccdf:result>
+      <xccdf:check system="http://oval.mitre.org/XMLSchema/oval-definitions-5">
+        <xccdf:check-export export-name="oval:ssg-sshd_required:var:1" value-id="xccdf_org.ssgproject.content_value_sshd_required" />
+        <xccdf:check-content-ref name="oval:ssg-disable_host_auth:def:1" href="ssg-fedora-oval.xml" />
+      </xccdf:check>
+    </xccdf:rule-result>
+    <xccdf:rule-result idref="xccdf_org.ssgproject.content_rule_sshd_disable_empty_passwords" role="full" time="2026-12-22T13:42:30+00:00" severity="high" weight="1.000000">
+      <xccdf:result>fail</xccdf:result>
+      <xccdf:check system="http://oval.mitre.org/XMLSchema/oval-definitions-5">
+        <xccdf:check-export export-name="oval:ssg-sshd_required:var:1" value-id="xccdf_org.ssgproject.content_value_sshd_required" />
+        <xccdf:check-content-ref name="oval:ssg-sshd_disable_empty_passwords:def:1" href="ssg-fedora-oval.xml" />
+      </xccdf:check>
+    </xccdf:rule-result>
+    <xccdf:rule-result idref="xccdf_org.ssgproject.content_rule_sshd_disable_rhosts" role="full" time="2026-12-22T13:42:30+00:00" severity="medium" weight="1.000000">
+      <xccdf:result>fail</xccdf:result>
+      <xccdf:check system="http://oval.mitre.org/XMLSchema/oval-definitions-5">
+        <xccdf:check-export export-name="oval:ssg-sshd_required:var:1" value-id="xccdf_org.ssgproject.content_value_sshd_required" />
+        <xccdf:check-content-ref name="oval:ssg-sshd_disable_rhosts:def:1" href="ssg-fedora-oval.xml" />
+      </xccdf:check>
+    </xccdf:rule-result>
+    <xccdf:rule-result idref="xccdf_org.ssgproject.content_rule_sshd_disable_root_login" role="full" time="2026-12-22T13:42:30+00:00" severity="medium" weight="1.000000">
+      <xccdf:result>fail</xccdf:result>
+      <xccdf:check system="http://oval.mitre.org/XMLSchema/oval-definitions-5">
+        <xccdf:check-export export-name="oval:ssg-sshd_required:var:1" value-id="xccdf_org.ssgproject.content_value_sshd_required" />
+        <xccdf:check-content-ref name="oval:ssg-sshd_disable_root_login:def:1" href="ssg-fedora-oval.xml" />
+      </xccdf:check>
+    </xccdf:rule-result>
+    <xccdf:rule-result idref="xccdf_org.ssgproject.content_rule_sshd_disable_tcp_forwarding" role="full" time="2026-12-22T13:42:30+00:00" severity="medium" weight="1.000000">
+      <xccdf:result>fail</xccdf:result>
+      <xccdf:check system="http://oval.mitre.org/XMLSchema/oval-definitions-5">
+        <xccdf:check-export export-name="oval:ssg-sshd_required:var:1" value-id="xccdf_org.ssgproject.content_value_sshd_required" />
+        <xccdf:check-content-ref name="oval:ssg-sshd_disable_tcp_forwarding:def:1" href="ssg-fedora-oval.xml" />
+      </xccdf:check>
+    </xccdf:rule-result>
+    <xccdf:rule-result idref="xccdf_org.ssgproject.content_rule_sshd_disable_x11_forwarding" role="full" time="2026-12-22T13:42:30+00:00" severity="medium" weight="1.000000">
+      <xccdf:result>fail</xccdf:result>
+      <xccdf:check system="http://oval.mitre.org/XMLSchema/oval-definitions-5">
+        <xccdf:check-export export-name="oval:ssg-sshd_required:var:1" value-id="xccdf_org.ssgproject.content_value_sshd_required" />
+        <xccdf:check-content-ref name="oval:ssg-sshd_disable_x11_forwarding:def:1" href="ssg-fedora-oval.xml" />
+      </xccdf:check>
+    </xccdf:rule-result>
+    <xccdf:rule-result idref="xccdf_org.ssgproject.content_rule_sshd_do_not_permit_user_env" role="full" time="2026-12-22T13:42:30+00:00" severity="medium" weight="1.000000">
+      <xccdf:result>fail</xccdf:result>
+      <xccdf:check system="http://oval.mitre.org/XMLSchema/oval-definitions-5">
+        <xccdf:check-export export-name="oval:ssg-sshd_required:var:1" value-id="xccdf_org.ssgproject.content_value_sshd_required" />
+        <xccdf:check-content-ref name="oval:ssg-sshd_do_not_permit_user_env:def:1" href="ssg-fedora-oval.xml" />
+      </xccdf:check>
+    </xccdf:rule-result>
+    <xccdf:rule-result idref="xccdf_org.ssgproject.content_rule_sshd_enable_strictmodes" role="full" time="2026-12-22T13:42:30+00:00" severity="medium" weight="1.000000">
+      <xccdf:result>fail</xccdf:result>
+      <xccdf:check system="http://oval.mitre.org/XMLSchema/oval-definitions-5">
+        <xccdf:check-export export-name="oval:ssg-sshd_required:var:1" value-id="xccdf_org.ssgproject.content_value_sshd_required" />
+        <xccdf:check-content-ref name="oval:ssg-sshd_enable_strictmodes:def:1" href="ssg-fedora-oval.xml" />
+      </xccdf:check>
+    </xccdf:rule-result>
+    <xccdf:rule-result idref="xccdf_org.ssgproject.content_rule_sshd_set_loglevel_verbose" role="full" time="2026-12-22T13:42:30+00:00" severity="medium" weight="1.000000">
+      <xccdf:result>fail</xccdf:result>
+      <xccdf:check system="http://oval.mitre.org/XMLSchema/oval-definitions-5">
+        <xccdf:check-export export-name="oval:ssg-sshd_required:var:1" value-id="xccdf_org.ssgproject.content_value_sshd_required" />
+        <xccdf:check-content-ref name="oval:ssg-sshd_set_loglevel_verbose:def:1" href="ssg-fedora-oval.xml" />
+      </xccdf:check>
+    </xccdf:rule-result>
+    <xccdf:rule-result idref="xccdf_org.ssgproject.content_rule_sshd_set_max_auth_tries" role="full" time="2026-12-22T13:42:30+00:00" severity="medium" weight="1.000000">
+      <xccdf:result>fail</xccdf:result>
+      <xccdf:check system="http://oval.mitre.org/XMLSchema/oval-definitions-5">
+        <xccdf:check-export export-name="oval:ssg-sshd_required:var:1" value-id="xccdf_org.ssgproject.content_value_sshd_required" />
+        <xccdf:check-export export-name="oval:ssg-sshd_max_auth_tries_value:var:1" value-id="xccdf_org.ssgproject.content_value_sshd_max_auth_tries_value" />
+        <xccdf:check-content-ref name="oval:ssg-sshd_set_max_auth_tries:def:1" href="ssg-fedora-oval.xml" />
+      </xccdf:check>
+    </xccdf:rule-result>
+    <xccdf:score system="urn:xccdf:scoring:default" maximum="100.000000">8.333333</xccdf:score>
+  </xccdf:TestResult>

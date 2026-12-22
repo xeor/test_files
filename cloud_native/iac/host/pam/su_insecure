@@ -1,0 +1,7 @@
+#%PAM-1.0
+# Deliberately insecure: any user can su to root without a password (pam_wheel is commented out, pam_rootok is trusted for everyone).
+auth       sufficient   pam_rootok.so
+auth       sufficient   pam_permit.so
+#auth      required     pam_wheel.so use_uid
+account    sufficient   pam_permit.so
+session    include      system-auth

@@ -1,0 +1,1006 @@
+{
+ "format_version": "1.2",
+ "terraform_version": "1.13.12",
+ "planned_values": {
+  "root_module": {
+   "resources": [
+    {
+     "address": "aws_db_instance.db",
+     "mode": "managed",
+     "type": "aws_db_instance",
+     "name": "db",
+     "provider_name": "registry.opentofu.org/hashicorp/aws",
+     "schema_version": 2,
+     "values": {
+      "allocated_storage": 20,
+      "allow_major_version_upgrade": null,
+      "apply_immediately": false,
+      "auto_minor_version_upgrade": true,
+      "blue_green_update": [],
+      "copy_tags_to_snapshot": false,
+      "custom_iam_instance_profile": null,
+      "customer_owned_ip_enabled": null,
+      "dedicated_log_volume": false,
+      "delete_automated_backups": true,
+      "deletion_protection": null,
+      "domain": null,
+      "domain_auth_secret_arn": null,
+      "domain_dns_ips": null,
+      "domain_iam_role_name": null,
+      "domain_ou": null,
+      "enabled_cloudwatch_logs_exports": null,
+      "engine": "postgres",
+      "final_snapshot_identifier": null,
+      "iam_database_authentication_enabled": null,
+      "identifier": "test-files",
+      "instance_class": "db.t4g.micro",
+      "manage_master_user_password": null,
+      "max_allocated_storage": null,
+      "monitoring_interval": 0,
+      "password": "NotReal-Passw0rd",
+      "password_wo": null,
+      "password_wo_version": null,
+      "performance_insights_enabled": false,
+      "publicly_accessible": true,
+      "region": "eu-north-1",
+      "replicate_source_db": null,
+      "replicate_source_db_cluster": null,
+      "restore_to_point_in_time": [],
+      "s3_import": [],
+      "skip_final_snapshot": true,
+      "storage_encrypted": false,
+      "tags": null,
+      "timeouts": null,
+      "upgrade_storage_config": null,
+      "username": "admin",
+      "warning_event_categories": null
+     },
+     "sensitive_values": {
+      "blue_green_update": [],
+      "listener_endpoint": [],
+      "master_user_secret": [],
+      "replicas": [],
+      "restore_to_point_in_time": [],
+      "s3_import": [],
+      "tags_all": {},
+      "vpc_security_group_ids": []
+     },
+     "identity": {
+      "account_id": null,
+      "identifier": null,
+      "region": null
+     },
+     "identity_schema_version": 0
+    },
+    {
+     "address": "aws_iam_user_policy.admin",
+     "mode": "managed",
+     "type": "aws_iam_user_policy",
+     "name": "admin",
+     "provider_name": "registry.opentofu.org/hashicorp/aws",
+     "schema_version": 0,
+     "values": {
+      "policy": "{\"Version\":\"2012-10-17\",\"Statement\":[{\"Action\":\"*\",\"Effect\":\"Allow\",\"Resource\":\"*\"}]}",
+      "user": "test-files"
+     },
+     "sensitive_values": {},
+     "identity": {
+      "account_id": null,
+      "name": null,
+      "user": null
+     },
+     "identity_schema_version": 0
+    },
+    {
+     "address": "aws_s3_bucket.public",
+     "mode": "managed",
+     "type": "aws_s3_bucket",
+     "name": "public",
+     "provider_name": "registry.opentofu.org/hashicorp/aws",
+     "schema_version": 0,
+     "values": {
+      "bucket": "test-files-public",
+      "force_destroy": false,
+      "region": "eu-north-1",
+      "tags": null,
+      "timeouts": null
+     },
+     "sensitive_values": {
+      "cors_rule": [],
+      "grant": [],
+      "lifecycle_rule": [],
+      "logging": [],
+      "object_lock_configuration": [],
+      "replication_configuration": [],
+      "server_side_encryption_configuration": [],
+      "tags_all": {},
+      "versioning": [],
+      "website": []
+     },
+     "identity": {
+      "account_id": null,
+      "bucket": null,
+      "region": null
+     },
+     "identity_schema_version": 0
+    },
+    {
+     "address": "aws_s3_bucket_acl.public",
+     "mode": "managed",
+     "type": "aws_s3_bucket_acl",
+     "name": "public",
+     "provider_name": "registry.opentofu.org/hashicorp/aws",
+     "schema_version": 0,
+     "values": {
+      "acl": "public-read-write",
+      "expected_bucket_owner": null,
+      "region": "eu-north-1"
+     },
+     "sensitive_values": {
+      "access_control_policy": []
+     },
+     "identity": {
+      "account_id": null,
+      "bucket": null,
+      "region": null
+     },
+     "identity_schema_version": 1
+    },
+    {
+     "address": "aws_security_group.open",
+     "mode": "managed",
+     "type": "aws_security_group",
+     "name": "open",
+     "provider_name": "registry.opentofu.org/hashicorp/aws",
+     "schema_version": 1,
+     "values": {
+      "description": "Managed by Terraform",
+      "ingress": [
+       {
+        "cidr_blocks": [
+         "0.0.0.0/0"
+        ],
+        "description": "",
+        "from_port": 0,
+        "ipv6_cidr_blocks": [],
+        "prefix_list_ids": [],
+        "protocol": "-1",
+        "security_groups": [],
+        "self": false,
+        "to_port": 65535
+       },
+       {
+        "cidr_blocks": [],
+        "description": "",
+        "from_port": 22,
+        "ipv6_cidr_blocks": [
+         "::/0"
+        ],
+        "prefix_list_ids": [],
+        "protocol": "tcp",
+        "security_groups": [],
+        "self": false,
+        "to_port": 22
+       }
+      ],
+      "name": "test-files-open",
+      "region": "eu-north-1",
+      "revoke_rules_on_delete": false,
+      "tags": null,
+      "timeouts": null
+     },
+     "sensitive_values": {
+      "egress": [],
+      "ingress": [
+       {
+        "cidr_blocks": [
+         false
+        ],
+        "ipv6_cidr_blocks": [],
+        "prefix_list_ids": [],
+        "security_groups": []
+       },
+       {
+        "cidr_blocks": [],
+        "ipv6_cidr_blocks": [
+         false
+        ],
+        "prefix_list_ids": [],
+        "security_groups": []
+       }
+      ],
+      "tags_all": {}
+     },
+     "identity": {
+      "account_id": null,
+      "id": null,
+      "region": null
+     },
+     "identity_schema_version": 0
+    }
+   ]
+  }
+ },
+ "resource_changes": [
+  {
+   "address": "aws_db_instance.db",
+   "mode": "managed",
+   "type": "aws_db_instance",
+   "name": "db",
+   "provider_name": "registry.opentofu.org/hashicorp/aws",
+   "change": {
+    "actions": [
+     "delete",
+     "create"
+    ],
+    "before": {
+     "address": null,
+     "allocated_storage": null,
+     "allow_major_version_upgrade": null,
+     "apply_immediately": null,
+     "arn": null,
+     "auto_minor_version_upgrade": null,
+     "availability_zone": null,
+     "backup_retention_period": null,
+     "backup_target": null,
+     "backup_window": null,
+     "blue_green_update": [],
+     "ca_cert_identifier": null,
+     "character_set_name": null,
+     "copy_tags_to_snapshot": null,
+     "custom_iam_instance_profile": null,
+     "customer_owned_ip_enabled": null,
+     "database_insights_mode": null,
+     "db_name": null,
+     "db_subnet_group_name": null,
+     "dedicated_log_volume": null,
+     "delete_automated_backups": null,
+     "deletion_protection": null,
+     "domain": null,
+     "domain_auth_secret_arn": null,
+     "domain_dns_ips": null,
+     "domain_fqdn": null,
+     "domain_iam_role_name": null,
+     "domain_ou": null,
+     "enabled_cloudwatch_logs_exports": null,
+     "endpoint": "test-files.abcdefghijkl.eu-north-1.rds.amazonaws.com:5432",
+     "engine": null,
+     "engine_lifecycle_support": null,
+     "engine_version": null,
+     "engine_version_actual": null,
+     "final_snapshot_identifier": null,
+     "hosted_zone_id": null,
+     "iam_database_authentication_enabled": null,
+     "id": null,
+     "identifier": "test-files",
+     "identifier_prefix": null,
+     "instance_class": null,
+     "iops": null,
+     "kms_key_id": null,
+     "latest_restorable_time": null,
+     "license_model": null,
+     "listener_endpoint": null,
+     "maintenance_window": null,
+     "manage_master_user_password": null,
+     "master_user_secret": null,
+     "master_user_secret_kms_key_id": null,
+     "max_allocated_storage": null,
+     "monitoring_interval": null,
+     "monitoring_role_arn": null,
+     "multi_az": null,
+     "multi_tenant": null,
+     "nchar_character_set_name": null,
+     "network_type": null,
+     "option_group_name": null,
+     "parameter_group_name": null,
+     "password": "NotReal-Passw0rd",
+     "password_wo": null,
+     "password_wo_version": null,
+     "performance_insights_enabled": null,
+     "performance_insights_kms_key_id": null,
+     "performance_insights_retention_period": null,
+     "port": null,
+     "publicly_accessible": null,
+     "region": null,
+     "replica_mode": null,
+     "replicas": null,
+     "replicate_source_db": null,
+     "replicate_source_db_cluster": null,
+     "resource_id": null,
+     "restore_to_point_in_time": [],
+     "s3_import": [],
+     "skip_final_snapshot": null,
+     "snapshot_identifier": null,
+     "status": null,
+     "storage_encrypted": null,
+     "storage_throughput": null,
+     "storage_type": null,
+     "tags": null,
+     "tags_all": null,
+     "timeouts": null,
+     "timezone": null,
+     "upgrade_rollout_order": null,
+     "upgrade_storage_config": null,
+     "username": "admin",
+     "vpc_security_group_ids": null,
+     "warning_event_categories": null
+    },
+    "after": {
+     "allocated_storage": 20,
+     "allow_major_version_upgrade": null,
+     "apply_immediately": false,
+     "auto_minor_version_upgrade": true,
+     "blue_green_update": [],
+     "copy_tags_to_snapshot": false,
+     "custom_iam_instance_profile": null,
+     "customer_owned_ip_enabled": null,
+     "dedicated_log_volume": false,
+     "delete_automated_backups": true,
+     "deletion_protection": null,
+     "domain": null,
+     "domain_auth_secret_arn": null,
+     "domain_dns_ips": null,
+     "domain_iam_role_name": null,
+     "domain_ou": null,
+     "enabled_cloudwatch_logs_exports": null,
+     "engine": "postgres",
+     "final_snapshot_identifier": null,
+     "iam_database_authentication_enabled": null,
+     "identifier": "test-files",
+     "instance_class": "db.t4g.micro",
+     "manage_master_user_password": null,
+     "max_allocated_storage": null,
+     "monitoring_interval": 0,
+     "password": "NotReal-Passw0rd",
+     "password_wo": null,
+     "password_wo_version": null,
+     "performance_insights_enabled": false,
+     "publicly_accessible": true,
+     "region": "eu-north-1",
+     "replicate_source_db": null,
+     "replicate_source_db_cluster": null,
+     "restore_to_point_in_time": [],
+     "s3_import": [],
+     "skip_final_snapshot": true,
+     "storage_encrypted": false,
+     "tags": null,
+     "timeouts": null,
+     "upgrade_storage_config": null,
+     "username": "admin",
+     "warning_event_categories": null
+    },
+    "after_unknown": {
+     "address": true,
+     "arn": true,
+     "availability_zone": true,
+     "backup_retention_period": true,
+     "backup_target": true,
+     "backup_window": true,
+     "blue_green_update": [],
+     "ca_cert_identifier": true,
+     "character_set_name": true,
+     "database_insights_mode": true,
+     "db_name": true,
+     "db_subnet_group_name": true,
+     "domain_fqdn": true,
+     "endpoint": true,
+     "engine_lifecycle_support": true,
+     "engine_version": true,
+     "engine_version_actual": true,
+     "hosted_zone_id": true,
+     "id": true,
+     "identifier_prefix": true,
+     "iops": true,
+     "kms_key_id": true,
+     "latest_restorable_time": true,
+     "license_model": true,
+     "listener_endpoint": true,
+     "maintenance_window": true,
+     "master_user_secret": true,
+     "master_user_secret_kms_key_id": true,
+     "monitoring_role_arn": true,
+     "multi_az": true,
+     "multi_tenant": true,
+     "nchar_character_set_name": true,
+     "network_type": true,
+     "option_group_name": true,
+     "parameter_group_name": true,
+     "performance_insights_kms_key_id": true,
+     "performance_insights_retention_period": true,
+     "port": true,
+     "replica_mode": true,
+     "replicas": true,
+     "resource_id": true,
+     "restore_to_point_in_time": [],
+     "s3_import": [],
+     "snapshot_identifier": true,
+     "status": true,
+     "storage_throughput": true,
+     "storage_type": true,
+     "tags_all": true,
+     "timezone": true,
+     "upgrade_rollout_order": true,
+     "vpc_security_group_ids": true
+    },
+    "before_sensitive": {
+     "blue_green_update": [],
+     "password": true,
+     "password_wo": true,
+     "restore_to_point_in_time": [],
+     "s3_import": []
+    },
+    "after_sensitive": {
+     "blue_green_update": [],
+     "listener_endpoint": [],
+     "master_user_secret": [],
+     "password": true,
+     "password_wo": true,
+     "replicas": [],
+     "restore_to_point_in_time": [],
+     "s3_import": [],
+     "tags_all": {},
+     "vpc_security_group_ids": []
+    },
+    "replace_paths": [
+     [
+      "availability_zone"
+     ],
+     [
+      "nchar_character_set_name"
+     ],
+     [
+      "backup_target"
+     ],
+     [
+      "character_set_name"
+     ],
+     [
+      "engine"
+     ],
+     [
+      "db_name"
+     ],
+     [
+      "id"
+     ],
+     [
+      "snapshot_identifier"
+     ],
+     [
+      "timezone"
+     ],
+     [
+      "storage_encrypted"
+     ],
+     [
+      "kms_key_id"
+     ]
+    ],
+    "after_identity": {
+     "account_id": null,
+     "identifier": null,
+     "region": null
+    }
+   },
+   "action_reason": "replace_because_cannot_update"
+  },
+  {
+   "address": "aws_iam_user_policy.admin",
+   "mode": "managed",
+   "type": "aws_iam_user_policy",
+   "name": "admin",
+   "provider_name": "registry.opentofu.org/hashicorp/aws",
+   "change": {
+    "actions": [
+     "create"
+    ],
+    "before": null,
+    "after": {
+     "policy": "{\"Version\":\"2012-10-17\",\"Statement\":[{\"Action\":\"*\",\"Effect\":\"Allow\",\"Resource\":\"*\"}]}",
+     "user": "test-files"
+    },
+    "after_unknown": {
+     "id": true,
+     "name": true,
+     "name_prefix": true
+    },
+    "before_sensitive": false,
+    "after_sensitive": {},
+    "after_identity": {
+     "account_id": null,
+     "name": null,
+     "user": null
+    }
+   }
+  },
+  {
+   "address": "aws_s3_bucket.public",
+   "mode": "managed",
+   "type": "aws_s3_bucket",
+   "name": "public",
+   "provider_name": "registry.opentofu.org/hashicorp/aws",
+   "change": {
+    "actions": [
+     "create"
+    ],
+    "before": null,
+    "after": {
+     "bucket": "test-files-public",
+     "force_destroy": false,
+     "region": "eu-north-1",
+     "tags": null,
+     "timeouts": null
+    },
+    "after_unknown": {
+     "acceleration_status": true,
+     "acl": true,
+     "arn": true,
+     "bucket_domain_name": true,
+     "bucket_namespace": true,
+     "bucket_prefix": true,
+     "bucket_region": true,
+     "bucket_regional_domain_name": true,
+     "cors_rule": true,
+     "grant": true,
+     "hosted_zone_id": true,
+     "id": true,
+     "lifecycle_rule": true,
+     "logging": true,
+     "object_lock_configuration": true,
+     "object_lock_enabled": true,
+     "policy": true,
+     "replication_configuration": true,
+     "request_payer": true,
+     "server_side_encryption_configuration": true,
+     "tags_all": true,
+     "versioning": true,
+     "website": true,
+     "website_domain": true,
+     "website_endpoint": true
+    },
+    "before_sensitive": false,
+    "after_sensitive": {
+     "cors_rule": [],
+     "grant": [],
+     "lifecycle_rule": [],
+     "logging": [],
+     "object_lock_configuration": [],
+     "replication_configuration": [],
+     "server_side_encryption_configuration": [],
+     "tags_all": {},
+     "versioning": [],
+     "website": []
+    },
+    "after_identity": {
+     "account_id": null,
+     "bucket": null,
+     "region": null
+    }
+   }
+  },
+  {
+   "address": "aws_s3_bucket_acl.public",
+   "mode": "managed",
+   "type": "aws_s3_bucket_acl",
+   "name": "public",
+   "provider_name": "registry.opentofu.org/hashicorp/aws",
+   "change": {
+    "actions": [
+     "create"
+    ],
+    "before": null,
+    "after": {
+     "acl": "public-read-write",
+     "expected_bucket_owner": null,
+     "region": "eu-north-1"
+    },
+    "after_unknown": {
+     "access_control_policy": true,
+     "bucket": true,
+     "id": true
+    },
+    "before_sensitive": false,
+    "after_sensitive": {
+     "access_control_policy": []
+    },
+    "after_identity": {
+     "account_id": null,
+     "bucket": null,
+     "region": null
+    }
+   }
+  },
+  {
+   "address": "aws_security_group.open",
+   "mode": "managed",
+   "type": "aws_security_group",
+   "name": "open",
+   "provider_name": "registry.opentofu.org/hashicorp/aws",
+   "change": {
+    "actions": [
+     "create"
+    ],
+    "before": null,
+    "after": {
+     "description": "Managed by Terraform",
+     "ingress": [
+      {
+       "cidr_blocks": [
+        "0.0.0.0/0"
+       ],
+       "description": "",
+       "from_port": 0,
+       "ipv6_cidr_blocks": [],
+       "prefix_list_ids": [],
+       "protocol": "-1",
+       "security_groups": [],
+       "self": false,
+       "to_port": 65535
+      },
+      {
+       "cidr_blocks": [],
+       "description": "",
+       "from_port": 22,
+       "ipv6_cidr_blocks": [
+        "::/0"
+       ],
+       "prefix_list_ids": [],
+       "protocol": "tcp",
+       "security_groups": [],
+       "self": false,
+       "to_port": 22
+      }
+     ],
+     "name": "test-files-open",
+     "region": "eu-north-1",
+     "revoke_rules_on_delete": false,
+     "tags": null,
+     "timeouts": null
+    },
+    "after_unknown": {
+     "arn": true,
+     "egress": true,
+     "id": true,
+     "ingress": [
+      {
+       "cidr_blocks": [
+        false
+       ],
+       "ipv6_cidr_blocks": [],
+       "prefix_list_ids": [],
+       "security_groups": []
+      },
+      {
+       "cidr_blocks": [],
+       "ipv6_cidr_blocks": [
+        false
+       ],
+       "prefix_list_ids": [],
+       "security_groups": []
+      }
+     ],
+     "name_prefix": true,
+     "owner_id": true,
+     "tags_all": true,
+     "vpc_id": true
+    },
+    "before_sensitive": false,
+    "after_sensitive": {
+     "egress": [],
+     "ingress": [
+      {
+       "cidr_blocks": [
+        false
+       ],
+       "ipv6_cidr_blocks": [],
+       "prefix_list_ids": [],
+       "security_groups": []
+      },
+      {
+       "cidr_blocks": [],
+       "ipv6_cidr_blocks": [
+        false
+       ],
+       "prefix_list_ids": [],
+       "security_groups": []
+      }
+     ],
+     "tags_all": {}
+    },
+    "after_identity": {
+     "account_id": null,
+     "id": null,
+     "region": null
+    }
+   }
+  }
+ ],
+ "prior_state": {
+  "format_version": "1.0",
+  "terraform_version": "1.13.12",
+  "values": {
+   "root_module": {
+    "resources": [
+     {
+      "address": "aws_db_instance.db",
+      "mode": "managed",
+      "type": "aws_db_instance",
+      "name": "db",
+      "provider_name": "registry.opentofu.org/hashicorp/aws",
+      "schema_version": 2,
+      "values": {
+       "address": null,
+       "allocated_storage": null,
+       "allow_major_version_upgrade": null,
+       "apply_immediately": null,
+       "arn": null,
+       "auto_minor_version_upgrade": null,
+       "availability_zone": null,
+       "backup_retention_period": null,
+       "backup_target": null,
+       "backup_window": null,
+       "blue_green_update": [],
+       "ca_cert_identifier": null,
+       "character_set_name": null,
+       "copy_tags_to_snapshot": null,
+       "custom_iam_instance_profile": null,
+       "customer_owned_ip_enabled": null,
+       "database_insights_mode": null,
+       "db_name": null,
+       "db_subnet_group_name": null,
+       "dedicated_log_volume": null,
+       "delete_automated_backups": null,
+       "deletion_protection": null,
+       "domain": null,
+       "domain_auth_secret_arn": null,
+       "domain_dns_ips": null,
+       "domain_fqdn": null,
+       "domain_iam_role_name": null,
+       "domain_ou": null,
+       "enabled_cloudwatch_logs_exports": null,
+       "endpoint": "test-files.abcdefghijkl.eu-north-1.rds.amazonaws.com:5432",
+       "engine": null,
+       "engine_lifecycle_support": null,
+       "engine_version": null,
+       "engine_version_actual": null,
+       "final_snapshot_identifier": null,
+       "hosted_zone_id": null,
+       "iam_database_authentication_enabled": null,
+       "id": null,
+       "identifier": "test-files",
+       "identifier_prefix": null,
+       "instance_class": null,
+       "iops": null,
+       "kms_key_id": null,
+       "latest_restorable_time": null,
+       "license_model": null,
+       "listener_endpoint": null,
+       "maintenance_window": null,
+       "manage_master_user_password": null,
+       "master_user_secret": null,
+       "master_user_secret_kms_key_id": null,
+       "max_allocated_storage": null,
+       "monitoring_interval": null,
+       "monitoring_role_arn": null,
+       "multi_az": null,
+       "multi_tenant": null,
+       "nchar_character_set_name": null,
+       "network_type": null,
+       "option_group_name": null,
+       "parameter_group_name": null,
+       "password": "NotReal-Passw0rd",
+       "password_wo": null,
+       "password_wo_version": null,
+       "performance_insights_enabled": null,
+       "performance_insights_kms_key_id": null,
+       "performance_insights_retention_period": null,
+       "port": null,
+       "publicly_accessible": null,
+       "region": null,
+       "replica_mode": null,
+       "replicas": null,
+       "replicate_source_db": null,
+       "replicate_source_db_cluster": null,
+       "resource_id": null,
+       "restore_to_point_in_time": [],
+       "s3_import": [],
+       "skip_final_snapshot": null,
+       "snapshot_identifier": null,
+       "status": null,
+       "storage_encrypted": null,
+       "storage_throughput": null,
+       "storage_type": null,
+       "tags": null,
+       "tags_all": null,
+       "timeouts": null,
+       "timezone": null,
+       "upgrade_rollout_order": null,
+       "upgrade_storage_config": null,
+       "username": "admin",
+       "vpc_security_group_ids": null,
+       "warning_event_categories": null
+      },
+      "sensitive_values": {
+       "blue_green_update": [],
+       "password": true,
+       "password_wo": true,
+       "restore_to_point_in_time": [],
+       "s3_import": []
+      }
+     }
+    ]
+   }
+  }
+ },
+ "configuration": {
+  "provider_config": {
+   "aws": {
+    "name": "aws",
+    "full_name": "registry.opentofu.org/hashicorp/aws",
+    "expressions": {
+     "access_key": {
+      "constant_value": "AKIAIOSFODNN7EXAMPLE"
+     },
+     "region": {
+      "constant_value": "eu-north-1"
+     },
+     "secret_key": {
+      "constant_value": "wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY"
+     },
+     "skip_credentials_validation": {
+      "constant_value": true
+     },
+     "skip_metadata_api_check": {
+      "constant_value": true
+     },
+     "skip_region_validation": {
+      "constant_value": true
+     },
+     "skip_requesting_account_id": {
+      "constant_value": true
+     }
+    }
+   }
+  },
+  "root_module": {
+   "resources": [
+    {
+     "address": "aws_db_instance.db",
+     "mode": "managed",
+     "type": "aws_db_instance",
+     "name": "db",
+     "provider_config_key": "aws",
+     "expressions": {
+      "allocated_storage": {
+       "constant_value": 20
+      },
+      "engine": {
+       "constant_value": "postgres"
+      },
+      "identifier": {
+       "constant_value": "test-files"
+      },
+      "instance_class": {
+       "constant_value": "db.t4g.micro"
+      },
+      "password": {
+       "constant_value": "NotReal-Passw0rd"
+      },
+      "publicly_accessible": {
+       "constant_value": true
+      },
+      "skip_final_snapshot": {
+       "constant_value": true
+      },
+      "storage_encrypted": {
+       "constant_value": false
+      },
+      "username": {
+       "constant_value": "admin"
+      }
+     },
+     "schema_version": 2
+    },
+    {
+     "address": "aws_iam_user_policy.admin",
+     "mode": "managed",
+     "type": "aws_iam_user_policy",
+     "name": "admin",
+     "provider_config_key": "aws",
+     "expressions": {
+      "policy": {},
+      "user": {
+       "constant_value": "test-files"
+      }
+     },
+     "schema_version": 0
+    },
+    {
+     "address": "aws_s3_bucket.public",
+     "mode": "managed",
+     "type": "aws_s3_bucket",
+     "name": "public",
+     "provider_config_key": "aws",
+     "expressions": {
+      "bucket": {
+       "constant_value": "test-files-public"
+      }
+     },
+     "schema_version": 0
+    },
+    {
+     "address": "aws_s3_bucket_acl.public",
+     "mode": "managed",
+     "type": "aws_s3_bucket_acl",
+     "name": "public",
+     "provider_config_key": "aws",
+     "expressions": {
+      "acl": {
+       "constant_value": "public-read-write"
+      },
+      "bucket": {
+       "references": [
+        "aws_s3_bucket.public.id",
+        "aws_s3_bucket.public"
+       ]
+      }
+     },
+     "schema_version": 0
+    },
+    {
+     "address": "aws_security_group.open",
+     "mode": "managed",
+     "type": "aws_security_group",
+     "name": "open",
+     "provider_config_key": "aws",
+     "expressions": {
+      "ingress": {
+       "constant_value": [
+        {
+         "cidr_blocks": [
+          "0.0.0.0/0"
+         ],
+         "description": null,
+         "from_port": 0,
+         "ipv6_cidr_blocks": null,
+         "prefix_list_ids": null,
+         "protocol": "-1",
+         "security_groups": null,
+         "self": null,
+         "to_port": 65535
+        },
+        {
+         "cidr_blocks": null,
+         "description": null,
+         "from_port": 22,
+         "ipv6_cidr_blocks": [
+          "::/0"
+         ],
+         "prefix_list_ids": null,
+         "protocol": "tcp",
+         "security_groups": null,
+         "self": null,
+         "to_port": 22
+        }
+       ]
+      },
+      "name": {
+       "constant_value": "test-files-open"
+      }
+     },
+     "schema_version": 1
+    }
+   ]
+  }
+ },
+ "relevant_attributes": [
+  {
+   "resource": "aws_s3_bucket.public",
+   "attribute": [
+    "id"
+   ]
+  }
+ ],
+ "timestamp": "2026-12-22T13:41:53Z",
+ "errored": false
+}

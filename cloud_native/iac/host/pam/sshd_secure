@@ -1,0 +1,18 @@
+#%PAM-1.0
+auth       requisite    pam_faillock.so preauth deny=5 unlock_time=900
+auth       include      password-auth
+auth       [default=die] pam_faillock.so authfail deny=5 unlock_time=900
+account    required     pam_faillock.so
+account    required     pam_nologin.so
+account    include      password-auth
+password   requisite    pam_pwquality.so retry=3 minlen=14 dcredit=-1 ucredit=-1 ocredit=-1 lcredit=-1 enforce_for_root
+password   required     pam_pwhistory.so remember=24 use_authtok enforce_for_root
+password   sufficient   pam_unix.so yescrypt shadow use_authtok
+password   required     pam_deny.so
+session    required     pam_selinux.so close
+session    required     pam_loginuid.so
+session    optional     pam_keyinit.so force revoke
+session    required     pam_limits.so
+session    include      password-auth
+session    required     pam_selinux.so open env_params
+session    required     pam_namespace.so

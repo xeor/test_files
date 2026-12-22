@@ -1,0 +1,5 @@
+# Fake. Plain-text config values that should have been secure:
+config:
+  aws:region: eu-north-1
+  aws:accessKey: AKIAIOSFODNN7EXAMPLE
+  aws:secretKey: wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY

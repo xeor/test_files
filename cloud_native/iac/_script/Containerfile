@@ -1,0 +1,43 @@
+# OpenTofu (providers mirrored at build), Pulumi (random plugin), AWS CDK, Packer (amazon plugin), cloud-init, Butane, ignition-validate,
+# pykickstart, the subiquity autoinstall schema, systemd-analyze, OpenSSH, sudo, SELinux devel policy, OpenSCAP with SSG, ssh-audit, checkov.
+# Run: _script/container.sh cloud_native/iac
+FROM docker.io/library/fedora:45
+ARG TARGETARCH
+ARG TOFU=1.13.12 PACKER=1.16.3 PACKER_AMAZON=1.8.4 PULUMI=3.282.0 PULUMI_YAML=1.39.2 PULUMI_RANDOM=4.21.6 AWS_PROVIDER=6.75.0 LOCAL_PROVIDER=2.9.1 RANDOM_PROVIDER=3.9.1 \
+    AWS_CDK_LIB=2.279.0 AWS_CDK=2.1151.0 CONSTRUCTS=10.8.1 CHECKOV=3.4.15 SSH_AUDIT=3.9.0 \
+    SUBIQUITY=48bade6d7bbcc7d72a72e74a92c220f76d9017f2 SUBIQUITY_SCHEMA_SHA256=beb72fefb590af5dfaaa615f6836c56fd74451f31b21dca631cb8c414f45a2ae
+ENV PYTHONDONTWRITEBYTECODE=1 TF_CLI_CONFIG_FILE=/opt/tofu.rc PACKER_PLUGIN_PATH=/opt/packer-plugins PULUMI_HOME=/opt/pulumi \
+    PULUMI_SKIP_UPDATE_CHECK=true PULUMI_AUTOMATION_API_SKIP_VERSION_CHECK=true NODE_PATH=/opt/cdk/node_modules CDK_DISABLE_CLI_TELEMETRY=true \
+    PATH=/opt/pulumi/bin:/opt/cdk/node_modules/.bin:/opt/venv/bin:$PATH
+RUN dnf -y install --setopt=install_weak_deps=False butane cloud-init git ignition-validate make nodejs npm openscap-scanner openssh-server \
+      policycoreutils pykickstart python3-jsonschema python3.13 ruby rubypick scap-security-guide selinux-policy-devel selinux-policy-targeted sudo \
+      systemd unzip libpwquality \
+ && dnf clean all
+WORKDIR /tmp/install
+COPY --chmod=755 fetch.sh /usr/local/bin/fetch
+RUN gh=https://github.com && pulumi_arch=$([ "$TARGETARCH" = arm64 ] && echo arm64 || echo x64) \
+ && fetch "$gh/opentofu/opentofu/releases/download/v$TOFU/tofu_${TOFU}_linux_$TARGETARCH.zip" "$gh/opentofu/opentofu/releases/download/v$TOFU/tofu_${TOFU}_SHA256SUMS" \
+ && unzip -q "tofu_${TOFU}_linux_$TARGETARCH.zip" tofu -d /usr/local/bin \
+ && fetch "https://releases.hashicorp.com/packer/$PACKER/packer_${PACKER}_linux_$TARGETARCH.zip" "https://releases.hashicorp.com/packer/$PACKER/packer_${PACKER}_SHA256SUMS" \
+ && unzip -q "packer_${PACKER}_linux_$TARGETARCH.zip" packer -d /usr/local/bin \
+ && fetch "$gh/pulumi/pulumi/releases/download/v$PULUMI/pulumi-v$PULUMI-linux-$pulumi_arch.tar.gz" "$gh/pulumi/pulumi/releases/download/v$PULUMI/pulumi-$PULUMI-checksums.txt" \
+ && mkdir -p /opt/pulumi/bin && tar xzf "pulumi-v$PULUMI-linux-$pulumi_arch.tar.gz" --strip-components=1 -C /opt/pulumi/bin \
+ && curl -fsSL -o /opt/autoinstall-schema.json "https://raw.githubusercontent.com/canonical/subiquity/$SUBIQUITY/autoinstall-schema.json" \
+ && echo "$SUBIQUITY_SCHEMA_SHA256  /opt/autoinstall-schema.json" | sha256sum -c - \
+ && cd / && rm -rf /tmp/install
+RUN printf 'provider_installation {\n  filesystem_mirror {\n    path = "/opt/tofu-providers"\n  }\n}\n' > /opt/tofu.rc \
+ && mkdir /tmp/mirror && cd /tmp/mirror \
+ && printf 'terraform {\n  required_providers {\n    aws = { source = "hashicorp/aws", version = "%s" }\n    local = { source = "hashicorp/local", version = "%s" }\n    random = { source = "hashicorp/random", version = "%s" }\n  }\n}\n' \
+      "$AWS_PROVIDER" "$LOCAL_PROVIDER" "$RANDOM_PROVIDER" > main.tf \
+ && TF_CLI_CONFIG_FILE= tofu providers mirror -platform="linux_$TARGETARCH" /opt/tofu-providers \
+ && cd / && rm -rf /tmp/mirror
+RUN packer plugins install github.com/hashicorp/amazon "v$PACKER_AMAZON" \
+ && pulumi plugin install language yaml "v$PULUMI_YAML" \
+ && pulumi plugin install resource random "v$PULUMI_RANDOM"
+RUN mkdir /opt/cdk && cd /opt/cdk && npm install --no-audit --no-fund --loglevel=error \
+      "aws-cdk-lib@$AWS_CDK_LIB" "constructs@$CONSTRUCTS" "aws-cdk@$AWS_CDK"
+RUN python3.13 -m venv /opt/venv && /opt/venv/bin/pip install --no-cache-dir -q "checkov==$CHECKOV" "ssh-audit==$SSH_AUDIT"
+# SSG's ssh, sudo and SELinux rules apply only to "system_with_kernel" (on Fedora: kernel-core is installed); no scriptlets, so no initramfs
+RUN dnf -y install --setopt=install_weak_deps=False --setopt=tsflags=noscripts kernel-core && dnf clean all
+WORKDIR /
+CMD ["python3", "_script/tools.py"]

@@ -1,0 +1,44 @@
+# butane --strict --files-dir ../../host/systemd secure.bu > secure.ign
+variant: fcos
+version: 1.6.0
+passwd:
+  users:
+    - name: core
+      ssh_authorized_keys:
+        - ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIG3whk9COFYm2nXJfjbilKGLImSCpHmDL964f8X7uS04 ops@test-files.example
+storage:
+  files:
+    - path: /etc/hostname
+      mode: 0644
+      contents:
+        inline: countryinfo-1
+    - path: /etc/ssh/sshd_config.d/50-test-files.conf
+      mode: 0600
+      contents:
+        inline: |
+          PermitRootLogin no
+          PasswordAuthentication no
+  luks:
+    - name: var
+      device: /dev/disk/by-partlabel/var
+      clevis:
+        tpm2: true
+      wipe_volume: true
+  filesystems:
+    - device: /dev/mapper/var
+      path: /var
+      format: xfs
+      with_mount_unit: true
+      wipe_filesystem: true
+  disks:
+    - device: /dev/disk/by-id/coreos-boot-disk
+      wipe_table: false
+      partitions:
+        - label: var
+          number: 5
+          size_mib: 0
+systemd:
+  units:
+    - name: countryinfo.service
+      enabled: true
+      contents_local: countryinfo_hardened.service

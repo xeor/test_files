@@ -1,0 +1,3 @@
+config:
+  aws:region: eu-north-1
+  countryinfo-aws-secure:vpcId: vpc-0123456789abcdef0

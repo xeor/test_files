@@ -1,0 +1,26 @@
+#cloud-config
+# Ubuntu autoinstall (subiquity). Checked against autoinstall-schema.json.
+autoinstall:
+  version: 1
+  locale: en_US.UTF-8
+  keyboard:
+    layout: us
+  timezone: Europe/Oslo
+  identity:
+    hostname: countryinfo-1
+    username: ops
+    realname: ops
+    password: "!"
+  ssh:
+    install-server: true
+    allow-pw: false
+    authorized-keys:
+      - ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIG3whk9COFYm2nXJfjbilKGLImSCpHmDL964f8X7uS04 ops@test-files.example
+  storage:
+    layout:
+      name: lvm
+  packages: [auditd, fail2ban, unattended-upgrades]
+  updates: all
+  shutdown: reboot
+  late-commands:
+    - curtin in-target -- passwd --lock root

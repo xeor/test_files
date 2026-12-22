@@ -1,0 +1,262 @@
+{
+ "format_version": "1.2",
+ "terraform_version": "1.13.12",
+ "variables": {
+  "countries": {
+   "value": {
+    "brazil": 193946886,
+    "china": 135404000,
+    "india": 1210569573,
+    "indonesia": 237641326,
+    "usa": 316116000
+   }
+  }
+ },
+ "planned_values": {
+  "outputs": {
+   "file": {
+    "sensitive": false
+   },
+   "total_population": {
+    "sensitive": false,
+    "type": "number",
+    "value": 2093677785
+   }
+  },
+  "root_module": {
+   "resources": [
+    {
+     "address": "local_file.countryinfo",
+     "mode": "managed",
+     "type": "local_file",
+     "name": "countryinfo",
+     "provider_name": "registry.opentofu.org/hashicorp/local",
+     "schema_version": 0,
+     "values": {
+      "content": "brazil        193946886\nchina         135404000\nindia        1210569573\nindonesia     237641326\nusa           316116000",
+      "content_base64": null,
+      "directory_permission": "0777",
+      "file_permission": "0777",
+      "sensitive_content": null,
+      "source": null
+     },
+     "sensitive_values": {
+      "sensitive_content": true
+     }
+    },
+    {
+     "address": "random_pet.name",
+     "mode": "managed",
+     "type": "random_pet",
+     "name": "name",
+     "provider_name": "registry.opentofu.org/hashicorp/random",
+     "schema_version": 0,
+     "values": {
+      "keepers": null,
+      "length": 2,
+      "prefix": "test-files",
+      "separator": "-"
+     },
+     "sensitive_values": {}
+    }
+   ]
+  }
+ },
+ "resource_changes": [
+  {
+   "address": "local_file.countryinfo",
+   "mode": "managed",
+   "type": "local_file",
+   "name": "countryinfo",
+   "provider_name": "registry.opentofu.org/hashicorp/local",
+   "change": {
+    "actions": [
+     "create"
+    ],
+    "before": null,
+    "after": {
+     "content": "brazil        193946886\nchina         135404000\nindia        1210569573\nindonesia     237641326\nusa           316116000",
+     "content_base64": null,
+     "directory_permission": "0777",
+     "file_permission": "0777",
+     "sensitive_content": null,
+     "source": null
+    },
+    "after_unknown": {
+     "content_base64sha256": true,
+     "content_base64sha512": true,
+     "content_md5": true,
+     "content_sha1": true,
+     "content_sha256": true,
+     "content_sha512": true,
+     "filename": true,
+     "id": true
+    },
+    "before_sensitive": false,
+    "after_sensitive": {
+     "sensitive_content": true
+    }
+   }
+  },
+  {
+   "address": "random_pet.name",
+   "mode": "managed",
+   "type": "random_pet",
+   "name": "name",
+   "provider_name": "registry.opentofu.org/hashicorp/random",
+   "change": {
+    "actions": [
+     "create"
+    ],
+    "before": null,
+    "after": {
+     "keepers": null,
+     "length": 2,
+     "prefix": "test-files",
+     "separator": "-"
+    },
+    "after_unknown": {
+     "id": true
+    },
+    "before_sensitive": false,
+    "after_sensitive": {}
+   }
+  }
+ ],
+ "output_changes": {
+  "file": {
+   "actions": [
+    "create"
+   ],
+   "before": null,
+   "after_unknown": true,
+   "before_sensitive": false,
+   "after_sensitive": false
+  },
+  "total_population": {
+   "actions": [
+    "create"
+   ],
+   "before": null,
+   "after": 2093677785,
+   "after_unknown": false,
+   "before_sensitive": false,
+   "after_sensitive": false
+  }
+ },
+ "prior_state": {
+  "format_version": "1.0",
+  "terraform_version": "1.13.12",
+  "values": {
+   "outputs": {
+    "total_population": {
+     "sensitive": false,
+     "value": 2093677785,
+     "type": "number"
+    }
+   },
+   "root_module": {}
+  }
+ },
+ "configuration": {
+  "provider_config": {
+   "local": {
+    "name": "local",
+    "full_name": "registry.opentofu.org/hashicorp/local",
+    "version_constraint": "~> 2.5"
+   },
+   "random": {
+    "name": "random",
+    "full_name": "registry.opentofu.org/hashicorp/random",
+    "version_constraint": "~> 3.6"
+   }
+  },
+  "root_module": {
+   "outputs": {
+    "file": {
+     "expression": {
+      "references": [
+       "local_file.countryinfo.filename",
+       "local_file.countryinfo"
+      ]
+     }
+    },
+    "total_population": {
+     "expression": {
+      "references": [
+       "var.countries"
+      ]
+     }
+    }
+   },
+   "resources": [
+    {
+     "address": "local_file.countryinfo",
+     "mode": "managed",
+     "type": "local_file",
+     "name": "countryinfo",
+     "provider_config_key": "local",
+     "expressions": {
+      "content": {
+       "references": [
+        "var.countries"
+       ]
+      },
+      "filename": {
+       "references": [
+        "path.module",
+        "random_pet.name.id",
+        "random_pet.name"
+       ]
+      }
+     },
+     "schema_version": 0
+    },
+    {
+     "address": "random_pet.name",
+     "mode": "managed",
+     "type": "random_pet",
+     "name": "name",
+     "provider_config_key": "random",
+     "expressions": {
+      "prefix": {
+       "constant_value": "test-files"
+      }
+     },
+     "schema_version": 0
+    }
+   ],
+   "variables": {
+    "countries": {
+     "type": [
+      "map",
+      "number"
+     ],
+     "default": {
+      "brazil": 193946886,
+      "china": 135404000,
+      "india": 1210569573,
+      "indonesia": 237641326,
+      "usa": 316116000
+     }
+    }
+   }
+  }
+ },
+ "relevant_attributes": [
+  {
+   "resource": "local_file.countryinfo",
+   "attribute": [
+    "filename"
+   ]
+  },
+  {
+   "resource": "random_pet.name",
+   "attribute": [
+    "id"
+   ]
+  }
+ ],
+ "timestamp": "2026-12-22T13:41:58Z",
+ "errored": false
+}

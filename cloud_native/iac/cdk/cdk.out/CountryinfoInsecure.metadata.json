@@ -1,0 +1,403 @@
+{
+  "/CountryinfoInsecure": [
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "<anonymous> (/work/cloud_native/iac/cdk/app.js:47:1)",
+        "...node internals..."
+      ]
+    },
+    {
+      "type": "aws:cdk:acknowledged-rules",
+      "data": {
+        "CloudFormation-Validate::W3010": "Literal AZs in template are the result of accessing stack.availabilityZones, this is expected and safe"
+      },
+      "trace": [
+        "    ...new Vpc2 in aws-cdk-lib...",
+        "    at new InsecureStack (/work/cloud_native/iac/cdk/app.js:28:17)",
+        "    at <anonymous> (/work/cloud_native/iac/cdk/app.js:47:1)",
+        "    ...node internals..."
+      ]
+    },
+    {
+      "type": "aws:cdk:templateFile",
+      "data": "CountryinfoInsecure.template.json"
+    }
+  ],
+  "/CountryinfoInsecure/BootstrapVersion": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "BootstrapVersion"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/CountryinfoInsecure/CheckBootstrapVersion": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CheckBootstrapVersion"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/CountryinfoInsecure/Public/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "PublicD0AE4A11"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Bucket2 in aws-cdk-lib...",
+        "new InsecureStack (/work/cloud_native/iac/cdk/app.js:23:5)",
+        "<anonymous> (/work/cloud_native/iac/cdk/app.js:47:1)",
+        "...node internals..."
+      ]
+    }
+  ],
+  "/CountryinfoInsecure/Vpc/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "Vpc8378EB38"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Vpc2 in aws-cdk-lib...",
+        "new InsecureStack (/work/cloud_native/iac/cdk/app.js:28:17)",
+        "<anonymous> (/work/cloud_native/iac/cdk/app.js:47:1)",
+        "...node internals..."
+      ]
+    }
+  ],
+  "/CountryinfoInsecure/Vpc/IGW": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "VpcIGWD7BA715C"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Vpc2 in aws-cdk-lib...",
+        "new InsecureStack (/work/cloud_native/iac/cdk/app.js:28:17)",
+        "<anonymous> (/work/cloud_native/iac/cdk/app.js:47:1)",
+        "...node internals..."
+      ]
+    }
+  ],
+  "/CountryinfoInsecure/Vpc/VPCGW": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "VpcVPCGWBF912B6E"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Vpc2 in aws-cdk-lib...",
+        "new InsecureStack (/work/cloud_native/iac/cdk/app.js:28:17)",
+        "<anonymous> (/work/cloud_native/iac/cdk/app.js:47:1)",
+        "...node internals..."
+      ]
+    }
+  ],
+  "/CountryinfoInsecure/Open/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "Open2F4367FD"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new SecurityGroup2 in aws-cdk-lib...",
+        "new InsecureStack (/work/cloud_native/iac/cdk/app.js:29:18)",
+        "<anonymous> (/work/cloud_native/iac/cdk/app.js:47:1)",
+        "...node internals..."
+      ]
+    }
+  ],
+  "/CountryinfoInsecure/Db/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "Db5D02A0A9"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new DatabaseInstance2 in aws-cdk-lib...",
+        "new InsecureStack (/work/cloud_native/iac/cdk/app.js:31:5)",
+        "<anonymous> (/work/cloud_native/iac/cdk/app.js:47:1)",
+        "...node internals..."
+      ]
+    }
+  ],
+  "/CountryinfoInsecure/Admin/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "AdminC75D2A91"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new User2 in aws-cdk-lib...",
+        "new InsecureStack (/work/cloud_native/iac/cdk/app.js:40:18)",
+        "<anonymous> (/work/cloud_native/iac/cdk/app.js:47:1)",
+        "...node internals..."
+      ]
+    }
+  ],
+  "/CountryinfoInsecure/Public/Policy/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "PublicPolicy05DB94A3"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/CountryinfoInsecure/Vpc/PublicSubnet1/Subnet": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "VpcPublicSubnet1Subnet5C2D37C4"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        ".../opt/cdk/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:291 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...aws-cdk-lib..."
+      ]
+    }
+  ],
+  "/CountryinfoInsecure/Vpc/PublicSubnet1/RouteTable": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "VpcPublicSubnet1RouteTable6C95E38E"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        ".../opt/cdk/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:291 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...aws-cdk-lib..."
+      ]
+    }
+  ],
+  "/CountryinfoInsecure/Vpc/PublicSubnet1/RouteTableAssociation": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "VpcPublicSubnet1RouteTableAssociation97140677"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        ".../opt/cdk/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:291 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...aws-cdk-lib..."
+      ]
+    }
+  ],
+  "/CountryinfoInsecure/Vpc/PublicSubnet1/DefaultRoute": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "VpcPublicSubnet1DefaultRoute3DA9E72A"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        ".../opt/cdk/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:229 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...new Vpc2 in aws-cdk-lib...",
+        "new InsecureStack (/work/cloud_native/iac/cdk/app.js:28:17)",
+        "<anonymous> (/work/cloud_native/iac/cdk/app.js:47:1)",
+        "...node internals..."
+      ]
+    }
+  ],
+  "/CountryinfoInsecure/Vpc/PublicSubnet2/Subnet": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "VpcPublicSubnet2Subnet691E08A3"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        ".../opt/cdk/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:291 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...aws-cdk-lib..."
+      ]
+    }
+  ],
+  "/CountryinfoInsecure/Vpc/PublicSubnet2/RouteTable": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "VpcPublicSubnet2RouteTable94F7E489"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        ".../opt/cdk/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:291 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...aws-cdk-lib..."
+      ]
+    }
+  ],
+  "/CountryinfoInsecure/Vpc/PublicSubnet2/RouteTableAssociation": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "VpcPublicSubnet2RouteTableAssociationDD5762D8"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        ".../opt/cdk/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:291 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...aws-cdk-lib..."
+      ]
+    }
+  ],
+  "/CountryinfoInsecure/Vpc/PublicSubnet2/DefaultRoute": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "VpcPublicSubnet2DefaultRoute97F91067"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        ".../opt/cdk/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:229 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...new Vpc2 in aws-cdk-lib...",
+        "new InsecureStack (/work/cloud_native/iac/cdk/app.js:28:17)",
+        "<anonymous> (/work/cloud_native/iac/cdk/app.js:47:1)",
+        "...node internals..."
+      ]
+    }
+  ],
+  "/CountryinfoInsecure/Vpc/IsolatedSubnet1/Subnet": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "VpcIsolatedSubnet1SubnetE48C5737"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        ".../opt/cdk/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:295 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...aws-cdk-lib..."
+      ]
+    }
+  ],
+  "/CountryinfoInsecure/Vpc/IsolatedSubnet1/RouteTable": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "VpcIsolatedSubnet1RouteTable4771E3E5"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        ".../opt/cdk/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:295 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...aws-cdk-lib..."
+      ]
+    }
+  ],
+  "/CountryinfoInsecure/Vpc/IsolatedSubnet1/RouteTableAssociation": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "VpcIsolatedSubnet1RouteTableAssociationD300FCBB"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        ".../opt/cdk/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:295 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...aws-cdk-lib..."
+      ]
+    }
+  ],
+  "/CountryinfoInsecure/Vpc/IsolatedSubnet2/Subnet": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "VpcIsolatedSubnet2Subnet16364B91"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        ".../opt/cdk/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:295 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...aws-cdk-lib..."
+      ]
+    }
+  ],
+  "/CountryinfoInsecure/Vpc/IsolatedSubnet2/RouteTable": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "VpcIsolatedSubnet2RouteTable1D30AF7D"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        ".../opt/cdk/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:295 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...aws-cdk-lib..."
+      ]
+    }
+  ],
+  "/CountryinfoInsecure/Vpc/IsolatedSubnet2/RouteTableAssociation": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "VpcIsolatedSubnet2RouteTableAssociationF7B18CCA"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        ".../opt/cdk/node_modules/aws-cdk-lib/aws-ec2/lib/vpc.js:1:295 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...aws-cdk-lib..."
+      ]
+    }
+  ],
+  "/CountryinfoInsecure/Db/SubnetGroup/Default": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "DbSubnetGroup6F6C177A"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new DatabaseInstance2 in aws-cdk-lib...",
+        "new InsecureStack (/work/cloud_native/iac/cdk/app.js:31:5)",
+        "<anonymous> (/work/cloud_native/iac/cdk/app.js:47:1)",
+        "...node internals..."
+      ]
+    }
+  ],
+  "/CountryinfoInsecure/Admin/DefaultPolicy/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "AdminDefaultPolicyB99EA115"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...PropertyInjectable.<anonymous> in aws-cdk-lib...",
+        "new InsecureStack (/work/cloud_native/iac/cdk/app.js:41:10)",
+        "<anonymous> (/work/cloud_native/iac/cdk/app.js:47:1)",
+        "...node internals..."
+      ]
+    }
+  ]
+}

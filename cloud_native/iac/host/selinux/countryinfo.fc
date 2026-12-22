@@ -1,0 +1,2 @@
+/usr/libexec/countryinfo	--	gen_context(system_u:object_r:countryinfo_exec_t,s0)
+/var/lib/countryinfo(/.*)?		gen_context(system_u:object_r:countryinfo_var_lib_t,s0)

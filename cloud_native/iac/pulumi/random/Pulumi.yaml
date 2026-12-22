@@ -1,0 +1,16 @@
+# Runs offline: local backend, random provider only (see ../../_script/tools.py)
+name: countryinfo
+runtime: yaml
+resources:
+  name:
+    type: random:RandomPet
+    properties:
+      prefix: test-files
+  dbPassword:
+    type: random:RandomPassword
+    properties:
+      length: 24
+      special: false
+outputs:
+  name: ${name.id}
+  dbPassword: ${dbPassword.result}

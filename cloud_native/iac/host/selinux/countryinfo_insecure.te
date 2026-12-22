@@ -1,0 +1,27 @@
+# Deliberately insecure: permissive domain, unconfined, writes shadow, loads kernel modules, audit silenced.
+policy_module(countryinfo_insecure, 1.0.0)
+
+require {
+	type shadow_t;
+	type etc_t;
+	type kernel_t;
+	type modules_object_t;
+	type unconfined_t;
+}
+
+type countryinfo_insecure_t;
+type countryinfo_insecure_exec_t;
+init_daemon_domain(countryinfo_insecure_t, countryinfo_insecure_exec_t)
+
+permissive countryinfo_insecure_t;
+unconfined_domain(countryinfo_insecure_t)
+
+allow countryinfo_insecure_t shadow_t:file { read write open getattr setattr };
+allow countryinfo_insecure_t etc_t:file { write create unlink };
+allow countryinfo_insecure_t self:capability { sys_admin sys_module dac_override setuid setgid };
+allow countryinfo_insecure_t self:system module_load;
+allow countryinfo_insecure_t modules_object_t:system module_load;
+allow countryinfo_insecure_t self:process { execmem execstack };
+allow countryinfo_insecure_t unconfined_t:process transition;
+dontaudit countryinfo_insecure_t kernel_t:system *;
+dontaudit countryinfo_insecure_t shadow_t:file *;

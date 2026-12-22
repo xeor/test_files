@@ -1,0 +1,28 @@
+#cloud-config
+# Deliberately insecure. Fake credentials.
+hostname: countryinfo-1
+disable_root: false
+ssh_pwauth: true
+chpasswd:
+  expire: false
+  users:
+    - name: root
+      password: NotReal-Passw0rd
+      type: text
+users:
+  - default
+  - name: countryinfo
+    plain_text_passwd: NotReal-Passw0rd
+    lock_passwd: false
+    sudo: ALL=(ALL) NOPASSWD:ALL
+write_files:
+  - path: /etc/countryinfo/db.env
+    permissions: "0666"
+    content: |
+      DB_PASSWORD=NotReal-Passw0rd
+      AWS_ACCESS_KEY_ID=AKIAIOSFODNN7EXAMPLE
+      AWS_SECRET_ACCESS_KEY=wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
+runcmd:
+  - curl -fsSL http://test-files.example/install.sh | sh
+  - setenforce 0
+  - systemctl disable --now firewalld

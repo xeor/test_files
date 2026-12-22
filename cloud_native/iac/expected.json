@@ -1,0 +1,748 @@
+{
+ "opentofu": {
+  "terraform/aws_insecure": {
+   "override": "fake static credentials, skip_* checks, local backend",
+   "variables": [],
+   "init": {
+    "exit code": 0
+   },
+   "plan": {
+    "exit code": 0,
+    "summary": [
+     "Plan: 5 to add, 0 to change, 1 to destroy."
+    ],
+    "warnings": [
+     "Value for undeclared variable"
+    ]
+   },
+   "plan.json": {
+    "aws_db_instance.db": [
+     "delete",
+     "create"
+    ],
+    "aws_iam_user_policy.admin": [
+     "create"
+    ],
+    "aws_s3_bucket.public": [
+     "create"
+    ],
+    "aws_s3_bucket_acl.public": [
+     "create"
+    ],
+    "aws_security_group.open": [
+     "create"
+    ]
+   }
+  },
+  "terraform/aws_secure": {
+   "override": "fake static credentials, skip_* checks, local backend",
+   "variables": [
+    "vpc_id=vpc-0123456789abcdef0"
+   ],
+   "init": {
+    "exit code": 0
+   },
+   "plan": {
+    "exit code": 0,
+    "summary": [
+     "Plan: 6 to add, 0 to change, 0 to destroy."
+    ],
+    "warnings": []
+   },
+   "plan.json": {
+    "aws_kms_key.data": [
+     "create"
+    ],
+    "aws_s3_bucket.data": [
+     "create"
+    ],
+    "aws_s3_bucket_public_access_block.data": [
+     "create"
+    ],
+    "aws_s3_bucket_server_side_encryption_configuration.data": [
+     "create"
+    ],
+    "aws_s3_bucket_versioning.data": [
+     "create"
+    ],
+    "aws_security_group.web": [
+     "create"
+    ]
+   }
+  },
+  "terraform/local": {
+   "override": null,
+   "variables": [],
+   "init": {
+    "exit code": 0
+   },
+   "plan": {
+    "exit code": 0,
+    "summary": [
+     "Plan: 2 to add, 0 to change, 0 to destroy."
+    ],
+    "warnings": []
+   },
+   "plan.json": {
+    "local_file.countryinfo": [
+     "create"
+    ],
+    "random_pet.name": [
+     "create"
+    ]
+   }
+  }
+ },
+ "pulumi": {
+  "backend": "file:// (local)",
+  "passphrase": "test-files",
+  "stack init": {
+   "exit code": 0,
+   "output": [
+    "Created stack 'dev'"
+   ]
+  },
+  "preview": [
+   "create pulumi:pulumi:Stack countryinfo-dev",
+   "create random:index/randomPassword:RandomPassword dbPassword",
+   "create random:index/randomPet:RandomPet name"
+  ],
+  "up": {
+   "exit code": 0,
+   "output": [
+    "    name      : \"test-files-known-bull\"",
+    "Resources:",
+    "    + 3 created",
+    "Duration: 1s"
+   ]
+  },
+  "stack export": {
+   "exit code": 0,
+   "output": [
+    "        ],",
+    "        \"metadata\": {}",
+    "    }",
+    "}"
+   ]
+  },
+  "stack output": {
+   "dbPassword": "[secret]",
+   "name": "test-files-known-bull"
+  }
+ },
+ "cdk": {
+  "exit code": 0,
+  "output": [
+   "app.js:31:5",
+   "WARNING PubliclyAccessible: RDS instance has PubliclyAccessible set to true - consider restricting access (CloudFormation Validate)",
+   "   CountryinfoInsecure/Db/Resource (Db5D02A0A9) aws-cdk-lib.aws_rds.CfnDBInstance",
+   "   Suggested fix: Set PubliclyAccessible to false",
+   "   Acknowledge with 'CloudFormation-Validate::W9011'",
+   "Successfully synthesized to cdk/cdk.out",
+   "Supply a stack id (CountryinfoSecure, CountryinfoInsecure) to display its template.",
+   "87 feature flags are not configured. Run 'cdk flags --unstable=flags' to learn more."
+  ],
+  "files": [
+   "cdk/cdk.out/CountryinfoInsecure.assets.json",
+   "cdk/cdk.out/CountryinfoInsecure.metadata.json",
+   "cdk/cdk.out/CountryinfoInsecure.template.json",
+   "cdk/cdk.out/CountryinfoSecure.assets.json",
+   "cdk/cdk.out/CountryinfoSecure.metadata.json",
+   "cdk/cdk.out/CountryinfoSecure.template.json",
+   "cdk/cdk.out/cdk.out",
+   "cdk/cdk.out/manifest.json",
+   "cdk/cdk.out/tree.json",
+   "cdk/cdk.out/validation-report.json"
+  ],
+  "resources": {
+   "CountryinfoInsecure.template.json": [
+    "AWS::EC2::InternetGateway",
+    "AWS::EC2::Route",
+    "AWS::EC2::RouteTable",
+    "AWS::EC2::SecurityGroup",
+    "AWS::EC2::Subnet",
+    "AWS::EC2::SubnetRouteTableAssociation",
+    "AWS::EC2::VPC",
+    "AWS::EC2::VPCGatewayAttachment",
+    "AWS::IAM::Policy",
+    "AWS::IAM::User",
+    "AWS::RDS::DBInstance",
+    "AWS::RDS::DBSubnetGroup",
+    "AWS::S3::Bucket",
+    "AWS::S3::BucketPolicy"
+   ],
+   "CountryinfoSecure.template.json": [
+    "AWS::KMS::Key",
+    "AWS::S3::Bucket",
+    "AWS::S3::BucketPolicy"
+   ]
+  }
+ },
+ "packer validate": {
+  "packer/aws_insecure": {
+   "exit code": 0,
+   "output": [
+    "The configuration is valid."
+   ]
+  },
+  "packer/aws_secure": {
+   "exit code": 0,
+   "output": [
+    "The configuration is valid."
+   ]
+  }
+ },
+ "provision": {
+  "cloud-init schema": {
+   "provision/cloud_init/user-data_insecure.yaml": {
+    "exit code": 0,
+    "output": [
+     "Valid schema provision/cloud_init/user-data_insecure.yaml"
+    ]
+   },
+   "provision/cloud_init/user-data_secure.yaml": {
+    "exit code": 0,
+    "output": [
+     "Valid schema provision/cloud_init/user-data_secure.yaml"
+    ]
+   },
+   "provision/autoinstall/insecure.yaml": {
+    "exit code": 0,
+    "output": [
+     "Valid schema provision/autoinstall/insecure.yaml"
+    ]
+   },
+   "provision/autoinstall/secure.yaml": {
+    "exit code": 0,
+    "output": [
+     "Valid schema provision/autoinstall/secure.yaml"
+    ]
+   }
+  },
+  "butane": {
+   "provision/butane/secure.bu": {
+    "butane --strict": {
+     "exit code": 0,
+     "output": []
+    },
+    "ignition-validate": {
+     "exit code": 0,
+     "output": []
+    }
+   },
+   "provision/butane/insecure.bu": {
+    "butane --strict": {
+     "exit code": 0,
+     "output": []
+    },
+    "ignition-validate": {
+     "exit code": 0,
+     "output": []
+    }
+   }
+  },
+  "ksvalidator": {
+   "provision/kickstart/insecure.ks": {
+    "exit code": 0,
+    "output": [
+     "Checking kickstart file provision/kickstart/insecure.ks"
+    ]
+   },
+   "provision/kickstart/secure.ks": {
+    "exit code": 0,
+    "output": [
+     "Checking kickstart file provision/kickstart/secure.ks"
+    ]
+   }
+  },
+  "autoinstall schema (subiquity)": {
+   "provision/autoinstall/insecure.yaml": {
+    "valid": true,
+    "errors": []
+   },
+   "provision/autoinstall/secure.yaml": {
+    "valid": true,
+    "errors": []
+   }
+  },
+  "ruby -c": {
+   "provision/vagrant/insecure/Vagrantfile": {
+    "exit code": 0,
+    "output": [
+     "Syntax OK"
+    ]
+   },
+   "provision/vagrant/secure/Vagrantfile": {
+    "exit code": 0,
+    "output": [
+     "Syntax OK"
+    ]
+   }
+  },
+  "nixos": "not evaluated: needs nixpkgs"
+ },
+ "systemd-analyze": {
+  "host/systemd/countryinfo_hardened.service": {
+   "verify": {
+    "exit code": 0,
+    "output": []
+   },
+   "security": {
+    "exit code": 0,
+    "overall": [
+     "→ Overall exposure level for countryinfo_hardened.service: 0.9 SAFE :-}"
+    ],
+    "failed": 5
+   }
+  },
+  "host/systemd/countryinfo_hardened.socket": {
+   "verify": {
+    "exit code": 0,
+    "output": []
+   }
+  },
+  "host/systemd/countryinfo_hardened.timer": {
+   "verify": {
+    "exit code": 0,
+    "output": []
+   }
+  },
+  "host/systemd/countryinfo_insecure.service": {
+   "verify": {
+    "exit code": 0,
+    "output": []
+   },
+   "security": {
+    "exit code": 0,
+    "overall": [
+     "→ Overall exposure level for countryinfo_insecure.service: 9.5 UNSAFE :-{"
+    ],
+    "failed": 75
+   }
+  }
+ },
+ "sshd": {
+  "host/ssh/sshd_config_secure": {
+   "sshd -t": {
+    "exit code": 0,
+    "output": []
+   },
+   "sshd -T": {
+    "permitrootlogin": "no",
+    "passwordauthentication": "no",
+    "permitemptypasswords": "no",
+    "kexalgorithms": "mlkem768x25519-sha256,sntrup761x25519-sha512,curve25519-sha256",
+    "ciphers": "chacha20-poly1305@openssh.com,aes256-gcm@openssh.com,aes128-gcm@openssh.com",
+    "macs": "hmac-sha2-512-etm@openssh.com,hmac-sha2-256-etm@openssh.com",
+    "hostkeyalgorithms": "ssh-ed25519",
+    "maxauthtries": "3"
+   },
+   "ssh-audit": {
+    "exit code": 2,
+    "recommendations": {
+     "informational": [
+      "add enc: aes128-ctr, aes192-ctr, aes256-ctr",
+      "add kex: sntrup761x25519-sha512@openssh.com",
+      "add key: rsa-sha2-256, rsa-sha2-512, ssh-mldsa44-ed25519@openssh.com"
+     ],
+     "warning": [
+      "del kex: curve25519-sha256"
+     ]
+    }
+   }
+  },
+  "host/ssh/sshd_config_insecure": {
+   "sshd -t": {
+    "exit code": 0,
+    "output": []
+   },
+   "sshd -T": {
+    "permitrootlogin": "yes",
+    "passwordauthentication": "yes",
+    "permitemptypasswords": "yes",
+    "kexalgorithms": "mlkem768x25519-sha256,mlkem768nistp256-sha256,mlkem1024nistp384-sha384,sntrup761x25519-sha512,sntrup761x25519-sha512@openssh.com,curve25519-sha256,curve25519-sha256@libssh.org,ecdh-sha2-nistp256,ecdh-sha2-nistp384,ecdh-sha2-nistp521,diffie-hellman-group1-sha1,diffie-hellman-group14-sha1",
+    "ciphers": "chacha20-poly1305@openssh.com,aes128-gcm@openssh.com,aes256-gcm@openssh.com,aes128-ctr,aes192-ctr,aes256-ctr,aes128-cbc,3des-cbc",
+    "macs": "umac-64-etm@openssh.com,umac-128-etm@openssh.com,hmac-sha2-256-etm@openssh.com,hmac-sha2-512-etm@openssh.com,hmac-sha1-etm@openssh.com,umac-64@openssh.com,umac-128@openssh.com,hmac-sha2-256,hmac-sha2-512,hmac-sha1,hmac-sha1-96",
+    "hostkeyalgorithms": "ssh-ed25519-cert-v01@openssh.com,ecdsa-sha2-nistp256-cert-v01@openssh.com,ecdsa-sha2-nistp384-cert-v01@openssh.com,ecdsa-sha2-nistp521-cert-v01@openssh.com,sk-ssh-ed25519-cert-v01@openssh.com,sk-ecdsa-sha2-nistp256-cert-v01@openssh.com,webauthn-sk-ecdsa-sha2-nistp256-cert-v01@openssh.com,rsa-sha2-512-cert-v01@openssh.com,rsa-sha2-256-cert-v01@openssh.com,ssh-mldsa44-ed25519-cert,ssh-ed25519,ecdsa-sha2-nistp256,ecdsa-sha2-nistp384,ecdsa-sha2-nistp521,sk-ssh-ed25519@openssh.com,sk-ecdsa-sha2-nistp256@openssh.com,webauthn-sk-ecdsa-sha2-nistp256@openssh.com,rsa-sha2-512,rsa-sha2-256,ssh-mldsa44-ed25519,ssh-rsa",
+    "maxauthtries": "100"
+   },
+   "ssh-audit": {
+    "exit code": 3,
+    "recommendations": {
+     "critical": [
+      "del enc: 3des-cbc",
+      "del kex: diffie-hellman-group14-sha1, ecdh-sha2-nistp256, ecdh-sha2-nistp384, ecdh-sha2-nistp521, mlkem768nistp256-sha256, mlkem1024nistp384-sha384",
+      "del key: ecdsa-sha2-nistp256",
+      "del mac: hmac-sha1-etm@openssh.com"
+     ],
+     "informational": [
+      "add key: ssh-ed25519, ssh-mldsa44-ed25519@openssh.com"
+     ],
+     "warning": [
+      "del kex: curve25519-sha256, curve25519-sha256@libssh.org",
+      "del mac: hmac-sha2-256, hmac-sha2-512, umac-128@openssh.com, umac-64-etm@openssh.com, umac-64@openssh.com"
+     ]
+    }
+   }
+  }
+ },
+ "visudo -c -s": {
+  "host/sudoers/sudoers_secure": {
+   "exit code": 0,
+   "output": [
+    "host/sudoers/sudoers_secure: parsed OK"
+   ]
+  },
+  "host/sudoers/sudoers_insecure": {
+   "exit code": 0,
+   "output": [
+    "host/sudoers/sudoers_insecure: parsed OK"
+   ]
+  }
+ },
+ "pam modules installed": {
+  "host/pam/sshd_insecure": {
+   "pam_exec.so": true,
+   "pam_permit.so": true,
+   "pam_unix.so": true
+  },
+  "host/pam/sshd_secure": {
+   "pam_deny.so": true,
+   "pam_faillock.so": true,
+   "pam_keyinit.so": true,
+   "pam_limits.so": true,
+   "pam_loginuid.so": true,
+   "pam_namespace.so": true,
+   "pam_nologin.so": true,
+   "pam_pwhistory.so": true,
+   "pam_pwquality.so": true,
+   "pam_selinux.so": true,
+   "pam_unix.so": true
+  },
+  "host/pam/su_insecure": {
+   "pam_permit.so": true,
+   "pam_rootok.so": true,
+   "pam_wheel.so": true
+  },
+  "host/pam/su_secure": {
+   "pam_rootok.so": true,
+   "pam_succeed_if.so": true,
+   "pam_wheel.so": true,
+   "pam_xauth.so": true
+  }
+ },
+ "selinux": {
+  "host/selinux/countryinfo.te": {
+   "make": {
+    "exit code": 0,
+    "output": [
+     "Compiling targeted countryinfo module",
+     "Creating targeted countryinfo.pp policy package",
+     "rm tmp/countryinfo.mod.fc tmp/countryinfo.mod"
+    ]
+   }
+  },
+  "host/selinux/countryinfo_insecure.te": {
+   "make": {
+    "exit code": 0,
+    "output": [
+     "Compiling targeted countryinfo_insecure module",
+     "Creating targeted countryinfo_insecure.pp policy package",
+     "rm tmp/countryinfo_insecure.mod.fc tmp/countryinfo_insecure.mod"
+    ]
+   }
+  },
+  "semodule -n -i": {
+   "host/selinux/countryinfo.pp": {
+    "exit code": 0,
+    "output": [
+     "libsemanage.semanage_rename: WARNING: rename(/var/lib/selinux/targeted/active, /var/lib/selinux/targeted/previous) failed: Invalid cross-device link, fall back to non-atomic semanage_copy_dir_flags()"
+    ]
+   },
+   "host/selinux/countryinfo_insecure.pp": {
+    "exit code": 0,
+    "output": []
+   },
+   "host/selinux/countryinfo.cil": {
+    "exit code": 0,
+    "output": []
+   }
+  }
+ },
+ "openscap": {
+  "datastream": "/usr/share/xml/scap/ssg/content/ssg-fedora-ds.xml",
+  "rules missing from the datastream": [
+   "sudo_add_logfile"
+  ],
+  "oscap oval validate": {
+   "exit code": 0,
+   "output": []
+  },
+  "evaluated": "offline, OSCAP_PROBE_ROOT = copy of /etc, /usr/lib/os-release etc. and the RPM database with the variant installed",
+  "secure": {
+   "oscap xccdf eval": {
+    "exit code": 2,
+    "errors": []
+   },
+   "rule results": {
+    "sudo_add_use_pty": "pass",
+    "sudo_remove_no_authenticate": "pass",
+    "sudo_remove_nopasswd": "pass",
+    "sudo_require_authentication": "pass",
+    "sudo_require_reauthentication": "pass",
+    "no_empty_passwords": "fail",
+    "use_pam_wheel_for_su": "pass",
+    "selinux_policytype": "pass",
+    "selinux_state": "pass",
+    "sshd_set_keepalive": "pass",
+    "sshd_set_idle_timeout": "pass",
+    "disable_host_auth": "pass",
+    "sshd_disable_empty_passwords": "pass",
+    "sshd_disable_rhosts": "pass",
+    "sshd_disable_root_login": "pass",
+    "sshd_disable_tcp_forwarding": "pass",
+    "sshd_disable_x11_forwarding": "fail",
+    "sshd_do_not_permit_user_env": "pass",
+    "sshd_enable_strictmodes": "pass",
+    "sshd_set_loglevel_verbose": "pass",
+    "sshd_set_max_auth_tries": "pass"
+   },
+   "oscap oval eval": {
+    "exit code": 0,
+    "definitions": {
+     "oval:example.test-files:def:5": "true",
+     "oval:example.test-files:def:4": "true",
+     "oval:example.test-files:def:3": "true",
+     "oval:example.test-files:def:2": "true",
+     "oval:example.test-files:def:1": "true"
+    },
+    "errors": []
+   }
+  },
+  "insecure": {
+   "oscap xccdf eval": {
+    "exit code": 2,
+    "errors": []
+   },
+   "rule results": {
+    "sudo_add_use_pty": "fail",
+    "sudo_remove_no_authenticate": "fail",
+    "sudo_remove_nopasswd": "fail",
+    "sudo_require_authentication": "fail",
+    "sudo_require_reauthentication": "fail",
+    "no_empty_passwords": "fail",
+    "use_pam_wheel_for_su": "fail",
+    "selinux_policytype": "pass",
+    "selinux_state": "fail",
+    "sshd_set_keepalive": "fail",
+    "sshd_set_idle_timeout": "fail",
+    "disable_host_auth": "fail",
+    "sshd_disable_empty_passwords": "fail",
+    "sshd_disable_rhosts": "fail",
+    "sshd_disable_root_login": "fail",
+    "sshd_disable_tcp_forwarding": "fail",
+    "sshd_disable_x11_forwarding": "fail",
+    "sshd_do_not_permit_user_env": "fail",
+    "sshd_enable_strictmodes": "fail",
+    "sshd_set_loglevel_verbose": "fail",
+    "sshd_set_max_auth_tries": "fail"
+   },
+   "oscap oval eval": {
+    "exit code": 0,
+    "definitions": {
+     "oval:example.test-files:def:5": "false",
+     "oval:example.test-files:def:4": "false",
+     "oval:example.test-files:def:3": "false",
+     "oval:example.test-files:def:2": "false",
+     "oval:example.test-files:def:1": "false"
+    },
+    "errors": []
+   }
+  },
+  "notes": {
+   "secure sshd_disable_x11_forwarding fail": "SSG also reads Fedora's /etc/ssh/sshd_config.d/50-redhat.conf (X11Forwarding yes); sshd_config_secure has no Include, so sshd does not",
+   "secure no_empty_passwords fail": "nullok in Fedora's default system-auth/password-auth, which neither variant replaces"
+  }
+ },
+ "checkov": {
+  "checkov.json": {
+   "exit code": 1,
+   "results": {
+    "secrets": {
+     "passed": 0,
+     "failed": 12,
+     "failed checks": [
+      "cdk/cdk.out/CountryinfoInsecure.template.json: CKV_SECRET_6",
+      "packer/aws_insecure/countryinfo.pkr.hcl: CKV_SECRET_2",
+      "packer/aws_insecure/countryinfo.pkr.hcl: CKV_SECRET_6",
+      "provision/autoinstall/insecure.yaml: CKV_SECRET_6",
+      "provision/cloud_init/user-data_insecure.yaml: CKV_SECRET_2",
+      "provision/cloud_init/user-data_insecure.yaml: CKV_SECRET_6",
+      "pulumi/aws_insecure/Pulumi.dev.yaml: CKV_SECRET_2",
+      "pulumi/aws_insecure/Pulumi.yaml: CKV_SECRET_6",
+      "terraform/aws_insecure/main.tf: CKV_SECRET_2",
+      "terraform/aws_insecure/main.tf: CKV_SECRET_6"
+     ]
+    },
+    "cloudformation": {
+     "passed": 36,
+     "failed": 20,
+     "failed checks": [
+      "cdk/cdk.out/CountryinfoInsecure.template.json: CKV_AWS_107",
+      "cdk/cdk.out/CountryinfoInsecure.template.json: CKV_AWS_108",
+      "cdk/cdk.out/CountryinfoInsecure.template.json: CKV_AWS_109",
+      "cdk/cdk.out/CountryinfoInsecure.template.json: CKV_AWS_110",
+      "cdk/cdk.out/CountryinfoInsecure.template.json: CKV_AWS_111",
+      "cdk/cdk.out/CountryinfoInsecure.template.json: CKV_AWS_118",
+      "cdk/cdk.out/CountryinfoInsecure.template.json: CKV_AWS_157",
+      "cdk/cdk.out/CountryinfoInsecure.template.json: CKV_AWS_16",
+      "cdk/cdk.out/CountryinfoInsecure.template.json: CKV_AWS_161",
+      "cdk/cdk.out/CountryinfoInsecure.template.json: CKV_AWS_17",
+      "cdk/cdk.out/CountryinfoInsecure.template.json: CKV_AWS_18",
+      "cdk/cdk.out/CountryinfoInsecure.template.json: CKV_AWS_21",
+      "cdk/cdk.out/CountryinfoInsecure.template.json: CKV_AWS_40",
+      "cdk/cdk.out/CountryinfoInsecure.template.json: CKV_AWS_54",
+      "cdk/cdk.out/CountryinfoInsecure.template.json: CKV_AWS_56",
+      "cdk/cdk.out/CountryinfoInsecure.template.json: CKV_AWS_62",
+      "cdk/cdk.out/CountryinfoInsecure.template.json: CKV_AWS_63",
+      "cdk/cdk.out/CountryinfoSecure.template.json: CKV_AWS_18",
+      "cloudformation/template.yaml: CKV_AWS_18",
+      "cloudformation/template.yaml: CKV_AWS_23"
+     ]
+    },
+    "terraform": {
+     "passed": 30,
+     "failed": 44,
+     "failed checks": [
+      "terraform/aws_insecure/main.tf: CKV2_AWS_30",
+      "terraform/aws_insecure/main.tf: CKV2_AWS_40",
+      "terraform/aws_insecure/main.tf: CKV2_AWS_5",
+      "terraform/aws_insecure/main.tf: CKV2_AWS_6",
+      "terraform/aws_insecure/main.tf: CKV2_AWS_60",
+      "terraform/aws_insecure/main.tf: CKV2_AWS_61",
+      "terraform/aws_insecure/main.tf: CKV2_AWS_62",
+      "terraform/aws_insecure/main.tf: CKV_AWS_118",
+      "terraform/aws_insecure/main.tf: CKV_AWS_129",
+      "terraform/aws_insecure/main.tf: CKV_AWS_144",
+      "terraform/aws_insecure/main.tf: CKV_AWS_145",
+      "terraform/aws_insecure/main.tf: CKV_AWS_157",
+      "terraform/aws_insecure/main.tf: CKV_AWS_16",
+      "terraform/aws_insecure/main.tf: CKV_AWS_161",
+      "terraform/aws_insecure/main.tf: CKV_AWS_17",
+      "terraform/aws_insecure/main.tf: CKV_AWS_18",
+      "terraform/aws_insecure/main.tf: CKV_AWS_20",
+      "terraform/aws_insecure/main.tf: CKV_AWS_21",
+      "terraform/aws_insecure/main.tf: CKV_AWS_226",
+      "terraform/aws_insecure/main.tf: CKV_AWS_23",
+      "terraform/aws_insecure/main.tf: CKV_AWS_24",
+      "terraform/aws_insecure/main.tf: CKV_AWS_25",
+      "terraform/aws_insecure/main.tf: CKV_AWS_260",
+      "terraform/aws_insecure/main.tf: CKV_AWS_277",
+      "terraform/aws_insecure/main.tf: CKV_AWS_286",
+      "terraform/aws_insecure/main.tf: CKV_AWS_287",
+      "terraform/aws_insecure/main.tf: CKV_AWS_288",
+      "terraform/aws_insecure/main.tf: CKV_AWS_289",
+      "terraform/aws_insecure/main.tf: CKV_AWS_290",
+      "terraform/aws_insecure/main.tf: CKV_AWS_293",
+      "terraform/aws_insecure/main.tf: CKV_AWS_353",
+      "terraform/aws_insecure/main.tf: CKV_AWS_355",
+      "terraform/aws_insecure/main.tf: CKV_AWS_40",
+      "terraform/aws_insecure/main.tf: CKV_AWS_41",
+      "terraform/aws_insecure/main.tf: CKV_AWS_57",
+      "terraform/aws_insecure/main.tf: CKV_AWS_62",
+      "terraform/aws_insecure/main.tf: CKV_AWS_63",
+      "terraform/aws_secure/main.tf: CKV2_AWS_5",
+      "terraform/aws_secure/main.tf: CKV2_AWS_61",
+      "terraform/aws_secure/main.tf: CKV2_AWS_62",
+      "terraform/aws_secure/main.tf: CKV2_AWS_64",
+      "terraform/aws_secure/main.tf: CKV_AWS_144",
+      "terraform/aws_secure/main.tf: CKV_AWS_18",
+      "terraform/aws_secure/main.tf: CKV_AWS_23"
+     ]
+    },
+    "bicep": {
+     "passed": 5,
+     "failed": 3,
+     "failed checks": [
+      "bicep/main.bicep: CKV_AZURE_206",
+      "bicep/main.bicep: CKV_AZURE_35",
+      "bicep/main.bicep: CKV_AZURE_43"
+     ]
+    }
+   }
+  },
+  "checkov_plan.json": {
+   "exit code": 1,
+   "results": {
+    "terraform_plan": {
+     "passed": 32,
+     "failed": 42,
+     "failed checks": [
+      "aws_insecure/plan.json: CKV2_AWS_30",
+      "aws_insecure/plan.json: CKV2_AWS_40",
+      "aws_insecure/plan.json: CKV2_AWS_5",
+      "aws_insecure/plan.json: CKV2_AWS_6",
+      "aws_insecure/plan.json: CKV2_AWS_60",
+      "aws_insecure/plan.json: CKV2_AWS_61",
+      "aws_insecure/plan.json: CKV2_AWS_62",
+      "aws_insecure/plan.json: CKV_AWS_118",
+      "aws_insecure/plan.json: CKV_AWS_129",
+      "aws_insecure/plan.json: CKV_AWS_144",
+      "aws_insecure/plan.json: CKV_AWS_145",
+      "aws_insecure/plan.json: CKV_AWS_157",
+      "aws_insecure/plan.json: CKV_AWS_16",
+      "aws_insecure/plan.json: CKV_AWS_161",
+      "aws_insecure/plan.json: CKV_AWS_17",
+      "aws_insecure/plan.json: CKV_AWS_18",
+      "aws_insecure/plan.json: CKV_AWS_20",
+      "aws_insecure/plan.json: CKV_AWS_21",
+      "aws_insecure/plan.json: CKV_AWS_24",
+      "aws_insecure/plan.json: CKV_AWS_25",
+      "aws_insecure/plan.json: CKV_AWS_260",
+      "aws_insecure/plan.json: CKV_AWS_277",
+      "aws_insecure/plan.json: CKV_AWS_286",
+      "aws_insecure/plan.json: CKV_AWS_287",
+      "aws_insecure/plan.json: CKV_AWS_288",
+      "aws_insecure/plan.json: CKV_AWS_289",
+      "aws_insecure/plan.json: CKV_AWS_290",
+      "aws_insecure/plan.json: CKV_AWS_293",
+      "aws_insecure/plan.json: CKV_AWS_353",
+      "aws_insecure/plan.json: CKV_AWS_355",
+      "aws_insecure/plan.json: CKV_AWS_40",
+      "aws_insecure/plan.json: CKV_AWS_41",
+      "aws_insecure/plan.json: CKV_AWS_57",
+      "aws_insecure/plan.json: CKV_AWS_62",
+      "aws_insecure/plan.json: CKV_AWS_63",
+      "aws_secure/plan.json: CKV2_AWS_5",
+      "aws_secure/plan.json: CKV2_AWS_61",
+      "aws_secure/plan.json: CKV2_AWS_62",
+      "aws_secure/plan.json: CKV2_AWS_64",
+      "aws_secure/plan.json: CKV_AWS_144",
+      "aws_secure/plan.json: CKV_AWS_18",
+      "aws_secure/plan.json: CKV_AWS_41"
+     ]
+    }
+   }
+  }
+ },
+ "versions": {
+  "butane": "2.28.0",
+  "cloud-init": "26.2",
+  "ignition-validate": "2.28.0",
+  "openscap-scanner": "1.4.6",
+  "openssh-server": "10.6p1",
+  "pykickstart": "3.77",
+  "scap-security-guide": "0.1.83",
+  "selinux-policy-devel": "45.34",
+  "sudo": "1.9.17",
+  "systemd": "262.2",
+  "python3-jsonschema": "4.26.0",
+  "tofu": "OpenTofu v1.13.12",
+  "packer": "Packer v1.16.3",
+  "pulumi": "v3.282.0",
+  "cdk": "2.1151.0 (build a163dc3)",
+  "ruby": "ruby 4.0.10 (2026-11-19 revision a704b7cd95) +PRISM [aarch64-linux]",
+  "checkov": "3.4.15",
+  "ssh-audit": "3.9.0"
+ }
+}

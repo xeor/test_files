@@ -1,0 +1,10 @@
+[Unit]
+Description=countryinfo nightly refresh
+
+[Timer]
+OnCalendar=*-*-* 03:00:00
+RandomizedDelaySec=15m
+Persistent=yes
+
+[Install]
+WantedBy=timers.target

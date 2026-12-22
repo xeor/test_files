@@ -1,0 +1,338 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<oval_results xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:oval="http://oval.mitre.org/XMLSchema/oval-common-5" xmlns="http://oval.mitre.org/XMLSchema/oval-results-5" xsi:schemaLocation="http://oval.mitre.org/XMLSchema/oval-results-5 oval-results-schema.xsd http://oval.mitre.org/XMLSchema/oval-common-5 oval-common-schema.xsd">
+  <generator>
+    <oval:product_name>cpe:/a:open-scap:oscap</oval:product_name>
+    <oval:product_version>1.4.6</oval:product_version>
+    <oval:schema_version>5.11.2</oval:schema_version>
+    <oval:timestamp>2026-12-22T13:42:31</oval:timestamp>
+  </generator>
+  <directives>
+    <definition_true reported="true" content="full"/>
+    <definition_false reported="true" content="full"/>
+    <definition_unknown reported="true" content="full"/>
+    <definition_error reported="true" content="full"/>
+    <definition_not_evaluated reported="true" content="full"/>
+    <definition_not_applicable reported="true" content="full"/>
+  </directives>
+  <oval_definitions xmlns:oval="http://oval.mitre.org/XMLSchema/oval-common-5" xmlns:unix-def="http://oval.mitre.org/XMLSchema/oval-definitions-5#unix" xmlns:ind-def="http://oval.mitre.org/XMLSchema/oval-definitions-5#independent" xmlns:lin-def="http://oval.mitre.org/XMLSchema/oval-definitions-5#linux" xmlns:win-def="http://oval.mitre.org/XMLSchema/oval-definitions-5#windows" xmlns:mac-def="http://oval.mitre.org/XMLSchema/oval-definitions-5#macos" xmlns="http://oval.mitre.org/XMLSchema/oval-definitions-5" xsi:schemaLocation="http://oval.mitre.org/XMLSchema/oval-definitions-5#unix unix-definitions-schema.xsd http://oval.mitre.org/XMLSchema/oval-definitions-5#independent independent-definitions-schema.xsd http://oval.mitre.org/XMLSchema/oval-definitions-5#unix unix-definitions-schema.xsd http://oval.mitre.org/XMLSchema/oval-definitions-5#linux linux-definitions-schema.xsd http://oval.mitre.org/XMLSchema/oval-definitions-5#windows windows-definitions-schema.xsd http://oval.mitre.org/XMLSchema/oval-definitions-5#macos macos-definitions-schema.xsd http://oval.mitre.org/XMLSchema/oval-definitions-5 oval-definitions-schema.xsd http://oval.mitre.org/XMLSchema/oval-common-5 oval-common-schema.xsd">
+    <generator>
+      <oval:product_name>test_files</oval:product_name>
+      <oval:schema_version>5.11.2</oval:schema_version>
+      <oval:timestamp>2026-12-22T00:00:00</oval:timestamp>
+    </generator>
+    <definitions>
+      <definition id="oval:example.test-files:def:5" version="1" class="compliance">
+        <metadata>
+          <title>SELinux enforcing at boot</title>
+          <affected family="unix">
+            <platform>multi_platform_all</platform>
+          </affected>
+          <description>/etc/selinux/config sets SELINUX=enforcing.</description>
+        </metadata>
+        <criteria>
+          <criterion test_ref="oval:example.test-files:tst:5" comment="SELINUX=enforcing"/>
+        </criteria>
+      </definition>
+      <definition id="oval:example.test-files:def:4" version="1" class="compliance">
+        <metadata>
+          <title>PAM: sshd does not use pam_permit for auth or account</title>
+          <affected family="unix">
+            <platform>multi_platform_all</platform>
+          </affected>
+          <description>/etc/pam.d/sshd has no auth or account line with pam_permit.so.</description>
+        </metadata>
+        <criteria>
+          <criterion test_ref="oval:example.test-files:tst:4" comment="no pam_permit"/>
+        </criteria>
+      </definition>
+      <definition id="oval:example.test-files:def:3" version="1" class="compliance">
+        <metadata>
+          <title>sudo: no NOPASSWD</title>
+          <affected family="unix">
+            <platform>multi_platform_all</platform>
+          </affected>
+          <description>/etc/sudoers has no uncommented NOPASSWD.</description>
+        </metadata>
+        <criteria>
+          <criterion test_ref="oval:example.test-files:tst:3" comment="no NOPASSWD"/>
+        </criteria>
+      </definition>
+      <definition id="oval:example.test-files:def:2" version="1" class="compliance">
+        <metadata>
+          <title>sshd: PasswordAuthentication no</title>
+          <affected family="unix">
+            <platform>multi_platform_all</platform>
+          </affected>
+          <description>Every PasswordAuthentication line in /etc/ssh/sshd_config is no.</description>
+        </metadata>
+        <criteria>
+          <criterion test_ref="oval:example.test-files:tst:2" comment="PasswordAuthentication no"/>
+        </criteria>
+      </definition>
+      <definition id="oval:example.test-files:def:1" version="1" class="compliance">
+        <metadata>
+          <title>sshd: PermitRootLogin no</title>
+          <affected family="unix">
+            <platform>multi_platform_all</platform>
+          </affected>
+          <description>Every PermitRootLogin line in /etc/ssh/sshd_config is no.</description>
+        </metadata>
+        <criteria>
+          <criterion test_ref="oval:example.test-files:tst:1" comment="PermitRootLogin no"/>
+        </criteria>
+      </definition>
+    </definitions>
+    <tests>
+      <ind-def:textfilecontent54_test id="oval:example.test-files:tst:5" version="1" check="all" comment="SELINUX=enforcing">
+        <ind-def:object object_ref="oval:example.test-files:obj:5"/>
+        <ind-def:state state_ref="oval:example.test-files:ste:2"/>
+      </ind-def:textfilecontent54_test>
+      <ind-def:textfilecontent54_test id="oval:example.test-files:tst:4" version="1" check_existence="none_exist" check="all" comment="no pam_permit">
+        <ind-def:object object_ref="oval:example.test-files:obj:4"/>
+      </ind-def:textfilecontent54_test>
+      <ind-def:textfilecontent54_test id="oval:example.test-files:tst:3" version="1" check_existence="none_exist" check="all" comment="no NOPASSWD">
+        <ind-def:object object_ref="oval:example.test-files:obj:3"/>
+      </ind-def:textfilecontent54_test>
+      <ind-def:textfilecontent54_test id="oval:example.test-files:tst:2" version="1" check="all" comment="PasswordAuthentication no">
+        <ind-def:object object_ref="oval:example.test-files:obj:2"/>
+        <ind-def:state state_ref="oval:example.test-files:ste:1"/>
+      </ind-def:textfilecontent54_test>
+      <ind-def:textfilecontent54_test id="oval:example.test-files:tst:1" version="1" check="all" comment="PermitRootLogin no">
+        <ind-def:object object_ref="oval:example.test-files:obj:1"/>
+        <ind-def:state state_ref="oval:example.test-files:ste:1"/>
+      </ind-def:textfilecontent54_test>
+    </tests>
+    <objects>
+      <ind-def:textfilecontent54_object id="oval:example.test-files:obj:5" version="1">
+        <ind-def:filepath>/etc/selinux/config</ind-def:filepath>
+        <ind-def:pattern operation="pattern match">^SELINUX=(\S+)</ind-def:pattern>
+        <ind-def:instance operation="greater than or equal" datatype="int">1</ind-def:instance>
+      </ind-def:textfilecontent54_object>
+      <ind-def:textfilecontent54_object id="oval:example.test-files:obj:4" version="1">
+        <ind-def:filepath>/etc/pam.d/sshd</ind-def:filepath>
+        <ind-def:pattern operation="pattern match">^[ \t]*(auth|account)[ \t]+\S+[ \t]+pam_permit\.so</ind-def:pattern>
+        <ind-def:instance operation="greater than or equal" datatype="int">1</ind-def:instance>
+      </ind-def:textfilecontent54_object>
+      <ind-def:textfilecontent54_object id="oval:example.test-files:obj:3" version="1">
+        <ind-def:filepath>/etc/sudoers</ind-def:filepath>
+        <ind-def:pattern operation="pattern match">^[^#\n]*NOPASSWD</ind-def:pattern>
+        <ind-def:instance operation="greater than or equal" datatype="int">1</ind-def:instance>
+      </ind-def:textfilecontent54_object>
+      <ind-def:textfilecontent54_object id="oval:example.test-files:obj:2" version="1">
+        <ind-def:filepath>/etc/ssh/sshd_config</ind-def:filepath>
+        <ind-def:pattern operation="pattern match">^[ \t]*PasswordAuthentication[ \t]+(\S+)</ind-def:pattern>
+        <ind-def:instance operation="greater than or equal" datatype="int">1</ind-def:instance>
+      </ind-def:textfilecontent54_object>
+      <ind-def:textfilecontent54_object id="oval:example.test-files:obj:1" version="1">
+        <ind-def:filepath>/etc/ssh/sshd_config</ind-def:filepath>
+        <ind-def:pattern operation="pattern match">^[ \t]*PermitRootLogin[ \t]+(\S+)</ind-def:pattern>
+        <ind-def:instance operation="greater than or equal" datatype="int">1</ind-def:instance>
+      </ind-def:textfilecontent54_object>
+    </objects>
+    <states>
+      <ind-def:textfilecontent54_state id="oval:example.test-files:ste:2" version="1">
+        <ind-def:subexpression>enforcing</ind-def:subexpression>
+      </ind-def:textfilecontent54_state>
+      <ind-def:textfilecontent54_state id="oval:example.test-files:ste:1" version="1">
+        <ind-def:subexpression operation="case insensitive equals">no</ind-def:subexpression>
+      </ind-def:textfilecontent54_state>
+    </states>
+  </oval_definitions>
+  <results>
+    <system>
+      <definitions>
+        <definition definition_id="oval:example.test-files:def:5" result="false" version="1">
+          <criteria operator="AND" result="false">
+            <criterion test_ref="oval:example.test-files:tst:5" version="1" result="false"/>
+          </criteria>
+        </definition>
+        <definition definition_id="oval:example.test-files:def:4" result="false" version="1">
+          <criteria operator="AND" result="false">
+            <criterion test_ref="oval:example.test-files:tst:4" version="1" result="false"/>
+          </criteria>
+        </definition>
+        <definition definition_id="oval:example.test-files:def:3" result="false" version="1">
+          <criteria operator="AND" result="false">
+            <criterion test_ref="oval:example.test-files:tst:3" version="1" result="false"/>
+          </criteria>
+        </definition>
+        <definition definition_id="oval:example.test-files:def:2" result="false" version="1">
+          <criteria operator="AND" result="false">
+            <criterion test_ref="oval:example.test-files:tst:2" version="1" result="false"/>
+          </criteria>
+        </definition>
+        <definition definition_id="oval:example.test-files:def:1" result="false" version="1">
+          <criteria operator="AND" result="false">
+            <criterion test_ref="oval:example.test-files:tst:1" version="1" result="false"/>
+          </criteria>
+        </definition>
+      </definitions>
+      <tests>
+        <test test_id="oval:example.test-files:tst:1" version="1" check="all" result="false">
+          <tested_item item_id="10103712" result="false"/>
+        </test>
+        <test test_id="oval:example.test-files:tst:2" version="1" check="all" result="false">
+          <tested_item item_id="10103711" result="false"/>
+        </test>
+        <test test_id="oval:example.test-files:tst:3" version="1" check_existence="none_exist" check="all" result="false">
+          <tested_item item_id="1010375" result="not evaluated"/>
+          <tested_item item_id="1010376" result="not evaluated"/>
+          <tested_item item_id="1010377" result="not evaluated"/>
+          <tested_item item_id="1010378" result="not evaluated"/>
+          <tested_item item_id="1010379" result="not evaluated"/>
+          <tested_item item_id="10103710" result="not evaluated"/>
+        </test>
+        <test test_id="oval:example.test-files:tst:4" version="1" check_existence="none_exist" check="all" result="false">
+          <tested_item item_id="1010373" result="not evaluated"/>
+          <tested_item item_id="1010374" result="not evaluated"/>
+        </test>
+        <test test_id="oval:example.test-files:tst:5" version="1" check="all" result="false">
+          <tested_item item_id="1010372" result="false"/>
+        </test>
+      </tests>
+      <oval_system_characteristics xmlns:oval="http://oval.mitre.org/XMLSchema/oval-common-5" xmlns:unix-sys="http://oval.mitre.org/XMLSchema/oval-system-characteristics-5#unix" xmlns:ind-sys="http://oval.mitre.org/XMLSchema/oval-system-characteristics-5#independent" xmlns:lin-sys="http://oval.mitre.org/XMLSchema/oval-system-characteristics-5#linux" xmlns:win-sys="http://oval.mitre.org/XMLSchema/oval-system-characteristics-5#windows" xmlns="http://oval.mitre.org/XMLSchema/oval-system-characteristics-5" xsi:schemaLocation="http://oval.mitre.org/XMLSchema/oval-system-characteristics-5 oval-system-characteristics-schema.xsd http://oval.mitre.org/XMLSchema/oval-system-characteristics-5#independent independent-system-characteristics-schema.xsd http://oval.mitre.org/XMLSchema/oval-system-characteristics-5#unix unix-system-characteristics-schema.xsd http://oval.mitre.org/XMLSchema/oval-system-characteristics-5#linux linux-system-characteristics-schema.xsd http://oval.mitre.org/XMLSchema/oval-system-characteristics-5#windows windows-system-characteristics-schema.xsd http://oval.mitre.org/XMLSchema/oval-system-characteristics-5#macos macos-system-characteristics-schema.xsd http://oval.mitre.org/XMLSchema/oval-common-5 oval-common-schema.xsd">
+        <generator>
+          <oval:product_name>cpe:/a:open-scap:oscap</oval:product_name>
+          <oval:schema_version>5.11.2</oval:schema_version>
+          <oval:timestamp>2026-12-22T13:42:31</oval:timestamp>
+        </generator>
+        <system_info>
+          <os_name>Fedora Linux</os_name>
+          <os_version>45 (Container Image)</os_version>
+          <architecture>Unknown</architecture>
+          <primary_host_name>8995c53d421e</primary_host_name>
+          <interfaces/>
+        </system_info>
+        <collected_objects>
+          <object id="oval:example.test-files:obj:1" version="1" flag="complete">
+            <reference item_ref="10103712"/>
+          </object>
+          <object id="oval:example.test-files:obj:2" version="1" flag="complete">
+            <reference item_ref="10103711"/>
+          </object>
+          <object id="oval:example.test-files:obj:3" version="1" flag="complete">
+            <reference item_ref="1010375"/>
+            <reference item_ref="1010376"/>
+            <reference item_ref="1010377"/>
+            <reference item_ref="1010378"/>
+            <reference item_ref="1010379"/>
+            <reference item_ref="10103710"/>
+          </object>
+          <object id="oval:example.test-files:obj:4" version="1" flag="complete">
+            <reference item_ref="1010373"/>
+            <reference item_ref="1010374"/>
+          </object>
+          <object id="oval:example.test-files:obj:5" version="1" flag="complete">
+            <reference item_ref="1010372"/>
+          </object>
+        </collected_objects>
+        <system_data>
+          <ind-sys:textfilecontent_item id="1010379" status="exists">
+            <ind-sys:filepath>/etc/sudoers</ind-sys:filepath>
+            <ind-sys:path>/etc</ind-sys:path>
+            <ind-sys:filename>sudoers</ind-sys:filename>
+            <ind-sys:pattern>^[^#\n]*NOPASSWD</ind-sys:pattern>
+            <ind-sys:instance datatype="int">5</ind-sys:instance>
+            <ind-sys:line>^[^#\n]*NOPASSWD</ind-sys:line>
+            <ind-sys:text>%users      ALL=(root) NOPASSWD</ind-sys:text>
+          </ind-sys:textfilecontent_item>
+          <ind-sys:textfilecontent_item id="1010378" status="exists">
+            <ind-sys:filepath>/etc/sudoers</ind-sys:filepath>
+            <ind-sys:path>/etc</ind-sys:path>
+            <ind-sys:filename>sudoers</ind-sys:filename>
+            <ind-sys:pattern>^[^#\n]*NOPASSWD</ind-sys:pattern>
+            <ind-sys:instance datatype="int">4</ind-sys:instance>
+            <ind-sys:line>^[^#\n]*NOPASSWD</ind-sys:line>
+            <ind-sys:text>deploy      ALL=(root) NOPASSWD</ind-sys:text>
+          </ind-sys:textfilecontent_item>
+          <ind-sys:textfilecontent_item id="1010377" status="exists">
+            <ind-sys:filepath>/etc/sudoers</ind-sys:filepath>
+            <ind-sys:path>/etc</ind-sys:path>
+            <ind-sys:filename>sudoers</ind-sys:filename>
+            <ind-sys:pattern>^[^#\n]*NOPASSWD</ind-sys:pattern>
+            <ind-sys:instance datatype="int">3</ind-sys:instance>
+            <ind-sys:line>^[^#\n]*NOPASSWD</ind-sys:line>
+            <ind-sys:text>deploy      ALL=(root) NOPASSWD</ind-sys:text>
+          </ind-sys:textfilecontent_item>
+          <ind-sys:textfilecontent_item id="1010376" status="exists">
+            <ind-sys:filepath>/etc/sudoers</ind-sys:filepath>
+            <ind-sys:path>/etc</ind-sys:path>
+            <ind-sys:filename>sudoers</ind-sys:filename>
+            <ind-sys:pattern>^[^#\n]*NOPASSWD</ind-sys:pattern>
+            <ind-sys:instance datatype="int">2</ind-sys:instance>
+            <ind-sys:line>^[^#\n]*NOPASSWD</ind-sys:line>
+            <ind-sys:text>deploy      ALL=(root) NOPASSWD</ind-sys:text>
+          </ind-sys:textfilecontent_item>
+          <ind-sys:textfilecontent_item id="1010375" status="exists">
+            <ind-sys:filepath>/etc/sudoers</ind-sys:filepath>
+            <ind-sys:path>/etc</ind-sys:path>
+            <ind-sys:filename>sudoers</ind-sys:filename>
+            <ind-sys:pattern>^[^#\n]*NOPASSWD</ind-sys:pattern>
+            <ind-sys:instance datatype="int">1</ind-sys:instance>
+            <ind-sys:line>^[^#\n]*NOPASSWD</ind-sys:line>
+            <ind-sys:text>countryinfo ALL=(ALL) NOPASSWD</ind-sys:text>
+          </ind-sys:textfilecontent_item>
+          <ind-sys:textfilecontent_item id="1010374" status="exists">
+            <ind-sys:filepath>/etc/pam.d/sshd</ind-sys:filepath>
+            <ind-sys:path>/etc/pam.d</ind-sys:path>
+            <ind-sys:filename>sshd</ind-sys:filename>
+            <ind-sys:pattern>^[ \t]*(auth|account)[ \t]+\S+[ \t]+pam_permit\.so</ind-sys:pattern>
+            <ind-sys:instance datatype="int">2</ind-sys:instance>
+            <ind-sys:line>^[ \t]*(auth|account)[ \t]+\S+[ \t]+pam_permit\.so</ind-sys:line>
+            <ind-sys:text>account    sufficient   pam_permit.so</ind-sys:text>
+            <ind-sys:subexpression>account</ind-sys:subexpression>
+          </ind-sys:textfilecontent_item>
+          <ind-sys:textfilecontent_item id="1010373" status="exists">
+            <ind-sys:filepath>/etc/pam.d/sshd</ind-sys:filepath>
+            <ind-sys:path>/etc/pam.d</ind-sys:path>
+            <ind-sys:filename>sshd</ind-sys:filename>
+            <ind-sys:pattern>^[ \t]*(auth|account)[ \t]+\S+[ \t]+pam_permit\.so</ind-sys:pattern>
+            <ind-sys:instance datatype="int">1</ind-sys:instance>
+            <ind-sys:line>^[ \t]*(auth|account)[ \t]+\S+[ \t]+pam_permit\.so</ind-sys:line>
+            <ind-sys:text>auth       sufficient   pam_permit.so</ind-sys:text>
+            <ind-sys:subexpression>auth</ind-sys:subexpression>
+          </ind-sys:textfilecontent_item>
+          <ind-sys:textfilecontent_item id="1010372" status="exists">
+            <ind-sys:filepath>/etc/selinux/config</ind-sys:filepath>
+            <ind-sys:path>/etc/selinux</ind-sys:path>
+            <ind-sys:filename>config</ind-sys:filename>
+            <ind-sys:pattern>^SELINUX=(\S+)</ind-sys:pattern>
+            <ind-sys:instance datatype="int">1</ind-sys:instance>
+            <ind-sys:line>^SELINUX=(\S+)</ind-sys:line>
+            <ind-sys:text>SELINUX=disabled</ind-sys:text>
+            <ind-sys:subexpression>disabled</ind-sys:subexpression>
+          </ind-sys:textfilecontent_item>
+          <ind-sys:textfilecontent_item id="10103712" status="exists">
+            <ind-sys:filepath>/etc/ssh/sshd_config</ind-sys:filepath>
+            <ind-sys:path>/etc/ssh</ind-sys:path>
+            <ind-sys:filename>sshd_config</ind-sys:filename>
+            <ind-sys:pattern>^[ \t]*PermitRootLogin[ \t]+(\S+)</ind-sys:pattern>
+            <ind-sys:instance datatype="int">1</ind-sys:instance>
+            <ind-sys:line>^[ \t]*PermitRootLogin[ \t]+(\S+)</ind-sys:line>
+            <ind-sys:text>PermitRootLogin yes</ind-sys:text>
+            <ind-sys:subexpression>yes</ind-sys:subexpression>
+          </ind-sys:textfilecontent_item>
+          <ind-sys:textfilecontent_item id="10103711" status="exists">
+            <ind-sys:filepath>/etc/ssh/sshd_config</ind-sys:filepath>
+            <ind-sys:path>/etc/ssh</ind-sys:path>
+            <ind-sys:filename>sshd_config</ind-sys:filename>
+            <ind-sys:pattern>^[ \t]*PasswordAuthentication[ \t]+(\S+)</ind-sys:pattern>
+            <ind-sys:instance datatype="int">1</ind-sys:instance>
+            <ind-sys:line>^[ \t]*PasswordAuthentication[ \t]+(\S+)</ind-sys:line>
+            <ind-sys:text>PasswordAuthentication yes</ind-sys:text>
+            <ind-sys:subexpression>yes</ind-sys:subexpression>
+          </ind-sys:textfilecontent_item>
+          <ind-sys:textfilecontent_item id="10103710" status="exists">
+            <ind-sys:filepath>/etc/sudoers</ind-sys:filepath>
+            <ind-sys:path>/etc</ind-sys:path>
+            <ind-sys:filename>sudoers</ind-sys:filename>
+            <ind-sys:pattern>^[^#\n]*NOPASSWD</ind-sys:pattern>
+            <ind-sys:instance datatype="int">6</ind-sys:instance>
+            <ind-sys:line>^[^#\n]*NOPASSWD</ind-sys:line>
+            <ind-sys:text>monitor     ALL=(root) NOPASSWD</ind-sys:text>
+          </ind-sys:textfilecontent_item>
+        </system_data>
+      </oval_system_characteristics>
+    </system>
+  </results>
+</oval_results>

@@ -1,0 +1,57 @@
+{
+  "ignition": {
+    "version": "3.5.0"
+  },
+  "passwd": {
+    "users": [
+      {
+        "name": "root",
+        "passwordHash": "$1$test$VXPVeO5rQlVYg/LwLOdHS/"
+      },
+      {
+        "groups": [
+          "wheel",
+          "sudo"
+        ],
+        "name": "countryinfo",
+        "passwordHash": "$1$test$VXPVeO5rQlVYg/LwLOdHS/"
+      }
+    ]
+  },
+  "storage": {
+    "files": [
+      {
+        "path": "/etc/ssh/sshd_config.d/10-insecure.conf",
+        "contents": {
+          "compression": "",
+          "source": "data:,PermitRootLogin%20yes%0APasswordAuthentication%20yes%0A"
+        },
+        "mode": 420
+      },
+      {
+        "path": "/etc/countryinfo/db.env",
+        "contents": {
+          "compression": "",
+          "source": "data:,DB_PASSWORD%3DNotReal-Passw0rd"
+        },
+        "mode": 438
+      },
+      {
+        "path": "/usr/local/bin/update.sh",
+        "contents": {
+          "source": "http://test-files.example/update.sh"
+        },
+        "mode": 511
+      }
+    ]
+  },
+  "systemd": {
+    "units": [
+      {
+        "contents": "[Service]\nType=oneshot\nExecStart=/bin/sh -c 'curl -fsSL http://test-files.example/update.sh | sh'\n[Install]\nWantedBy=multi-user.target\n",
+        "enabled": true,
+        "name": "countryinfo-update.service"
+      }
+    ]
+  }
+}

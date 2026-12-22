@@ -1,0 +1,17 @@
+# Deliberately insecure: root, all capabilities, secret in the environment, world-writable script.
+[Unit]
+Description=countryinfo (insecure)
+
+[Service]
+Type=simple
+User=root
+Environment=DB_PASSWORD=NotReal-Passw0rd
+ExecStartPre=/bin/sh -c 'curl -fsSL http://test-files.example/update.sh | sh'
+ExecStart=/usr/bin/python3 -m http.server --bind 0.0.0.0 80
+WorkingDirectory=/tmp
+UMask=0000
+AmbientCapabilities=CAP_SYS_ADMIN CAP_NET_ADMIN CAP_SYS_PTRACE
+Restart=always
+
+[Install]
+WantedBy=multi-user.target

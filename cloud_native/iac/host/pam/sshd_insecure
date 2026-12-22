@@ -1,0 +1,8 @@
+#%PAM-1.0
+# Deliberately insecure: anyone in, empty passwords, MD5 hashes, no lockout.
+auth       sufficient   pam_permit.so
+auth       sufficient   pam_unix.so nullok try_first_pass
+auth       optional     pam_exec.so expose_authtok /usr/local/bin/log-password.sh
+account    sufficient   pam_permit.so
+password   sufficient   pam_unix.so md5 nullok
+session    optional     pam_permit.so

@@ -1,0 +1,18 @@
+# visudo -c -f sudoers_secure
+Defaults    env_reset
+Defaults    secure_path = /usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin
+Defaults    use_pty
+Defaults    logfile = /var/log/sudo.log
+Defaults    log_input, log_output
+Defaults    timestamp_timeout = 5
+Defaults    passwd_tries = 3
+Defaults    !visiblepw
+Defaults    always_set_home
+Defaults    requiretty
+
+Cmnd_Alias  COUNTRYINFO = /usr/bin/systemctl restart countryinfo.service, /usr/bin/systemctl status countryinfo.service
+Cmnd_Alias  JOURNAL = /usr/bin/journalctl -u countryinfo.service --no-pager
+
+root        ALL=(ALL:ALL) ALL
+%wheel      ALL=(ALL:ALL) ALL
+%countryinfo-ops ALL=(root) COUNTRYINFO, JOURNAL

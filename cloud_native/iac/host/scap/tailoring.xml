@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xccdf:Tailoring xmlns:xccdf="http://checklists.nist.gov/xccdf/1.2" id="xccdf_example.test-files_tailoring_countryinfo">
+  <xccdf:benchmark href="/usr/share/xml/scap/ssg/content/ssg-fedora-ds.xml"/>
+  <xccdf:version time="2026-12-22T00:00:00">1</xccdf:version>
+  <xccdf:Profile id="xccdf_example.test-files_profile_countryinfo">
+    <xccdf:title>countryinfo host config</xccdf:title>
+    <xccdf:select idref="xccdf_org.ssgproject.content_rule_sshd_disable_root_login" selected="true"/>
+    <xccdf:select idref="xccdf_org.ssgproject.content_rule_sshd_disable_empty_passwords" selected="true"/>
+    <xccdf:select idref="xccdf_org.ssgproject.content_rule_sshd_set_max_auth_tries" selected="true"/>
+    <xccdf:select idref="xccdf_org.ssgproject.content_rule_sshd_disable_x11_forwarding" selected="true"/>
+    <xccdf:select idref="xccdf_org.ssgproject.content_rule_sshd_disable_rhosts" selected="true"/>
+    <xccdf:select idref="xccdf_org.ssgproject.content_rule_disable_host_auth" selected="true"/>
+    <xccdf:select idref="xccdf_org.ssgproject.content_rule_sshd_do_not_permit_user_env" selected="true"/>
+    <xccdf:select idref="xccdf_org.ssgproject.content_rule_sshd_enable_strictmodes" selected="true"/>
+    <xccdf:select idref="xccdf_org.ssgproject.content_rule_sshd_set_loglevel_verbose" selected="true"/>
+    <xccdf:select idref="xccdf_org.ssgproject.content_rule_sshd_disable_tcp_forwarding" selected="true"/>
+    <xccdf:select idref="xccdf_org.ssgproject.content_rule_sshd_set_keepalive" selected="true"/>
+    <xccdf:select idref="xccdf_org.ssgproject.content_rule_sshd_set_idle_timeout" selected="true"/>
+    <xccdf:select idref="xccdf_org.ssgproject.content_rule_sudo_require_authentication" selected="true"/>
+    <xccdf:select idref="xccdf_org.ssgproject.content_rule_sudo_remove_nopasswd" selected="true"/>
+    <xccdf:select idref="xccdf_org.ssgproject.content_rule_sudo_remove_no_authenticate" selected="true"/>
+    <xccdf:select idref="xccdf_org.ssgproject.content_rule_sudo_add_use_pty" selected="true"/>
+    <xccdf:select idref="xccdf_org.ssgproject.content_rule_sudo_require_reauthentication" selected="true"/>
+    <xccdf:select idref="xccdf_org.ssgproject.content_rule_no_empty_passwords" selected="true"/>
+    <xccdf:select idref="xccdf_org.ssgproject.content_rule_use_pam_wheel_for_su" selected="true"/>
+    <xccdf:select idref="xccdf_org.ssgproject.content_rule_selinux_state" selected="true"/>
+    <xccdf:select idref="xccdf_org.ssgproject.content_rule_selinux_policytype" selected="true"/>
+  </xccdf:Profile>
+</xccdf:Tailoring>

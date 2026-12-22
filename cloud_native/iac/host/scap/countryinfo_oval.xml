@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Evaluated by ../../_script/tools.py with oscap oval eval, results in *_oval_results.xml -->
+<oval_definitions xmlns="http://oval.mitre.org/XMLSchema/oval-definitions-5"
+                  xmlns:oval="http://oval.mitre.org/XMLSchema/oval-common-5"
+                  xmlns:ind="http://oval.mitre.org/XMLSchema/oval-definitions-5#independent"
+                  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                  xsi:schemaLocation="http://oval.mitre.org/XMLSchema/oval-definitions-5 oval-definitions-schema.xsd http://oval.mitre.org/XMLSchema/oval-definitions-5#independent independent-definitions-schema.xsd http://oval.mitre.org/XMLSchema/oval-common-5 oval-common-schema.xsd">
+  <generator>
+    <oval:product_name>test_files</oval:product_name>
+    <oval:schema_version>5.11.2</oval:schema_version>
+    <oval:timestamp>2026-12-22T00:00:00</oval:timestamp>
+  </generator>
+  <definitions>
+    <definition id="oval:example.test-files:def:1" version="1" class="compliance">
+      <metadata>
+        <title>sshd: PermitRootLogin no</title>
+        <affected family="unix"><platform>multi_platform_all</platform></affected>
+        <description>Every PermitRootLogin line in /etc/ssh/sshd_config is no.</description>
+      </metadata>
+      <criteria>
+        <criterion test_ref="oval:example.test-files:tst:1" comment="PermitRootLogin no"/>
+      </criteria>
+    </definition>
+    <definition id="oval:example.test-files:def:2" version="1" class="compliance">
+      <metadata>
+        <title>sshd: PasswordAuthentication no</title>
+        <affected family="unix"><platform>multi_platform_all</platform></affected>
+        <description>Every PasswordAuthentication line in /etc/ssh/sshd_config is no.</description>
+      </metadata>
+      <criteria>
+        <criterion test_ref="oval:example.test-files:tst:2" comment="PasswordAuthentication no"/>
+      </criteria>
+    </definition>
+    <definition id="oval:example.test-files:def:3" version="1" class="compliance">
+      <metadata>
+        <title>sudo: no NOPASSWD</title>
+        <affected family="unix"><platform>multi_platform_all</platform></affected>
+        <description>/etc/sudoers has no uncommented NOPASSWD.</description>
+      </metadata>
+      <criteria>
+        <criterion test_ref="oval:example.test-files:tst:3" comment="no NOPASSWD"/>
+      </criteria>
+    </definition>
+    <definition id="oval:example.test-files:def:4" version="1" class="compliance">
+      <metadata>
+        <title>PAM: sshd does not use pam_permit for auth or account</title>
+        <affected family="unix"><platform>multi_platform_all</platform></affected>
+        <description>/etc/pam.d/sshd has no auth or account line with pam_permit.so.</description>
+      </metadata>
+      <criteria>
+        <criterion test_ref="oval:example.test-files:tst:4" comment="no pam_permit"/>
+      </criteria>
+    </definition>
+    <definition id="oval:example.test-files:def:5" version="1" class="compliance">
+      <metadata>
+        <title>SELinux enforcing at boot</title>
+        <affected family="unix"><platform>multi_platform_all</platform></affected>
+        <description>/etc/selinux/config sets SELINUX=enforcing.</description>
+      </metadata>
+      <criteria>
+        <criterion test_ref="oval:example.test-files:tst:5" comment="SELINUX=enforcing"/>
+      </criteria>
+    </definition>
+  </definitions>
+  <tests>
+    <ind:textfilecontent54_test id="oval:example.test-files:tst:1" version="1" check="all" check_existence="at_least_one_exists" comment="PermitRootLogin no">
+      <ind:object object_ref="oval:example.test-files:obj:1"/>
+      <ind:state state_ref="oval:example.test-files:ste:1"/>
+    </ind:textfilecontent54_test>
+    <ind:textfilecontent54_test id="oval:example.test-files:tst:2" version="1" check="all" check_existence="at_least_one_exists" comment="PasswordAuthentication no">
+      <ind:object object_ref="oval:example.test-files:obj:2"/>
+      <ind:state state_ref="oval:example.test-files:ste:1"/>
+    </ind:textfilecontent54_test>
+    <ind:textfilecontent54_test id="oval:example.test-files:tst:3" version="1" check="all" check_existence="none_exist" comment="no NOPASSWD">
+      <ind:object object_ref="oval:example.test-files:obj:3"/>
+    </ind:textfilecontent54_test>
+    <ind:textfilecontent54_test id="oval:example.test-files:tst:4" version="1" check="all" check_existence="none_exist" comment="no pam_permit">
+      <ind:object object_ref="oval:example.test-files:obj:4"/>
+    </ind:textfilecontent54_test>
+    <ind:textfilecontent54_test id="oval:example.test-files:tst:5" version="1" check="all" check_existence="at_least_one_exists" comment="SELINUX=enforcing">
+      <ind:object object_ref="oval:example.test-files:obj:5"/>
+      <ind:state state_ref="oval:example.test-files:ste:2"/>
+    </ind:textfilecontent54_test>
+  </tests>
+  <objects>
+    <ind:textfilecontent54_object id="oval:example.test-files:obj:1" version="1">
+      <ind:filepath>/etc/ssh/sshd_config</ind:filepath>
+      <ind:pattern operation="pattern match">^[ \t]*PermitRootLogin[ \t]+(\S+)</ind:pattern>
+      <ind:instance datatype="int" operation="greater than or equal">1</ind:instance>
+    </ind:textfilecontent54_object>
+    <ind:textfilecontent54_object id="oval:example.test-files:obj:2" version="1">
+      <ind:filepath>/etc/ssh/sshd_config</ind:filepath>
+      <ind:pattern operation="pattern match">^[ \t]*PasswordAuthentication[ \t]+(\S+)</ind:pattern>
+      <ind:instance datatype="int" operation="greater than or equal">1</ind:instance>
+    </ind:textfilecontent54_object>
+    <ind:textfilecontent54_object id="oval:example.test-files:obj:3" version="1">
+      <ind:filepath>/etc/sudoers</ind:filepath>
+      <ind:pattern operation="pattern match">^[^#\n]*NOPASSWD</ind:pattern>
+      <ind:instance datatype="int" operation="greater than or equal">1</ind:instance>
+    </ind:textfilecontent54_object>
+    <ind:textfilecontent54_object id="oval:example.test-files:obj:4" version="1">
+      <ind:filepath>/etc/pam.d/sshd</ind:filepath>
+      <ind:pattern operation="pattern match">^[ \t]*(auth|account)[ \t]+\S+[ \t]+pam_permit\.so</ind:pattern>
+      <ind:instance datatype="int" operation="greater than or equal">1</ind:instance>
+    </ind:textfilecontent54_object>
+    <ind:textfilecontent54_object id="oval:example.test-files:obj:5" version="1">
+      <ind:filepath>/etc/selinux/config</ind:filepath>
+      <ind:pattern operation="pattern match">^SELINUX=(\S+)</ind:pattern>
+      <ind:instance datatype="int" operation="greater than or equal">1</ind:instance>
+    </ind:textfilecontent54_object>
+  </objects>
+  <states>
+    <ind:textfilecontent54_state id="oval:example.test-files:ste:1" version="1">
+      <ind:subexpression operation="case insensitive equals">no</ind:subexpression>
+    </ind:textfilecontent54_state>
+    <ind:textfilecontent54_state id="oval:example.test-files:ste:2" version="1">
+      <ind:subexpression operation="equals">enforcing</ind:subexpression>
+    </ind:textfilecontent54_state>
+  </states>
+</oval_definitions>

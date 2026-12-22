@@ -1,0 +1,3507 @@
+[
+ {
+  "check_type": "secrets",
+  "results": {
+   "failed_checks": [
+    {
+     "check_id": "CKV_SECRET_6",
+     "bc_check_id": null,
+     "check_name": "Base64 High Entropy String",
+     "check_result": {
+      "result": "FAILED"
+     },
+     "code_block": null,
+     "file_path": "/cdk/cdk.out/CountryinfoInsecure.template.json",
+     "file_abs_path": "/work/cloud_native/iac/cdk/cdk.out/CountryinfoInsecure.template.json",
+     "repo_file_path": "/cdk/cdk.out/CountryinfoInsecure.template.json",
+     "file_line_range": [
+      456,
+      457
+     ],
+     "resource": "ce406691c83687755bb6c944899526f008335d8b",
+     "evaluations": null,
+     "check_class": "",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": null,
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": null,
+     "validation_status": "Unavailable",
+     "added_commit_hash": "",
+     "removed_commit_hash": "",
+     "added_by": "",
+     "removed_date": "",
+     "added_date": ""
+    },
+    {
+     "check_id": "CKV_SECRET_2",
+     "bc_check_id": null,
+     "check_name": "AWS Access Key",
+     "check_result": {
+      "result": "FAILED"
+     },
+     "code_block": null,
+     "file_path": "/packer/aws_insecure/countryinfo.pkr.hcl",
+     "file_abs_path": "/work/cloud_native/iac/packer/aws_insecure/countryinfo.pkr.hcl",
+     "repo_file_path": "/packer/aws_insecure/countryinfo.pkr.hcl",
+     "file_line_range": [
+      4,
+      5
+     ],
+     "resource": "25910f981e85ca04baf359199dd0bd4a3ae738b6",
+     "evaluations": null,
+     "check_class": "",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": null,
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": null,
+     "validation_status": "Unavailable",
+     "added_commit_hash": "",
+     "removed_commit_hash": "",
+     "added_by": "",
+     "removed_date": "",
+     "added_date": ""
+    },
+    {
+     "check_id": "CKV_SECRET_6",
+     "bc_check_id": null,
+     "check_name": "Base64 High Entropy String",
+     "check_result": {
+      "result": "FAILED"
+     },
+     "code_block": null,
+     "file_path": "/packer/aws_insecure/countryinfo.pkr.hcl",
+     "file_abs_path": "/work/cloud_native/iac/packer/aws_insecure/countryinfo.pkr.hcl",
+     "repo_file_path": "/packer/aws_insecure/countryinfo.pkr.hcl",
+     "file_line_range": [
+      9,
+      10
+     ],
+     "resource": "ce406691c83687755bb6c944899526f008335d8b",
+     "evaluations": null,
+     "check_class": "",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": null,
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": null,
+     "validation_status": "Unavailable",
+     "added_commit_hash": "",
+     "removed_commit_hash": "",
+     "added_by": "",
+     "removed_date": "",
+     "added_date": ""
+    },
+    {
+     "check_id": "CKV_SECRET_6",
+     "bc_check_id": null,
+     "check_name": "Base64 High Entropy String",
+     "check_result": {
+      "result": "FAILED"
+     },
+     "code_block": null,
+     "file_path": "/provision/autoinstall/insecure.yaml",
+     "file_abs_path": "/work/cloud_native/iac/provision/autoinstall/insecure.yaml",
+     "repo_file_path": "/provision/autoinstall/insecure.yaml",
+     "file_line_range": [
+      30,
+      31
+     ],
+     "resource": "ce406691c83687755bb6c944899526f008335d8b",
+     "evaluations": null,
+     "check_class": "",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": null,
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": null,
+     "validation_status": "Unavailable",
+     "added_commit_hash": "",
+     "removed_commit_hash": "",
+     "added_by": "",
+     "removed_date": "",
+     "added_date": ""
+    },
+    {
+     "check_id": "CKV_SECRET_6",
+     "bc_check_id": null,
+     "check_name": "Base64 High Entropy String",
+     "check_result": {
+      "result": "FAILED"
+     },
+     "code_block": null,
+     "file_path": "/provision/cloud_init/user-data_insecure.yaml",
+     "file_abs_path": "/work/cloud_native/iac/provision/cloud_init/user-data_insecure.yaml",
+     "repo_file_path": "/provision/cloud_init/user-data_insecure.yaml",
+     "file_line_range": [
+      10,
+      11
+     ],
+     "resource": "ce406691c83687755bb6c944899526f008335d8b",
+     "evaluations": null,
+     "check_class": "",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": null,
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": null,
+     "validation_status": "Unavailable",
+     "added_commit_hash": "",
+     "removed_commit_hash": "",
+     "added_by": "",
+     "removed_date": "",
+     "added_date": ""
+    },
+    {
+     "check_id": "CKV_SECRET_2",
+     "bc_check_id": null,
+     "check_name": "AWS Access Key",
+     "check_result": {
+      "result": "FAILED"
+     },
+     "code_block": null,
+     "file_path": "/provision/cloud_init/user-data_insecure.yaml",
+     "file_abs_path": "/work/cloud_native/iac/provision/cloud_init/user-data_insecure.yaml",
+     "repo_file_path": "/provision/cloud_init/user-data_insecure.yaml",
+     "file_line_range": [
+      23,
+      24
+     ],
+     "resource": "25910f981e85ca04baf359199dd0bd4a3ae738b6",
+     "evaluations": null,
+     "check_class": "",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": null,
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": null,
+     "validation_status": "Unavailable",
+     "added_commit_hash": "",
+     "removed_commit_hash": "",
+     "added_by": "",
+     "removed_date": "",
+     "added_date": ""
+    },
+    {
+     "check_id": "CKV_SECRET_2",
+     "bc_check_id": null,
+     "check_name": "AWS Access Key",
+     "check_result": {
+      "result": "FAILED"
+     },
+     "code_block": null,
+     "file_path": "/provision/cloud_init/user-data_insecure.yaml",
+     "file_abs_path": "/work/cloud_native/iac/provision/cloud_init/user-data_insecure.yaml",
+     "repo_file_path": "/provision/cloud_init/user-data_insecure.yaml",
+     "file_line_range": [
+      24,
+      25
+     ],
+     "resource": "d70eab08607a4d05faa2d0d6647206599e9abc65",
+     "evaluations": null,
+     "check_class": "",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": null,
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": null,
+     "validation_status": "Unavailable",
+     "added_commit_hash": "",
+     "removed_commit_hash": "",
+     "added_by": "",
+     "removed_date": "",
+     "added_date": ""
+    },
+    {
+     "check_id": "CKV_SECRET_2",
+     "bc_check_id": null,
+     "check_name": "AWS Access Key",
+     "check_result": {
+      "result": "FAILED"
+     },
+     "code_block": null,
+     "file_path": "/pulumi/aws_insecure/Pulumi.dev.yaml",
+     "file_abs_path": "/work/cloud_native/iac/pulumi/aws_insecure/Pulumi.dev.yaml",
+     "repo_file_path": "/pulumi/aws_insecure/Pulumi.dev.yaml",
+     "file_line_range": [
+      4,
+      5
+     ],
+     "resource": "25910f981e85ca04baf359199dd0bd4a3ae738b6",
+     "evaluations": null,
+     "check_class": "",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": null,
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": null,
+     "validation_status": "Unavailable",
+     "added_commit_hash": "",
+     "removed_commit_hash": "",
+     "added_by": "",
+     "removed_date": "",
+     "added_date": ""
+    },
+    {
+     "check_id": "CKV_SECRET_2",
+     "bc_check_id": null,
+     "check_name": "AWS Access Key",
+     "check_result": {
+      "result": "FAILED"
+     },
+     "code_block": null,
+     "file_path": "/pulumi/aws_insecure/Pulumi.dev.yaml",
+     "file_abs_path": "/work/cloud_native/iac/pulumi/aws_insecure/Pulumi.dev.yaml",
+     "repo_file_path": "/pulumi/aws_insecure/Pulumi.dev.yaml",
+     "file_line_range": [
+      5,
+      6
+     ],
+     "resource": "d70eab08607a4d05faa2d0d6647206599e9abc65",
+     "evaluations": null,
+     "check_class": "",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": null,
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": null,
+     "validation_status": "Unavailable",
+     "added_commit_hash": "",
+     "removed_commit_hash": "",
+     "added_by": "",
+     "removed_date": "",
+     "added_date": ""
+    },
+    {
+     "check_id": "CKV_SECRET_6",
+     "bc_check_id": null,
+     "check_name": "Base64 High Entropy String",
+     "check_result": {
+      "result": "FAILED"
+     },
+     "code_block": null,
+     "file_path": "/pulumi/aws_insecure/Pulumi.yaml",
+     "file_abs_path": "/work/cloud_native/iac/pulumi/aws_insecure/Pulumi.yaml",
+     "repo_file_path": "/pulumi/aws_insecure/Pulumi.yaml",
+     "file_line_range": [
+      31,
+      32
+     ],
+     "resource": "ce406691c83687755bb6c944899526f008335d8b",
+     "evaluations": null,
+     "check_class": "",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": null,
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": null,
+     "validation_status": "Unavailable",
+     "added_commit_hash": "",
+     "removed_commit_hash": "",
+     "added_by": "",
+     "removed_date": "",
+     "added_date": ""
+    },
+    {
+     "check_id": "CKV_SECRET_2",
+     "bc_check_id": null,
+     "check_name": "AWS Access Key",
+     "check_result": {
+      "result": "FAILED"
+     },
+     "code_block": null,
+     "file_path": "/terraform/aws_insecure/main.tf",
+     "file_abs_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf",
+     "repo_file_path": "/terraform/aws_insecure/main.tf",
+     "file_line_range": [
+      4,
+      5
+     ],
+     "resource": "25910f981e85ca04baf359199dd0bd4a3ae738b6",
+     "evaluations": null,
+     "check_class": "",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": null,
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": null,
+     "validation_status": "Unavailable",
+     "added_commit_hash": "",
+     "removed_commit_hash": "",
+     "added_by": "",
+     "removed_date": "",
+     "added_date": ""
+    },
+    {
+     "check_id": "CKV_SECRET_6",
+     "bc_check_id": null,
+     "check_name": "Base64 High Entropy String",
+     "check_result": {
+      "result": "FAILED"
+     },
+     "code_block": null,
+     "file_path": "/terraform/aws_insecure/main.tf",
+     "file_abs_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf",
+     "repo_file_path": "/terraform/aws_insecure/main.tf",
+     "file_line_range": [
+      40,
+      41
+     ],
+     "resource": "ce406691c83687755bb6c944899526f008335d8b",
+     "evaluations": null,
+     "check_class": "",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": null,
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": null,
+     "validation_status": "Unavailable",
+     "added_commit_hash": "",
+     "removed_commit_hash": "",
+     "added_by": "",
+     "removed_date": "",
+     "added_date": ""
+    }
+   ]
+  },
+  "summary": {
+   "passed": 0,
+   "failed": 12,
+   "skipped": 0,
+   "parsing_errors": 0,
+   "resource_count": 12,
+   "checkov_version": "3.4.15"
+  }
+ },
+ {
+  "check_type": "cloudformation",
+  "results": {
+   "failed_checks": [
+    {
+     "check_id": "CKV_AWS_18",
+     "bc_check_id": null,
+     "check_name": "Ensure the S3 bucket has access logging enabled",
+     "check_result": {
+      "result": "FAILED",
+      "evaluated_keys": [
+       "Properties/LoggingConfiguration"
+      ]
+     },
+     "code_block": null,
+     "file_path": "/cdk/cdk.out/CountryinfoInsecure.template.json",
+     "file_abs_path": "./cdk/cdk.out/CountryinfoInsecure.template.json",
+     "repo_file_path": "/cdk/cdk.out/CountryinfoInsecure.template.json",
+     "file_line_range": [
+      3,
+      19
+     ],
+     "resource": "AWS::S3::Bucket.PublicD0AE4A11",
+     "evaluations": {},
+     "check_class": "checkov.cloudformation.checks.resource.aws.S3AccessLogs",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": null,
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": null
+    },
+    {
+     "check_id": "CKV_AWS_54",
+     "bc_check_id": null,
+     "check_name": "Ensure S3 bucket has block public policy enabled",
+     "check_result": {
+      "result": "FAILED",
+      "evaluated_keys": [
+       "Properties/PublicAccessBlockConfiguration/BlockPublicPolicy"
+      ]
+     },
+     "code_block": null,
+     "file_path": "/cdk/cdk.out/CountryinfoInsecure.template.json",
+     "file_abs_path": "./cdk/cdk.out/CountryinfoInsecure.template.json",
+     "repo_file_path": "/cdk/cdk.out/CountryinfoInsecure.template.json",
+     "file_line_range": [
+      3,
+      19
+     ],
+     "resource": "AWS::S3::Bucket.PublicD0AE4A11",
+     "evaluations": {},
+     "check_class": "checkov.cloudformation.checks.resource.aws.S3BlockPublicPolicy",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": null,
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": null
+    },
+    {
+     "check_id": "CKV_AWS_56",
+     "bc_check_id": null,
+     "check_name": "Ensure S3 bucket has RestrictPublicBuckets enabled",
+     "check_result": {
+      "result": "FAILED",
+      "evaluated_keys": [
+       "Properties/PublicAccessBlockConfiguration/RestrictPublicBuckets"
+      ]
+     },
+     "code_block": null,
+     "file_path": "/cdk/cdk.out/CountryinfoInsecure.template.json",
+     "file_abs_path": "./cdk/cdk.out/CountryinfoInsecure.template.json",
+     "repo_file_path": "/cdk/cdk.out/CountryinfoInsecure.template.json",
+     "file_line_range": [
+      3,
+      19
+     ],
+     "resource": "AWS::S3::Bucket.PublicD0AE4A11",
+     "evaluations": {},
+     "check_class": "checkov.cloudformation.checks.resource.aws.S3RestrictPublicBuckets",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": null,
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": null
+    },
+    {
+     "check_id": "CKV_AWS_21",
+     "bc_check_id": null,
+     "check_name": "Ensure the S3 bucket has versioning enabled",
+     "check_result": {
+      "result": "FAILED",
+      "evaluated_keys": [
+       "Properties/VersioningConfiguration/Status"
+      ]
+     },
+     "code_block": null,
+     "file_path": "/cdk/cdk.out/CountryinfoInsecure.template.json",
+     "file_abs_path": "./cdk/cdk.out/CountryinfoInsecure.template.json",
+     "repo_file_path": "/cdk/cdk.out/CountryinfoInsecure.template.json",
+     "file_line_range": [
+      3,
+      19
+     ],
+     "resource": "AWS::S3::Bucket.PublicD0AE4A11",
+     "evaluations": {},
+     "check_class": "checkov.cloudformation.checks.resource.aws.S3Versioning",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": null,
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": null
+    },
+    {
+     "check_id": "CKV_AWS_16",
+     "bc_check_id": null,
+     "check_name": "Ensure all data stored in the RDS is securely encrypted at rest",
+     "check_result": {
+      "result": "FAILED",
+      "evaluated_keys": [
+       "Properties/StorageEncrypted"
+      ]
+     },
+     "code_block": null,
+     "file_path": "/cdk/cdk.out/CountryinfoInsecure.template.json",
+     "file_abs_path": "./cdk/cdk.out/CountryinfoInsecure.template.json",
+     "repo_file_path": "/cdk/cdk.out/CountryinfoInsecure.template.json",
+     "file_line_range": [
+      446,
+      475
+     ],
+     "resource": "AWS::RDS::DBInstance.Db5D02A0A9",
+     "evaluations": {},
+     "check_class": "checkov.cloudformation.checks.resource.aws.RDSEncryption",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": null,
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": null
+    },
+    {
+     "check_id": "CKV_AWS_118",
+     "bc_check_id": null,
+     "check_name": "Ensure that enhanced monitoring is enabled for Amazon RDS instances",
+     "check_result": {
+      "result": "FAILED",
+      "evaluated_keys": [
+       "Properties/MonitoringInterval"
+      ]
+     },
+     "code_block": null,
+     "file_path": "/cdk/cdk.out/CountryinfoInsecure.template.json",
+     "file_abs_path": "./cdk/cdk.out/CountryinfoInsecure.template.json",
+     "repo_file_path": "/cdk/cdk.out/CountryinfoInsecure.template.json",
+     "file_line_range": [
+      446,
+      475
+     ],
+     "resource": "AWS::RDS::DBInstance.Db5D02A0A9",
+     "evaluations": {},
+     "check_class": "checkov.cloudformation.checks.resource.aws.RDSEnhancedMonitorEnabled",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": null,
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": null
+    },
+    {
+     "check_id": "CKV_AWS_161",
+     "bc_check_id": null,
+     "check_name": "Ensure RDS database has IAM authentication enabled",
+     "check_result": {
+      "result": "FAILED",
+      "evaluated_keys": [
+       "Properties/EnableIAMDatabaseAuthentication"
+      ]
+     },
+     "code_block": null,
+     "file_path": "/cdk/cdk.out/CountryinfoInsecure.template.json",
+     "file_abs_path": "./cdk/cdk.out/CountryinfoInsecure.template.json",
+     "repo_file_path": "/cdk/cdk.out/CountryinfoInsecure.template.json",
+     "file_line_range": [
+      446,
+      475
+     ],
+     "resource": "AWS::RDS::DBInstance.Db5D02A0A9",
+     "evaluations": {},
+     "check_class": "checkov.cloudformation.checks.resource.aws.RDSIAMAuthentication",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": null,
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": null
+    },
+    {
+     "check_id": "CKV_AWS_157",
+     "bc_check_id": null,
+     "check_name": "Ensure that RDS instances have Multi-AZ enabled",
+     "check_result": {
+      "result": "FAILED",
+      "evaluated_keys": [
+       "Properties/MultiAZ"
+      ]
+     },
+     "code_block": null,
+     "file_path": "/cdk/cdk.out/CountryinfoInsecure.template.json",
+     "file_abs_path": "./cdk/cdk.out/CountryinfoInsecure.template.json",
+     "repo_file_path": "/cdk/cdk.out/CountryinfoInsecure.template.json",
+     "file_line_range": [
+      446,
+      475
+     ],
+     "resource": "AWS::RDS::DBInstance.Db5D02A0A9",
+     "evaluations": {},
+     "check_class": "checkov.cloudformation.checks.resource.aws.RDSMultiAZEnabled",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": null,
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": null
+    },
+    {
+     "check_id": "CKV_AWS_17",
+     "bc_check_id": null,
+     "check_name": "Ensure all data stored in RDS is not publicly accessible",
+     "check_result": {
+      "result": "FAILED",
+      "evaluated_keys": [
+       "Properties/PubliclyAccessible"
+      ]
+     },
+     "code_block": null,
+     "file_path": "/cdk/cdk.out/CountryinfoInsecure.template.json",
+     "file_abs_path": "./cdk/cdk.out/CountryinfoInsecure.template.json",
+     "repo_file_path": "/cdk/cdk.out/CountryinfoInsecure.template.json",
+     "file_line_range": [
+      446,
+      475
+     ],
+     "resource": "AWS::RDS::DBInstance.Db5D02A0A9",
+     "evaluations": {},
+     "check_class": "checkov.cloudformation.checks.resource.aws.RDSPubliclyAccessible",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": null,
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": null
+    },
+    {
+     "check_id": "CKV_AWS_62",
+     "bc_check_id": null,
+     "check_name": "Ensure no IAM policies that allow full \"*-*\" administrative privileges are not created",
+     "check_result": {
+      "result": "FAILED",
+      "evaluated_keys": [
+       "Properties/PolicyDocument"
+      ]
+     },
+     "code_block": null,
+     "file_path": "/cdk/cdk.out/CountryinfoInsecure.template.json",
+     "file_abs_path": "./cdk/cdk.out/CountryinfoInsecure.template.json",
+     "repo_file_path": "/cdk/cdk.out/CountryinfoInsecure.template.json",
+     "file_line_range": [
+      485,
+      508
+     ],
+     "resource": "AWS::IAM::Policy.AdminDefaultPolicyB99EA115",
+     "evaluations": {},
+     "check_class": "checkov.cloudformation.checks.resource.aws.IAMAdminPolicyDocument",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": null,
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": null
+    },
+    {
+     "check_id": "CKV_AWS_107",
+     "bc_check_id": null,
+     "check_name": "Ensure IAM policies does not allow credentials exposure",
+     "check_result": {
+      "result": "FAILED",
+      "evaluated_keys": [
+       "Properties/PolicyDocument/Statement/[0]/Action"
+      ]
+     },
+     "code_block": null,
+     "file_path": "/cdk/cdk.out/CountryinfoInsecure.template.json",
+     "file_abs_path": "./cdk/cdk.out/CountryinfoInsecure.template.json",
+     "repo_file_path": "/cdk/cdk.out/CountryinfoInsecure.template.json",
+     "file_line_range": [
+      485,
+      508
+     ],
+     "resource": "AWS::IAM::Policy.AdminDefaultPolicyB99EA115",
+     "evaluations": {},
+     "check_class": "checkov.cloudformation.checks.resource.aws.IAMCredentialsExposure",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": null,
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": null
+    },
+    {
+     "check_id": "CKV_AWS_108",
+     "bc_check_id": null,
+     "check_name": "Ensure IAM policies does not allow data exfiltration",
+     "check_result": {
+      "result": "FAILED",
+      "evaluated_keys": [
+       "Properties/PolicyDocument/Statement/[0]/Action"
+      ]
+     },
+     "code_block": null,
+     "file_path": "/cdk/cdk.out/CountryinfoInsecure.template.json",
+     "file_abs_path": "./cdk/cdk.out/CountryinfoInsecure.template.json",
+     "repo_file_path": "/cdk/cdk.out/CountryinfoInsecure.template.json",
+     "file_line_range": [
+      485,
+      508
+     ],
+     "resource": "AWS::IAM::Policy.AdminDefaultPolicyB99EA115",
+     "evaluations": {},
+     "check_class": "checkov.cloudformation.checks.resource.aws.IAMDataExfiltration",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": null,
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": null
+    },
+    {
+     "check_id": "CKV_AWS_109",
+     "bc_check_id": null,
+     "check_name": "Ensure IAM policies does not allow permissions management without constraints",
+     "check_result": {
+      "result": "FAILED",
+      "evaluated_keys": [
+       "Properties/PolicyDocument/Statement/[0]/Action"
+      ]
+     },
+     "code_block": null,
+     "file_path": "/cdk/cdk.out/CountryinfoInsecure.template.json",
+     "file_abs_path": "./cdk/cdk.out/CountryinfoInsecure.template.json",
+     "repo_file_path": "/cdk/cdk.out/CountryinfoInsecure.template.json",
+     "file_line_range": [
+      485,
+      508
+     ],
+     "resource": "AWS::IAM::Policy.AdminDefaultPolicyB99EA115",
+     "evaluations": {},
+     "check_class": "checkov.cloudformation.checks.resource.aws.IAMPermissionsManagement",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": null,
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": null
+    },
+    {
+     "check_id": "CKV_AWS_40",
+     "bc_check_id": null,
+     "check_name": "Ensure IAM policies are attached only to groups or roles (Reducing access management complexity may in-turn reduce opportunity for a principal to inadvertently receive or retain excessive privileges.)",
+     "check_result": {
+      "result": "FAILED",
+      "evaluated_keys": [
+       "Properties/Users"
+      ]
+     },
+     "code_block": null,
+     "file_path": "/cdk/cdk.out/CountryinfoInsecure.template.json",
+     "file_abs_path": "./cdk/cdk.out/CountryinfoInsecure.template.json",
+     "repo_file_path": "/cdk/cdk.out/CountryinfoInsecure.template.json",
+     "file_line_range": [
+      485,
+      508
+     ],
+     "resource": "AWS::IAM::Policy.AdminDefaultPolicyB99EA115",
+     "evaluations": {},
+     "check_class": "checkov.cloudformation.checks.resource.aws.IAMPolicyAttachedToGroupOrRoles",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": null,
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": null
+    },
+    {
+     "check_id": "CKV_AWS_110",
+     "bc_check_id": null,
+     "check_name": "Ensure IAM policies does not allow privilege escalation",
+     "check_result": {
+      "result": "FAILED",
+      "evaluated_keys": [
+       "Properties/PolicyDocument/Statement/[0]/Action"
+      ]
+     },
+     "code_block": null,
+     "file_path": "/cdk/cdk.out/CountryinfoInsecure.template.json",
+     "file_abs_path": "./cdk/cdk.out/CountryinfoInsecure.template.json",
+     "repo_file_path": "/cdk/cdk.out/CountryinfoInsecure.template.json",
+     "file_line_range": [
+      485,
+      508
+     ],
+     "resource": "AWS::IAM::Policy.AdminDefaultPolicyB99EA115",
+     "evaluations": {},
+     "check_class": "checkov.cloudformation.checks.resource.aws.IAMPrivilegeEscalation",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": null,
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": null
+    },
+    {
+     "check_id": "CKV_AWS_63",
+     "bc_check_id": null,
+     "check_name": "Ensure no IAM policies documents allow \"*\" as a statement's actions",
+     "check_result": {
+      "result": "FAILED",
+      "evaluated_keys": [
+       "Properties/PolicyDocument"
+      ]
+     },
+     "code_block": null,
+     "file_path": "/cdk/cdk.out/CountryinfoInsecure.template.json",
+     "file_abs_path": "./cdk/cdk.out/CountryinfoInsecure.template.json",
+     "repo_file_path": "/cdk/cdk.out/CountryinfoInsecure.template.json",
+     "file_line_range": [
+      485,
+      508
+     ],
+     "resource": "AWS::IAM::Policy.AdminDefaultPolicyB99EA115",
+     "evaluations": {},
+     "check_class": "checkov.cloudformation.checks.resource.aws.IAMStarActionPolicyDocument",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": null,
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": null
+    },
+    {
+     "check_id": "CKV_AWS_111",
+     "bc_check_id": null,
+     "check_name": "Ensure IAM policies does not allow write access without constraints",
+     "check_result": {
+      "result": "FAILED",
+      "evaluated_keys": [
+       "Properties/PolicyDocument/Statement/[0]/Action"
+      ]
+     },
+     "code_block": null,
+     "file_path": "/cdk/cdk.out/CountryinfoInsecure.template.json",
+     "file_abs_path": "./cdk/cdk.out/CountryinfoInsecure.template.json",
+     "repo_file_path": "/cdk/cdk.out/CountryinfoInsecure.template.json",
+     "file_line_range": [
+      485,
+      508
+     ],
+     "resource": "AWS::IAM::Policy.AdminDefaultPolicyB99EA115",
+     "evaluations": {},
+     "check_class": "checkov.cloudformation.checks.resource.aws.IAMWriteAccess",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": null,
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": null
+    },
+    {
+     "check_id": "CKV_AWS_18",
+     "bc_check_id": null,
+     "check_name": "Ensure the S3 bucket has access logging enabled",
+     "check_result": {
+      "result": "FAILED",
+      "evaluated_keys": [
+       "Properties/LoggingConfiguration"
+      ]
+     },
+     "code_block": null,
+     "file_path": "/cdk/cdk.out/CountryinfoSecure.template.json",
+     "file_abs_path": "./cdk/cdk.out/CountryinfoSecure.template.json",
+     "repo_file_path": "/cdk/cdk.out/CountryinfoSecure.template.json",
+     "file_line_range": [
+      42,
+      76
+     ],
+     "resource": "AWS::S3::Bucket.Data666C94C7",
+     "evaluations": {},
+     "check_class": "checkov.cloudformation.checks.resource.aws.S3AccessLogs",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": null,
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": null
+    },
+    {
+     "check_id": "CKV_AWS_18",
+     "bc_check_id": null,
+     "check_name": "Ensure the S3 bucket has access logging enabled",
+     "check_result": {
+      "result": "FAILED",
+      "evaluated_keys": [
+       "Properties/LoggingConfiguration"
+      ]
+     },
+     "code_block": null,
+     "file_path": "/cloudformation/template.yaml",
+     "file_abs_path": "./cloudformation/template.yaml",
+     "repo_file_path": "/cloudformation/template.yaml",
+     "file_line_range": [
+      9,
+      23
+     ],
+     "resource": "AWS::S3::Bucket.DataBucket",
+     "evaluations": {},
+     "check_class": "checkov.cloudformation.checks.resource.aws.S3AccessLogs",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": null,
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": null
+    },
+    {
+     "check_id": "CKV_AWS_23",
+     "bc_check_id": null,
+     "check_name": "Ensure every security groups rule has a description",
+     "check_result": {
+      "result": "FAILED",
+      "evaluated_keys": [
+       "Properties/SecurityGroupIngress"
+      ]
+     },
+     "code_block": null,
+     "file_path": "/cloudformation/template.yaml",
+     "file_abs_path": "./cloudformation/template.yaml",
+     "repo_file_path": "/cloudformation/template.yaml",
+     "file_line_range": [
+      25,
+      32
+     ],
+     "resource": "AWS::EC2::SecurityGroup.OpenSecurityGroup",
+     "evaluations": {},
+     "check_class": "checkov.cloudformation.checks.resource.aws.SecurityGroupRuleDescription",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": null,
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": null
+    }
+   ]
+  },
+  "summary": {
+   "passed": 36,
+   "failed": 20,
+   "skipped": 0,
+   "parsing_errors": 0,
+   "resource_count": 29,
+   "checkov_version": "3.4.15"
+  }
+ },
+ {
+  "check_type": "terraform",
+  "results": {
+   "failed_checks": [
+    {
+     "check_id": "CKV_AWS_41",
+     "bc_check_id": null,
+     "check_name": "Ensure no hard coded AWS access key and secret key exists in provider",
+     "check_result": {
+      "result": "FAILED",
+      "evaluated_keys": []
+     },
+     "code_block": null,
+     "file_path": "/terraform/aws_insecure/main.tf",
+     "file_abs_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf",
+     "repo_file_path": "/terraform/aws_insecure/main.tf",
+     "file_line_range": [
+      2,
+      6
+     ],
+     "resource": "aws.default",
+     "evaluations": null,
+     "check_class": "checkov.terraform.checks.provider.aws.credentials",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": {},
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf"
+    },
+    {
+     "check_id": "CKV_AWS_23",
+     "bc_check_id": null,
+     "check_name": "Ensure every security group and rule has a description",
+     "check_result": {
+      "result": "FAILED",
+      "evaluated_keys": [
+       "ingress/[0]"
+      ]
+     },
+     "code_block": null,
+     "file_path": "/terraform/aws_insecure/main.tf",
+     "file_abs_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf",
+     "repo_file_path": "/terraform/aws_insecure/main.tf",
+     "file_line_range": [
+      17,
+      32
+     ],
+     "resource": "aws_security_group.open",
+     "evaluations": null,
+     "check_class": "checkov.terraform.checks.resource.aws.SecurityGroupRuleDescription",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": {},
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf"
+    },
+    {
+     "check_id": "CKV_AWS_24",
+     "bc_check_id": null,
+     "check_name": "Ensure no security groups allow ingress from 0.0.0.0:0 to port 22",
+     "check_result": {
+      "result": "FAILED",
+      "evaluated_keys": [
+       "ingress/[0]/from_port",
+       "ingress/[0]/to_port",
+       "ingress/[0]/cidr_blocks",
+       "ingress/[0]/ipv6_cidr_blocks"
+      ]
+     },
+     "code_block": null,
+     "file_path": "/terraform/aws_insecure/main.tf",
+     "file_abs_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf",
+     "repo_file_path": "/terraform/aws_insecure/main.tf",
+     "file_line_range": [
+      17,
+      32
+     ],
+     "resource": "aws_security_group.open",
+     "evaluations": null,
+     "check_class": "checkov.terraform.checks.resource.aws.SecurityGroupUnrestrictedIngress22",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": {},
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf"
+    },
+    {
+     "check_id": "CKV_AWS_25",
+     "bc_check_id": null,
+     "check_name": "Ensure no security groups allow ingress from 0.0.0.0:0 to port 3389",
+     "check_result": {
+      "result": "FAILED",
+      "evaluated_keys": [
+       "ingress/[0]/from_port",
+       "ingress/[0]/to_port",
+       "ingress/[0]/cidr_blocks",
+       "ingress/[0]/ipv6_cidr_blocks"
+      ]
+     },
+     "code_block": null,
+     "file_path": "/terraform/aws_insecure/main.tf",
+     "file_abs_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf",
+     "repo_file_path": "/terraform/aws_insecure/main.tf",
+     "file_line_range": [
+      17,
+      32
+     ],
+     "resource": "aws_security_group.open",
+     "evaluations": null,
+     "check_class": "checkov.terraform.checks.resource.aws.SecurityGroupUnrestrictedIngress3389",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": {},
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf"
+    },
+    {
+     "check_id": "CKV_AWS_260",
+     "bc_check_id": null,
+     "check_name": "Ensure no security groups allow ingress from 0.0.0.0:0 to port 80",
+     "check_result": {
+      "result": "FAILED",
+      "evaluated_keys": [
+       "ingress/[0]/from_port",
+       "ingress/[0]/to_port",
+       "ingress/[0]/cidr_blocks",
+       "ingress/[0]/ipv6_cidr_blocks"
+      ]
+     },
+     "code_block": null,
+     "file_path": "/terraform/aws_insecure/main.tf",
+     "file_abs_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf",
+     "repo_file_path": "/terraform/aws_insecure/main.tf",
+     "file_line_range": [
+      17,
+      32
+     ],
+     "resource": "aws_security_group.open",
+     "evaluations": null,
+     "check_class": "checkov.terraform.checks.resource.aws.SecurityGroupUnrestrictedIngress80",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": {},
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf"
+    },
+    {
+     "check_id": "CKV_AWS_277",
+     "bc_check_id": null,
+     "check_name": "Ensure no security groups allow ingress from 0.0.0.0:0 to port -1",
+     "check_result": {
+      "result": "FAILED",
+      "evaluated_keys": [
+       "ingress/[0]/from_port",
+       "ingress/[0]/to_port",
+       "ingress/[0]/cidr_blocks",
+       "ingress/[0]/ipv6_cidr_blocks"
+      ]
+     },
+     "code_block": null,
+     "file_path": "/terraform/aws_insecure/main.tf",
+     "file_abs_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf",
+     "repo_file_path": "/terraform/aws_insecure/main.tf",
+     "file_line_range": [
+      17,
+      32
+     ],
+     "resource": "aws_security_group.open",
+     "evaluations": null,
+     "check_class": "checkov.terraform.checks.resource.aws.SecurityGroupUnrestrictedIngressAny",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": {},
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf"
+    },
+    {
+     "check_id": "CKV_AWS_129",
+     "bc_check_id": null,
+     "check_name": "Ensure that respective logs of Amazon Relational Database Service (Amazon RDS) are enabled",
+     "check_result": {
+      "result": "FAILED",
+      "evaluated_keys": [
+       "enabled_cloudwatch_logs_exports/[0]"
+      ]
+     },
+     "code_block": null,
+     "file_path": "/terraform/aws_insecure/main.tf",
+     "file_abs_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf",
+     "repo_file_path": "/terraform/aws_insecure/main.tf",
+     "file_line_range": [
+      34,
+      44
+     ],
+     "resource": "aws_db_instance.db",
+     "evaluations": null,
+     "check_class": "checkov.terraform.checks.resource.aws.DBInstanceLogging",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": {},
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf"
+    },
+    {
+     "check_id": "CKV_AWS_226",
+     "bc_check_id": null,
+     "check_name": "Ensure DB instance gets all minor upgrades automatically",
+     "check_result": {
+      "result": "FAILED",
+      "evaluated_keys": [
+       "auto_minor_version_upgrade"
+      ]
+     },
+     "code_block": null,
+     "file_path": "/terraform/aws_insecure/main.tf",
+     "file_abs_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf",
+     "repo_file_path": "/terraform/aws_insecure/main.tf",
+     "file_line_range": [
+      34,
+      44
+     ],
+     "resource": "aws_db_instance.db",
+     "evaluations": null,
+     "check_class": "checkov.terraform.checks.resource.aws.DBInstanceMinorUpgrade",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": {},
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf"
+    },
+    {
+     "check_id": "CKV_AWS_16",
+     "bc_check_id": null,
+     "check_name": "Ensure all data stored in the RDS is securely encrypted at rest",
+     "check_result": {
+      "result": "FAILED",
+      "evaluated_keys": [
+       "storage_encrypted"
+      ]
+     },
+     "code_block": null,
+     "file_path": "/terraform/aws_insecure/main.tf",
+     "file_abs_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf",
+     "repo_file_path": "/terraform/aws_insecure/main.tf",
+     "file_line_range": [
+      34,
+      44
+     ],
+     "resource": "aws_db_instance.db",
+     "evaluations": null,
+     "check_class": "checkov.terraform.checks.resource.aws.RDSEncryption",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": {},
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf"
+    },
+    {
+     "check_id": "CKV_AWS_118",
+     "bc_check_id": null,
+     "check_name": "Ensure that enhanced monitoring is enabled for Amazon RDS instances",
+     "check_result": {
+      "result": "FAILED",
+      "evaluated_keys": [
+       "monitoring_interval"
+      ]
+     },
+     "code_block": null,
+     "file_path": "/terraform/aws_insecure/main.tf",
+     "file_abs_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf",
+     "repo_file_path": "/terraform/aws_insecure/main.tf",
+     "file_line_range": [
+      34,
+      44
+     ],
+     "resource": "aws_db_instance.db",
+     "evaluations": null,
+     "check_class": "checkov.terraform.checks.resource.aws.RDSEnhancedMonitorEnabled",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": {},
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf"
+    },
+    {
+     "check_id": "CKV_AWS_161",
+     "bc_check_id": null,
+     "check_name": "Ensure RDS database has IAM authentication enabled",
+     "check_result": {
+      "result": "FAILED",
+      "evaluated_keys": [
+       "iam_database_authentication_enabled"
+      ]
+     },
+     "code_block": null,
+     "file_path": "/terraform/aws_insecure/main.tf",
+     "file_abs_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf",
+     "repo_file_path": "/terraform/aws_insecure/main.tf",
+     "file_line_range": [
+      34,
+      44
+     ],
+     "resource": "aws_db_instance.db",
+     "evaluations": null,
+     "check_class": "checkov.terraform.checks.resource.aws.RDSIAMAuthentication",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": {},
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf"
+    },
+    {
+     "check_id": "CKV_AWS_293",
+     "bc_check_id": null,
+     "check_name": "Ensure that AWS database instances have deletion protection enabled",
+     "check_result": {
+      "result": "FAILED",
+      "evaluated_keys": [
+       "deletion_protection"
+      ]
+     },
+     "code_block": null,
+     "file_path": "/terraform/aws_insecure/main.tf",
+     "file_abs_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf",
+     "repo_file_path": "/terraform/aws_insecure/main.tf",
+     "file_line_range": [
+      34,
+      44
+     ],
+     "resource": "aws_db_instance.db",
+     "evaluations": null,
+     "check_class": "checkov.terraform.checks.resource.aws.RDSInstanceDeletionProtection",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": {},
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf"
+    },
+    {
+     "check_id": "CKV_AWS_353",
+     "bc_check_id": null,
+     "check_name": "Ensure that RDS instances have performance insights enabled",
+     "check_result": {
+      "result": "FAILED",
+      "evaluated_keys": [
+       "performance_insights_enabled"
+      ]
+     },
+     "code_block": null,
+     "file_path": "/terraform/aws_insecure/main.tf",
+     "file_abs_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf",
+     "repo_file_path": "/terraform/aws_insecure/main.tf",
+     "file_line_range": [
+      34,
+      44
+     ],
+     "resource": "aws_db_instance.db",
+     "evaluations": null,
+     "check_class": "checkov.terraform.checks.resource.aws.RDSInstancePerformanceInsights",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": {},
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf"
+    },
+    {
+     "check_id": "CKV_AWS_157",
+     "bc_check_id": null,
+     "check_name": "Ensure that RDS instances have Multi-AZ enabled",
+     "check_result": {
+      "result": "FAILED",
+      "evaluated_keys": [
+       "multi_az"
+      ]
+     },
+     "code_block": null,
+     "file_path": "/terraform/aws_insecure/main.tf",
+     "file_abs_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf",
+     "repo_file_path": "/terraform/aws_insecure/main.tf",
+     "file_line_range": [
+      34,
+      44
+     ],
+     "resource": "aws_db_instance.db",
+     "evaluations": null,
+     "check_class": "checkov.terraform.checks.resource.aws.RDSMultiAZEnabled",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": {},
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf"
+    },
+    {
+     "check_id": "CKV_AWS_17",
+     "bc_check_id": null,
+     "check_name": "Ensure all data stored in RDS is not publicly accessible",
+     "check_result": {
+      "result": "FAILED",
+      "evaluated_keys": [
+       "publicly_accessible"
+      ]
+     },
+     "code_block": null,
+     "file_path": "/terraform/aws_insecure/main.tf",
+     "file_abs_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf",
+     "repo_file_path": "/terraform/aws_insecure/main.tf",
+     "file_line_range": [
+      34,
+      44
+     ],
+     "resource": "aws_db_instance.db",
+     "evaluations": null,
+     "check_class": "checkov.terraform.checks.resource.aws.RDSPubliclyAccessible",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": {},
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf"
+    },
+    {
+     "check_id": "CKV_AWS_62",
+     "bc_check_id": null,
+     "check_name": "Ensure IAM policies that allow full \"*-*\" administrative privileges are not created",
+     "check_result": {
+      "result": "FAILED",
+      "evaluated_keys": [
+       "policy",
+       "inline_policy"
+      ]
+     },
+     "code_block": null,
+     "file_path": "/terraform/aws_insecure/main.tf",
+     "file_abs_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf",
+     "repo_file_path": "/terraform/aws_insecure/main.tf",
+     "file_line_range": [
+      46,
+      49
+     ],
+     "resource": "aws_iam_user_policy.admin",
+     "evaluations": null,
+     "check_class": "checkov.terraform.checks.resource.aws.IAMAdminPolicyDocument",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": {},
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf"
+    },
+    {
+     "check_id": "CKV_AWS_290",
+     "bc_check_id": null,
+     "check_name": "Ensure IAM policies does not allow write access without constraints",
+     "check_result": {
+      "result": "FAILED",
+      "evaluated_keys": [
+       "policy/Statement/[0]/Action"
+      ]
+     },
+     "code_block": null,
+     "file_path": "/terraform/aws_insecure/main.tf",
+     "file_abs_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf",
+     "repo_file_path": "/terraform/aws_insecure/main.tf",
+     "file_line_range": [
+      46,
+      49
+     ],
+     "resource": "aws_iam_user_policy.admin",
+     "evaluations": null,
+     "check_class": "checkov.terraform.checks.resource.aws.IAMWriteAccess",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": {},
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf"
+    },
+    {
+     "check_id": "CKV_AWS_287",
+     "bc_check_id": null,
+     "check_name": "Ensure IAM policies does not allow credentials exposure",
+     "check_result": {
+      "result": "FAILED",
+      "evaluated_keys": [
+       "policy/Statement/[0]/Action"
+      ]
+     },
+     "code_block": null,
+     "file_path": "/terraform/aws_insecure/main.tf",
+     "file_abs_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf",
+     "repo_file_path": "/terraform/aws_insecure/main.tf",
+     "file_line_range": [
+      46,
+      49
+     ],
+     "resource": "aws_iam_user_policy.admin",
+     "evaluations": null,
+     "check_class": "checkov.terraform.checks.resource.aws.IAMCredentialsExposure",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": {},
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf"
+    },
+    {
+     "check_id": "CKV_AWS_288",
+     "bc_check_id": null,
+     "check_name": "Ensure IAM policies does not allow data exfiltration",
+     "check_result": {
+      "result": "FAILED",
+      "evaluated_keys": [
+       "policy/Statement/[0]/Action"
+      ]
+     },
+     "code_block": null,
+     "file_path": "/terraform/aws_insecure/main.tf",
+     "file_abs_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf",
+     "repo_file_path": "/terraform/aws_insecure/main.tf",
+     "file_line_range": [
+      46,
+      49
+     ],
+     "resource": "aws_iam_user_policy.admin",
+     "evaluations": null,
+     "check_class": "checkov.terraform.checks.resource.aws.IAMDataExfiltration",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": {},
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf"
+    },
+    {
+     "check_id": "CKV_AWS_289",
+     "bc_check_id": null,
+     "check_name": "Ensure IAM policies does not allow permissions management / resource exposure without constraints",
+     "check_result": {
+      "result": "FAILED",
+      "evaluated_keys": [
+       "policy/Statement/[0]/Action"
+      ]
+     },
+     "code_block": null,
+     "file_path": "/terraform/aws_insecure/main.tf",
+     "file_abs_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf",
+     "repo_file_path": "/terraform/aws_insecure/main.tf",
+     "file_line_range": [
+      46,
+      49
+     ],
+     "resource": "aws_iam_user_policy.admin",
+     "evaluations": null,
+     "check_class": "checkov.terraform.checks.resource.aws.IAMPermissionsManagement",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": {},
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf"
+    },
+    {
+     "check_id": "CKV_AWS_40",
+     "bc_check_id": null,
+     "check_name": "Ensure IAM policies are attached only to groups or roles (Reducing access management complexity may in-turn reduce opportunity for a principal to inadvertently receive or retain excessive privileges.)",
+     "check_result": {
+      "result": "FAILED",
+      "evaluated_keys": [
+       "user"
+      ]
+     },
+     "code_block": null,
+     "file_path": "/terraform/aws_insecure/main.tf",
+     "file_abs_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf",
+     "repo_file_path": "/terraform/aws_insecure/main.tf",
+     "file_line_range": [
+      46,
+      49
+     ],
+     "resource": "aws_iam_user_policy.admin",
+     "evaluations": null,
+     "check_class": "checkov.terraform.checks.resource.aws.IAMPolicyAttachedToGroupOrRoles",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": {},
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf"
+    },
+    {
+     "check_id": "CKV_AWS_286",
+     "bc_check_id": null,
+     "check_name": "Ensure IAM policies does not allow privilege escalation",
+     "check_result": {
+      "result": "FAILED",
+      "evaluated_keys": [
+       "policy/Statement/[0]/Action"
+      ]
+     },
+     "code_block": null,
+     "file_path": "/terraform/aws_insecure/main.tf",
+     "file_abs_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf",
+     "repo_file_path": "/terraform/aws_insecure/main.tf",
+     "file_line_range": [
+      46,
+      49
+     ],
+     "resource": "aws_iam_user_policy.admin",
+     "evaluations": null,
+     "check_class": "checkov.terraform.checks.resource.aws.IAMPrivilegeEscalation",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": {},
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf"
+    },
+    {
+     "check_id": "CKV_AWS_63",
+     "bc_check_id": null,
+     "check_name": "Ensure no IAM policies documents allow \"*\" as a statement's actions",
+     "check_result": {
+      "result": "FAILED",
+      "evaluated_keys": [
+       "policy",
+       "inline_policy"
+      ]
+     },
+     "code_block": null,
+     "file_path": "/terraform/aws_insecure/main.tf",
+     "file_abs_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf",
+     "repo_file_path": "/terraform/aws_insecure/main.tf",
+     "file_line_range": [
+      46,
+      49
+     ],
+     "resource": "aws_iam_user_policy.admin",
+     "evaluations": null,
+     "check_class": "checkov.terraform.checks.resource.aws.IAMStarActionPolicyDocument",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": {},
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf"
+    },
+    {
+     "check_id": "CKV_AWS_355",
+     "bc_check_id": null,
+     "check_name": "Ensure no IAM policies documents allow \"*\" as a statement's resource for restrictable actions",
+     "check_result": {
+      "result": "FAILED",
+      "evaluated_keys": [
+       "policy/Statement/[0]/Action"
+      ]
+     },
+     "code_block": null,
+     "file_path": "/terraform/aws_insecure/main.tf",
+     "file_abs_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf",
+     "repo_file_path": "/terraform/aws_insecure/main.tf",
+     "file_line_range": [
+      46,
+      49
+     ],
+     "resource": "aws_iam_user_policy.admin",
+     "evaluations": null,
+     "check_class": "checkov.terraform.checks.resource.aws.IAMStarResourcePolicyDocument",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": {},
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf"
+    },
+    {
+     "check_id": "CKV_AWS_23",
+     "bc_check_id": null,
+     "check_name": "Ensure every security group and rule has a description",
+     "check_result": {
+      "result": "FAILED",
+      "evaluated_keys": []
+     },
+     "code_block": null,
+     "file_path": "/terraform/aws_secure/main.tf",
+     "file_abs_path": "/work/cloud_native/iac/terraform/aws_secure/main.tf",
+     "repo_file_path": "/terraform/aws_secure/main.tf",
+     "file_line_range": [
+      56,
+      67
+     ],
+     "resource": "aws_security_group.web",
+     "evaluations": null,
+     "check_class": "checkov.terraform.checks.resource.aws.SecurityGroupRuleDescription",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": {},
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": "/work/cloud_native/iac/terraform/aws_secure/main.tf"
+    },
+    {
+     "check_id": "CKV2_AWS_60",
+     "bc_check_id": null,
+     "check_name": "Ensure RDS instance with copy tags to snapshots is enabled",
+     "check_result": {
+      "result": "FAILED",
+      "entity": {
+       "aws_db_instance": {
+        "db": {
+         "__end_line__": 44,
+         "__start_line__": 34,
+         "allocated_storage": [
+          20
+         ],
+         "engine": [
+          "postgres"
+         ],
+         "identifier": [
+          "test-files"
+         ],
+         "instance_class": [
+          "db.t4g.micro"
+         ],
+         "password": [
+          "NotReal-Passw0rd"
+         ],
+         "publicly_accessible": [
+          true
+         ],
+         "skip_final_snapshot": [
+          true
+         ],
+         "storage_encrypted": [
+          false
+         ],
+         "username": [
+          "admin"
+         ],
+         "__address__": "aws_db_instance.db",
+         "__provider_address__": "aws.default"
+        }
+       }
+      },
+      "evaluated_keys": [
+       "engine",
+       "copy_tags_to_snapshot"
+      ]
+     },
+     "code_block": null,
+     "file_path": "/terraform/aws_insecure/main.tf",
+     "file_abs_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf",
+     "repo_file_path": "/terraform/aws_insecure/main.tf",
+     "file_line_range": [
+      34,
+      44
+     ],
+     "resource": "aws_db_instance.db",
+     "evaluations": null,
+     "check_class": "checkov.common.graph.checks_infra.base_check",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": {},
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf"
+    },
+    {
+     "check_id": "CKV2_AWS_62",
+     "bc_check_id": null,
+     "check_name": "Ensure S3 buckets should have event notifications enabled",
+     "check_result": {
+      "result": "FAILED",
+      "entity": {
+       "aws_s3_bucket": {
+        "public": {
+         "__end_line__": 10,
+         "__start_line__": 8,
+         "bucket": [
+          "test-files-public"
+         ],
+         "__address__": "aws_s3_bucket.public",
+         "__provider_address__": "aws.default"
+        }
+       }
+      },
+      "evaluated_keys": [
+       "resource_type"
+      ]
+     },
+     "code_block": null,
+     "file_path": "/terraform/aws_insecure/main.tf",
+     "file_abs_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf",
+     "repo_file_path": "/terraform/aws_insecure/main.tf",
+     "file_line_range": [
+      8,
+      10
+     ],
+     "resource": "aws_s3_bucket.public",
+     "evaluations": null,
+     "check_class": "checkov.common.graph.checks_infra.base_check",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": {},
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf"
+    },
+    {
+     "check_id": "CKV2_AWS_62",
+     "bc_check_id": null,
+     "check_name": "Ensure S3 buckets should have event notifications enabled",
+     "check_result": {
+      "result": "FAILED",
+      "entity": {
+       "aws_s3_bucket": {
+        "data": {
+         "__end_line__": 29,
+         "__start_line__": 27,
+         "bucket": [
+          "test-files-countryinfo"
+         ],
+         "__address__": "aws_s3_bucket.data",
+         "__provider_address__": "aws.default"
+        }
+       }
+      },
+      "evaluated_keys": [
+       "resource_type"
+      ]
+     },
+     "code_block": null,
+     "file_path": "/terraform/aws_secure/main.tf",
+     "file_abs_path": "/work/cloud_native/iac/terraform/aws_secure/main.tf",
+     "repo_file_path": "/terraform/aws_secure/main.tf",
+     "file_line_range": [
+      27,
+      29
+     ],
+     "resource": "aws_s3_bucket.data",
+     "evaluations": null,
+     "check_class": "checkov.common.graph.checks_infra.base_check",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": {},
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": "/work/cloud_native/iac/terraform/aws_secure/main.tf"
+    },
+    {
+     "check_id": "CKV2_AWS_30",
+     "bc_check_id": null,
+     "check_name": "Ensure Postgres RDS as aws_db_instance has Query Logging enabled",
+     "check_result": {
+      "result": "FAILED",
+      "entity": {
+       "aws_db_instance": {
+        "db": {
+         "__end_line__": 44,
+         "__start_line__": 34,
+         "allocated_storage": [
+          20
+         ],
+         "engine": [
+          "postgres"
+         ],
+         "identifier": [
+          "test-files"
+         ],
+         "instance_class": [
+          "db.t4g.micro"
+         ],
+         "password": [
+          "NotReal-Passw0rd"
+         ],
+         "publicly_accessible": [
+          true
+         ],
+         "skip_final_snapshot": [
+          true
+         ],
+         "storage_encrypted": [
+          false
+         ],
+         "username": [
+          "admin"
+         ],
+         "__address__": "aws_db_instance.db",
+         "__provider_address__": "aws.default"
+        }
+       }
+      },
+      "evaluated_keys": [
+       "resource_type",
+       "parameter/*/name",
+       "engine"
+      ]
+     },
+     "code_block": null,
+     "file_path": "/terraform/aws_insecure/main.tf",
+     "file_abs_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf",
+     "repo_file_path": "/terraform/aws_insecure/main.tf",
+     "file_line_range": [
+      34,
+      44
+     ],
+     "resource": "aws_db_instance.db",
+     "evaluations": null,
+     "check_class": "checkov.common.graph.checks_infra.base_check",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": {},
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf"
+    },
+    {
+     "check_id": "CKV2_AWS_40",
+     "bc_check_id": null,
+     "check_name": "Ensure AWS IAM policy does not allow full IAM privileges",
+     "check_result": {
+      "result": "FAILED",
+      "entity": {
+       "aws_iam_user_policy": {
+        "admin": {
+         "__end_line__": 49,
+         "__start_line__": 46,
+         "policy": [
+          {
+           "Version": "2012-10-17",
+           "Statement": [
+            {
+             "Effect": "Allow",
+             "Action": "*",
+             "Resource": "*"
+            }
+           ]
+          }
+         ],
+         "user": [
+          "test-files"
+         ],
+         "__address__": "aws_iam_user_policy.admin",
+         "__provider_address__": "aws.default"
+        }
+       }
+      },
+      "evaluated_keys": [
+       "inline_policy/Statement[?(@/Effect == Allow)]/Action[*]",
+       "statement[?(@/effect == Allow)]/actions[*]",
+       "policy/Statement[?(@/Effect == Allow)]/Action[*]"
+      ]
+     },
+     "code_block": null,
+     "file_path": "/terraform/aws_insecure/main.tf",
+     "file_abs_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf",
+     "repo_file_path": "/terraform/aws_insecure/main.tf",
+     "file_line_range": [
+      46,
+      49
+     ],
+     "resource": "aws_iam_user_policy.admin",
+     "evaluations": null,
+     "check_class": "checkov.common.graph.checks_infra.base_check",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": {},
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf"
+    },
+    {
+     "check_id": "CKV2_AWS_64",
+     "bc_check_id": null,
+     "check_name": "Ensure KMS key Policy is defined",
+     "check_result": {
+      "result": "FAILED",
+      "entity": {
+       "aws_kms_key": {
+        "data": {
+         "__end_line__": 25,
+         "__start_line__": 22,
+         "description": [
+          "countryinfo data"
+         ],
+         "enable_key_rotation": [
+          true
+         ],
+         "__address__": "aws_kms_key.data",
+         "__provider_address__": "aws.default"
+        }
+       }
+      },
+      "evaluated_keys": [
+       "resource_type",
+       "policy"
+      ]
+     },
+     "code_block": null,
+     "file_path": "/terraform/aws_secure/main.tf",
+     "file_abs_path": "/work/cloud_native/iac/terraform/aws_secure/main.tf",
+     "repo_file_path": "/terraform/aws_secure/main.tf",
+     "file_line_range": [
+      22,
+      25
+     ],
+     "resource": "aws_kms_key.data",
+     "evaluations": null,
+     "check_class": "checkov.common.graph.checks_infra.base_check",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": {},
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": "/work/cloud_native/iac/terraform/aws_secure/main.tf"
+    },
+    {
+     "check_id": "CKV2_AWS_5",
+     "bc_check_id": null,
+     "check_name": "Ensure that Security Groups are attached to another resource",
+     "check_result": {
+      "result": "FAILED",
+      "entity": {
+       "aws_security_group": {
+        "open": {
+         "__end_line__": 32,
+         "__start_line__": 17,
+         "ingress": [
+          {
+           "cidr_blocks": [
+            [
+             "0.0.0.0/0"
+            ]
+           ],
+           "from_port": [
+            0
+           ],
+           "protocol": [
+            "-1"
+           ],
+           "to_port": [
+            65535
+           ]
+          },
+          {
+           "from_port": [
+            22
+           ],
+           "ipv6_cidr_blocks": [
+            [
+             "::/0"
+            ]
+           ],
+           "protocol": [
+            "tcp"
+           ],
+           "to_port": [
+            22
+           ]
+          }
+         ],
+         "name": [
+          "test-files-open"
+         ],
+         "__address__": "aws_security_group.open",
+         "__provider_address__": "aws.default"
+        }
+       }
+      },
+      "evaluated_keys": [
+       "resource_type",
+       "networking"
+      ]
+     },
+     "code_block": null,
+     "file_path": "/terraform/aws_insecure/main.tf",
+     "file_abs_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf",
+     "repo_file_path": "/terraform/aws_insecure/main.tf",
+     "file_line_range": [
+      17,
+      32
+     ],
+     "resource": "aws_security_group.open",
+     "evaluations": null,
+     "check_class": "checkov.common.graph.checks_infra.base_check",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": {},
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf"
+    },
+    {
+     "check_id": "CKV2_AWS_5",
+     "bc_check_id": null,
+     "check_name": "Ensure that Security Groups are attached to another resource",
+     "check_result": {
+      "result": "FAILED",
+      "entity": {
+       "aws_security_group": {
+        "web": {
+         "__end_line__": 67,
+         "__start_line__": 56,
+         "ingress": [
+          {
+           "cidr_blocks": [
+            [
+             "192.0.2.0/24"
+            ]
+           ],
+           "description": [
+            "HTTPS from the office"
+           ],
+           "from_port": [
+            443
+           ],
+           "protocol": [
+            "tcp"
+           ],
+           "to_port": [
+            443
+           ]
+          }
+         ],
+         "name": [
+          "test-files-web"
+         ],
+         "vpc_id": [
+          "var.vpc_id"
+         ],
+         "__address__": "aws_security_group.web",
+         "__provider_address__": "aws.default"
+        }
+       }
+      },
+      "evaluated_keys": [
+       "resource_type",
+       "networking"
+      ]
+     },
+     "code_block": null,
+     "file_path": "/terraform/aws_secure/main.tf",
+     "file_abs_path": "/work/cloud_native/iac/terraform/aws_secure/main.tf",
+     "repo_file_path": "/terraform/aws_secure/main.tf",
+     "file_line_range": [
+      56,
+      67
+     ],
+     "resource": "aws_security_group.web",
+     "evaluations": null,
+     "check_class": "checkov.common.graph.checks_infra.base_check",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": {},
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": "/work/cloud_native/iac/terraform/aws_secure/main.tf"
+    },
+    {
+     "check_id": "CKV2_AWS_6",
+     "bc_check_id": null,
+     "check_name": "Ensure that S3 bucket has a Public Access block",
+     "check_result": {
+      "result": "FAILED",
+      "entity": {
+       "aws_s3_bucket": {
+        "public": {
+         "__end_line__": 10,
+         "__start_line__": 8,
+         "bucket": [
+          "test-files-public"
+         ],
+         "__address__": "aws_s3_bucket.public",
+         "__provider_address__": "aws.default"
+        }
+       }
+      },
+      "evaluated_keys": [
+       "resource_type",
+       "block_public_acls",
+       "block_public_policy"
+      ]
+     },
+     "code_block": null,
+     "file_path": "/terraform/aws_insecure/main.tf",
+     "file_abs_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf",
+     "repo_file_path": "/terraform/aws_insecure/main.tf",
+     "file_line_range": [
+      8,
+      10
+     ],
+     "resource": "aws_s3_bucket.public",
+     "evaluations": null,
+     "check_class": "checkov.common.graph.checks_infra.base_check",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": {},
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf"
+    },
+    {
+     "check_id": "CKV2_AWS_61",
+     "bc_check_id": null,
+     "check_name": "Ensure that an S3 bucket has a lifecycle configuration",
+     "check_result": {
+      "result": "FAILED",
+      "entity": {
+       "aws_s3_bucket": {
+        "public": {
+         "__end_line__": 10,
+         "__start_line__": 8,
+         "bucket": [
+          "test-files-public"
+         ],
+         "__address__": "aws_s3_bucket.public",
+         "__provider_address__": "aws.default"
+        }
+       }
+      },
+      "evaluated_keys": [
+       "resource_type",
+       "lifecycle_rule"
+      ]
+     },
+     "code_block": null,
+     "file_path": "/terraform/aws_insecure/main.tf",
+     "file_abs_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf",
+     "repo_file_path": "/terraform/aws_insecure/main.tf",
+     "file_line_range": [
+      8,
+      10
+     ],
+     "resource": "aws_s3_bucket.public",
+     "evaluations": null,
+     "check_class": "checkov.common.graph.checks_infra.base_check",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": {},
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf"
+    },
+    {
+     "check_id": "CKV2_AWS_61",
+     "bc_check_id": null,
+     "check_name": "Ensure that an S3 bucket has a lifecycle configuration",
+     "check_result": {
+      "result": "FAILED",
+      "entity": {
+       "aws_s3_bucket": {
+        "data": {
+         "__end_line__": 29,
+         "__start_line__": 27,
+         "bucket": [
+          "test-files-countryinfo"
+         ],
+         "__address__": "aws_s3_bucket.data",
+         "__provider_address__": "aws.default"
+        }
+       }
+      },
+      "evaluated_keys": [
+       "resource_type",
+       "lifecycle_rule"
+      ]
+     },
+     "code_block": null,
+     "file_path": "/terraform/aws_secure/main.tf",
+     "file_abs_path": "/work/cloud_native/iac/terraform/aws_secure/main.tf",
+     "repo_file_path": "/terraform/aws_secure/main.tf",
+     "file_line_range": [
+      27,
+      29
+     ],
+     "resource": "aws_s3_bucket.data",
+     "evaluations": null,
+     "check_class": "checkov.common.graph.checks_infra.base_check",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": {},
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": "/work/cloud_native/iac/terraform/aws_secure/main.tf"
+    },
+    {
+     "check_id": "CKV_AWS_18",
+     "bc_check_id": null,
+     "check_name": "Ensure the S3 bucket has access logging enabled",
+     "check_result": {
+      "result": "FAILED",
+      "entity": {
+       "aws_s3_bucket": {
+        "public": {
+         "__end_line__": 10,
+         "__start_line__": 8,
+         "bucket": [
+          "test-files-public"
+         ],
+         "__address__": "aws_s3_bucket.public",
+         "__provider_address__": "aws.default"
+        }
+       }
+      },
+      "evaluated_keys": [
+       "resource_type",
+       "logging"
+      ]
+     },
+     "code_block": null,
+     "file_path": "/terraform/aws_insecure/main.tf",
+     "file_abs_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf",
+     "repo_file_path": "/terraform/aws_insecure/main.tf",
+     "file_line_range": [
+      8,
+      10
+     ],
+     "resource": "aws_s3_bucket.public",
+     "evaluations": null,
+     "check_class": "checkov.common.graph.checks_infra.base_check",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": {},
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf"
+    },
+    {
+     "check_id": "CKV_AWS_18",
+     "bc_check_id": null,
+     "check_name": "Ensure the S3 bucket has access logging enabled",
+     "check_result": {
+      "result": "FAILED",
+      "entity": {
+       "aws_s3_bucket": {
+        "data": {
+         "__end_line__": 29,
+         "__start_line__": 27,
+         "bucket": [
+          "test-files-countryinfo"
+         ],
+         "__address__": "aws_s3_bucket.data",
+         "__provider_address__": "aws.default"
+        }
+       }
+      },
+      "evaluated_keys": [
+       "resource_type",
+       "logging"
+      ]
+     },
+     "code_block": null,
+     "file_path": "/terraform/aws_secure/main.tf",
+     "file_abs_path": "/work/cloud_native/iac/terraform/aws_secure/main.tf",
+     "repo_file_path": "/terraform/aws_secure/main.tf",
+     "file_line_range": [
+      27,
+      29
+     ],
+     "resource": "aws_s3_bucket.data",
+     "evaluations": null,
+     "check_class": "checkov.common.graph.checks_infra.base_check",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": {},
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": "/work/cloud_native/iac/terraform/aws_secure/main.tf"
+    },
+    {
+     "check_id": "CKV_AWS_144",
+     "bc_check_id": null,
+     "check_name": "Ensure that S3 bucket has cross-region replication enabled",
+     "check_result": {
+      "result": "FAILED",
+      "entity": {
+       "aws_s3_bucket": {
+        "public": {
+         "__end_line__": 10,
+         "__start_line__": 8,
+         "bucket": [
+          "test-files-public"
+         ],
+         "__address__": "aws_s3_bucket.public",
+         "__provider_address__": "aws.default"
+        }
+       }
+      },
+      "evaluated_keys": [
+       "resource_type",
+       "rule/*/status",
+       "replication_configuration/rules/*/status"
+      ]
+     },
+     "code_block": null,
+     "file_path": "/terraform/aws_insecure/main.tf",
+     "file_abs_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf",
+     "repo_file_path": "/terraform/aws_insecure/main.tf",
+     "file_line_range": [
+      8,
+      10
+     ],
+     "resource": "aws_s3_bucket.public",
+     "evaluations": null,
+     "check_class": "checkov.common.graph.checks_infra.base_check",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": {},
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf"
+    },
+    {
+     "check_id": "CKV_AWS_144",
+     "bc_check_id": null,
+     "check_name": "Ensure that S3 bucket has cross-region replication enabled",
+     "check_result": {
+      "result": "FAILED",
+      "entity": {
+       "aws_s3_bucket": {
+        "data": {
+         "__end_line__": 29,
+         "__start_line__": 27,
+         "bucket": [
+          "test-files-countryinfo"
+         ],
+         "__address__": "aws_s3_bucket.data",
+         "__provider_address__": "aws.default"
+        }
+       }
+      },
+      "evaluated_keys": [
+       "resource_type",
+       "rule/*/status",
+       "replication_configuration/rules/*/status"
+      ]
+     },
+     "code_block": null,
+     "file_path": "/terraform/aws_secure/main.tf",
+     "file_abs_path": "/work/cloud_native/iac/terraform/aws_secure/main.tf",
+     "repo_file_path": "/terraform/aws_secure/main.tf",
+     "file_line_range": [
+      27,
+      29
+     ],
+     "resource": "aws_s3_bucket.data",
+     "evaluations": null,
+     "check_class": "checkov.common.graph.checks_infra.base_check",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": {},
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": "/work/cloud_native/iac/terraform/aws_secure/main.tf"
+    },
+    {
+     "check_id": "CKV_AWS_20",
+     "bc_check_id": null,
+     "check_name": "S3 Bucket has an ACL defined which allows public READ access.",
+     "check_result": {
+      "result": "FAILED",
+      "entity": {
+       "aws_s3_bucket": {
+        "public": {
+         "__end_line__": 10,
+         "__start_line__": 8,
+         "bucket": [
+          "test-files-public"
+         ],
+         "__address__": "aws_s3_bucket.public",
+         "__provider_address__": "aws.default"
+        }
+       }
+      },
+      "evaluated_keys": [
+       "acl",
+       "resource_type",
+       "access_control_policy/grant/*/grantee/uri",
+       "access_control_policy/grant",
+       "access_control_policy"
+      ]
+     },
+     "code_block": null,
+     "file_path": "/terraform/aws_insecure/main.tf",
+     "file_abs_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf",
+     "repo_file_path": "/terraform/aws_insecure/main.tf",
+     "file_line_range": [
+      8,
+      10
+     ],
+     "resource": "aws_s3_bucket.public",
+     "evaluations": null,
+     "check_class": "checkov.common.graph.checks_infra.base_check",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": {},
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf"
+    },
+    {
+     "check_id": "CKV_AWS_21",
+     "bc_check_id": null,
+     "check_name": "Ensure all data stored in the S3 bucket have versioning enabled",
+     "check_result": {
+      "result": "FAILED",
+      "entity": {
+       "aws_s3_bucket": {
+        "public": {
+         "__end_line__": 10,
+         "__start_line__": 8,
+         "bucket": [
+          "test-files-public"
+         ],
+         "__address__": "aws_s3_bucket.public",
+         "__provider_address__": "aws.default"
+        }
+       }
+      },
+      "evaluated_keys": [
+       "resource_type",
+       "versioning/enabled",
+       "versioning_configuration/status"
+      ]
+     },
+     "code_block": null,
+     "file_path": "/terraform/aws_insecure/main.tf",
+     "file_abs_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf",
+     "repo_file_path": "/terraform/aws_insecure/main.tf",
+     "file_line_range": [
+      8,
+      10
+     ],
+     "resource": "aws_s3_bucket.public",
+     "evaluations": null,
+     "check_class": "checkov.common.graph.checks_infra.base_check",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": {},
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf"
+    },
+    {
+     "check_id": "CKV_AWS_145",
+     "bc_check_id": null,
+     "check_name": "Ensure that S3 buckets are encrypted with KMS by default",
+     "check_result": {
+      "result": "FAILED",
+      "entity": {
+       "aws_s3_bucket": {
+        "public": {
+         "__end_line__": 10,
+         "__start_line__": 8,
+         "bucket": [
+          "test-files-public"
+         ],
+         "__address__": "aws_s3_bucket.public",
+         "__provider_address__": "aws.default"
+        }
+       }
+      },
+      "evaluated_keys": [
+       "resource_type",
+       "rule/apply_server_side_encryption_by_default/sse_algorithm",
+       "server_side_encryption_configuration/rule/apply_server_side_encryption_by_default/sse_algorithm"
+      ]
+     },
+     "code_block": null,
+     "file_path": "/terraform/aws_insecure/main.tf",
+     "file_abs_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf",
+     "repo_file_path": "/terraform/aws_insecure/main.tf",
+     "file_line_range": [
+      8,
+      10
+     ],
+     "resource": "aws_s3_bucket.public",
+     "evaluations": null,
+     "check_class": "checkov.common.graph.checks_infra.base_check",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": {},
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf"
+    },
+    {
+     "check_id": "CKV_AWS_57",
+     "bc_check_id": null,
+     "check_name": "S3 Bucket has an ACL defined which allows public WRITE access.",
+     "check_result": {
+      "result": "FAILED",
+      "entity": {
+       "aws_s3_bucket": {
+        "public": {
+         "__end_line__": 10,
+         "__start_line__": 8,
+         "bucket": [
+          "test-files-public"
+         ],
+         "__address__": "aws_s3_bucket.public",
+         "__provider_address__": "aws.default"
+        }
+       }
+      },
+      "evaluated_keys": [
+       "acl",
+       "access_control_policy/grant/*/permission",
+       "resource_type",
+       "access_control_policy/grant/*/grantee/uri",
+       "access_control_policy/grant",
+       "access_control_policy"
+      ]
+     },
+     "code_block": null,
+     "file_path": "/terraform/aws_insecure/main.tf",
+     "file_abs_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf",
+     "repo_file_path": "/terraform/aws_insecure/main.tf",
+     "file_line_range": [
+      8,
+      10
+     ],
+     "resource": "aws_s3_bucket.public",
+     "evaluations": null,
+     "check_class": "checkov.common.graph.checks_infra.base_check",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": {},
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": "/work/cloud_native/iac/terraform/aws_insecure/main.tf"
+    }
+   ]
+  },
+  "summary": {
+   "passed": 30,
+   "failed": 44,
+   "skipped": 0,
+   "parsing_errors": 0,
+   "resource_count": 13,
+   "checkov_version": "3.4.15"
+  }
+ },
+ {
+  "check_type": "bicep",
+  "results": {
+   "failed_checks": [
+    {
+     "check_id": "CKV_AZURE_35",
+     "bc_check_id": null,
+     "check_name": "Ensure default network access rule for Storage Accounts is set to deny",
+     "check_result": {
+      "result": "FAILED",
+      "evaluated_keys": [
+       "properties/networkAcls/defaultAction"
+      ]
+     },
+     "code_block": null,
+     "file_path": "/bicep/main.bicep",
+     "file_abs_path": "/work/cloud_native/iac/bicep/main.bicep",
+     "repo_file_path": "/bicep/main.bicep",
+     "file_line_range": [
+      6,
+      16
+     ],
+     "resource": "Microsoft.Storage/storageAccounts.storage",
+     "evaluations": null,
+     "check_class": "checkov.bicep.checks.resource.azure.StorageAccountDefaultNetworkAccessDeny",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": null,
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": null
+    },
+    {
+     "check_id": "CKV_AZURE_43",
+     "bc_check_id": null,
+     "check_name": "Ensure Storage Accounts adhere to the naming rules",
+     "check_result": {
+      "result": "FAILED",
+      "evaluated_keys": [
+       "name"
+      ]
+     },
+     "code_block": null,
+     "file_path": "/bicep/main.bicep",
+     "file_abs_path": "/work/cloud_native/iac/bicep/main.bicep",
+     "repo_file_path": "/bicep/main.bicep",
+     "file_line_range": [
+      6,
+      16
+     ],
+     "resource": "Microsoft.Storage/storageAccounts.storage",
+     "evaluations": null,
+     "check_class": "checkov.arm.checks.resource.StorageAccountName",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": null,
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": null
+    },
+    {
+     "check_id": "CKV_AZURE_206",
+     "bc_check_id": null,
+     "check_name": "Ensure that Storage Accounts use replication",
+     "check_result": {
+      "result": "FAILED",
+      "evaluated_keys": []
+     },
+     "code_block": null,
+     "file_path": "/bicep/main.bicep",
+     "file_abs_path": "/work/cloud_native/iac/bicep/main.bicep",
+     "repo_file_path": "/bicep/main.bicep",
+     "file_line_range": [
+      6,
+      16
+     ],
+     "resource": "Microsoft.Storage/storageAccounts.storage",
+     "evaluations": null,
+     "check_class": "checkov.arm.checks.resource.StorageAccountsUseReplication",
+     "fixed_definition": null,
+     "entity_tags": null,
+     "caller_file_path": null,
+     "caller_file_line_range": null,
+     "resource_address": null,
+     "severity": null,
+     "bc_category": null,
+     "benchmarks": null,
+     "description": null,
+     "short_description": null,
+     "vulnerability_details": null,
+     "connected_node": null,
+     "guideline": null,
+     "details": [],
+     "check_len": null,
+     "definition_context_file_path": null
+    }
+   ]
+  },
+  "summary": {
+   "passed": 5,
+   "failed": 3,
+   "skipped": 0,
+   "parsing_errors": 0,
+   "resource_count": 4,
+   "checkov_version": "3.4.15"
+  }
+ }
+]

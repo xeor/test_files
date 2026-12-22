@@ -1,0 +1,85 @@
+{
+  "/CountryinfoSecure": [
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "<anonymous> (/work/cloud_native/iac/cdk/app.js:46:1)",
+        "...node internals..."
+      ]
+    },
+    {
+      "type": "aws:cdk:templateFile",
+      "data": "CountryinfoSecure.template.json"
+    }
+  ],
+  "/CountryinfoSecure/BootstrapVersion": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "BootstrapVersion"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/CountryinfoSecure/CheckBootstrapVersion": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CheckBootstrapVersion"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/CountryinfoSecure/DataKey/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "DataKey17AFBB84"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Key2 in aws-cdk-lib...",
+        "new SecureStack (/work/cloud_native/iac/cdk/app.js:8:17)",
+        "<anonymous> (/work/cloud_native/iac/cdk/app.js:46:1)",
+        "...node internals..."
+      ]
+    }
+  ],
+  "/CountryinfoSecure/Data/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "Data666C94C7"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Bucket2 in aws-cdk-lib...",
+        "new SecureStack (/work/cloud_native/iac/cdk/app.js:9:5)",
+        "<anonymous> (/work/cloud_native/iac/cdk/app.js:46:1)",
+        "...node internals..."
+      ]
+    }
+  ],
+  "/CountryinfoSecure/Data/Policy/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "DataPolicyB80589C3"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new Bucket2 in aws-cdk-lib...",
+        "new SecureStack (/work/cloud_native/iac/cdk/app.js:9:5)",
+        "<anonymous> (/work/cloud_native/iac/cdk/app.js:46:1)"
+      ]
+    }
+  ]
+}

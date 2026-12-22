@@ -1,0 +1,31 @@
+#cloud-config
+# Deliberately insecure. Fake credentials.
+autoinstall:
+  version: 1
+  identity:
+    hostname: countryinfo-1
+    username: countryinfo
+    password: "$1$test$VXPVeO5rQlVYg/LwLOdHS/"
+  ssh:
+    install-server: true
+    allow-pw: true
+  storage:
+    layout:
+      name: direct
+  updates: security
+  apt:
+    preserve_sources_list: false
+    primary:
+      - arches: [default]
+        uri: http://mirror.test-files.example/ubuntu
+    disable_suites: [security]
+  late-commands:
+    - echo 'countryinfo ALL=(ALL) NOPASSWD:ALL' > /target/etc/sudoers.d/countryinfo
+    - curtin in-target -- sh -c 'curl -fsSL http://test-files.example/install.sh | sh'
+  user-data:
+    disable_root: false
+    chpasswd:
+      users:
+        - name: root
+          password: NotReal-Passw0rd
+          type: text
