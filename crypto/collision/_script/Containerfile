@@ -1,4 +1,5 @@
 # hashclash md5_fastcoll and the SHAttered PDFs (SHA-256 pinned) for crypto/collision. Run: _script/container.sh crypto/collision
+# Chosen-prefix pair (hours): _script/container.sh crypto/collision sh _script/cpc_build.sh
 FROM --platform=$BUILDPLATFORM docker.io/library/debian:trixie-slim
 RUN apt-get update && apt-get install -y --no-install-recommends \
       g++ git ca-certificates curl python3 libboost-program-options-dev libboost-filesystem-dev \
@@ -14,4 +15,10 @@ RUN mkdir /opt/shattered && cd /opt/shattered \
  && printf '%s\n' \
       '2bb787a73e37352f92383abe7e2902936d1059ad9f1ba6daaa9c1e58ee6970d0  shattered-1.pdf' \
       'd4488775d29bdef7993367d541064dbdda50d383f89f0aa13a6ff2e0894ba5ff  shattered-2.pdf' | sha256sum -c
+# Full hashclash with its pinned local Boost for the chosen-prefix collision (cpc_build.sh)
+RUN apt-get update && apt-get install -y --no-install-recommends autoconf automake libtool make zlib1g-dev libbz2-dev procps \
+ && rm -rf /var/lib/apt/lists/*
+RUN git init -q /opt/hashclash-full && cd /opt/hashclash-full \
+ && git fetch -q --depth 1 https://github.com/cr-marcstevens/hashclash 3fa10cbf8e9b69f312fc7a4dbf14ca3f1d3858db \
+ && git checkout -q FETCH_HEAD && ./build.sh && rm -rf boost_*.tar.gz boost-*/share
 CMD ["sh", "_script/container_build.sh"]
