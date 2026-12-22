@@ -1,109 +1,311 @@
 {
- "model": "colour-science 0.4.7 Machado 2009 on linear sRGB; achromatopsia = Rec. 709 luminance; cones: Hunt-Pointer-Estevez",
- "plate_control_8.png": {
+ "model": "colour-science 0.4.7; cones: Hunt-Pointer-Estevez on CIE 1931 XYZ of sRGB; plates: Brettel 1997 dichromats; palettes: Machado 2009 on linear sRGB; achromatopsia / luminance only = Rec. 709 luminance",
+ "not a diagnostic test": "Screens are not calibrated and the plates are not clinically validated. Normal colour vision reads every plate_*.png without a \"__\" suffix. A missed plate is a reason for a proper examination, not a diagnosis; a read plate does not rule out a mild deficiency.",
+ "plate_8_seen_by_everyone.png": {
   "figure": "8",
+  "design": "lightness only: the figure is darker, same chromaticity",
   "reading": {
-   "everyone": "8 (darker dots)"
+   "everyone, including every colour vision deficiency": "8"
   },
-  "dots": 631,
-  "figure vs background mean colour, CIEDE2000": {
-   "normal": 12.39,
-   "protanopia": 11.83,
-   "deuteranopia": 12.68,
-   "tritanomaly (Machado, full shift)": 12.4,
-   "achromatopsia": 12.23
+  "dots": 1349,
+  "figure dots": 170,
+  "figure, ground sRGB at mean lightness": [
+   [
+    104,
+    104,
+    104
+   ],
+   [
+    150,
+    150,
+    150
+   ]
+  ],
+  "Michelson contrast figure vs ground": {
+   "L": -0.3793,
+   "M": -0.3793,
+   "S": -0.3793,
+   "luminance (Rec. 709)": -0.3793
   },
-  "simulated files": [
-   "plate_control_8__protanopia.png",
-   "plate_control_8__deuteranopia.png",
-   "plate_control_8__tritanomaly.png",
-   "plate_control_8__achromatopsia.png"
+  "lightness noise per dot (linear scale)": [
+   0.7,
+   1.2
+  ],
+  "figure vs ground at mean lightness, CIEDE2000": {
+   "normal": 17.81,
+   "protanopia (Brettel 1997)": 17.81,
+   "deuteranopia (Brettel 1997)": 17.81,
+   "tritanopia (Brettel 1997)": 17.81,
+   "protanopia (Machado 2009)": 17.81,
+   "deuteranopia (Machado 2009)": 17.81,
+   "tritanomaly (Machado 2009)": 17.81,
+   "protanomaly 50 % (Machado 2009)": 17.81,
+   "deuteranomaly 50 % (Machado 2009)": 17.81,
+   "tritanomaly 50 % (Machado 2009)": 17.81
+  },
+  "derived files": [
+   "plate_8_seen_by_everyone__simulated_protanopia.png",
+   "plate_8_seen_by_everyone__simulated_deuteranopia.png",
+   "plate_8_seen_by_everyone__simulated_tritanopia.png",
+   "plate_8_seen_by_everyone__luminance_only.png"
   ]
  },
- "plate_protan_hidden_5.png": {
+ "plate_5_missed_by_protan.png": {
   "figure": "5",
+  "design": "L-cone isolating, Michelson contrast 0.2: the figure and the ground excite the other two cones equally",
   "reading": {
    "normal": "5",
-   "protanopia": "nothing",
-   "deuteranopia": "5 (weaker)"
+   "protanopia (dichromat)": "nothing",
+   "deuteranopia (dichromat)": "5, weak",
+   "protanomaly (anomalous trichromat)": "usually read, weaker"
   },
-  "dots": 640,
-  "figure vs background mean colour, CIEDE2000": {
-   "normal": 9.09,
-   "protanopia": 0.25,
-   "deuteranopia": 2.93,
-   "tritanomaly (Machado, full shift)": 7.34,
-   "achromatopsia": 1.5
+  "dots": 1345,
+  "figure dots": 142,
+  "figure, ground sRGB at mean lightness": [
+   [
+    225,
+    131,
+    109
+   ],
+   [
+    60,
+    164,
+    107
+   ]
+  ],
+  "Michelson contrast figure vs ground": {
+   "L": 0.2,
+   "M": 0.0,
+   "S": 0.0,
+   "luminance (Rec. 709)": 0.0755
   },
-  "simulated files": [
-   "plate_protan_hidden_5__protanopia.png",
-   "plate_protan_hidden_5__deuteranopia.png",
-   "plate_protan_hidden_5__tritanomaly.png",
-   "plate_protan_hidden_5__achromatopsia.png"
+  "lightness noise per dot (linear scale)": [
+   0.7,
+   1.2
+  ],
+  "figure vs ground at mean lightness, CIEDE2000": {
+   "normal": 53.06,
+   "protanopia (Brettel 1997)": 0.0,
+   "deuteranopia (Brettel 1997)": 12.04,
+   "tritanopia (Brettel 1997)": 48.29,
+   "protanopia (Machado 2009)": 3.65,
+   "deuteranopia (Machado 2009)": 9.53,
+   "tritanomaly (Machado 2009)": 59.33,
+   "protanomaly 50 % (Machado 2009)": 22.22,
+   "deuteranomaly 50 % (Machado 2009)": 20.85,
+   "tritanomaly 50 % (Machado 2009)": 52.97
+  },
+  "derived files": [
+   "plate_5_missed_by_protan__simulated_protanopia.png",
+   "plate_5_missed_by_protan__simulated_deuteranopia.png",
+   "plate_5_missed_by_protan__simulated_tritanopia.png",
+   "plate_5_missed_by_protan__luminance_only.png"
   ]
  },
- "plate_deutan_hidden_6.png": {
-  "figure": "6",
-  "reading": {
-   "normal": "6",
-   "deuteranopia": "nothing",
-   "protanopia": "6 (weaker)"
-  },
-  "dots": 629,
-  "figure vs background mean colour, CIEDE2000": {
-   "normal": 13.23,
-   "protanopia": 4.18,
-   "deuteranopia": 0.41,
-   "tritanomaly (Machado, full shift)": 8.96,
-   "achromatopsia": 0.62
-  },
-  "simulated files": [
-   "plate_deutan_hidden_6__protanopia.png",
-   "plate_deutan_hidden_6__deuteranopia.png",
-   "plate_deutan_hidden_6__tritanomaly.png",
-   "plate_deutan_hidden_6__achromatopsia.png"
-  ]
- },
- "plate_tritan_hidden_path.png": {
-  "figure": "path",
-  "reading": {
-   "normal": "a winding path",
-   "tritanopia": "nothing (S-cone isolating)"
-  },
-  "dots": 641,
-  "figure vs background mean colour, CIEDE2000": {
-   "normal": 18.24,
-   "protanopia": 16.38,
-   "deuteranopia": 15.22,
-   "tritanomaly (Machado, full shift)": 3.26,
-   "achromatopsia": 0.55
-  },
-  "simulated files": [
-   "plate_tritan_hidden_path__protanopia.png",
-   "plate_tritan_hidden_path__deuteranopia.png",
-   "plate_tritan_hidden_path__tritanomaly.png",
-   "plate_tritan_hidden_path__achromatopsia.png"
-  ]
- },
- "plate_protan_hidden_29.png": {
+ "plate_29_missed_by_protan_low_contrast.png": {
   "figure": "29",
+  "design": "L-cone isolating, Michelson contrast 0.06: the figure and the ground excite the other two cones equally",
   "reading": {
    "normal": "29",
-   "protanopia": "nothing"
+   "protanopia (dichromat)": "nothing",
+   "deuteranopia (dichromat)": "probably nothing: too weak under the lightness noise",
+   "protanomaly (anomalous trichromat)": "faint: missed with a strong anomaly, a mild case may read it"
   },
-  "dots": 649,
-  "figure vs background mean colour, CIEDE2000": {
-   "normal": 9.05,
-   "protanopia": 0.1,
-   "deuteranopia": 2.81,
-   "tritanomaly (Machado, full shift)": 7.29,
-   "achromatopsia": 1.35
+  "dots": 1354,
+  "figure dots": 171,
+  "figure, ground sRGB at mean lightness": [
+   [
+    189,
+    144,
+    108
+   ],
+   [
+    147,
+    154,
+    108
+   ]
+  ],
+  "Michelson contrast figure vs ground": {
+   "L": 0.06,
+   "M": -0.0,
+   "S": 0.0,
+   "luminance (Rec. 709)": 0.0226
   },
-  "simulated files": [
-   "plate_protan_hidden_29__protanopia.png",
-   "plate_protan_hidden_29__deuteranopia.png",
-   "plate_protan_hidden_29__tritanomaly.png",
-   "plate_protan_hidden_29__achromatopsia.png"
+  "lightness noise per dot (linear scale)": [
+   0.7,
+   1.2
+  ],
+  "figure vs ground at mean lightness, CIEDE2000": {
+   "normal": 19.79,
+   "protanopia (Brettel 1997)": 0.0,
+   "deuteranopia (Brettel 1997)": 3.56,
+   "tritanopia (Brettel 1997)": 16.67,
+   "protanopia (Machado 2009)": 1.09,
+   "deuteranopia (Machado 2009)": 2.83,
+   "tritanomaly (Machado 2009)": 20.81,
+   "protanomaly 50 % (Machado 2009)": 7.24,
+   "deuteranomaly 50 % (Machado 2009)": 6.63,
+   "tritanomaly 50 % (Machado 2009)": 22.23
+  },
+  "derived files": [
+   "plate_29_missed_by_protan_low_contrast__simulated_protanopia.png",
+   "plate_29_missed_by_protan_low_contrast__simulated_deuteranopia.png",
+   "plate_29_missed_by_protan_low_contrast__simulated_tritanopia.png",
+   "plate_29_missed_by_protan_low_contrast__luminance_only.png"
+  ]
+ },
+ "plate_6_missed_by_deutan.png": {
+  "figure": "6",
+  "design": "M-cone isolating, Michelson contrast 0.2: the figure and the ground excite the other two cones equally",
+  "reading": {
+   "normal": "6",
+   "deutanopia (dichromat)": "nothing",
+   "protanopia (dichromat)": "6, weak",
+   "deutanomaly (anomalous trichromat)": "usually read, weaker"
+  },
+  "dots": 1347,
+  "figure dots": 161,
+  "figure, ground sRGB at mean lightness": [
+   [
+    215,
+    112,
+    112
+   ],
+   [
+    97,
+    177,
+    104
+   ]
+  ],
+  "Michelson contrast figure vs ground": {
+   "L": 0.0,
+   "M": -0.2,
+   "S": 0.0,
+   "luminance (Rec. 709)": -0.1245
+  },
+  "lightness noise per dot (linear scale)": [
+   0.7,
+   1.2
+  ],
+  "figure vs ground at mean lightness, CIEDE2000": {
+   "normal": 57.65,
+   "protanopia (Brettel 1997)": 12.93,
+   "deuteranopia (Brettel 1997)": 0.0,
+   "tritanopia (Brettel 1997)": 44.72,
+   "protanopia (Machado 2009)": 16.98,
+   "deuteranopia (Machado 2009)": 2.69,
+   "tritanomaly (Machado 2009)": 56.72,
+   "protanomaly 50 % (Machado 2009)": 28.47,
+   "deuteranomaly 50 % (Machado 2009)": 22.32,
+   "tritanomaly 50 % (Machado 2009)": 55.12
+  },
+  "derived files": [
+   "plate_6_missed_by_deutan__simulated_protanopia.png",
+   "plate_6_missed_by_deutan__simulated_deuteranopia.png",
+   "plate_6_missed_by_deutan__simulated_tritanopia.png",
+   "plate_6_missed_by_deutan__luminance_only.png"
+  ]
+ },
+ "plate_37_missed_by_deutan_low_contrast.png": {
+  "figure": "37",
+  "design": "M-cone isolating, Michelson contrast 0.06: the figure and the ground excite the other two cones equally",
+  "reading": {
+   "normal": "37",
+   "deutanopia (dichromat)": "nothing",
+   "protanopia (dichromat)": "probably nothing: too weak under the lightness noise",
+   "deutanomaly (anomalous trichromat)": "faint: missed with a strong anomaly, a mild case may read it"
+  },
+  "dots": 1332,
+  "figure dots": 136,
+  "figure, ground sRGB at mean lightness": [
+   [
+    185,
+    139,
+    109
+   ],
+   [
+    152,
+    158,
+    107
+   ]
+  ],
+  "Michelson contrast figure vs ground": {
+   "L": -0.0,
+   "M": -0.06,
+   "S": 0.0,
+   "luminance (Rec. 709)": -0.0374
+  },
+  "lightness noise per dot (linear scale)": [
+   0.7,
+   1.2
+  ],
+  "figure vs ground at mean lightness, CIEDE2000": {
+   "normal": 21.31,
+   "protanopia (Brettel 1997)": 3.82,
+   "deuteranopia (Brettel 1997)": 0.0,
+   "tritanopia (Brettel 1997)": 16.04,
+   "protanopia (Machado 2009)": 4.97,
+   "deuteranopia (Machado 2009)": 0.81,
+   "tritanomaly (Machado 2009)": 19.97,
+   "protanomaly 50 % (Machado 2009)": 8.75,
+   "deuteranomaly 50 % (Machado 2009)": 7.04,
+   "tritanomaly 50 % (Machado 2009)": 23.07
+  },
+  "derived files": [
+   "plate_37_missed_by_deutan_low_contrast__simulated_protanopia.png",
+   "plate_37_missed_by_deutan_low_contrast__simulated_deuteranopia.png",
+   "plate_37_missed_by_deutan_low_contrast__simulated_tritanopia.png",
+   "plate_37_missed_by_deutan_low_contrast__luminance_only.png"
+  ]
+ },
+ "plate_path_missed_by_tritan.png": {
+  "figure": "path",
+  "design": "S-cone isolating, Michelson contrast 0.6: the figure and the ground excite the other two cones equally",
+  "reading": {
+   "normal": "path",
+   "tritanopia (dichromat)": "nothing"
+  },
+  "dots": 1377,
+  "figure dots": 174,
+  "figure, ground sRGB at mean lightness": [
+   [
+    179,
+    167,
+    191
+   ],
+   [
+    167,
+    179,
+    80
+   ]
+  ],
+  "Michelson contrast figure vs ground": {
+   "L": 0.0,
+   "M": 0.0,
+   "S": 0.6,
+   "luminance (Rec. 709)": -0.0
+  },
+  "lightness noise per dot (linear scale)": [
+   0.7,
+   1.2
+  ],
+  "figure vs ground at mean lightness, CIEDE2000": {
+   "normal": 40.96,
+   "protanopia (Brettel 1997)": 34.36,
+   "deuteranopia (Brettel 1997)": 32.17,
+   "tritanopia (Brettel 1997)": 0.0,
+   "protanopia (Machado 2009)": 35.69,
+   "deuteranopia (Machado 2009)": 33.08,
+   "tritanomaly (Machado 2009)": 9.6,
+   "protanomaly 50 % (Machado 2009)": 36.78,
+   "deuteranomaly 50 % (Machado 2009)": 35.39,
+   "tritanomaly 50 % (Machado 2009)": 32.45
+  },
+  "derived files": [
+   "plate_path_missed_by_tritan__simulated_protanopia.png",
+   "plate_path_missed_by_tritan__simulated_deuteranopia.png",
+   "plate_path_missed_by_tritan__simulated_tritanopia.png",
+   "plate_path_missed_by_tritan__luminance_only.png"
   ]
  },
  "palette_status_red_green.png": {
