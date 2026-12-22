@@ -12,7 +12,7 @@ from pathlib import Path
 root = Path(__file__).resolve().parent.parent
 OUTPUT = 'content.json'
 DEFAULT_PASSWORD = 'p4ssw0rd'
-SKIP = {OUTPUT, 'README.md', 'UNLICENSE', 'test_files.py', '.gitignore', '.gitattributes', 'nono.json', '.base.yaml'}
+SKIP = {OUTPUT, 'README.md', 'UNLICENSE', 'test_files.py', '.gitignore', '.gitattributes', 'nono.json', '.base.yaml', 'TODO.md'}
 
 EXPECT = {
     'valid': 'well-formed, should open and parse',
