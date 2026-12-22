@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- veraPDF CLI and its dependencies: mvn dependency:copy-dependencies -DoutputDirectory=/opt/verapdf -->
+<project xmlns="http://maven.apache.org/POM/4.0.0">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>example.test-files</groupId>
+  <artifactId>verapdf-cli</artifactId>
+  <version>1</version>
+  <dependencies>
+    <dependency>
+      <groupId>org.verapdf.apps</groupId>
+      <artifactId>cli</artifactId>
+      <version>1.30.4</version>
+    </dependency>
+  </dependencies>
+</project>

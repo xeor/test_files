@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Accessibility test page</title>
+<style>body{font:16px/1.5 sans-serif;color:#111;background:#fff} a{color:#0645ad}</style>
+</head>
+<body>
+<main>
+<h1>Accessibility test page</h1>
+<p><a href="#content" class="skip">Skip to content</a></p>
+<nav aria-label="Primary"><ul><li><a href="https://test-files.example/">Home</a></li><li><a href="https://test-files.example/about">About</a></li></ul></nav>
+<section id="content" aria-labelledby="table-heading">
+<h2 id="table-heading">Checkers</h2>
+<table><caption>Formats and their checkers</caption>
+<tr><th scope="col">Format</th><th scope="col">Checker</th></tr>
+<tr><td>PDF</td><td>veraPDF</td></tr><tr><td>HTML</td><td>axe-core</td></tr></table>
+<h2>Figure</h2>
+<figure><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAIAAACQkWg2AAAAWUlEQVR42pXSAQoAEAyF4f8mbuS07jcrJWHzFLHpa2GYWalNH/j8MoxFN8ydaFgDxbDFT8OZyg3XbGKIDiJDUv1qyK94Gp7vuBmUz1oNYkdMg952w/DV2246qek+0Cubbo4AAAAASUVORK5CYII=" width="16" height="16" alt="Blue square with a white diagonal line"><figcaption>The test square.</figcaption></figure>
+<h2>Form</h2>
+<form><label for="name">Name</label> <input id="name" name="name" type="text" autocomplete="name">
+<label for="email">Email</label> <input id="email" name="email" type="email" autocomplete="email">
+<button type="submit">Send</button></form>
+</section>
+</main>
+</body>
+</html>

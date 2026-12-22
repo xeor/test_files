@@ -1,0 +1,34 @@
+{
+ "versions": {
+  "veraPDF": [
+   "validation-model-1.30.4.jar"
+  ],
+  "axe-core": "4.14.1",
+  "chromium": "Chromium 156.0.8078.159 built on Debian GNU/Linux 13 (trixie)",
+  "ace": "1.4.6",
+  "epubcheck": "EPUBCheck v5.4.0",
+  "exiftool": "13.25",
+  "libreoffice": "LibreOffice 26.8.3.1 680(Build:1)"
+ },
+ "not reproducible": [],
+ "results": {
+  "jpeg_alt_text_too_long_400_chars.jpg": {
+   "XMP-iptcCore:AltTextAccessibility": "A blue square. A blue square. A blue square. A blue square. A blue square. A blue square. A blue square. A blue square. A blue square. A blue square. A blue square. A blue square. A blue square. A blue square. A blue square. A blue square. A blue square. A blue square. A blue square. A blue square. A blue square. A blue square. A blue square. A blue square. A blue square. A blue square. A blue square. ",
+   "XMP-dc:Description": "Caption, not alt text"
+  },
+  "jpeg_iptc_alt_text_and_extended_description.jpg": {
+   "XMP-iptcCore:AltTextAccessibility": "Blue square with a white diagonal line",
+   "XMP-iptcCore:ExtDescrAccessibility": "A 16 by 16 pixel square filled with blue (#1F4EB4), crossed by a one-pixel white line from the top left to the bottom right corner.",
+   "XMP-dc:Description": "Caption, not alt text"
+  },
+  "jpeg_no_metadata.jpg": {},
+  "png_caption_only_no_alt_text.png": {
+   "XMP-dc:Description": "Caption, not alt text"
+  },
+  "png_iptc_alt_text_and_extended_description.png": {
+   "XMP-iptcCore:AltTextAccessibility": "Blue square with a white diagonal line",
+   "XMP-iptcCore:ExtDescrAccessibility": "A 16 by 16 pixel square filled with blue (#1F4EB4), crossed by a one-pixel white line from the top left to the bottom right corner.",
+   "XMP-dc:Description": "Caption, not alt text"
+  }
+ }
+}

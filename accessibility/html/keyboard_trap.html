@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Accessibility test page</title>
+</head>
+<body>
+<main>
+<h1>Accessibility test page</h1>
+<p><input aria-label="Trapped" id="t"> <a href="https://test-files.example/">Unreachable</a></p><script>document.getElementById("t").addEventListener("keydown",e=>{if(e.key==="Tab")e.preventDefault()})</script>
+</main>
+</body>
+</html>

@@ -1,0 +1,22 @@
+# Accessibility files and checkers: veraPDF (PDF/UA-1, PDF/UA-2, WCAG), axe-core in Chromium, epubcheck, DAISY Ace (puppeteer runner; the Electron one refuses to run as root), exiftool,
+# LibreOffice PDF/UA export. puppeteer-core 24: 25+ needs Node 22, Debian trixie has 20. Run: _script/container.sh accessibility
+FROM --platform=$BUILDPLATFORM docker.io/library/debian:trixie-slim
+ARG AXE=4.14.1 PUPPETEER=24.43.1 ACE=1.4.6 EPUBCHECK=5.4.0 VERAPDF=1.30.4 \
+    WCAG_PROFILE_SHA256=7535aad8c6dac35b647cd2cccce4c6660de62cc0ff30c6fcc3e386b5a9492e3f
+ENV PYTHONDONTWRITEBYTECODE=1 PUPPETEER_SKIP_DOWNLOAD=1 PUPPETEER_EXECUTABLE_PATH=/usr/local/bin/chromium-no-sandbox \
+    NODE_PATH=/opt/node/node_modules PATH=/opt/node/node_modules/.bin:$PATH
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates curl unzip python3 python3-fonttools python3-pil \
+      python3-docx python3-pip python3-xlsxwriter python3-typing-extensions fonts-dejavu-core libimage-exiftool-perl default-jre-headless maven chromium nodejs npm \
+      libreoffice-writer-nogui libreoffice-impress-nogui \
+ && rm -rf /var/lib/apt/lists/*
+RUN pip install --no-cache-dir --break-system-packages --no-deps python-pptx==1.0.2
+RUN printf '#!/bin/sh\nexec /usr/bin/chromium --no-sandbox "$@"\n' > /usr/local/bin/chromium-no-sandbox && chmod 755 /usr/local/bin/chromium-no-sandbox
+COPY pom.xml /opt/verapdf-build/pom.xml
+RUN cd /opt/verapdf-build && mvn -q dependency:copy-dependencies -DoutputDirectory=/opt/verapdf && rm -rf /opt/verapdf-build /root/.m2
+RUN mkdir /opt/verapdf-profiles && curl -fsSL -o /opt/verapdf-profiles/WCAG-2-2-Machine.xml \
+      "https://raw.githubusercontent.com/veraPDF/veraPDF-validation-profiles/v${VERAPDF}/PDF_UA/WCAG-2-2-Machine.xml" \
+ && echo "${WCAG_PROFILE_SHA256}  /opt/verapdf-profiles/WCAG-2-2-Machine.xml" | sha256sum -c -
+RUN curl -fsSL -o /tmp/epubcheck.zip "https://github.com/w3c/epubcheck/releases/download/v${EPUBCHECK}/epubcheck-${EPUBCHECK}.zip" \
+ && unzip -q /tmp/epubcheck.zip -d /opt && mv /opt/epubcheck-${EPUBCHECK} /opt/epubcheck && rm /tmp/epubcheck.zip
+RUN mkdir -p /opt/node && cd /opt/node && npm install --no-fund --no-audit axe-core@${AXE} puppeteer-core@${PUPPETEER} @daisy/ace-cli@${ACE}
+CMD ["python3", "_script/build.py"]

@@ -1,0 +1,504 @@
+{
+ "versions": {
+  "veraPDF": [
+   "validation-model-1.30.4.jar"
+  ],
+  "axe-core": "4.14.1",
+  "chromium": "Chromium 156.0.8078.159 built on Debian GNU/Linux 13 (trixie)",
+  "ace": "1.4.6",
+  "epubcheck": "EPUBCheck v5.4.0",
+  "exiftool": "13.25",
+  "libreoffice": "LibreOffice 26.8.3.1 680(Build:1)"
+ },
+ "not reproducible": [],
+ "results": {
+  "ua1_field_no_tooltip.pdf": {
+   "ua1": {
+    "compliant": false,
+    "profile": "PDF/UA-1 validation profile",
+    "failed rules": [
+     "7.18.1-3 (1x): A form field shall have a TU key present or all its Widget annotations shall have alternative descriptions (in the form of an Alt entry in the enclosing structu"
+    ]
+   },
+   "ua2": {
+    "compliant": false,
+    "profile": "PDF/UA-2 + Tagged PDF validation profile",
+    "failed rules": [
+     "8.2.5.2-2 (1x): The structure tree root shall contain a single Document structure element as its only child. The namespace for that element shall be specified as the PDF 2.0 na",
+     "6.1-1 (1x): The file version shall be 2.0, specified either in the header or as the value of the Version entry in the document's catalog dictionary",
+     "8.10.2.3-1 (1x): If a label for a widget annotation is not present, a Contents entry shall be provided to supply description and context for the widget",
+     "5-5 (1x): The value of \"pdfuaid:rev\" shall be \"2024\"",
+     "5-2 (1x): The value of \"pdfuaid:part\" shall be the part number of the International Standard to which the file conforms"
+    ]
+   },
+   "wcag2m": {
+    "compliant": false,
+    "profile": "WCAG 2.2 machine validation profile",
+    "failed rules": [
+     "7.18.1-3 (1x): A form field shall have a TU key present or all its Widget annotations shall have alternative descriptions (in the form of an Alt entry in the enclosing structu"
+    ]
+   }
+  },
+  "ua1_figure_no_alt.pdf": {
+   "ua1": {
+    "compliant": false,
+    "profile": "PDF/UA-1 validation profile",
+    "failed rules": [
+     "7.3-1 (1x): Figure tags shall include an alternative representation or replacement text that represents the contents marked with the Figure tag as noted in ISO 32000-1:2008"
+    ]
+   },
+   "ua2": {
+    "compliant": false,
+    "profile": "PDF/UA-2 + Tagged PDF validation profile",
+    "failed rules": [
+     "5-2 (1x): The value of \"pdfuaid:part\" shall be the part number of the International Standard to which the file conforms",
+     "6.1-1 (1x): The file version shall be 2.0, specified either in the header or as the value of the Version entry in the document's catalog dictionary",
+     "8.2.5.2-2 (1x): The structure tree root shall contain a single Document structure element as its only child. The namespace for that element shall be specified as the PDF 2.0 na",
+     "8.10.2.3-1 (1x): If a label for a widget annotation is not present, a Contents entry shall be provided to supply description and context for the widget",
+     "5-5 (1x): The value of \"pdfuaid:rev\" shall be \"2024\"",
+     "8.2.5.28.2-1 (1x): A Figure structure element shall have at least one of the following properties: a) an alternate description (Alt property), as specified in ISO 32000-2:2020, 14"
+    ]
+   },
+   "wcag2m": {
+    "compliant": false,
+    "profile": "WCAG 2.2 machine validation profile",
+    "failed rules": [
+     "7.3-1 (1x): Figure tags shall include an alternative representation or replacement text that represents the contents marked with the Figure tag as noted in ISO 32000-1:2008"
+    ]
+   }
+  },
+  "ua1_font_not_embedded.pdf": {
+   "ua1": {
+    "compliant": false,
+    "profile": "PDF/UA-1 validation profile",
+    "failed rules": [
+     "7.21.4.1-1 (1x): The font programs for all fonts used for rendering within a conforming file shall be embedded within that file, as defined in ISO 32000-1:2008, 9.9"
+    ]
+   },
+   "ua2": {
+    "compliant": false,
+    "profile": "PDF/UA-2 + Tagged PDF validation profile",
+    "failed rules": [
+     "8.2.5.2-2 (1x): The structure tree root shall contain a single Document structure element as its only child. The namespace for that element shall be specified as the PDF 2.0 na",
+     "5-5 (1x): The value of \"pdfuaid:rev\" shall be \"2024\"",
+     "8.10.2.3-1 (1x): If a label for a widget annotation is not present, a Contents entry shall be provided to supply description and context for the widget",
+     "6.1-1 (1x): The file version shall be 2.0, specified either in the header or as the value of the Version entry in the document's catalog dictionary",
+     "5-2 (1x): The value of \"pdfuaid:part\" shall be the part number of the International Standard to which the file conforms",
+     "8.4.5.5.1-1 (1x): The font programs for all fonts used for rendering within a conforming file shall be embedded within that file, as defined in ISO 32000-2:2020, 9.9"
+    ]
+   },
+   "wcag2m": {
+    "compliant": false,
+    "profile": "WCAG 2.2 machine validation profile",
+    "failed rules": [
+     "7.21.4.1-1 (1x): The font programs for all fonts used for rendering within a conforming file shall be embedded within that file, as defined in ISO 32000-1:2008, 9.9"
+    ]
+   }
+  },
+  "ua1_footer_not_artifact.pdf": {
+   "ua1": {
+    "compliant": false,
+    "profile": "PDF/UA-1 validation profile",
+    "failed rules": [
+     "7.1-3 (1x): Content shall be marked as Artifact or tagged as real content"
+    ]
+   },
+   "ua2": {
+    "compliant": false,
+    "profile": "PDF/UA-2 + Tagged PDF validation profile",
+    "failed rules": [
+     "8.2.2-1 (1x): Content that is not considered real shall be an artifact",
+     "8.10.2.3-1 (1x): If a label for a widget annotation is not present, a Contents entry shall be provided to supply description and context for the widget",
+     "8.2.5.2-2 (1x): The structure tree root shall contain a single Document structure element as its only child. The namespace for that element shall be specified as the PDF 2.0 na",
+     "5-5 (1x): The value of \"pdfuaid:rev\" shall be \"2024\"",
+     "6.1-1 (1x): The file version shall be 2.0, specified either in the header or as the value of the Version entry in the document's catalog dictionary",
+     "5-2 (1x): The value of \"pdfuaid:part\" shall be the part number of the International Standard to which the file conforms"
+    ]
+   },
+   "wcag2m": {
+    "compliant": false,
+    "profile": "WCAG 2.2 machine validation profile",
+    "failed rules": [
+     "7.1-3 (1x): Content shall be marked as Artifact or tagged as real content"
+    ]
+   }
+  },
+  "ua1_heading_skip_h1_h3.pdf": {
+   "ua1": {
+    "compliant": false,
+    "profile": "PDF/UA-1 validation profile",
+    "failed rules": [
+     "7.4.2-1 (1x): For documents that are not strongly structured, as described in ISO 32000-1:2008, 14.8.4.3.5, heading tags shall be used as follows: (*) If any heading tags are"
+    ]
+   },
+   "ua2": {
+    "compliant": false,
+    "profile": "PDF/UA-2 + Tagged PDF validation profile",
+    "failed rules": [
+     "6.1-1 (1x): The file version shall be 2.0, specified either in the header or as the value of the Version entry in the document's catalog dictionary",
+     "5-5 (1x): The value of \"pdfuaid:rev\" shall be \"2024\"",
+     "8.2.5.2-2 (1x): The structure tree root shall contain a single Document structure element as its only child. The namespace for that element shall be specified as the PDF 2.0 na",
+     "8.10.2.3-1 (1x): If a label for a widget annotation is not present, a Contents entry shall be provided to supply description and context for the widget",
+     "5-2 (1x): The value of \"pdfuaid:part\" shall be the part number of the International Standard to which the file conforms"
+    ]
+   },
+   "wcag2m": {
+    "compliant": true,
+    "profile": "WCAG 2.2 machine validation profile",
+    "failed rules": []
+   }
+  },
+  "ua1_link_no_contents.pdf": {
+   "ua1": {
+    "compliant": false,
+    "profile": "PDF/UA-1 validation profile",
+    "failed rules": [
+     "7.18.5-2 (1x): Links shall contain an alternate description via their Contents key as described in ISO 32000-1:2008, 14.9.3",
+     "7.18.1-2 (1x): An annotation (except Widget annotations or hidden annotations, or those having rectangle outside the crop-box) shall have either Contents key or an Alt entry i"
+    ]
+   },
+   "ua2": {
+    "compliant": false,
+    "profile": "PDF/UA-2 + Tagged PDF validation profile",
+    "failed rules": [
+     "5-5 (1x): The value of \"pdfuaid:rev\" shall be \"2024\"",
+     "6.1-1 (1x): The file version shall be 2.0, specified either in the header or as the value of the Version entry in the document's catalog dictionary",
+     "5-2 (1x): The value of \"pdfuaid:part\" shall be the part number of the International Standard to which the file conforms",
+     "8.2.5.2-2 (1x): The structure tree root shall contain a single Document structure element as its only child. The namespace for that element shall be specified as the PDF 2.0 na",
+     "8.10.2.3-1 (1x): If a label for a widget annotation is not present, a Contents entry shall be provided to supply description and context for the widget"
+    ]
+   },
+   "wcag2m": {
+    "compliant": true,
+    "profile": "WCAG 2.2 machine validation profile",
+    "failed rules": []
+   }
+  },
+  "ua1_markinfo_marked_false.pdf": {
+   "ua1": {
+    "compliant": false,
+    "profile": "PDF/UA-1 validation profile",
+    "failed rules": [
+     "6.2-1 (1x): The document catalog dictionary shall include a MarkInfo dictionary containing an entry, Marked, whose value shall be true"
+    ]
+   },
+   "ua2": {
+    "compliant": false,
+    "profile": "PDF/UA-2 + Tagged PDF validation profile",
+    "failed rules": [
+     "6.2-1 (1x): The document catalog dictionary shall include a MarkInfo dictionary containing an entry, Marked, whose value shall be true",
+     "5-5 (1x): The value of \"pdfuaid:rev\" shall be \"2024\"",
+     "6.1-1 (1x): The file version shall be 2.0, specified either in the header or as the value of the Version entry in the document's catalog dictionary",
+     "8.10.2.3-1 (1x): If a label for a widget annotation is not present, a Contents entry shall be provided to supply description and context for the widget",
+     "5-2 (1x): The value of \"pdfuaid:part\" shall be the part number of the International Standard to which the file conforms",
+     "8.2.5.2-2 (1x): The structure tree root shall contain a single Document structure element as its only child. The namespace for that element shall be specified as the PDF 2.0 na"
+    ]
+   },
+   "wcag2m": {
+    "compliant": false,
+    "profile": "WCAG 2.2 machine validation profile",
+    "failed rules": [
+     "6.2-1 (1x): The document catalog dictionary shall include a MarkInfo dictionary containing an entry, Marked, whose value shall be true"
+    ]
+   }
+  },
+  "ua1_markinfo_suspects_true.pdf": {
+   "ua1": {
+    "compliant": false,
+    "profile": "PDF/UA-1 validation profile",
+    "failed rules": [
+     "7.1-4 (1x): Files shall have a Suspects value of false(ISO 32000-1:2008, Table 321)"
+    ]
+   },
+   "ua2": {
+    "compliant": false,
+    "profile": "PDF/UA-2 + Tagged PDF validation profile",
+    "failed rules": [
+     "8.2.5.2-2 (1x): The structure tree root shall contain a single Document structure element as its only child. The namespace for that element shall be specified as the PDF 2.0 na",
+     "5-5 (1x): The value of \"pdfuaid:rev\" shall be \"2024\"",
+     "6.1-1 (1x): The file version shall be 2.0, specified either in the header or as the value of the Version entry in the document's catalog dictionary",
+     "8.10.2.3-1 (1x): If a label for a widget annotation is not present, a Contents entry shall be provided to supply description and context for the widget",
+     "5-2 (1x): The value of \"pdfuaid:part\" shall be the part number of the International Standard to which the file conforms"
+    ]
+   },
+   "wcag2m": {
+    "compliant": false,
+    "profile": "WCAG 2.2 machine validation profile",
+    "failed rules": [
+     "7.1-4 (1x): Files shall have a Suspects value of false(ISO 32000-1:2008, Table 321)"
+    ]
+   }
+  },
+  "ua1_no_lang.pdf": {
+   "ua1": {
+    "compliant": false,
+    "profile": "PDF/UA-1 validation profile",
+    "failed rules": [
+     "7.2-33 (1x): Natural language for document metadata shall be determined",
+     "7.2-22 (1x): Natural language for text in Alt attribute shall be determined",
+     "7.2-24 (1x): Natural language in the Contents entry for annotations shall be determined",
+     "7.2-34 (15x): Natural language for text in page content shall be determined",
+     "7.2-25 (1x): Natural language in the TU key for form fields shall be determined"
+    ]
+   },
+   "ua2": {
+    "compliant": false,
+    "profile": "PDF/UA-2 + Tagged PDF validation profile",
+    "failed rules": [
+     "8.2.5.2-2 (1x): The structure tree root shall contain a single Document structure element as its only child. The namespace for that element shall be specified as the PDF 2.0 na",
+     "5-5 (1x): The value of \"pdfuaid:rev\" shall be \"2024\"",
+     "8.10.2.3-1 (1x): If a label for a widget annotation is not present, a Contents entry shall be provided to supply description and context for the widget",
+     "8.4.4-1 (1x): The default natural language for content and text strings shall be specified using the Lang entry, with a non-empty value, in the catalog dictionary",
+     "6.1-1 (1x): The file version shall be 2.0, specified either in the header or as the value of the Version entry in the document's catalog dictionary",
+     "5-2 (1x): The value of \"pdfuaid:part\" shall be the part number of the International Standard to which the file conforms"
+    ]
+   },
+   "wcag2m": {
+    "compliant": false,
+    "profile": "WCAG 2.2 machine validation profile",
+    "failed rules": [
+     "7.2-25 (1x): Natural language in the TU key for form fields shall be determined",
+     "7.2-34 (15x): Natural language for text in page content shall be determined",
+     "7.2-24 (1x): Natural language in the Contents entry for annotations shall be determined",
+     "7.2-22 (1x): Natural language for text in Alt attribute shall be determined",
+     "7.2-33 (1x): Natural language for document metadata shall be determined"
+    ]
+   }
+  },
+  "ua1_no_pdfuaid.pdf": {
+   "ua1": {
+    "compliant": false,
+    "profile": "PDF/UA-1 validation profile",
+    "failed rules": [
+     "5-1 (1x): The PDF/UA version and conformance level of a file shall be specified using the PDF/UA Identification extension schema"
+    ]
+   },
+   "ua2": {
+    "compliant": false,
+    "profile": "PDF/UA-2 + Tagged PDF validation profile",
+    "failed rules": [
+     "8.2.5.2-2 (1x): The structure tree root shall contain a single Document structure element as its only child. The namespace for that element shall be specified as the PDF 2.0 na",
+     "6.1-1 (1x): The file version shall be 2.0, specified either in the header or as the value of the Version entry in the document's catalog dictionary",
+     "8.10.2.3-1 (1x): If a label for a widget annotation is not present, a Contents entry shall be provided to supply description and context for the widget",
+     "5-1 (1x): The PDF/UA version of a file shall be specified in the value of the Metadata entry in the document catalog using the PDF/UA identification schema"
+    ]
+   },
+   "wcag2m": {
+    "compliant": true,
+    "profile": "WCAG 2.2 machine validation profile",
+    "failed rules": []
+   }
+  },
+  "ua1_no_tabs_s.pdf": {
+   "ua1": {
+    "compliant": false,
+    "profile": "PDF/UA-1 validation profile",
+    "failed rules": [
+     "7.18.3-1 (1x): Every page on which there is an annotation shall contain in its page dictionary the key Tabs, and its value shall be S"
+    ]
+   },
+   "ua2": {
+    "compliant": false,
+    "profile": "PDF/UA-2 + Tagged PDF validation profile",
+    "failed rules": [
+     "6.1-1 (1x): The file version shall be 2.0, specified either in the header or as the value of the Version entry in the document's catalog dictionary",
+     "8.10.2.3-1 (1x): If a label for a widget annotation is not present, a Contents entry shall be provided to supply description and context for the widget",
+     "5-2 (1x): The value of \"pdfuaid:part\" shall be the part number of the International Standard to which the file conforms",
+     "8.2.5.2-2 (1x): The structure tree root shall contain a single Document structure element as its only child. The namespace for that element shall be specified as the PDF 2.0 na",
+     "8.9.3.3-1 (1x): Every page that includes an annotation shall contain a Tabs entry in its page dictionary in accordance with ISO 32000-2:2020, Table 31, and its value shall be A",
+     "5-5 (1x): The value of \"pdfuaid:rev\" shall be \"2024\""
+    ]
+   },
+   "wcag2m": {
+    "compliant": false,
+    "profile": "WCAG 2.2 machine validation profile",
+    "failed rules": [
+     "7.18.3-1 (1x): Every page on which there is an annotation shall contain in its page dictionary the key Tabs, and its value shall be S"
+    ]
+   }
+  },
+  "ua1_no_title.pdf": {
+   "ua1": {
+    "compliant": false,
+    "profile": "PDF/UA-1 validation profile",
+    "failed rules": [
+     "7.1-9 (1x): The Metadata stream in the document's catalog dictionary shall contain a dc:title entry, where dc is the recommended prefix for the Dublin Core metadata schema ",
+     "7.1-10 (1x): The document catalog dictionary shall include a ViewerPreferences dictionary containing a DisplayDocTitle key, whose value shall be true"
+    ]
+   },
+   "ua2": {
+    "compliant": false,
+    "profile": "PDF/UA-2 + Tagged PDF validation profile",
+    "failed rules": [
+     "6.1-1 (1x): The file version shall be 2.0, specified either in the header or as the value of the Version entry in the document's catalog dictionary",
+     "5-5 (1x): The value of \"pdfuaid:rev\" shall be \"2024\"",
+     "8.11.2-1 (1x): The ViewerPreferences dictionary of the document catalog dictionary shall be present and shall contain at least the DisplayDocTitle key with a value of true, as",
+     "5-2 (1x): The value of \"pdfuaid:part\" shall be the part number of the International Standard to which the file conforms",
+     "8.10.2.3-1 (1x): If a label for a widget annotation is not present, a Contents entry shall be provided to supply description and context for the widget",
+     "8.11.1-1 (1x): The Metadata stream as specified in ISO 32000-2:2020, 14.3 in the document catalog dictionary shall contain a dc:title entry",
+     "8.2.5.2-2 (1x): The structure tree root shall contain a single Document structure element as its only child. The namespace for that element shall be specified as the PDF 2.0 na"
+    ]
+   },
+   "wcag2m": {
+    "compliant": false,
+    "profile": "WCAG 2.2 machine validation profile",
+    "failed rules": [
+     "7.1-10 (1x): The document catalog dictionary shall include a ViewerPreferences dictionary containing a DisplayDocTitle key, whose value shall be true",
+     "7.1-9 (1x): The Metadata stream in the document's catalog dictionary shall contain a dc:title entry, where dc is the recommended prefix for the Dublin Core metadata schema "
+    ]
+   }
+  },
+  "ua1_pass.pdf": {
+   "ua1": {
+    "compliant": true,
+    "profile": "PDF/UA-1 validation profile",
+    "failed rules": []
+   },
+   "ua2": {
+    "compliant": false,
+    "profile": "PDF/UA-2 + Tagged PDF validation profile",
+    "failed rules": [
+     "8.2.5.2-2 (1x): The structure tree root shall contain a single Document structure element as its only child. The namespace for that element shall be specified as the PDF 2.0 na",
+     "5-2 (1x): The value of \"pdfuaid:part\" shall be the part number of the International Standard to which the file conforms",
+     "8.10.2.3-1 (1x): If a label for a widget annotation is not present, a Contents entry shall be provided to supply description and context for the widget",
+     "5-5 (1x): The value of \"pdfuaid:rev\" shall be \"2024\"",
+     "6.1-1 (1x): The file version shall be 2.0, specified either in the header or as the value of the Version entry in the document's catalog dictionary"
+    ]
+   },
+   "wcag2m": {
+    "compliant": true,
+    "profile": "WCAG 2.2 machine validation profile",
+    "failed rules": []
+   }
+  },
+  "ua1_reading_order_reversed.pdf": {
+   "ua1": {
+    "compliant": false,
+    "profile": "PDF/UA-1 validation profile",
+    "failed rules": [
+     "7.4.2-1 (1x): For documents that are not strongly structured, as described in ISO 32000-1:2008, 14.8.4.3.5, heading tags shall be used as follows: (*) If any heading tags are"
+    ]
+   },
+   "ua2": {
+    "compliant": false,
+    "profile": "PDF/UA-2 + Tagged PDF validation profile",
+    "failed rules": [
+     "8.2.5.2-2 (1x): The structure tree root shall contain a single Document structure element as its only child. The namespace for that element shall be specified as the PDF 2.0 na",
+     "6.1-1 (1x): The file version shall be 2.0, specified either in the header or as the value of the Version entry in the document's catalog dictionary",
+     "8.10.2.3-1 (1x): If a label for a widget annotation is not present, a Contents entry shall be provided to supply description and context for the widget",
+     "5-5 (1x): The value of \"pdfuaid:rev\" shall be \"2024\"",
+     "5-2 (1x): The value of \"pdfuaid:part\" shall be the part number of the International Standard to which the file conforms"
+    ]
+   },
+   "wcag2m": {
+    "compliant": true,
+    "profile": "WCAG 2.2 machine validation profile",
+    "failed rules": []
+   }
+  },
+  "ua1_table_no_header_cells.pdf": {
+   "ua1": {
+    "compliant": true,
+    "profile": "PDF/UA-1 validation profile",
+    "failed rules": []
+   },
+   "ua2": {
+    "compliant": false,
+    "profile": "PDF/UA-2 + Tagged PDF validation profile",
+    "failed rules": [
+     "5-5 (1x): The value of \"pdfuaid:rev\" shall be \"2024\"",
+     "6.1-1 (1x): The file version shall be 2.0, specified either in the header or as the value of the Version entry in the document's catalog dictionary",
+     "8.10.2.3-1 (1x): If a label for a widget annotation is not present, a Contents entry shall be provided to supply description and context for the widget",
+     "8.2.5.2-2 (1x): The structure tree root shall contain a single Document structure element as its only child. The namespace for that element shall be specified as the PDF 2.0 na",
+     "5-2 (1x): The value of \"pdfuaid:part\" shall be the part number of the International Standard to which the file conforms"
+    ]
+   },
+   "wcag2m": {
+    "compliant": true,
+    "profile": "WCAG 2.2 machine validation profile",
+    "failed rules": []
+   }
+  },
+  "ua2_pdf20.pdf": {
+   "ua1": {
+    "compliant": false,
+    "profile": "PDF/UA-1 validation profile",
+    "failed rules": [
+     "6.1-1 (1x): The file header shall consist of \"%PDF-1.n\" followed by a single EOL marker, where 'n' is a single digit number between 0 (30h) and 7 (37h)",
+     "5-2 (1x): The value of \"pdfuaid:part\" shall be the part number of the International Standard to which the file conforms"
+    ]
+   },
+   "ua2": {
+    "compliant": true,
+    "profile": "PDF/UA-2 + Tagged PDF validation profile",
+    "failed rules": []
+   },
+   "wcag2m": {
+    "compliant": true,
+    "profile": "WCAG 2.2 machine validation profile",
+    "failed rules": []
+   }
+  },
+  "untagged.pdf": {
+   "ua1": {
+    "compliant": false,
+    "profile": "PDF/UA-1 validation profile",
+    "failed rules": [
+     "7.1-3 (16x): Content shall be marked as Artifact or tagged as real content",
+     "7.18.4-1 (1x): A Widget annotation shall be nested within a Form tag per ISO 32000-1:2008, 14.8.4.5, Table 340",
+     "5-1 (1x): The PDF/UA version and conformance level of a file shall be specified using the PDF/UA Identification extension schema",
+     "6.2-1 (1x): The document catalog dictionary shall include a MarkInfo dictionary containing an entry, Marked, whose value shall be true",
+     "7.1-11 (1x): The logical structure of the conforming file shall be described by a structure hierarchy rooted in the StructTreeRoot entry of the document catalog dictionary, ",
+     "7.18.5-1 (1x): Links shall be tagged according to ISO 32000-1:2008, 14.8.4.4.2, Link Element",
+     "7.18.3-1 (1x): Every page on which there is an annotation shall contain in its page dictionary the key Tabs, and its value shall be S"
+    ]
+   },
+   "ua2": {
+    "compliant": false,
+    "profile": "PDF/UA-2 + Tagged PDF validation profile",
+    "failed rules": [
+     "8.2.2-1 (16x): Content that is not considered real shall be an artifact",
+     "8.9.3.3-1 (1x): Every page that includes an annotation shall contain a Tabs entry in its page dictionary in accordance with ISO 32000-2:2020, Table 31, and its value shall be A",
+     "6.2-1 (1x): The document catalog dictionary shall include a MarkInfo dictionary containing an entry, Marked, whose value shall be true",
+     "6.1-1 (1x): The file version shall be 2.0, specified either in the header or as the value of the Version entry in the document's catalog dictionary",
+     "8.2.1-1 (1x): The logical structure of the conforming file shall be described by a structure hierarchy rooted in the StructTreeRoot entry of the document catalog dictionary, ",
+     "5-1 (1x): The PDF/UA version of a file shall be specified in the value of the Metadata entry in the document catalog using the PDF/UA identification schema"
+    ]
+   },
+   "wcag2m": {
+    "compliant": false,
+    "profile": "WCAG 2.2 machine validation profile",
+    "failed rules": [
+     "7.1-11 (1x): The logical structure of the conforming file shall be described by a structure hierarchy rooted in the StructTreeRoot entry of the document catalog dictionary, ",
+     "7.18.4-1 (1x): A Widget annotation shall be nested within a Form tag per ISO 32000-1:2008, 14.8.4.5, Table 340",
+     "7.18.5-1 (1x): Links shall be tagged according to ISO 32000-1:2008, 14.8.4.4.2, Link Element",
+     "7.18.3-1 (1x): Every page on which there is an annotation shall contain in its page dictionary the key Tabs, and its value shall be S",
+     "6.2-1 (1x): The document catalog dictionary shall include a MarkInfo dictionary containing an entry, Marked, whose value shall be true",
+     "7.1-3 (16x): Content shall be marked as Artifact or tagged as real content"
+    ]
+   }
+  },
+  "../../text/pdf/pdf_ua_1_tagged.pdf": {
+   "ua1": {
+    "compliant": true,
+    "profile": "PDF/UA-1 validation profile",
+    "failed rules": []
+   },
+   "ua2": {
+    "compliant": false,
+    "profile": "PDF/UA-2 + Tagged PDF validation profile",
+    "failed rules": [
+     "6.1-1 (1x): The file version shall be 2.0, specified either in the header or as the value of the Version entry in the document's catalog dictionary",
+     "5-2 (1x): The value of \"pdfuaid:part\" shall be the part number of the International Standard to which the file conforms",
+     "5-5 (1x): The value of \"pdfuaid:rev\" shall be \"2024\"",
+     "8.2.5.2-2 (1x): The structure tree root shall contain a single Document structure element as its only child. The namespace for that element shall be specified as the PDF 2.0 na"
+    ]
+   },
+   "wcag2m": {
+    "compliant": true,
+    "profile": "WCAG 2.2 machine validation profile",
+    "failed rules": []
+   }
+  }
+ }
+}

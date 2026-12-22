@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" viewBox="0 0 16 16" width="64" height="64">
+<title id="title">Blue square with a white diagonal line</title>
+<desc id="desc">A 16 by 16 pixel square filled with blue (#1F4EB4), crossed by a one-pixel white line from the top left to the bottom right corner.</desc>
+<rect width="16" height="16" fill="#1f4eb4"/><line x1="0" y1="0" x2="16" y2="16" stroke="#fff"/>
+</svg>

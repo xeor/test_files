@@ -1,0 +1,65 @@
+{
+ "versions": {
+  "veraPDF": [
+   "validation-model-1.30.4.jar"
+  ],
+  "axe-core": "4.14.1",
+  "chromium": "Chromium 156.0.8078.159 built on Debian GNU/Linux 13 (trixie)",
+  "ace": "1.4.6",
+  "epubcheck": "EPUBCheck v5.4.0",
+  "exiftool": "13.25",
+  "libreoffice": "LibreOffice 26.8.3.1 680(Build:1)"
+ },
+ "not reproducible": [],
+ "results": {
+  "accessible.epub": {
+   "epubcheck": {
+    "exit code": 0,
+    "messages": []
+   },
+   "ace": {
+    "exit code": 0,
+    "outcome": "pass",
+    "violations": {},
+    "a11y metadata missing": [
+     "a11y:certifierCredential",
+     "a11y:certifierReport"
+    ]
+   }
+  },
+  "inaccessible.epub": {
+   "epubcheck": {
+    "exit code": 0,
+    "messages": []
+   },
+   "ace": {
+    "exit code": 0,
+    "outcome": "fail",
+    "violations": {
+     "color-contrast": "serious",
+     "epub-lang": "serious",
+     "epub-pagelist-missing-pagebreak": "serious",
+     "epub-type-has-matching-role": "moderate",
+     "html-has-lang": "serious",
+     "image-alt": "critical",
+     "metadata-accessibilityfeature": "serious",
+     "metadata-accessibilityhazard": "serious",
+     "metadata-accessibilitysummary": "moderate",
+     "metadata-accessmode": "serious",
+     "metadata-accessmodesufficient": "moderate"
+    },
+    "a11y metadata missing": [
+     "schema:accessMode",
+     "schema:accessibilityFeature",
+     "schema:accessibilityHazard",
+     "schema:accessibilitySummary",
+     "schema:accessModeSufficient",
+     "a11y:certifiedBy",
+     "a11y:certifierCredential",
+     "a11y:certifierReport",
+     "dcterms:conformsTo"
+    ]
+   }
+  }
+ }
+}

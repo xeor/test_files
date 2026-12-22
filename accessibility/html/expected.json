@@ -1,0 +1,1173 @@
+{
+ "versions": {
+  "veraPDF": [
+   "validation-model-1.30.4.jar"
+  ],
+  "axe-core": "4.14.1",
+  "chromium": "Chromium 156.0.8078.159 built on Debian GNU/Linux 13 (trixie)",
+  "ace": "1.4.6",
+  "epubcheck": "EPUBCheck v5.4.0",
+  "exiftool": "13.25",
+  "libreoffice": "LibreOffice 26.8.3.1 680(Build:1)"
+ },
+ "not reproducible": [],
+ "results": {
+  "accesskeys_duplicate.html": {
+   "intended rule": "accesskeys",
+   "status": "detected",
+   "violations": [
+    {
+     "id": "accesskeys",
+     "impact": "serious",
+     "nodes": 1
+    },
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "nodes": 2
+    }
+   ],
+   "incomplete": [
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "alt_is_filename.html": {
+   "intended rule": null,
+   "status": "not detected (expected)",
+   "violations": [],
+   "incomplete": [
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "animation_ignores_reduced_motion.html": {
+   "intended rule": null,
+   "status": "not detected (expected)",
+   "violations": [],
+   "incomplete": [],
+   "axe": "4.14.1"
+  },
+  "area_no_alt.html": {
+   "intended rule": "area-alt",
+   "status": "detected",
+   "violations": [
+    {
+     "id": "area-alt",
+     "impact": "critical",
+     "nodes": 1
+    }
+   ],
+   "incomplete": [
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "aria_attr_bad_value.html": {
+   "intended rule": "aria-valid-attr-value",
+   "status": "detected",
+   "violations": [
+    {
+     "id": "aria-valid-attr-value",
+     "impact": "critical",
+     "nodes": 1
+    }
+   ],
+   "incomplete": [
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "aria_attr_misspelled.html": {
+   "intended rule": "aria-valid-attr",
+   "status": "detected",
+   "violations": [
+    {
+     "id": "aria-valid-attr",
+     "impact": "critical",
+     "nodes": 1
+    }
+   ],
+   "incomplete": [
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "aria_command_no_name.html": {
+   "intended rule": "aria-command-name",
+   "status": "detected",
+   "violations": [
+    {
+     "id": "aria-command-name",
+     "impact": "serious",
+     "nodes": 1
+    }
+   ],
+   "incomplete": [
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "aria_dialog_no_name.html": {
+   "intended rule": "aria-dialog-name",
+   "status": "detected",
+   "violations": [
+    {
+     "id": "aria-dialog-name",
+     "impact": "serious",
+     "nodes": 1
+    }
+   ],
+   "incomplete": [
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "aria_hidden_body.html": {
+   "intended rule": "aria-hidden-body",
+   "status": "detected",
+   "violations": [
+    {
+     "id": "aria-hidden-body",
+     "impact": "critical",
+     "nodes": 1
+    },
+    {
+     "id": "landmark-one-main",
+     "impact": "moderate",
+     "nodes": 1
+    },
+    {
+     "id": "page-has-heading-one",
+     "impact": "moderate",
+     "nodes": 1
+    }
+   ],
+   "incomplete": [
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "aria_hidden_focusable.html": {
+   "intended rule": "aria-hidden-focus",
+   "status": "detected",
+   "violations": [
+    {
+     "id": "aria-hidden-focus",
+     "impact": "serious",
+     "nodes": 1
+    }
+   ],
+   "incomplete": [
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "aria_prohibited_attr.html": {
+   "intended rule": "aria-prohibited-attr",
+   "status": "needs review (incomplete)",
+   "violations": [],
+   "incomplete": [
+    "aria-prohibited-attr",
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "aria_required_attr_missing.html": {
+   "intended rule": "aria-required-attr",
+   "status": "detected",
+   "violations": [
+    {
+     "id": "aria-required-attr",
+     "impact": "critical",
+     "nodes": 1
+    }
+   ],
+   "incomplete": [
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "aria_required_children.html": {
+   "intended rule": "aria-required-children",
+   "status": "detected",
+   "violations": [
+    {
+     "id": "aria-required-children",
+     "impact": "critical",
+     "nodes": 1
+    }
+   ],
+   "incomplete": [
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "aria_required_parent.html": {
+   "intended rule": "aria-required-parent",
+   "status": "detected",
+   "violations": [
+    {
+     "id": "aria-required-parent",
+     "impact": "critical",
+     "nodes": 1
+    }
+   ],
+   "incomplete": [
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "aria_role_invalid.html": {
+   "intended rule": "aria-roles",
+   "status": "detected",
+   "violations": [
+    {
+     "id": "aria-roles",
+     "impact": "critical",
+     "nodes": 1
+    }
+   ],
+   "incomplete": [
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "aria_role_not_allowed.html": {
+   "intended rule": "aria-allowed-role",
+   "status": "detected",
+   "violations": [
+    {
+     "id": "aria-allowed-role",
+     "impact": "minor",
+     "nodes": 1
+    },
+    {
+     "id": "listitem",
+     "impact": "serious",
+     "nodes": 1
+    }
+   ],
+   "incomplete": [
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "aria_toggle_no_name.html": {
+   "intended rule": "aria-toggle-field-name",
+   "status": "detected",
+   "violations": [
+    {
+     "id": "aria-toggle-field-name",
+     "impact": "serious",
+     "nodes": 1
+    }
+   ],
+   "incomplete": [
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "audio_autoplay.html": {
+   "intended rule": "no-autoplay-audio",
+   "status": "needs review (incomplete)",
+   "violations": [],
+   "incomplete": [
+    "hidden-content",
+    "css-orientation-lock",
+    "no-autoplay-audio"
+   ],
+   "axe": "4.14.1"
+  },
+  "autocomplete_invalid.html": {
+   "intended rule": "autocomplete-valid",
+   "status": "detected",
+   "violations": [
+    {
+     "id": "autocomplete-valid",
+     "impact": "serious",
+     "nodes": 1
+    }
+   ],
+   "incomplete": [
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "banner_inside_main.html": {
+   "intended rule": "landmark-banner-is-top-level",
+   "status": "detected",
+   "violations": [
+    {
+     "id": "landmark-banner-is-top-level",
+     "impact": "moderate",
+     "nodes": 1
+    }
+   ],
+   "incomplete": [
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "blink.html": {
+   "intended rule": "blink",
+   "status": "detected",
+   "violations": [
+    {
+     "id": "blink",
+     "impact": "serious",
+     "nodes": 1
+    }
+   ],
+   "incomplete": [
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "button_no_name.html": {
+   "intended rule": "button-name",
+   "status": "detected",
+   "violations": [
+    {
+     "id": "button-name",
+     "impact": "critical",
+     "nodes": 1
+    }
+   ],
+   "incomplete": [
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "captions_track_wrong_language.html": {
+   "intended rule": null,
+   "status": "not detected (expected)",
+   "violations": [],
+   "incomplete": [
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "color_contrast_aaa_only.html": {
+   "intended rule": "color-contrast-enhanced",
+   "status": "detected",
+   "violations": [
+    {
+     "id": "color-contrast-enhanced",
+     "impact": "serious",
+     "nodes": 1
+    }
+   ],
+   "incomplete": [
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "color_contrast_low.html": {
+   "intended rule": "color-contrast",
+   "status": "detected",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "nodes": 1
+    }
+   ],
+   "incomplete": [
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "color_only_meaning.html": {
+   "intended rule": null,
+   "status": "not detected (expected)",
+   "violations": [],
+   "incomplete": [
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "content_outside_landmarks.html": {
+   "intended rule": "region",
+   "status": "detected",
+   "violations": [
+    {
+     "id": "region",
+     "impact": "moderate",
+     "nodes": 1
+    }
+   ],
+   "incomplete": [
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "definition_list_invalid.html": {
+   "intended rule": "definition-list",
+   "status": "detected",
+   "violations": [
+    {
+     "id": "definition-list",
+     "impact": "serious",
+     "nodes": 1
+    }
+   ],
+   "incomplete": [
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "dlitem_orphan.html": {
+   "intended rule": "dlitem",
+   "status": "detected",
+   "violations": [
+    {
+     "id": "dlitem",
+     "impact": "serious",
+     "nodes": 1
+    }
+   ],
+   "incomplete": [
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "document_title_missing.html": {
+   "intended rule": "document-title",
+   "status": "detected",
+   "violations": [
+    {
+     "id": "document-title",
+     "impact": "serious",
+     "nodes": 1
+    },
+    {
+     "id": "empty-heading",
+     "impact": "minor",
+     "nodes": 1
+    }
+   ],
+   "incomplete": [
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "duplicate_id_aria.html": {
+   "intended rule": "duplicate-id-aria",
+   "status": "needs review (incomplete)",
+   "violations": [],
+   "incomplete": [
+    "duplicate-id-aria",
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "element_lang_invalid.html": {
+   "intended rule": "valid-lang",
+   "status": "detected",
+   "violations": [
+    {
+     "id": "valid-lang",
+     "impact": "serious",
+     "nodes": 1
+    }
+   ],
+   "incomplete": [
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "empty_heading.html": {
+   "intended rule": "empty-heading",
+   "status": "detected",
+   "violations": [
+    {
+     "id": "empty-heading",
+     "impact": "minor",
+     "nodes": 1
+    }
+   ],
+   "incomplete": [
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "focus_outline_removed.html": {
+   "intended rule": null,
+   "status": "not detected (expected)",
+   "violations": [],
+   "incomplete": [],
+   "axe": "4.14.1"
+  },
+  "form_field_multiple_labels.html": {
+   "intended rule": "form-field-multiple-labels",
+   "status": "needs review (incomplete)",
+   "violations": [],
+   "incomplete": [
+    "form-field-multiple-labels",
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "heading_order_skip.html": {
+   "intended rule": "heading-order",
+   "status": "detected",
+   "violations": [
+    {
+     "id": "heading-order",
+     "impact": "moderate",
+     "nodes": 1
+    }
+   ],
+   "incomplete": [
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "html_lang_invalid.html": {
+   "intended rule": "html-lang-valid",
+   "status": "detected",
+   "violations": [
+    {
+     "id": "html-lang-valid",
+     "impact": "serious",
+     "nodes": 1
+    }
+   ],
+   "incomplete": [
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "html_lang_missing.html": {
+   "intended rule": "html-has-lang",
+   "status": "detected",
+   "violations": [
+    {
+     "id": "html-has-lang",
+     "impact": "serious",
+     "nodes": 1
+    }
+   ],
+   "incomplete": [
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "html_xml_lang_mismatch.html": {
+   "intended rule": "html-xml-lang-mismatch",
+   "status": "detected",
+   "violations": [
+    {
+     "id": "html-xml-lang-mismatch",
+     "impact": "moderate",
+     "nodes": 1
+    }
+   ],
+   "incomplete": [
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "identical_links_different_targets.html": {
+   "intended rule": "identical-links-same-purpose",
+   "status": "needs review (incomplete)",
+   "violations": [],
+   "incomplete": [
+    "identical-links-same-purpose",
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "iframe_no_title.html": {
+   "intended rule": "frame-title",
+   "status": "detected",
+   "violations": [
+    {
+     "id": "frame-title",
+     "impact": "serious",
+     "nodes": 1
+    }
+   ],
+   "incomplete": [
+    "frame-tested",
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "iframe_titles_duplicate.html": {
+   "intended rule": "frame-title-unique",
+   "status": "needs review (incomplete)",
+   "violations": [],
+   "incomplete": [
+    "frame-tested",
+    "frame-title-unique",
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "image_alt_missing.html": {
+   "intended rule": "image-alt",
+   "status": "detected",
+   "violations": [
+    {
+     "id": "image-alt",
+     "impact": "critical",
+     "nodes": 1
+    }
+   ],
+   "incomplete": [
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "image_alt_redundant.html": {
+   "intended rule": "image-redundant-alt",
+   "status": "detected",
+   "violations": [
+    {
+     "id": "image-redundant-alt",
+     "impact": "minor",
+     "nodes": 1
+    }
+   ],
+   "incomplete": [
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "inline_spacing_important.html": {
+   "intended rule": "avoid-inline-spacing",
+   "status": "detected",
+   "violations": [
+    {
+     "id": "avoid-inline-spacing",
+     "impact": "serious",
+     "nodes": 1
+    }
+   ],
+   "incomplete": [
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "input_button_no_name.html": {
+   "intended rule": "input-button-name",
+   "status": "detected",
+   "violations": [
+    {
+     "id": "input-button-name",
+     "impact": "critical",
+     "nodes": 1
+    }
+   ],
+   "incomplete": [
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "input_image_no_alt.html": {
+   "intended rule": "input-image-alt",
+   "status": "detected",
+   "violations": [
+    {
+     "id": "input-image-alt",
+     "impact": "critical",
+     "nodes": 1
+    }
+   ],
+   "incomplete": [
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "input_no_label.html": {
+   "intended rule": "label",
+   "status": "detected",
+   "violations": [
+    {
+     "id": "label",
+     "impact": "critical",
+     "nodes": 1
+    }
+   ],
+   "incomplete": [
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "keyboard_trap.html": {
+   "intended rule": null,
+   "status": "not detected (expected)",
+   "violations": [],
+   "incomplete": [
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "label_content_name_mismatch.html": {
+   "intended rule": "label-content-name-mismatch",
+   "status": "detected",
+   "violations": [
+    {
+     "id": "label-content-name-mismatch",
+     "impact": "serious",
+     "nodes": 1
+    }
+   ],
+   "incomplete": [
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "label_title_only.html": {
+   "intended rule": "label-title-only",
+   "status": "detected",
+   "violations": [
+    {
+     "id": "label-title-only",
+     "impact": "serious",
+     "nodes": 1
+    }
+   ],
+   "incomplete": [
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "link_in_text_block.html": {
+   "intended rule": "link-in-text-block",
+   "status": "detected",
+   "violations": [
+    {
+     "id": "link-in-text-block",
+     "impact": "serious",
+     "nodes": 1
+    }
+   ],
+   "incomplete": [
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "link_no_name.html": {
+   "intended rule": "link-name",
+   "status": "detected",
+   "violations": [
+    {
+     "id": "link-name",
+     "impact": "serious",
+     "nodes": 1
+    }
+   ],
+   "incomplete": [
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "link_text_click_here.html": {
+   "intended rule": null,
+   "status": "not detected (expected)",
+   "violations": [],
+   "incomplete": [
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "list_invalid_children.html": {
+   "intended rule": "list",
+   "status": "detected",
+   "violations": [
+    {
+     "id": "list",
+     "impact": "serious",
+     "nodes": 1
+    }
+   ],
+   "incomplete": [
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "listitem_orphan.html": {
+   "intended rule": "listitem",
+   "status": "detected",
+   "violations": [
+    {
+     "id": "listitem",
+     "impact": "serious",
+     "nodes": 1
+    }
+   ],
+   "incomplete": [
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "marquee.html": {
+   "intended rule": "marquee",
+   "status": "detected",
+   "violations": [
+    {
+     "id": "marquee",
+     "impact": "serious",
+     "nodes": 1
+    }
+   ],
+   "incomplete": [
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "meta_refresh_timed.html": {
+   "intended rule": "meta-refresh",
+   "status": "detected",
+   "violations": [
+    {
+     "id": "meta-refresh",
+     "impact": "critical",
+     "nodes": 1
+    }
+   ],
+   "incomplete": [
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "meta_viewport_no_zoom.html": {
+   "intended rule": "meta-viewport",
+   "status": "detected",
+   "violations": [
+    {
+     "id": "meta-viewport",
+     "impact": "moderate",
+     "nodes": 1
+    }
+   ],
+   "incomplete": [
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "nested_interactive.html": {
+   "intended rule": "nested-interactive",
+   "status": "detected",
+   "violations": [
+    {
+     "id": "nested-interactive",
+     "impact": "serious",
+     "nodes": 1
+    },
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "nodes": 2
+    }
+   ],
+   "incomplete": [
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "no_main_landmark.html": {
+   "intended rule": "landmark-one-main",
+   "status": "detected",
+   "violations": [
+    {
+     "id": "landmark-one-main",
+     "impact": "moderate",
+     "nodes": 1
+    },
+    {
+     "id": "region",
+     "impact": "moderate",
+     "nodes": 2
+    }
+   ],
+   "incomplete": [
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "object_no_alt.html": {
+   "intended rule": "object-alt",
+   "status": "detected",
+   "violations": [
+    {
+     "id": "object-alt",
+     "impact": "serious",
+     "nodes": 1
+    }
+   ],
+   "incomplete": [
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "p_as_heading.html": {
+   "intended rule": "p-as-heading",
+   "status": "detected",
+   "violations": [
+    {
+     "id": "p-as-heading",
+     "impact": "serious",
+     "nodes": 1
+    }
+   ],
+   "incomplete": [
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "page_no_h1.html": {
+   "intended rule": "page-has-heading-one",
+   "status": "detected",
+   "violations": [
+    {
+     "id": "page-has-heading-one",
+     "impact": "moderate",
+     "nodes": 1
+    }
+   ],
+   "incomplete": [
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "pass.html": {
+   "intended rule": null,
+   "status": "no violations",
+   "violations": [],
+   "incomplete": [],
+   "axe": "4.14.1"
+  },
+  "placeholder_as_label.html": {
+   "intended rule": null,
+   "status": "not detected (expected)",
+   "violations": [],
+   "incomplete": [
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "presentation_role_conflict.html": {
+   "intended rule": "presentation-role-conflict",
+   "status": "detected",
+   "violations": [
+    {
+     "id": "presentation-role-conflict",
+     "impact": "minor",
+     "nodes": 1
+    }
+   ],
+   "incomplete": [
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "reading_order_css_reversed.html": {
+   "intended rule": null,
+   "status": "not detected (expected)",
+   "violations": [],
+   "incomplete": [
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "role_img_no_name.html": {
+   "intended rule": "role-img-alt",
+   "status": "detected",
+   "violations": [
+    {
+     "id": "role-img-alt",
+     "impact": "serious",
+     "nodes": 1
+    }
+   ],
+   "incomplete": [
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "scrollable_region_not_focusable.html": {
+   "intended rule": "scrollable-region-focusable",
+   "status": "detected",
+   "violations": [
+    {
+     "id": "scrollable-region-focusable",
+     "impact": "serious",
+     "nodes": 1
+    }
+   ],
+   "incomplete": [
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "select_no_label.html": {
+   "intended rule": "select-name",
+   "status": "detected",
+   "violations": [
+    {
+     "id": "select-name",
+     "impact": "critical",
+     "nodes": 1
+    }
+   ],
+   "incomplete": [
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "server_side_image_map.html": {
+   "intended rule": "server-side-image-map",
+   "status": "needs review (incomplete)",
+   "violations": [],
+   "incomplete": [
+    "server-side-image-map",
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "skip_link_target_hidden.html": {
+   "intended rule": null,
+   "status": "not detected (expected)",
+   "violations": [],
+   "incomplete": [
+    "hidden-content",
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "summary_no_name.html": {
+   "intended rule": "summary-name",
+   "status": "detected",
+   "violations": [
+    {
+     "id": "summary-name",
+     "impact": "serious",
+     "nodes": 1
+    }
+   ],
+   "incomplete": [
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "svg_role_img_no_name.html": {
+   "intended rule": "svg-img-alt",
+   "status": "detected",
+   "violations": [
+    {
+     "id": "svg-img-alt",
+     "impact": "serious",
+     "nodes": 1
+    }
+   ],
+   "incomplete": [
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "tabindex_positive.html": {
+   "intended rule": "tabindex",
+   "status": "detected",
+   "violations": [
+    {
+     "id": "tabindex",
+     "impact": "serious",
+     "nodes": 1
+    }
+   ],
+   "incomplete": [
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "table_header_empty.html": {
+   "intended rule": "empty-table-header",
+   "status": "detected",
+   "violations": [
+    {
+     "id": "empty-table-header",
+     "impact": "minor",
+     "nodes": 1
+    }
+   ],
+   "incomplete": [
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "table_headers_attr_bad.html": {
+   "intended rule": "td-headers-attr",
+   "status": "detected",
+   "violations": [
+    {
+     "id": "td-headers-attr",
+     "impact": "serious",
+     "nodes": 1
+    }
+   ],
+   "incomplete": [
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "table_th_no_data_cells.html": {
+   "intended rule": "th-has-data-cells",
+   "status": "needs review (incomplete)",
+   "violations": [],
+   "incomplete": [
+    "th-has-data-cells",
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "target_size_small.html": {
+   "intended rule": "target-size",
+   "status": "detected",
+   "violations": [
+    {
+     "id": "target-size",
+     "impact": "serious",
+     "nodes": 2
+    }
+   ],
+   "incomplete": [
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "two_main_landmarks.html": {
+   "intended rule": "landmark-no-duplicate-main",
+   "status": "detected",
+   "violations": [
+    {
+     "id": "landmark-no-duplicate-main",
+     "impact": "moderate",
+     "nodes": 1
+    },
+    {
+     "id": "landmark-unique",
+     "impact": "moderate",
+     "nodes": 1
+    }
+   ],
+   "incomplete": [
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  },
+  "video_no_captions.html": {
+   "intended rule": "video-caption",
+   "status": "needs review (incomplete)",
+   "violations": [],
+   "incomplete": [
+    "video-caption",
+    "css-orientation-lock"
+   ],
+   "axe": "4.14.1"
+  }
+ }
+}

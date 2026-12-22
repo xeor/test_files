@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t d" viewBox="0 0 100 60" width="300" height="180">
+<title id="t">Files per checker</title>
+<desc id="d">Bar chart. veraPDF: 17 files. axe-core: 80 files. Ace: 2 files.</desc>
+<rect x="10" y="43" width="20" height="17" fill="#1f4eb4"/><rect x="40" y="0" width="20" height="60" fill="#1f4eb4"/>
+<rect x="70" y="58" width="20" height="2" fill="#1f4eb4"/>
+</svg>

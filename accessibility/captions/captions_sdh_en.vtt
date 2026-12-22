@@ -1,0 +1,15 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.000 --> 00:00:02.500
+[upbeat music]
+
+00:00:02.500 --> 00:00:05.000
+<v Jane>Welcome to the test files.</v>
+
+00:00:05.000 --> 00:00:08.000 line:0 position:50% align:center
+<v John>[whispering] Every file breaks one rule.</v>
+
+00:00:08.000 --> 00:00:10.000
+[door slams]

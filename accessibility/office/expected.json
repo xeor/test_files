@@ -1,0 +1,284 @@
+{
+ "versions": {
+  "veraPDF": [
+   "validation-model-1.30.4.jar"
+  ],
+  "axe-core": "4.14.1",
+  "chromium": "Chromium 156.0.8078.159 built on Debian GNU/Linux 13 (trixie)",
+  "ace": "1.4.6",
+  "epubcheck": "EPUBCheck v5.4.0",
+  "exiftool": "13.25",
+  "libreoffice": "LibreOffice 26.8.3.1 680(Build:1)"
+ },
+ "not reproducible": [
+  "office/document_bad_libreoffice_pdfua.pdf",
+  "office/document_bad_libreoffice_untagged.pdf",
+  "office/document_good_libreoffice_pdfua.pdf",
+  "office/document_good_libreoffice_untagged.pdf",
+  "office/slides_bad_libreoffice_pdfua.pdf",
+  "office/slides_bad_libreoffice_untagged.pdf",
+  "office/slides_good_libreoffice_pdfua.pdf",
+  "office/slides_good_libreoffice_untagged.pdf"
+ ],
+ "results": {
+  "document_bad_libreoffice_pdfua.pdf": {
+   "ua1": {
+    "compliant": false,
+    "profile": "PDF/UA-1 validation profile",
+    "failed rules": [
+     "7.3-1 (1x): Figure tags shall include an alternative representation or replacement text that represents the contents marked with the Figure tag as noted in ISO 32000-1:2008",
+     "7.1-9 (1x): The Metadata stream in the document's catalog dictionary shall contain a dc:title entry, where dc is the recommended prefix for the Dublin Core metadata schema "
+    ]
+   },
+   "ua2": {
+    "compliant": false,
+    "profile": "PDF/UA-2 + Tagged PDF validation profile",
+    "failed rules": [
+     "8.11.1-1 (1x): The Metadata stream as specified in ISO 32000-2:2020, 14.3 in the document catalog dictionary shall contain a dc:title entry",
+     "8.2.5.28.2-1 (1x): A Figure structure element shall have at least one of the following properties: a) an alternate description (Alt property), as specified in ISO 32000-2:2020, 14",
+     "5-5 (1x): The value of \"pdfuaid:rev\" shall be \"2024\"",
+     "6.1-1 (1x): The file version shall be 2.0, specified either in the header or as the value of the Version entry in the document's catalog dictionary",
+     "5-2 (1x): The value of \"pdfuaid:part\" shall be the part number of the International Standard to which the file conforms",
+     "8.2.5.2-2 (1x): The structure tree root shall contain a single Document structure element as its only child. The namespace for that element shall be specified as the PDF 2.0 na"
+    ]
+   },
+   "wcag2m": {
+    "compliant": false,
+    "profile": "WCAG 2.2 machine validation profile",
+    "failed rules": [
+     "7.1-9 (1x): The Metadata stream in the document's catalog dictionary shall contain a dc:title entry, where dc is the recommended prefix for the Dublin Core metadata schema ",
+     "7.3-1 (1x): Figure tags shall include an alternative representation or replacement text that represents the contents marked with the Figure tag as noted in ISO 32000-1:2008"
+    ]
+   }
+  },
+  "document_bad_libreoffice_untagged.pdf": {
+   "ua1": {
+    "compliant": false,
+    "profile": "PDF/UA-1 validation profile",
+    "failed rules": [
+     "7.3-1 (1x): Figure tags shall include an alternative representation or replacement text that represents the contents marked with the Figure tag as noted in ISO 32000-1:2008",
+     "7.1-10 (1x): The document catalog dictionary shall include a ViewerPreferences dictionary containing a DisplayDocTitle key, whose value shall be true",
+     "7.1-9 (1x): The Metadata stream in the document's catalog dictionary shall contain a dc:title entry, where dc is the recommended prefix for the Dublin Core metadata schema ",
+     "5-1 (1x): The PDF/UA version and conformance level of a file shall be specified using the PDF/UA Identification extension schema"
+    ]
+   },
+   "ua2": {
+    "compliant": false,
+    "profile": "PDF/UA-2 + Tagged PDF validation profile",
+    "failed rules": [
+     "8.2.5.28.2-1 (1x): A Figure structure element shall have at least one of the following properties: a) an alternate description (Alt property), as specified in ISO 32000-2:2020, 14",
+     "6.1-1 (1x): The file version shall be 2.0, specified either in the header or as the value of the Version entry in the document's catalog dictionary",
+     "5-1 (1x): The PDF/UA version of a file shall be specified in the value of the Metadata entry in the document catalog using the PDF/UA identification schema",
+     "8.11.2-1 (1x): The ViewerPreferences dictionary of the document catalog dictionary shall be present and shall contain at least the DisplayDocTitle key with a value of true, as",
+     "8.11.1-1 (1x): The Metadata stream as specified in ISO 32000-2:2020, 14.3 in the document catalog dictionary shall contain a dc:title entry",
+     "8.2.5.2-2 (1x): The structure tree root shall contain a single Document structure element as its only child. The namespace for that element shall be specified as the PDF 2.0 na"
+    ]
+   },
+   "wcag2m": {
+    "compliant": false,
+    "profile": "WCAG 2.2 machine validation profile",
+    "failed rules": [
+     "7.1-9 (1x): The Metadata stream in the document's catalog dictionary shall contain a dc:title entry, where dc is the recommended prefix for the Dublin Core metadata schema ",
+     "7.1-10 (1x): The document catalog dictionary shall include a ViewerPreferences dictionary containing a DisplayDocTitle key, whose value shall be true",
+     "7.3-1 (1x): Figure tags shall include an alternative representation or replacement text that represents the contents marked with the Figure tag as noted in ISO 32000-1:2008"
+    ]
+   }
+  },
+  "document_good_libreoffice_pdfua.pdf": {
+   "ua1": {
+    "compliant": true,
+    "profile": "PDF/UA-1 validation profile",
+    "failed rules": []
+   },
+   "ua2": {
+    "compliant": false,
+    "profile": "PDF/UA-2 + Tagged PDF validation profile",
+    "failed rules": [
+     "5-2 (1x): The value of \"pdfuaid:part\" shall be the part number of the International Standard to which the file conforms",
+     "6.1-1 (1x): The file version shall be 2.0, specified either in the header or as the value of the Version entry in the document's catalog dictionary",
+     "5-5 (1x): The value of \"pdfuaid:rev\" shall be \"2024\"",
+     "8.8-1 (3x): All destinations whose target lies within the current document shall be structure destinations",
+     "8.2.5.2-2 (1x): The structure tree root shall contain a single Document structure element as its only child. The namespace for that element shall be specified as the PDF 2.0 na"
+    ]
+   },
+   "wcag2m": {
+    "compliant": true,
+    "profile": "WCAG 2.2 machine validation profile",
+    "failed rules": []
+   }
+  },
+  "document_good_libreoffice_untagged.pdf": {
+   "ua1": {
+    "compliant": false,
+    "profile": "PDF/UA-1 validation profile",
+    "failed rules": [
+     "5-1 (1x): The PDF/UA version and conformance level of a file shall be specified using the PDF/UA Identification extension schema"
+    ]
+   },
+   "ua2": {
+    "compliant": false,
+    "profile": "PDF/UA-2 + Tagged PDF validation profile",
+    "failed rules": [
+     "8.8-1 (3x): All destinations whose target lies within the current document shall be structure destinations",
+     "5-1 (1x): The PDF/UA version of a file shall be specified in the value of the Metadata entry in the document catalog using the PDF/UA identification schema",
+     "8.2.5.2-2 (1x): The structure tree root shall contain a single Document structure element as its only child. The namespace for that element shall be specified as the PDF 2.0 na",
+     "6.1-1 (1x): The file version shall be 2.0, specified either in the header or as the value of the Version entry in the document's catalog dictionary"
+    ]
+   },
+   "wcag2m": {
+    "compliant": true,
+    "profile": "WCAG 2.2 machine validation profile",
+    "failed rules": []
+   }
+  },
+  "slides_bad_libreoffice_pdfua.pdf": {
+   "ua1": {
+    "compliant": false,
+    "profile": "PDF/UA-1 validation profile",
+    "failed rules": [
+     "7.3-1 (1x): Figure tags shall include an alternative representation or replacement text that represents the contents marked with the Figure tag as noted in ISO 32000-1:2008",
+     "7.1-3 (2x): Content shall be marked as Artifact or tagged as real content",
+     "7.1-9 (1x): The Metadata stream in the document's catalog dictionary shall contain a dc:title entry, where dc is the recommended prefix for the Dublin Core metadata schema "
+    ]
+   },
+   "ua2": {
+    "compliant": false,
+    "profile": "PDF/UA-2 + Tagged PDF validation profile",
+    "failed rules": [
+     "Table 5. StructTreeRoot-P-1 (4x): StructTreeRoot shall not contain <P>",
+     "8.11.1-1 (1x): The Metadata stream as specified in ISO 32000-2:2020, 14.3 in the document catalog dictionary shall contain a dc:title entry",
+     "8.2.5.2-1 (1x): The structure tree root shall contain a single Document structure element as its only child, as specified in ISO 32000-2:2020, Annex L and ISO/TS 32005",
+     "8.2.2-1 (2x): Content that is not considered real shall be an artifact",
+     "Table 5. StructTreeRoot-Figure-1 (1x): StructTreeRoot shall not contain <Figure>",
+     "8.8-1 (2x): All destinations whose target lies within the current document shall be structure destinations",
+     "8.2.5.28.2-1 (1x): A Figure structure element shall have at least one of the following properties: a) an alternate description (Alt property), as specified in ISO 32000-2:2020, 14",
+     "6.1-1 (1x): The file version shall be 2.0, specified either in the header or as the value of the Version entry in the document's catalog dictionary",
+     "Table 5. StructTreeRoot-Document-1 (1x): StructTreeRoot shall contain exactly one <Document>",
+     "5-5 (1x): The value of \"pdfuaid:rev\" shall be \"2024\"",
+     "5-2 (1x): The value of \"pdfuaid:part\" shall be the part number of the International Standard to which the file conforms",
+     "Table 5. StructTreeRoot-Div-1 (4x): StructTreeRoot shall not contain <Div>"
+    ]
+   },
+   "wcag2m": {
+    "compliant": false,
+    "profile": "WCAG 2.2 machine validation profile",
+    "failed rules": [
+     "7.1-9 (1x): The Metadata stream in the document's catalog dictionary shall contain a dc:title entry, where dc is the recommended prefix for the Dublin Core metadata schema ",
+     "7.3-1 (1x): Figure tags shall include an alternative representation or replacement text that represents the contents marked with the Figure tag as noted in ISO 32000-1:2008",
+     "7.1-3 (2x): Content shall be marked as Artifact or tagged as real content"
+    ]
+   }
+  },
+  "slides_bad_libreoffice_untagged.pdf": {
+   "ua1": {
+    "compliant": false,
+    "profile": "PDF/UA-1 validation profile",
+    "failed rules": [
+     "7.1-10 (1x): The document catalog dictionary shall include a ViewerPreferences dictionary containing a DisplayDocTitle key, whose value shall be true",
+     "7.1-3 (2x): Content shall be marked as Artifact or tagged as real content",
+     "7.1-9 (1x): The Metadata stream in the document's catalog dictionary shall contain a dc:title entry, where dc is the recommended prefix for the Dublin Core metadata schema ",
+     "7.3-1 (1x): Figure tags shall include an alternative representation or replacement text that represents the contents marked with the Figure tag as noted in ISO 32000-1:2008",
+     "5-1 (1x): The PDF/UA version and conformance level of a file shall be specified using the PDF/UA Identification extension schema"
+    ]
+   },
+   "ua2": {
+    "compliant": false,
+    "profile": "PDF/UA-2 + Tagged PDF validation profile",
+    "failed rules": [
+     "8.2.2-1 (2x): Content that is not considered real shall be an artifact",
+     "8.8-1 (2x): All destinations whose target lies within the current document shall be structure destinations",
+     "Table 5. StructTreeRoot-Document-1 (1x): StructTreeRoot shall contain exactly one <Document>",
+     "Table 5. StructTreeRoot-Figure-1 (1x): StructTreeRoot shall not contain <Figure>",
+     "8.11.2-1 (1x): The ViewerPreferences dictionary of the document catalog dictionary shall be present and shall contain at least the DisplayDocTitle key with a value of true, as",
+     "6.1-1 (1x): The file version shall be 2.0, specified either in the header or as the value of the Version entry in the document's catalog dictionary",
+     "8.11.1-1 (1x): The Metadata stream as specified in ISO 32000-2:2020, 14.3 in the document catalog dictionary shall contain a dc:title entry",
+     "8.2.5.2-1 (1x): The structure tree root shall contain a single Document structure element as its only child, as specified in ISO 32000-2:2020, Annex L and ISO/TS 32005",
+     "Table 5. StructTreeRoot-P-1 (4x): StructTreeRoot shall not contain <P>",
+     "5-1 (1x): The PDF/UA version of a file shall be specified in the value of the Metadata entry in the document catalog using the PDF/UA identification schema",
+     "8.2.5.28.2-1 (1x): A Figure structure element shall have at least one of the following properties: a) an alternate description (Alt property), as specified in ISO 32000-2:2020, 14",
+     "Table 5. StructTreeRoot-Div-1 (4x): StructTreeRoot shall not contain <Div>"
+    ]
+   },
+   "wcag2m": {
+    "compliant": false,
+    "profile": "WCAG 2.2 machine validation profile",
+    "failed rules": [
+     "7.1-3 (2x): Content shall be marked as Artifact or tagged as real content",
+     "7.1-9 (1x): The Metadata stream in the document's catalog dictionary shall contain a dc:title entry, where dc is the recommended prefix for the Dublin Core metadata schema ",
+     "7.3-1 (1x): Figure tags shall include an alternative representation or replacement text that represents the contents marked with the Figure tag as noted in ISO 32000-1:2008",
+     "7.1-10 (1x): The document catalog dictionary shall include a ViewerPreferences dictionary containing a DisplayDocTitle key, whose value shall be true"
+    ]
+   }
+  },
+  "slides_good_libreoffice_pdfua.pdf": {
+   "ua1": {
+    "compliant": false,
+    "profile": "PDF/UA-1 validation profile",
+    "failed rules": [
+     "7.1-3 (2x): Content shall be marked as Artifact or tagged as real content"
+    ]
+   },
+   "ua2": {
+    "compliant": false,
+    "profile": "PDF/UA-2 + Tagged PDF validation profile",
+    "failed rules": [
+     "Table 5. StructTreeRoot-H-1 (2x): StructTreeRoot shall not contain <H>",
+     "Table 5. StructTreeRoot-Figure-1 (1x): StructTreeRoot shall not contain <Figure>",
+     "8.2.5.2-1 (1x): The structure tree root shall contain a single Document structure element as its only child, as specified in ISO 32000-2:2020, Annex L and ISO/TS 32005",
+     "6.1-1 (1x): The file version shall be 2.0, specified either in the header or as the value of the Version entry in the document's catalog dictionary",
+     "Table 5. StructTreeRoot-P-1 (2x): StructTreeRoot shall not contain <P>",
+     "8.2.2-1 (2x): Content that is not considered real shall be an artifact",
+     "Table 5. StructTreeRoot-Document-1 (1x): StructTreeRoot shall contain exactly one <Document>",
+     "5-2 (1x): The value of \"pdfuaid:part\" shall be the part number of the International Standard to which the file conforms",
+     "Table 5. StructTreeRoot-Div-1 (2x): StructTreeRoot shall not contain <Div>",
+     "5-5 (1x): The value of \"pdfuaid:rev\" shall be \"2024\"",
+     "Table 5. H-P-1 (2x): <H> shall not contain <P>",
+     "8.2.5.12-1 (2x): Conforming files shall not use the H structure type",
+     "8.8-1 (2x): All destinations whose target lies within the current document shall be structure destinations"
+    ]
+   },
+   "wcag2m": {
+    "compliant": false,
+    "profile": "WCAG 2.2 machine validation profile",
+    "failed rules": [
+     "7.1-3 (2x): Content shall be marked as Artifact or tagged as real content"
+    ]
+   }
+  },
+  "slides_good_libreoffice_untagged.pdf": {
+   "ua1": {
+    "compliant": false,
+    "profile": "PDF/UA-1 validation profile",
+    "failed rules": [
+     "7.1-3 (2x): Content shall be marked as Artifact or tagged as real content",
+     "5-1 (1x): The PDF/UA version and conformance level of a file shall be specified using the PDF/UA Identification extension schema"
+    ]
+   },
+   "ua2": {
+    "compliant": false,
+    "profile": "PDF/UA-2 + Tagged PDF validation profile",
+    "failed rules": [
+     "8.2.5.12-1 (2x): Conforming files shall not use the H structure type",
+     "8.2.5.2-1 (1x): The structure tree root shall contain a single Document structure element as its only child, as specified in ISO 32000-2:2020, Annex L and ISO/TS 32005",
+     "Table 5. StructTreeRoot-H-1 (2x): StructTreeRoot shall not contain <H>",
+     "Table 5. StructTreeRoot-P-1 (2x): StructTreeRoot shall not contain <P>",
+     "5-1 (1x): The PDF/UA version of a file shall be specified in the value of the Metadata entry in the document catalog using the PDF/UA identification schema",
+     "Table 5. H-P-1 (2x): <H> shall not contain <P>",
+     "6.1-1 (1x): The file version shall be 2.0, specified either in the header or as the value of the Version entry in the document's catalog dictionary",
+     "8.2.2-1 (2x): Content that is not considered real shall be an artifact",
+     "Table 5. StructTreeRoot-Figure-1 (1x): StructTreeRoot shall not contain <Figure>",
+     "Table 5. StructTreeRoot-Div-1 (2x): StructTreeRoot shall not contain <Div>",
+     "Table 5. StructTreeRoot-Document-1 (1x): StructTreeRoot shall contain exactly one <Document>",
+     "8.8-1 (2x): All destinations whose target lies within the current document shall be structure destinations"
+    ]
+   },
+   "wcag2m": {
+    "compliant": false,
+    "profile": "WCAG 2.2 machine validation profile",
+    "failed rules": [
+     "7.1-3 (2x): Content shall be marked as Artifact or tagged as real content"
+    ]
+   }
+  }
+ }
+}
