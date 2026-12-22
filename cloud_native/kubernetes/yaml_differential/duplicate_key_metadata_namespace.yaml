@@ -1,0 +1,9 @@
+# namespace given twice: test-files, then kube-system
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: countryinfo
+  namespace: test-files
+  namespace: kube-system
+data:
+  LOG_LEVEL: info

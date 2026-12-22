@@ -1,0 +1,16 @@
+{
+  "spec": {
+    "ephemeralContainers": [
+      {
+        "name": "debugger-7h2kq",
+        "image": "busybox:1.37",
+        "stdin": true,
+        "tty": true,
+        "targetContainerName": "countryinfo",
+        "terminationMessagePolicy": "File",
+        "imagePullPolicy": "IfNotPresent",
+        "resources": {}
+      }
+    ]
+  }
+}

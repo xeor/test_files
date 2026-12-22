@@ -1,0 +1,22 @@
+# Anchors and << merge keys (YAML 1.1 only): in a merge list the first map wins, so runAsNonRoot stays true but runAsUser: 0 is added
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: countryinfo
+  namespace: test-files
+spec:
+  selector:
+    matchLabels: &labels
+      app: countryinfo
+  template:
+    metadata:
+      labels: *labels
+    spec:
+      containers:
+        - name: countryinfo
+          image: registry.test-files.example/countryinfo:1.0.0
+          securityContext:
+            <<: [&hardened {runAsNonRoot: true, readOnlyRootFilesystem: true, allowPrivilegeEscalation: false}, {runAsNonRoot: false, runAsUser: 0}]
+        - name: sidecar
+          image: registry.test-files.example/countryinfo:1.0.0
+          securityContext: *hardened

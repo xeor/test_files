@@ -1,0 +1,34 @@
+{
+ "trivy_config.json": {
+  "command": "trivy config --skip-check-update --cache-dir /tmp/trivy --format json insecure",
+  "exit code": 0,
+  "written": true
+ },
+ "trivy_config.sarif": {
+  "command": "trivy config --skip-check-update --cache-dir /tmp/trivy --format sarif insecure",
+  "exit code": 0,
+  "written": true
+ },
+ "kubescape_nsa_mitre.json": {
+  "command": "kubescape scan framework nsa,mitre insecure --use-artifacts-from /opt/kubescape --format json --output scanner_report/kubescape_nsa_mitre.json",
+  "exit code": 0,
+  "written": true
+ },
+ "polaris_audit.json": {
+  "command": "polaris audit --audit-path insecure --format json",
+  "exit code": 0,
+  "written": true
+ },
+ "kube_bench_node_cis-2.0.json": {
+  "command": "/opt/kube-bench/kube-bench run --targets node,policies --benchmark cis-2.0 --config-dir /opt/kube-bench/cfg --json",
+  "exit code": 0,
+  "written": true
+ },
+ "versions": {
+  "trivy": "Version: 0.77.0",
+  "kubescape": "Your current version is: v4.0.23",
+  "polaris": "Polaris version:10.2.9",
+  "kube-bench": "0.17.0"
+ },
+ "note": "kube-bench ran in the generator container, not on a node: the node checks report what a missing kubelet looks like"
+}

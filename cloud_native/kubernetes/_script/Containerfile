@@ -1,0 +1,39 @@
+# kubeconform (schemas for Kubernetes 1.38 and the CRDs, fetched at build), pluto, kubeseal, etcd, trivy, kubescape (artifacts fetched at build),
+# Polaris, kube-bench, PyYAML and ruamel.yaml. Run: _script/container.sh cloud_native/kubernetes
+FROM docker.io/library/debian:trixie-slim
+ARG TARGETARCH
+ARG KUBERNETES=1.38.0 KUBECONFORM=0.8.0 PLUTO=5.24.7 KUBESEAL=0.41.2 ETCD=3.7.5 TRIVY=0.77.0 KUBESCAPE=4.0.23 POLARIS=10.2.9 KUBE_BENCH=0.17.0
+ENV PYTHONDONTWRITEBYTECODE=1
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates curl git openssl python3 python3-yaml python3-ruamel.yaml procps \
+ && rm -rf /var/lib/apt/lists/*
+WORKDIR /tmp/install
+COPY --chmod=755 fetch.sh /usr/local/bin/fetch
+RUN gh=https://github.com && trivy_arch=$([ "$TARGETARCH" = arm64 ] && echo ARM64 || echo 64bit) \
+ && fetch "$gh/yannh/kubeconform/releases/download/v$KUBECONFORM/kubeconform-linux-$TARGETARCH.tar.gz" "$gh/yannh/kubeconform/releases/download/v$KUBECONFORM/CHECKSUMS" \
+ && tar xzf "kubeconform-linux-$TARGETARCH.tar.gz" -C /usr/local/bin kubeconform \
+ && fetch "$gh/FairwindsOps/pluto/releases/download/v$PLUTO/pluto_${PLUTO}_linux_$TARGETARCH.tar.gz" "$gh/FairwindsOps/pluto/releases/download/v$PLUTO/checksums.txt" \
+ && tar xzf "pluto_${PLUTO}_linux_$TARGETARCH.tar.gz" -C /usr/local/bin pluto \
+ && fetch "$gh/bitnami-labs/sealed-secrets/releases/download/v$KUBESEAL/kubeseal-$KUBESEAL-linux-$TARGETARCH.tar.gz" \
+      "$gh/bitnami-labs/sealed-secrets/releases/download/v$KUBESEAL/sealed-secrets_${KUBESEAL}_checksums.txt" \
+ && tar xzf "kubeseal-$KUBESEAL-linux-$TARGETARCH.tar.gz" -C /usr/local/bin kubeseal \
+ && fetch "$gh/etcd-io/etcd/releases/download/v$ETCD/etcd-v$ETCD-linux-$TARGETARCH.tar.gz" "$gh/etcd-io/etcd/releases/download/v$ETCD/SHA256SUMS" \
+ && tar xzf "etcd-v$ETCD-linux-$TARGETARCH.tar.gz" --strip-components=1 -C /usr/local/bin "etcd-v$ETCD-linux-$TARGETARCH/etcd" \
+      "etcd-v$ETCD-linux-$TARGETARCH/etcdctl" "etcd-v$ETCD-linux-$TARGETARCH/etcdutl" \
+ && fetch "$gh/aquasecurity/trivy/releases/download/v$TRIVY/trivy_${TRIVY}_Linux-$trivy_arch.tar.gz" "$gh/aquasecurity/trivy/releases/download/v$TRIVY/trivy_${TRIVY}_checksums.txt" \
+ && tar xzf "trivy_${TRIVY}_Linux-$trivy_arch.tar.gz" -C /usr/local/bin trivy \
+ && fetch "$gh/kubescape/kubescape/releases/download/v$KUBESCAPE/kubescape_${KUBESCAPE}_linux_$TARGETARCH" "$gh/kubescape/kubescape/releases/download/v$KUBESCAPE/checksums.sha256" \
+ && install -m 755 "kubescape_${KUBESCAPE}_linux_$TARGETARCH" /usr/local/bin/kubescape \
+ && fetch "$gh/FairwindsOps/polaris/releases/download/v$POLARIS/polaris_${POLARIS}_linux_$TARGETARCH.tar.gz" "$gh/FairwindsOps/polaris/releases/download/v$POLARIS/checksums.txt" \
+ && tar xzf "polaris_${POLARIS}_linux_$TARGETARCH.tar.gz" -C /usr/local/bin polaris \
+ && fetch "$gh/aquasecurity/kube-bench/releases/download/v$KUBE_BENCH/kube-bench_${KUBE_BENCH}_linux_$TARGETARCH.tar.gz" \
+      "$gh/aquasecurity/kube-bench/releases/download/v$KUBE_BENCH/kube-bench_${KUBE_BENCH}_checksums.txt" \
+ && mkdir /opt/kube-bench && tar xzf "kube-bench_${KUBE_BENCH}_linux_$TARGETARCH.tar.gz" -C /opt/kube-bench \
+ && cd / && rm -rf /tmp/install
+# Only the schema directories that are needed: Kubernetes 1.38 strict, and the CRD catalog for sealed-secrets, external-secrets and Gateway API
+RUN git clone -q --depth 1 --filter=blob:none --sparse https://github.com/yannh/kubernetes-json-schema /opt/schemas \
+ && git -C /opt/schemas sparse-checkout set "v$KUBERNETES-standalone-strict" && rm -rf /opt/schemas/.git \
+ && git clone -q --depth 1 --filter=blob:none --sparse https://github.com/datreeio/CRDs-catalog /opt/crds \
+ && git -C /opt/crds sparse-checkout set bitnami.com external-secrets.io gateway.networking.k8s.io && rm -rf /opt/crds/.git
+RUN kubescape download artifacts --output /opt/kubescape
+WORKDIR /
+CMD ["python3", "_script/tools.py"]

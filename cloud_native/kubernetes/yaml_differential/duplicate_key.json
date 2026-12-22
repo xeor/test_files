@@ -1,0 +1,17 @@
+{
+  "apiVersion": "v1",
+  "kind": "Pod",
+  "metadata": {
+    "name": "dup",
+    "namespace": "test-files"
+  },
+  "spec": {
+    "containers": [
+      {
+        "name": "c",
+        "image": "registry.test-files.example/countryinfo:1.0.0",
+        "image": "registry.test-files.example/countryinfo:latest"
+      }
+    ]
+  }
+}

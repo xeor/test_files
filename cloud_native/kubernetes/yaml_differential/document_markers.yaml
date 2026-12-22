@@ -1,0 +1,18 @@
+# A "---" at column 0 ends the block scalar: the indented line after it becomes a third document (a plain string), then a "..." end marker
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: script
+  namespace: test-files
+data:
+  run.sh: |
+    echo start
+---
+    echo this line looks like part of run.sh but is a document of its own
+...
+---
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: second
+  namespace: test-files

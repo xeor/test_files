@@ -1,0 +1,267 @@
+{
+ "pluto": {
+  "target": "k8s=v1.38.0",
+  "exit code": 4,
+  "items": [
+   {
+    "file": "removed_api/admissionregistration_v1beta1_validatingwebhook.yaml",
+    "kind": "ValidatingWebhookConfiguration",
+    "version": "admissionregistration.k8s.io/v1beta1",
+    "deprecated in": "v1.16.0",
+    "removed in": "v1.22.0",
+    "replacement": "admissionregistration.k8s.io/v1",
+    "removed": true,
+    "deprecated": true
+   },
+   {
+    "file": "removed_api/apps_v1beta2_daemonset.yaml",
+    "kind": "DaemonSet",
+    "version": "apps/v1beta2",
+    "deprecated in": "v1.9.0",
+    "removed in": "v1.16.0",
+    "replacement": "apps/v1",
+    "removed": true,
+    "deprecated": true
+   },
+   {
+    "file": "removed_api/autoscaling_v2beta2_hpa.yaml",
+    "kind": "HorizontalPodAutoscaler",
+    "version": "autoscaling/v2beta2",
+    "deprecated in": "v1.23.0",
+    "removed in": "v1.26.0",
+    "replacement": "autoscaling/v2",
+    "removed": true,
+    "deprecated": true
+   },
+   {
+    "file": "removed_api/batch_v1beta1_cronjob.yaml",
+    "kind": "CronJob",
+    "version": "batch/v1beta1",
+    "deprecated in": "v1.21.0",
+    "removed in": "v1.25.0",
+    "replacement": "batch/v1",
+    "removed": true,
+    "deprecated": true
+   },
+   {
+    "file": "removed_api/extensions_v1beta1_deployment.yaml",
+    "kind": "Deployment",
+    "version": "extensions/v1beta1",
+    "deprecated in": "v1.9.0",
+    "removed in": "v1.16.0",
+    "replacement": "apps/v1",
+    "removed": true,
+    "deprecated": true
+   },
+   {
+    "file": "removed_api/extensions_v1beta1_ingress.yaml",
+    "kind": "Ingress",
+    "version": "extensions/v1beta1",
+    "deprecated in": "v1.14.0",
+    "removed in": "v1.22.0",
+    "replacement": "networking.k8s.io/v1",
+    "removed": true,
+    "deprecated": true
+   },
+   {
+    "file": "removed_api/flowcontrol_v1beta2_flowschema.yaml",
+    "kind": "FlowSchema",
+    "version": "flowcontrol.apiserver.k8s.io/v1beta2",
+    "deprecated in": "v1.24.0",
+    "removed in": "v1.29.0",
+    "replacement": "flowcontrol.apiserver.k8s.io/v1beta3",
+    "removed": true,
+    "deprecated": true
+   },
+   {
+    "file": "removed_api/flowcontrol_v1beta3_prioritylevelconfiguration.yaml",
+    "kind": "PriorityLevelConfiguration",
+    "version": "flowcontrol.apiserver.k8s.io/v1beta3",
+    "deprecated in": "v1.31.0",
+    "removed in": "v1.32.0",
+    "replacement": "flowcontrol.apiserver.k8s.io/v1",
+    "removed": true,
+    "deprecated": true
+   },
+   {
+    "file": "removed_api/mixed_current_and_removed.yaml",
+    "kind": "CronJob",
+    "version": "batch/v1beta1",
+    "deprecated in": "v1.21.0",
+    "removed in": "v1.25.0",
+    "replacement": "batch/v1",
+    "removed": true,
+    "deprecated": true
+   },
+   {
+    "file": "removed_api/policy_v1beta1_poddisruptionbudget.yaml",
+    "kind": "PodDisruptionBudget",
+    "version": "policy/v1beta1",
+    "deprecated in": "v1.21.0",
+    "removed in": "v1.25.0",
+    "replacement": "policy/v1",
+    "removed": true,
+    "deprecated": true
+   },
+   {
+    "file": "removed_api/policy_v1beta1_podsecuritypolicy.yaml",
+    "kind": "PodSecurityPolicy",
+    "version": "policy/v1beta1",
+    "deprecated in": "v1.21.0",
+    "removed in": "v1.25.0",
+    "replacement": "",
+    "removed": true,
+    "deprecated": true
+   },
+   {
+    "file": "removed_api/rbac_v1beta1_clusterrole.yaml",
+    "kind": "ClusterRole",
+    "version": "rbac.authorization.k8s.io/v1beta1",
+    "deprecated in": "v1.17.0",
+    "removed in": "v1.22.0",
+    "replacement": "rbac.authorization.k8s.io/v1",
+    "removed": true,
+    "deprecated": true
+   },
+   {
+    "file": "removed_api/resource_v1beta1_deviceclass.yaml",
+    "kind": "DeviceClass",
+    "version": "resource.k8s.io/v1beta1",
+    "deprecated in": "v1.33.0",
+    "removed in": "v1.36.0",
+    "replacement": "resource.k8s.io/v1beta2",
+    "removed": true,
+    "deprecated": true
+   },
+   {
+    "file": "removed_api/storage_v1beta1_csistoragecapacity.yaml",
+    "kind": "CSIStorageCapacity",
+    "version": "storage.k8s.io/v1beta1",
+    "deprecated in": "v1.24.0",
+    "removed in": "v1.27.0",
+    "replacement": "storage.k8s.io/v1",
+    "removed": true,
+    "deprecated": true
+   }
+  ]
+ },
+ "kubeconform": {
+  "removed_api/autoscaling_v2beta2_hpa.yaml": [
+   {
+    "kind": "HorizontalPodAutoscaler",
+    "name": "horizontalpodautoscaler",
+    "status": "Error",
+    "message": "could not find schema for HorizontalPodAutoscaler"
+   }
+  ],
+  "removed_api/apps_v1beta2_daemonset.yaml": [
+   {
+    "kind": "DaemonSet",
+    "name": "daemonset",
+    "status": "Error",
+    "message": "could not find schema for DaemonSet"
+   }
+  ],
+  "removed_api/admissionregistration_v1beta1_validatingwebhook.yaml": [
+   {
+    "kind": "ValidatingWebhookConfiguration",
+    "name": "validatingwebhookconfiguration",
+    "status": "Error",
+    "message": "could not find schema for ValidatingWebhookConfiguration"
+   }
+  ],
+  "removed_api/batch_v1beta1_cronjob.yaml": [
+   {
+    "kind": "CronJob",
+    "name": "cronjob",
+    "status": "Error",
+    "message": "could not find schema for CronJob"
+   }
+  ],
+  "removed_api/extensions_v1beta1_deployment.yaml": [
+   {
+    "kind": "Deployment",
+    "name": "deployment",
+    "status": "Error",
+    "message": "could not find schema for Deployment"
+   }
+  ],
+  "removed_api/flowcontrol_v1beta2_flowschema.yaml": [
+   {
+    "kind": "FlowSchema",
+    "name": "flowschema",
+    "status": "Error",
+    "message": "could not find schema for FlowSchema"
+   }
+  ],
+  "removed_api/flowcontrol_v1beta3_prioritylevelconfiguration.yaml": [
+   {
+    "kind": "PriorityLevelConfiguration",
+    "name": "prioritylevelconfiguration",
+    "status": "Error",
+    "message": "could not find schema for PriorityLevelConfiguration"
+   }
+  ],
+  "removed_api/extensions_v1beta1_ingress.yaml": [
+   {
+    "kind": "Ingress",
+    "name": "ingress",
+    "status": "Error",
+    "message": "could not find schema for Ingress"
+   }
+  ],
+  "removed_api/mixed_current_and_removed.yaml": [
+   {
+    "kind": "CronJob",
+    "name": "refresh",
+    "status": "Error",
+    "message": "could not find schema for CronJob"
+   },
+   {
+    "kind": "Deployment",
+    "name": "countryinfo",
+    "status": "Valid"
+   }
+  ],
+  "removed_api/policy_v1beta1_poddisruptionbudget.yaml": [
+   {
+    "kind": "PodDisruptionBudget",
+    "name": "poddisruptionbudget",
+    "status": "Error",
+    "message": "could not find schema for PodDisruptionBudget"
+   }
+  ],
+  "removed_api/rbac_v1beta1_clusterrole.yaml": [
+   {
+    "kind": "ClusterRole",
+    "name": "clusterrole",
+    "status": "Error",
+    "message": "could not find schema for ClusterRole"
+   }
+  ],
+  "removed_api/resource_v1beta1_deviceclass.yaml": [
+   {
+    "kind": "DeviceClass",
+    "name": "deviceclass",
+    "status": "Error",
+    "message": "could not find schema for DeviceClass"
+   }
+  ],
+  "removed_api/storage_v1beta1_csistoragecapacity.yaml": [
+   {
+    "kind": "CSIStorageCapacity",
+    "name": "csistoragecapacity",
+    "status": "Error",
+    "message": "could not find schema for CSIStorageCapacity"
+   }
+  ],
+  "removed_api/policy_v1beta1_podsecuritypolicy.yaml": [
+   {
+    "kind": "PodSecurityPolicy",
+    "name": "podsecuritypolicy",
+    "status": "Error",
+    "message": "could not find schema for PodSecurityPolicy"
+   }
+  ]
+ }
+}

@@ -1,0 +1,13 @@
+# removed in 1.26, use autoscaling/v2
+apiVersion: autoscaling/v2beta2
+kind: HorizontalPodAutoscaler
+metadata:
+  name: horizontalpodautoscaler
+  namespace: test-files
+spec:
+  scaleTargetRef:
+    apiVersion: apps/v1
+    kind: Deployment
+    name: countryinfo
+  minReplicas: 2
+  maxReplicas: 5

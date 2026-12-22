@@ -1,0 +1,9 @@
+# !!binary and an unknown local tag
+apiVersion: v1
+kind: Secret
+metadata:
+  name: tagged
+  namespace: test-files
+data:
+  token: !!binary dGVzdC1maWxlcw==
+  other: !vault "c2VjcmV0"

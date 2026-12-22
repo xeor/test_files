@@ -1,0 +1,6 @@
+# Tab used for indentation: invalid YAML
+apiVersion: v1
+kind: ConfigMap
+metadata:
+	name: tabs
+	namespace: test-files

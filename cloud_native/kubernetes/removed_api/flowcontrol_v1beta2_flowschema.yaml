@@ -1,0 +1,20 @@
+# removed in 1.29, use flowcontrol.apiserver.k8s.io/v1
+apiVersion: flowcontrol.apiserver.k8s.io/v1beta2
+kind: FlowSchema
+metadata:
+  name: flowschema
+spec:
+  priorityLevelConfiguration:
+    name: workload-low
+  matchingPrecedence: 1000
+  rules:
+    - subjects:
+        - kind: ServiceAccount
+          serviceAccount:
+            name: countryinfo
+            namespace: test-files
+      resourceRules:
+        - verbs: ["*"]
+          apiGroups: ["*"]
+          resources: ["*"]
+          namespaces: ["*"]

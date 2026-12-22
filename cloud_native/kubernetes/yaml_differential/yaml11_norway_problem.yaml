@@ -1,0 +1,14 @@
+# YAML 1.1 parsers turn NO/on/off into booleans and 1.10 into a float; ConfigMap data must be strings
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: countries
+  namespace: test-files
+data:
+  norway: NO
+  sweden: SE
+  feature: on
+  legacy: off
+  version: 1.10
+  mode: 0755
+  sexagesimal: 1:20

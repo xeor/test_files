@@ -1,0 +1,16 @@
+# removed in 1.25, replaced by Pod Security Admission
+apiVersion: policy/v1beta1
+kind: PodSecurityPolicy
+metadata:
+  name: podsecuritypolicy
+spec:
+  privileged: true
+  seLinux:
+    rule: RunAsAny
+  runAsUser:
+    rule: RunAsAny
+  supplementalGroups:
+    rule: RunAsAny
+  fsGroup:
+    rule: RunAsAny
+  volumes: ["*"]

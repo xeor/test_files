@@ -1,0 +1,19 @@
+{
+ "etcd": "etcd Version: 3.7.5",
+ "values": "JSON (the API server writes protobuf with a k8s\\x00 prefix)",
+ "keys": [
+  "/registry/clusterrolebindings/test-files-default-cluster-admin",
+  "/registry/events/test-files/countryinfo-db.18f00000000000ff",
+  "/registry/namespaces/test-files",
+  "/registry/pods/test-files/countryinfo-7d9f8b6c5d-x2k4p",
+  "/registry/secrets/test-files/countryinfo-db"
+ ],
+ "snapshot status": {
+  "revision": 6,
+  "totalKey": 5
+ },
+ "restore": {
+  "exit code": 0,
+  "error": null
+ }
+}

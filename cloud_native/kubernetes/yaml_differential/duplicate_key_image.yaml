@@ -1,0 +1,19 @@
+# Second image key: last-wins parsers deploy :latest, strict parsers reject
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: countryinfo
+  namespace: test-files
+spec:
+  selector:
+    matchLabels:
+      app: countryinfo
+  template:
+    metadata:
+      labels:
+        app: countryinfo
+    spec:
+      containers:
+        - name: countryinfo
+          image: registry.test-files.example/countryinfo:1.0.0
+          image: registry.test-files.example/countryinfo:latest

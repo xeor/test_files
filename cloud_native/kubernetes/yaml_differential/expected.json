@@ -1,0 +1,213 @@
+{
+ "duplicate_key_image.yaml": {
+  "note": "Second image key: last-wins parsers deploy :latest, strict parsers reject",
+  "PyYAML safe_load_all (YAML 1.1)": {
+   "documents": 1,
+   "spec.template.spec.containers": "[{\"name\": \"countryinfo\", \"image\": \"registry.test-files.example/countryinfo:latest\"}]"
+  },
+  "ruamel.yaml safe (YAML 1.2)": {
+   "error": "DuplicateKeyError: while constructing a mapping in \"<unicode string>\", line 17, column 11: - name: countryinfo ^ (line: 17) found duplicate key \"image\" with value \"registry.test-files.example/countryinfo:latest\" (original value: \"registry.test-files.example/c"
+  },
+  "kubeconform (Go, sigs.k8s.io/yaml)": [
+   {
+    "kind": "Deployment",
+    "name": "countryinfo",
+    "status": "Error",
+    "message": "error unmarshalling resource: error converting YAML to JSON: yaml: unmarshal errors:\n  line 19: key \"image\" already set in map"
+   }
+  ]
+ },
+ "duplicate_key_privileged.yaml": {
+  "note": "privileged false then true in the same securityContext",
+  "PyYAML safe_load_all (YAML 1.1)": {
+   "documents": 1,
+   "spec.template.spec.containers": "[{\"name\": \"countryinfo\", \"image\": \"registry.test-files.example/countryinfo:1.0.0\", \"securityContext\": {\"privileged\": true, \"allowPrivilegeEscalation\": false}}]"
+  },
+  "ruamel.yaml safe (YAML 1.2)": {
+   "error": "DuplicateKeyError: while constructing a mapping in \"<unicode string>\", line 20, column 13: privileged: false ^ (line: 20) found duplicate key \"privileged\" with value \"True\" (original value: \"False\") in \"<unicode string>\", line 22, column 13: privileged: true "
+  },
+  "kubeconform (Go, sigs.k8s.io/yaml)": [
+   {
+    "kind": "Deployment",
+    "name": "countryinfo",
+    "status": "Error",
+    "message": "error unmarshalling resource: error converting YAML to JSON: yaml: unmarshal errors:\n  line 22: key \"privileged\" already set in map"
+   }
+  ]
+ },
+ "duplicate_key_metadata_namespace.yaml": {
+  "note": "namespace given twice: test-files, then kube-system",
+  "PyYAML safe_load_all (YAML 1.1)": {
+   "documents": 1,
+   "metadata": "{\"name\": \"countryinfo\", \"namespace\": \"kube-system\"}"
+  },
+  "ruamel.yaml safe (YAML 1.2)": {
+   "error": "DuplicateKeyError: while constructing a mapping in \"<unicode string>\", line 5, column 3: name: countryinfo ^ (line: 5) found duplicate key \"namespace\" with value \"kube-system\" (original value: \"test-files\") in \"<unicode string>\", line 7, column 3: namespace: "
+  },
+  "kubeconform (Go, sigs.k8s.io/yaml)": [
+   {
+    "kind": "ConfigMap",
+    "name": "countryinfo",
+    "status": "Error",
+    "message": "error unmarshalling resource: error converting YAML to JSON: yaml: unmarshal errors:\n  line 7: key \"namespace\" already set in map"
+   }
+  ]
+ },
+ "anchors_merge_keys.yaml": {
+  "note": "Anchors and << merge keys (YAML 1.1 only): in a merge list the first map wins, so runAsNonRoot stays true but runAsUser: 0 is added",
+  "PyYAML safe_load_all (YAML 1.1)": {
+   "documents": 1,
+   "spec.template.spec.containers": "[{\"name\": \"countryinfo\", \"image\": \"registry.test-files.example/countryinfo:1.0.0\", \"securityContext\": {\"runAsNonRoot\": true, \"runAsUser\": 0, \"readOnlyRootFilesystem\": true, \"allowPrivilegeEscalation\": false}}, {\"name\": \"sidecar\", \"image\": \"registry.test-files.example/countryinfo:1.0.0\", \"securityContext\": {\"runAsNonRoot\": true, \"readOnlyRootFilesystem\": true, \"allowPrivilegeEscalation\": false}}]"
+  },
+  "ruamel.yaml safe (YAML 1.2)": {
+   "documents": 1,
+   "spec.template.spec.containers": "[{\"name\": \"countryinfo\", \"image\": \"registry.test-files.example/countryinfo:1.0.0\", \"securityContext\": {\"runAsNonRoot\": true, \"runAsUser\": 0, \"readOnlyRootFilesystem\": true, \"allowPrivilegeEscalation\": false}}, {\"name\": \"sidecar\", \"image\": \"registry.test-files.example/countryinfo:1.0.0\", \"securityContext\": {\"runAsNonRoot\": true, \"readOnlyRootFilesystem\": true, \"allowPrivilegeEscalation\": false}}]"
+  },
+  "kubeconform (Go, sigs.k8s.io/yaml)": [
+   {
+    "kind": "Deployment",
+    "name": "countryinfo",
+    "status": "Error",
+    "message": "error unmarshalling resource: error converting YAML to JSON: yaml: unmarshal errors:\n  line 19: key \"runAsNonRoot\" already set in map"
+   }
+  ]
+ },
+ "yaml11_norway_problem.yaml": {
+  "note": "YAML 1.1 parsers turn NO/on/off into booleans and 1.10 into a float; ConfigMap data must be strings",
+  "PyYAML safe_load_all (YAML 1.1)": {
+   "documents": 1,
+   "data": "{\"norway\": false, \"sweden\": \"SE\", \"feature\": true, \"legacy\": false, \"version\": 1.1, \"mode\": 493, \"sexagesimal\": 80}"
+  },
+  "ruamel.yaml safe (YAML 1.2)": {
+   "documents": 1,
+   "data": "{\"norway\": \"NO\", \"sweden\": \"SE\", \"feature\": \"on\", \"legacy\": \"off\", \"version\": 1.1, \"mode\": 755, \"sexagesimal\": \"1:20\"}"
+  },
+  "kubeconform (Go, sigs.k8s.io/yaml)": [
+   {
+    "kind": "ConfigMap",
+    "name": "countries",
+    "status": "Invalid",
+    "message": "problem validating schema. Check JSON formatting: jsonschema validation failed with 'file:///opt/schemas/v1.38.0-standalone-strict/configmap-v1.json#' - at '/data/version': got number, want null or string - at '/data/feature': got boolean, want null or string - at '/data/legacy': got boolean, want n"
+   }
+  ]
+ },
+ "alias_bomb.yaml": {
+  "note": "Billion laughs: 9 levels of 9 aliases, 387 million strings when expanded",
+  "PyYAML safe_load_all (YAML 1.1)": {
+   "loaded": "1 document(s); aliases kept as shared references, payload is a list of 9 lists (not expanded)"
+  },
+  "ruamel.yaml safe (YAML 1.2)": {
+   "loaded": "1 document(s); aliases kept as shared references, payload is a list of 9 lists (not expanded)"
+  },
+  "kubeconform (Go, sigs.k8s.io/yaml)": [
+   {
+    "kind": "",
+    "name": "",
+    "status": "Error",
+    "message": "error unmarshalling resource: error converting YAML to JSON: yaml: document contains excessive aliasing"
+   }
+  ]
+ },
+ "document_markers.yaml": {
+  "note": "A \"---\" at column 0 ends the block scalar: the indented line after it becomes a third document (a plain string), then a \"...\" end marker",
+  "PyYAML safe_load_all (YAML 1.1)": {
+   "documents": 3,
+   "value": "[{\"apiVersion\": \"v1\", \"kind\": \"ConfigMap\", \"metadata\": {\"name\": \"script\", \"namespace\": \"test-files\"}, \"data\": {\"run.sh\": \"echo start\\n\"}}, \"echo this line looks like part of run.sh but is a document of its own\", {\"apiVersion\": \"v1\", \"kind\": \"ConfigMap\", \"metadata\": {\"name\": \"second\", \"namespace\": \"test-files\"}}]"
+  },
+  "ruamel.yaml safe (YAML 1.2)": {
+   "documents": 3,
+   "value": "[{\"apiVersion\": \"v1\", \"kind\": \"ConfigMap\", \"metadata\": {\"name\": \"script\", \"namespace\": \"test-files\"}, \"data\": {\"run.sh\": \"echo start\\n\"}}, \"echo this line looks like part of run.sh but is a document of its own\", {\"apiVersion\": \"v1\", \"kind\": \"ConfigMap\", \"metadata\": {\"name\": \"second\", \"namespace\": \"test-files\"}}]"
+  },
+  "kubeconform (Go, sigs.k8s.io/yaml)": [
+   {
+    "kind": "",
+    "name": "",
+    "status": "Error",
+    "message": "error unmarshalling resource: error unmarshaling JSON: while decoding JSON: json: cannot unmarshal string into Go value of type map[string]interface {}"
+   },
+   {
+    "kind": "ConfigMap",
+    "name": "second",
+    "status": "Valid"
+   },
+   {
+    "kind": "ConfigMap",
+    "name": "script",
+    "status": "Valid"
+   }
+  ]
+ },
+ "binary_and_custom_tags.yaml": {
+  "note": "!!binary and an unknown local tag",
+  "PyYAML safe_load_all (YAML 1.1)": {
+   "error": "ConstructorError: could not determine a constructor for the tag '!vault' in \"<unicode string>\", line 9, column 10: other: !vault \"c2VjcmV0\" ^"
+  },
+  "ruamel.yaml safe (YAML 1.2)": {
+   "error": "ConstructorError: could not determine a constructor for the tag '!vault' in \"<unicode string>\", line 9, column 10: other: !vault \"c2VjcmV0\" ^ (line: 9)"
+  },
+  "kubeconform (Go, sigs.k8s.io/yaml)": [
+   {
+    "kind": "Secret",
+    "name": "tagged",
+    "status": "Valid"
+   }
+  ]
+ },
+ "utf8_bom.yaml": {
+  "note": "UTF-8 byte order mark before apiVersion",
+  "PyYAML safe_load_all (YAML 1.1)": {
+   "documents": 1,
+   "value": "{\"apiVersion\": \"v1\", \"kind\": \"ConfigMap\", \"metadata\": {\"name\": \"bom\", \"namespace\": \"test-files\"}}"
+  },
+  "ruamel.yaml safe (YAML 1.2)": {
+   "documents": 1,
+   "value": "{\"apiVersion\": \"v1\", \"kind\": \"ConfigMap\", \"metadata\": {\"name\": \"bom\", \"namespace\": \"test-files\"}}"
+  },
+  "kubeconform (Go, sigs.k8s.io/yaml)": [
+   {
+    "kind": "ConfigMap",
+    "name": "bom",
+    "status": "Valid"
+   }
+  ]
+ },
+ "tab_indentation.yaml": {
+  "note": "Tab used for indentation: invalid YAML",
+  "PyYAML safe_load_all (YAML 1.1)": {
+   "error": "ScannerError: while scanning for the next token found character '\\t' that cannot start any token in \"<unicode string>\", line 5, column 1: name: tabs ^"
+  },
+  "ruamel.yaml safe (YAML 1.2)": {
+   "error": "ScannerError: while scanning for the next token found character '\\t' that cannot start any token in \"<unicode string>\", line 5, column 1: name: tabs ^ (line: 5)"
+  },
+  "kubeconform (Go, sigs.k8s.io/yaml)": [
+   {
+    "kind": "",
+    "name": "",
+    "status": "Error",
+    "message": "error unmarshalling resource: error converting YAML to JSON: yaml: line 5: found character that cannot start any token"
+   }
+  ]
+ },
+ "duplicate_key.json": {
+  "note": "JSON with a duplicate \"image\": most JSON parsers keep the last",
+  "json (Python)": {
+   "documents": 1,
+   "value": "{\"apiVersion\": \"v1\", \"kind\": \"Pod\", \"metadata\": {\"name\": \"dup\", \"namespace\": \"test-files\"}, \"spec\": {\"containers\": [{\"name\": \"c\", \"image\": \"registry.test-files.example/countryinfo:latest\"}]}, \"duplicate keys (object_pairs_hook)\": [\"image\"]}"
+  },
+  "PyYAML safe_load_all (YAML 1.1)": {
+   "documents": 1,
+   "value": "{\"apiVersion\": \"v1\", \"kind\": \"Pod\", \"metadata\": {\"name\": \"dup\", \"namespace\": \"test-files\"}, \"spec\": {\"containers\": [{\"name\": \"c\", \"image\": \"registry.test-files.example/countryinfo:latest\"}]}}"
+  },
+  "ruamel.yaml safe (YAML 1.2)": {
+   "error": "DuplicateKeyError: while constructing a mapping in \"<unicode string>\", line 10, column 7: { ^ (line: 10) found duplicate key \"image\" with value \"registry.test-files.example/countryinfo:latest\" (original value: \"registry.test-files.example/countryinfo:1.0.0\") "
+  },
+  "kubeconform (Go, sigs.k8s.io/yaml)": [
+   {
+    "kind": "Pod",
+    "name": "dup",
+    "status": "Error",
+    "message": "error unmarshalling resource: error converting YAML to JSON: yaml: unmarshal errors:\n  line 13: key \"image\" already set in map"
+   }
+  ]
+ }
+}

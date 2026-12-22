@@ -1,0 +1,65 @@
+{
+  "apiVersion": "admission.k8s.io/v1",
+  "kind": "AdmissionReview",
+  "request": {
+    "uid": "1b8e4f3a-2c5d-4e6f-8a9b-0c1d2e3f4a5b",
+    "kind": {
+      "group": "",
+      "version": "v1",
+      "kind": "PodExecOptions"
+    },
+    "resource": {
+      "group": "",
+      "version": "v1",
+      "resource": "pods"
+    },
+    "requestKind": {
+      "group": "",
+      "version": "v1",
+      "kind": "PodExecOptions"
+    },
+    "requestResource": {
+      "group": "",
+      "version": "v1",
+      "resource": "pods"
+    },
+    "name": "countryinfo-7d9f8b6c5d-x2k4p",
+    "namespace": "test-files",
+    "operation": "CONNECT",
+    "userInfo": {
+      "username": "system:serviceaccount:test-files:default",
+      "uid": "6f1d2c3b-4a5e-4f60-8a7b-9c0d1e2f3a4b",
+      "groups": [
+        "system:serviceaccounts",
+        "system:serviceaccounts:test-files",
+        "system:authenticated"
+      ],
+      "extra": {
+        "authentication.kubernetes.io/pod-name": [
+          "countryinfo-7d9f8b6c5d-x2k4p"
+        ],
+        "authentication.kubernetes.io/node-name": [
+          "worker-1"
+        ]
+      }
+    },
+    "object": {
+      "apiVersion": "v1",
+      "kind": "PodExecOptions",
+      "stdin": true,
+      "stdout": true,
+      "tty": true,
+      "container": "countryinfo",
+      "command": [
+        "sh",
+        "-c",
+        "cat /var/run/secrets/kubernetes.io/serviceaccount/token"
+      ]
+    },
+    "oldObject": null,
+    "dryRun": false,
+    "options": null,
+    "subResource": "exec",
+    "requestSubResource": "exec"
+  }
+}

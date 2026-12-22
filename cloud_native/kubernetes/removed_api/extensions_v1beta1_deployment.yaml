@@ -1,0 +1,16 @@
+# removed in 1.16, use apps/v1
+apiVersion: extensions/v1beta1
+kind: Deployment
+metadata:
+  name: deployment
+  namespace: test-files
+spec:
+  replicas: 1
+  template:
+    metadata:
+      labels:
+        app: countryinfo
+    spec:
+      containers:
+        - name: countryinfo
+          image: registry.test-files.example/countryinfo:1.0.0

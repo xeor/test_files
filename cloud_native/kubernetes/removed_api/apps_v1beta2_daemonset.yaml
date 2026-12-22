@@ -1,0 +1,15 @@
+# removed in 1.16, use apps/v1
+apiVersion: apps/v1beta2
+kind: DaemonSet
+metadata:
+  name: daemonset
+  namespace: test-files
+spec:
+  template:
+    metadata:
+      labels:
+        app: countryinfo
+    spec:
+      containers:
+        - name: countryinfo
+          image: registry.test-files.example/countryinfo:1.0.0

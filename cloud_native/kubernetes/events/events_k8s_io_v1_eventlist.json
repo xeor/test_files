@@ -1,0 +1,200 @@
+{
+  "apiVersion": "events.k8s.io/v1",
+  "kind": "EventList",
+  "metadata": {
+    "resourceVersion": "48999"
+  },
+  "items": [
+    {
+      "apiVersion": "events.k8s.io/v1",
+      "kind": "Event",
+      "metadata": {
+        "name": "countryinfo-7d9f8b6c5d-x2k4p.1800000000000000",
+        "namespace": "test-files"
+      },
+      "eventTime": "2026-12-17T07:59:40.000000Z",
+      "reportingController": "default-scheduler",
+      "reportingInstance": "default-scheduler-control-plane",
+      "action": "Scheduled",
+      "reason": "Scheduled",
+      "regarding": {
+        "kind": "Pod",
+        "namespace": "test-files",
+        "name": "countryinfo-7d9f8b6c5d-x2k4p",
+        "uid": "0e9d8c7b-6a5f-4e3d-8c2b-1a0f9e8d7c6b",
+        "apiVersion": "v1",
+        "resourceVersion": "48873"
+      },
+      "note": "Successfully assigned test-files/countryinfo-7d9f8b6c5d-x2k4p to worker-1",
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "events.k8s.io/v1",
+      "kind": "Event",
+      "metadata": {
+        "name": "countryinfo-7d9f8b6c5d-x2k4p.1800000000000001",
+        "namespace": "test-files"
+      },
+      "eventTime": "2026-12-17T07:59:42.000000Z",
+      "reportingController": "kubelet",
+      "reportingInstance": "worker-1",
+      "action": "Pulled",
+      "reason": "Pulled",
+      "regarding": {
+        "kind": "Pod",
+        "namespace": "test-files",
+        "name": "countryinfo-7d9f8b6c5d-x2k4p",
+        "uid": "0e9d8c7b-6a5f-4e3d-8c2b-1a0f9e8d7c6b",
+        "apiVersion": "v1",
+        "resourceVersion": "48873",
+        "fieldPath": "spec.containers{countryinfo}"
+      },
+      "note": "Container image \"registry.test-files.example/countryinfo:1.0.0\" already present on machine",
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "events.k8s.io/v1",
+      "kind": "Event",
+      "metadata": {
+        "name": "countryinfo-7d9f8b6c5d-x2k4p.1800000000000002",
+        "namespace": "test-files"
+      },
+      "eventTime": "2026-12-17T07:59:42.000000Z",
+      "reportingController": "kubelet",
+      "reportingInstance": "worker-1",
+      "action": "Created",
+      "reason": "Created",
+      "regarding": {
+        "kind": "Pod",
+        "namespace": "test-files",
+        "name": "countryinfo-7d9f8b6c5d-x2k4p",
+        "uid": "0e9d8c7b-6a5f-4e3d-8c2b-1a0f9e8d7c6b",
+        "apiVersion": "v1",
+        "resourceVersion": "48873",
+        "fieldPath": "spec.containers{countryinfo}"
+      },
+      "note": "Created container: countryinfo",
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "events.k8s.io/v1",
+      "kind": "Event",
+      "metadata": {
+        "name": "countryinfo-7d9f8b6c5d-x2k4p.1800000000000003",
+        "namespace": "test-files"
+      },
+      "eventTime": "2026-12-17T07:59:43.000000Z",
+      "reportingController": "kubelet",
+      "reportingInstance": "worker-1",
+      "action": "Started",
+      "reason": "Started",
+      "regarding": {
+        "kind": "Pod",
+        "namespace": "test-files",
+        "name": "countryinfo-7d9f8b6c5d-x2k4p",
+        "uid": "0e9d8c7b-6a5f-4e3d-8c2b-1a0f9e8d7c6b",
+        "apiVersion": "v1",
+        "resourceVersion": "48873",
+        "fieldPath": "spec.containers{countryinfo}"
+      },
+      "note": "Started container countryinfo",
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "events.k8s.io/v1",
+      "kind": "Event",
+      "metadata": {
+        "name": "countryinfo-7d9f8b6c5d-x2k4p.1800000000000004",
+        "namespace": "test-files"
+      },
+      "eventTime": "2026-12-17T08:12:40.000000Z",
+      "reportingController": "kubelet",
+      "reportingInstance": "worker-1",
+      "action": "Unhealthy",
+      "reason": "Unhealthy",
+      "regarding": {
+        "kind": "Pod",
+        "namespace": "test-files",
+        "name": "countryinfo-7d9f8b6c5d-x2k4p",
+        "uid": "0e9d8c7b-6a5f-4e3d-8c2b-1a0f9e8d7c6b",
+        "apiVersion": "v1",
+        "resourceVersion": "48873",
+        "fieldPath": "spec.containers{countryinfo}"
+      },
+      "note": "Readiness probe failed: Get \"http://10.244.1.23:8080/healthz\": context deadline exceeded",
+      "type": "Warning"
+    },
+    {
+      "apiVersion": "events.k8s.io/v1",
+      "kind": "Event",
+      "metadata": {
+        "name": "countryinfo-7d9f8b6c5d-x2k4p.1800000000000005",
+        "namespace": "test-files"
+      },
+      "eventTime": "2026-12-17T08:16:02.000000Z",
+      "reportingController": "kubelet",
+      "reportingInstance": "worker-1",
+      "action": "Pulling",
+      "reason": "Pulling",
+      "regarding": {
+        "kind": "Pod",
+        "namespace": "test-files",
+        "name": "countryinfo-7d9f8b6c5d-x2k4p",
+        "uid": "0e9d8c7b-6a5f-4e3d-8c2b-1a0f9e8d7c6b",
+        "apiVersion": "v1",
+        "resourceVersion": "48873",
+        "fieldPath": "spec.ephemeralContainers{debugger-7h2kq}"
+      },
+      "note": "Pulling image \"busybox:1.37\"",
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "events.k8s.io/v1",
+      "kind": "Event",
+      "metadata": {
+        "name": "countryinfo-7d9f8b6c5d-x2k4p.1800000000000006",
+        "namespace": "test-files"
+      },
+      "eventTime": "2026-12-17T08:16:04.000000Z",
+      "reportingController": "kubelet",
+      "reportingInstance": "worker-1",
+      "action": "Started",
+      "reason": "Started",
+      "regarding": {
+        "kind": "Pod",
+        "namespace": "test-files",
+        "name": "countryinfo-7d9f8b6c5d-x2k4p",
+        "uid": "0e9d8c7b-6a5f-4e3d-8c2b-1a0f9e8d7c6b",
+        "apiVersion": "v1",
+        "resourceVersion": "48873",
+        "fieldPath": "spec.ephemeralContainers{debugger-7h2kq}"
+      },
+      "note": "Started container debugger-7h2kq",
+      "type": "Normal"
+    },
+    {
+      "apiVersion": "events.k8s.io/v1",
+      "kind": "Event",
+      "metadata": {
+        "name": "countryinfo-7d9f8b6c5d-x2k4p.1800000000000007",
+        "namespace": "test-files"
+      },
+      "eventTime": "2026-12-17T08:20:00.000000Z",
+      "reportingController": "kubelet",
+      "reportingInstance": "worker-1",
+      "action": "Killing",
+      "reason": "Killing",
+      "regarding": {
+        "kind": "Pod",
+        "namespace": "test-files",
+        "name": "countryinfo-7d9f8b6c5d-x2k4p",
+        "uid": "0e9d8c7b-6a5f-4e3d-8c2b-1a0f9e8d7c6b",
+        "apiVersion": "v1",
+        "resourceVersion": "48873",
+        "fieldPath": "spec.containers{countryinfo}"
+      },
+      "note": "Stopping container countryinfo",
+      "type": "Normal"
+    }
+  ]
+}

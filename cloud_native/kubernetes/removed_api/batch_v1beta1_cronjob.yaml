@@ -1,0 +1,16 @@
+# removed in 1.25, use batch/v1
+apiVersion: batch/v1beta1
+kind: CronJob
+metadata:
+  name: cronjob
+  namespace: test-files
+spec:
+  schedule: "0 3 * * *"
+  jobTemplate:
+    spec:
+      template:
+        spec:
+          restartPolicy: OnFailure
+          containers:
+            - name: refresh
+              image: registry.test-files.example/countryinfo:1.0.0

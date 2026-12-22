@@ -1,0 +1,41 @@
+{
+ "kubeseal": "kubeseal version: 0.41.2",
+ "recovery-unseal": {
+  "sealedsecret_strict.yaml": {
+   "unsealed": true,
+   "namespace": "test-files",
+   "data": {
+    "password": "NotReal-Passw0rd",
+    "username": "app"
+   }
+  },
+  "sealedsecret_namespace_wide.yaml": {
+   "unsealed": true,
+   "namespace": "test-files",
+   "data": {
+    "password": "NotReal-Passw0rd",
+    "username": "app"
+   }
+  },
+  "sealedsecret_cluster_wide.yaml": {
+   "unsealed": true,
+   "namespace": "test-files",
+   "data": {
+    "password": "NotReal-Passw0rd",
+    "username": "app"
+   }
+  },
+  "sealedsecret_tampered.yaml": {
+   "unsealed": false,
+   "error": [
+    "error: no key could decrypt secret (password)"
+   ]
+  },
+  "sealedsecret_strict_moved_namespace.yaml": {
+   "unsealed": false,
+   "error": [
+    "error: no key could decrypt secret (password, username)"
+   ]
+  }
+ }
+}

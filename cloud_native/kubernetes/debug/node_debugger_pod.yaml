@@ -1,0 +1,28 @@
+# What "kubectl debug node/worker-1 --profile=sysadmin" creates: host namespaces, privileged, the node's / at /host
+apiVersion: v1
+kind: Pod
+metadata:
+  name: node-debugger-worker-1-q8r4t
+  namespace: test-files
+spec:
+  nodeName: worker-1
+  hostIPC: true
+  hostNetwork: true
+  hostPID: true
+  restartPolicy: Never
+  tolerations:
+    - operator: Exists
+  containers:
+    - name: debugger
+      image: busybox:1.37
+      stdin: true
+      tty: true
+      securityContext:
+        privileged: true
+      volumeMounts:
+        - name: host-root
+          mountPath: /host
+  volumes:
+    - name: host-root
+      hostPath:
+        path: /

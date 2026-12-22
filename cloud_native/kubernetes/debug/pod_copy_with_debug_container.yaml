@@ -1,0 +1,15 @@
+# What "kubectl debug countryinfo-7d9f8b6c5d-x2k4p --copy-to=countryinfo-debug --share-processes --image=busybox:1.37" creates
+apiVersion: v1
+kind: Pod
+metadata:
+  name: countryinfo-debug
+  namespace: test-files
+spec:
+  shareProcessNamespace: true
+  containers:
+    - name: countryinfo
+      image: registry.test-files.example/countryinfo:1.0.0
+    - name: debugger-m4n8p
+      image: busybox:1.37
+      stdin: true
+      tty: true

@@ -1,0 +1,10 @@
+LAST SEEN   TYPE      REASON      OBJECT                                MESSAGE
+21m         Normal    Scheduled   pod/countryinfo-7d9f8b6c5d-x2k4p      Successfully assigned test-files/countryinfo-7d9f8b6c5d-x2k4p to worker-1
+21m         Normal    Pulled      pod/countryinfo-7d9f8b6c5d-x2k4p      Container image "registry.test-files.example/countryinfo:1.0.0" already present on machine
+21m         Normal    Created     pod/countryinfo-7d9f8b6c5d-x2k4p      Created container: countryinfo
+21m         Normal    Started     pod/countryinfo-7d9f8b6c5d-x2k4p      Started container countryinfo
+8m          Warning   Unhealthy   pod/countryinfo-7d9f8b6c5d-x2k4p      Readiness probe failed: Get "http://10.244.1.23:8080/healthz": context deadline exceeded
+4m          Normal    Pulling     pod/countryinfo-7d9f8b6c5d-x2k4p      Pulling image "busybox:1.37"
+4m          Normal    Started     pod/countryinfo-7d9f8b6c5d-x2k4p      Started container debugger-7h2kq
+1m          Normal    Killing     pod/countryinfo-7d9f8b6c5d-x2k4p      Stopping container countryinfo
+5m          Warning   ListFailed  secret/countryinfo-db                 secrets is forbidden: User "system:serviceaccount:test-files:default" cannot list resource "secrets" in API group "" in the namespace "test-files"

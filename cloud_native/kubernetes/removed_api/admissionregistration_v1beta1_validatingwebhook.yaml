@@ -1,0 +1,14 @@
+# removed in 1.22, use admissionregistration.k8s.io/v1
+apiVersion: admissionregistration.k8s.io/v1beta1
+kind: ValidatingWebhookConfiguration
+metadata:
+  name: validatingwebhookconfiguration
+webhooks:
+  - name: pods.admission.test-files.example
+    clientConfig:
+      url: https://admission.test-files.example/validate
+    rules:
+      - operations: ["CREATE"]
+        apiGroups: [""]
+        apiVersions: ["v1"]
+        resources: ["pods"]

@@ -1,0 +1,13 @@
+{
+  "duplicate_key_image.yaml": "Second image key: last-wins parsers deploy :latest, strict parsers reject",
+  "duplicate_key_privileged.yaml": "privileged false then true in the same securityContext",
+  "duplicate_key_metadata_namespace.yaml": "namespace given twice: test-files, then kube-system",
+  "anchors_merge_keys.yaml": "Anchors and << merge keys (YAML 1.1 only): in a merge list the first map wins, so runAsNonRoot stays true but runAsUser: 0 is added",
+  "yaml11_norway_problem.yaml": "YAML 1.1 parsers turn NO/on/off into booleans and 1.10 into a float; ConfigMap data must be strings",
+  "alias_bomb.yaml": "Billion laughs: 9 levels of 9 aliases, 387 million strings when expanded",
+  "document_markers.yaml": "A \"---\" at column 0 ends the block scalar: the indented line after it becomes a third document (a plain string), then a \"...\" end marker",
+  "binary_and_custom_tags.yaml": "!!binary and an unknown local tag",
+  "utf8_bom.yaml": "UTF-8 byte order mark before apiVersion",
+  "tab_indentation.yaml": "Tab used for indentation: invalid YAML",
+  "duplicate_key.json": "JSON with a duplicate \"image\": most JSON parsers keep the last"
+}

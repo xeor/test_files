@@ -1,0 +1,9 @@
+# removed in 1.36, use resource.k8s.io/v1
+apiVersion: resource.k8s.io/v1beta1
+kind: DeviceClass
+metadata:
+  name: deviceclass
+spec:
+  selectors:
+    - cel:
+        expression: device.driver == "gpu.test-files.example"

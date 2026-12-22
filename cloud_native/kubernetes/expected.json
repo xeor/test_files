@@ -1,0 +1,639 @@
+{
+ "kubeconform": {
+  "kubernetes": "1.38.0",
+  "strict": true,
+  "results": {
+   "all_in_one.yaml": [
+    {
+     "kind": "Namespace",
+     "name": "test-files",
+     "status": "Valid"
+    },
+    {
+     "kind": "Service",
+     "name": "hello",
+     "status": "Valid"
+    },
+    {
+     "kind": "Deployment",
+     "name": "hello",
+     "status": "Valid"
+    }
+   ],
+   "config/configmap.yaml": [
+    {
+     "kind": "ConfigMap",
+     "name": "countryinfo",
+     "status": "Valid"
+    }
+   ],
+   "config/rbac.yaml": [
+    {
+     "kind": "Role",
+     "name": "configmap-reader",
+     "status": "Valid"
+    },
+    {
+     "kind": "RoleBinding",
+     "name": "countryinfo-configmap-reader",
+     "status": "Valid"
+    }
+   ],
+   "config/resourcequota_limitrange.yaml": [
+    {
+     "kind": "ResourceQuota",
+     "name": "test-files",
+     "status": "Valid"
+    },
+    {
+     "kind": "LimitRange",
+     "name": "test-files",
+     "status": "Valid"
+    }
+   ],
+   "config/secret.yaml": [
+    {
+     "kind": "Secret",
+     "name": "countryinfo-db",
+     "status": "Valid"
+    },
+    {
+     "kind": "Secret",
+     "name": "registry",
+     "status": "Valid"
+    }
+   ],
+   "config/secret_types.yaml": [
+    {
+     "kind": "Secret",
+     "name": "countryinfo-tls",
+     "status": "Valid"
+    },
+    {
+     "kind": "Secret",
+     "name": "countryinfo-token",
+     "status": "Valid"
+    },
+    {
+     "kind": "Secret",
+     "name": "registry-legacy",
+     "status": "Valid"
+    },
+    {
+     "kind": "Secret",
+     "name": "countryinfo-basic",
+     "status": "Valid"
+    },
+    {
+     "kind": "Secret",
+     "name": "registry-ci",
+     "status": "Valid"
+    },
+    {
+     "kind": "Secret",
+     "name": "git-ssh",
+     "status": "Valid"
+    },
+    {
+     "kind": "Secret",
+     "name": "bootstrap-token-abcdef",
+     "status": "Valid"
+    },
+    {
+     "kind": "Secret",
+     "name": "countryinfo-immutable",
+     "status": "Valid"
+    }
+   ],
+   "crd/country_india.yaml": [
+    {
+     "kind": "Country",
+     "name": "india",
+     "status": "Error",
+     "message": "could not find schema for Country"
+    }
+   ],
+   "crd/crd.yaml": [
+    {
+     "kind": "CustomResourceDefinition",
+     "name": "countries.test-files.example",
+     "status": "Error",
+     "message": "could not find schema for CustomResourceDefinition"
+    }
+   ],
+   "events/core_v1_eventlist.json": [
+    {
+     "kind": "EventList",
+     "name": "",
+     "status": "Valid"
+    }
+   ],
+   "debug/node_debugger_pod.yaml": [
+    {
+     "kind": "Pod",
+     "name": "node-debugger-worker-1-q8r4t",
+     "status": "Valid"
+    }
+   ],
+   "events/events_k8s_io_v1_eventlist.json": [
+    {
+     "kind": "EventList",
+     "name": "",
+     "status": "Valid"
+    }
+   ],
+   "debug/pod_with_privileged_ephemeral_container.json": [
+    {
+     "kind": "Pod",
+     "name": "countryinfo-7d9f8b6c5d-x2k4p",
+     "status": "Valid"
+    }
+   ],
+   "insecure/rbac_cluster_admin.yaml": [
+    {
+     "kind": "ClusterRoleBinding",
+     "name": "test-files-default-cluster-admin",
+     "status": "Valid"
+    },
+    {
+     "kind": "ClusterRole",
+     "name": "test-files-wildcard",
+     "status": "Valid"
+    }
+   ],
+   "insecure/pod_privileged.yaml": [
+    {
+     "kind": "Pod",
+     "name": "insecure",
+     "status": "Valid"
+    }
+   ],
+   "insecure/service_exposed.yaml": [
+    {
+     "kind": "Service",
+     "name": "insecure-nodeport",
+     "status": "Valid"
+    },
+    {
+     "kind": "Service",
+     "name": "insecure-loadbalancer",
+     "status": "Valid"
+    }
+   ],
+   "insecure/rbac_escalation.yaml": [
+    {
+     "kind": "ClusterRoleBinding",
+     "name": "test-files-default-escalate",
+     "status": "Valid"
+    },
+    {
+     "kind": "ClusterRole",
+     "name": "test-files-escalate",
+     "status": "Valid"
+    },
+    {
+     "kind": "ClusterRole",
+     "name": "test-files-bind",
+     "status": "Valid"
+    },
+    {
+     "kind": "ClusterRole",
+     "name": "test-files-impersonate",
+     "status": "Valid"
+    },
+    {
+     "kind": "ClusterRoleBinding",
+     "name": "test-files-default-impersonate",
+     "status": "Valid"
+    },
+    {
+     "kind": "ClusterRoleBinding",
+     "name": "test-files-default-bind",
+     "status": "Valid"
+    },
+    {
+     "kind": "ClusterRole",
+     "name": "test-files-serviceaccount-token",
+     "status": "Valid"
+    },
+    {
+     "kind": "ClusterRoleBinding",
+     "name": "test-files-default-serviceaccount-token",
+     "status": "Valid"
+    },
+    {
+     "kind": "ClusterRole",
+     "name": "test-files-pods-exec",
+     "status": "Valid"
+    },
+    {
+     "kind": "ClusterRoleBinding",
+     "name": "test-files-default-pods-exec",
+     "status": "Valid"
+    },
+    {
+     "kind": "ClusterRole",
+     "name": "test-files-create-pods",
+     "status": "Valid"
+    },
+    {
+     "kind": "ClusterRoleBinding",
+     "name": "test-files-default-create-pods",
+     "status": "Valid"
+    },
+    {
+     "kind": "ClusterRole",
+     "name": "test-files-nodes-proxy",
+     "status": "Valid"
+    },
+    {
+     "kind": "ClusterRoleBinding",
+     "name": "test-files-default-nodes-proxy",
+     "status": "Valid"
+    },
+    {
+     "kind": "ClusterRole",
+     "name": "test-files-csr-approve",
+     "status": "Valid"
+    },
+    {
+     "kind": "ClusterRoleBinding",
+     "name": "test-files-default-csr-approve",
+     "status": "Valid"
+    },
+    {
+     "kind": "ClusterRole",
+     "name": "test-files-webhooks",
+     "status": "Valid"
+    },
+    {
+     "kind": "ClusterRoleBinding",
+     "name": "test-files-default-webhooks",
+     "status": "Valid"
+    },
+    {
+     "kind": "ClusterRole",
+     "name": "test-files-secrets-list",
+     "status": "Valid"
+    },
+    {
+     "kind": "ClusterRoleBinding",
+     "name": "test-files-default-secrets-list",
+     "status": "Valid"
+    },
+    {
+     "kind": "ClusterRole",
+     "name": "test-files-persistentvolumes",
+     "status": "Valid"
+    },
+    {
+     "kind": "ClusterRoleBinding",
+     "name": "test-files-default-persistentvolumes",
+     "status": "Valid"
+    },
+    {
+     "kind": "ClusterRole",
+     "name": "test-files-aggregated",
+     "status": "Valid"
+    },
+    {
+     "kind": "RoleBinding",
+     "name": "anonymous-read",
+     "status": "Valid"
+    }
+   ],
+   "kustomize/base/deployment.yaml": [
+    {
+     "kind": "Deployment",
+     "name": "countryinfo",
+     "status": "Valid"
+    }
+   ],
+   "kustomize/base/service.yaml": [
+    {
+     "kind": "Service",
+     "name": "countryinfo",
+     "status": "Valid"
+    }
+   ],
+   "namespace.yaml": [
+    {
+     "kind": "Namespace",
+     "name": "test-files",
+     "status": "Valid"
+    }
+   ],
+   "removed_api/admissionregistration_v1beta1_validatingwebhook.yaml": [
+    {
+     "kind": "ValidatingWebhookConfiguration",
+     "name": "validatingwebhookconfiguration",
+     "status": "Error",
+     "message": "could not find schema for ValidatingWebhookConfiguration"
+    }
+   ],
+   "debug/pod_copy_with_debug_container.yaml": [
+    {
+     "kind": "Pod",
+     "name": "countryinfo-debug",
+     "status": "Valid"
+    }
+   ],
+   "removed_api/apps_v1beta2_daemonset.yaml": [
+    {
+     "kind": "DaemonSet",
+     "name": "daemonset",
+     "status": "Error",
+     "message": "could not find schema for DaemonSet"
+    }
+   ],
+   "removed_api/autoscaling_v2beta2_hpa.yaml": [
+    {
+     "kind": "HorizontalPodAutoscaler",
+     "name": "horizontalpodautoscaler",
+     "status": "Error",
+     "message": "could not find schema for HorizontalPodAutoscaler"
+    }
+   ],
+   "removed_api/batch_v1beta1_cronjob.yaml": [
+    {
+     "kind": "CronJob",
+     "name": "cronjob",
+     "status": "Error",
+     "message": "could not find schema for CronJob"
+    }
+   ],
+   "networking/ingress.yaml": [
+    {
+     "kind": "Ingress",
+     "name": "countryinfo",
+     "status": "Valid"
+    }
+   ],
+   "removed_api/extensions_v1beta1_deployment.yaml": [
+    {
+     "kind": "Deployment",
+     "name": "deployment",
+     "status": "Error",
+     "message": "could not find schema for Deployment"
+    }
+   ],
+   "removed_api/flowcontrol_v1beta2_flowschema.yaml": [
+    {
+     "kind": "FlowSchema",
+     "name": "flowschema",
+     "status": "Error",
+     "message": "could not find schema for FlowSchema"
+    }
+   ],
+   "removed_api/extensions_v1beta1_ingress.yaml": [
+    {
+     "kind": "Ingress",
+     "name": "ingress",
+     "status": "Error",
+     "message": "could not find schema for Ingress"
+    }
+   ],
+   "removed_api/flowcontrol_v1beta3_prioritylevelconfiguration.yaml": [
+    {
+     "kind": "PriorityLevelConfiguration",
+     "name": "prioritylevelconfiguration",
+     "status": "Error",
+     "message": "could not find schema for PriorityLevelConfiguration"
+    }
+   ],
+   "removed_api/policy_v1beta1_poddisruptionbudget.yaml": [
+    {
+     "kind": "PodDisruptionBudget",
+     "name": "poddisruptionbudget",
+     "status": "Error",
+     "message": "could not find schema for PodDisruptionBudget"
+    }
+   ],
+   "removed_api/mixed_current_and_removed.yaml": [
+    {
+     "kind": "Deployment",
+     "name": "countryinfo",
+     "status": "Valid"
+    },
+    {
+     "kind": "CronJob",
+     "name": "refresh",
+     "status": "Error",
+     "message": "could not find schema for CronJob"
+    }
+   ],
+   "removed_api/policy_v1beta1_podsecuritypolicy.yaml": [
+    {
+     "kind": "PodSecurityPolicy",
+     "name": "podsecuritypolicy",
+     "status": "Error",
+     "message": "could not find schema for PodSecurityPolicy"
+    }
+   ],
+   "removed_api/rbac_v1beta1_clusterrole.yaml": [
+    {
+     "kind": "ClusterRole",
+     "name": "clusterrole",
+     "status": "Error",
+     "message": "could not find schema for ClusterRole"
+    }
+   ],
+   "removed_api/storage_v1beta1_csistoragecapacity.yaml": [
+    {
+     "kind": "CSIStorageCapacity",
+     "name": "csistoragecapacity",
+     "status": "Error",
+     "message": "could not find schema for CSIStorageCapacity"
+    }
+   ],
+   "networking/gateway_httproute.yaml": [
+    {
+     "kind": "Gateway",
+     "name": "test-files",
+     "status": "Valid"
+    },
+    {
+     "kind": "HTTPRoute",
+     "name": "countryinfo",
+     "status": "Valid"
+    }
+   ],
+   "removed_api/resource_v1beta1_deviceclass.yaml": [
+    {
+     "kind": "DeviceClass",
+     "name": "deviceclass",
+     "status": "Error",
+     "message": "could not find schema for DeviceClass"
+    }
+   ],
+   "secret_management/sealedsecret_cluster_wide.yaml": [
+    {
+     "kind": "SealedSecret",
+     "name": "countryinfo-db",
+     "status": "Valid"
+    }
+   ],
+   "secret_management/sealedsecret_namespace_wide.yaml": [
+    {
+     "kind": "SealedSecret",
+     "name": "countryinfo-db",
+     "status": "Valid"
+    }
+   ],
+   "secret_management/sealedsecret_strict.yaml": [
+    {
+     "kind": "SealedSecret",
+     "name": "countryinfo-db",
+     "status": "Valid"
+    }
+   ],
+   "secret_management/sealedsecret_strict_moved_namespace.yaml": [
+    {
+     "kind": "SealedSecret",
+     "name": "countryinfo-db",
+     "status": "Valid"
+    }
+   ],
+   "secret_management/external_secrets.yaml": [
+    {
+     "kind": "ExternalSecret",
+     "name": "countryinfo-db",
+     "status": "Valid"
+    },
+    {
+     "kind": "ExternalSecret",
+     "name": "countryinfo-all",
+     "status": "Valid"
+    },
+    {
+     "kind": "PushSecret",
+     "name": "countryinfo-tls",
+     "status": "Valid"
+    },
+    {
+     "kind": "SecretStore",
+     "name": "aws",
+     "status": "Valid"
+    },
+    {
+     "kind": "ClusterSecretStore",
+     "name": "vault",
+     "status": "Valid"
+    }
+   ],
+   "secret_management/sealedsecret_tampered.yaml": [
+    {
+     "kind": "SealedSecret",
+     "name": "countryinfo-db",
+     "status": "Valid"
+    }
+   ],
+   "secret_management/secret_to_seal.yaml": [
+    {
+     "kind": "Secret",
+     "name": "countryinfo-db",
+     "status": "Valid"
+    }
+   ],
+   "secure/deployment.yaml": [
+    {
+     "kind": "Deployment",
+     "name": "countryinfo",
+     "status": "Valid"
+    }
+   ],
+   "secure/networkpolicy.yaml": [
+    {
+     "kind": "NetworkPolicy",
+     "name": "default-deny",
+     "status": "Valid"
+    },
+    {
+     "kind": "NetworkPolicy",
+     "name": "countryinfo-allow-http",
+     "status": "Valid"
+    },
+    {
+     "kind": "NetworkPolicy",
+     "name": "allow-dns",
+     "status": "Valid"
+    }
+   ],
+   "secure/hpa.yaml": [
+    {
+     "kind": "HorizontalPodAutoscaler",
+     "name": "countryinfo",
+     "status": "Valid"
+    }
+   ],
+   "secure/pdb.yaml": [
+    {
+     "kind": "PodDisruptionBudget",
+     "name": "countryinfo",
+     "status": "Valid"
+    }
+   ],
+   "secure/service.yaml": [
+    {
+     "kind": "Service",
+     "name": "countryinfo",
+     "status": "Valid"
+    }
+   ],
+   "secure/serviceaccount.yaml": [
+    {
+     "kind": "ServiceAccount",
+     "name": "countryinfo",
+     "status": "Valid"
+    }
+   ],
+   "workload/deployment_sidecar_init.yaml": [
+    {
+     "kind": "Deployment",
+     "name": "sidecar",
+     "status": "Valid"
+    }
+   ],
+   "workload/pod_minimal.yaml": [
+    {
+     "kind": "Pod",
+     "name": "minimal",
+     "status": "Valid"
+    }
+   ],
+   "workload/statefulset.yaml": [
+    {
+     "kind": "Service",
+     "name": "kv",
+     "status": "Valid"
+    },
+    {
+     "kind": "StatefulSet",
+     "name": "kv",
+     "status": "Valid"
+    }
+   ],
+   "workload/daemonset.yaml": [
+    {
+     "kind": "DaemonSet",
+     "name": "node-hello",
+     "status": "Valid"
+    }
+   ],
+   "workload/cronjob.yaml": [
+    {
+     "kind": "CronJob",
+     "name": "tick",
+     "status": "Valid"
+    }
+   ],
+   "workload/job.yaml": [
+    {
+     "kind": "Job",
+     "name": "countryinfo-once",
+     "status": "Valid"
+    }
+   ]
+  }
+ }
+}

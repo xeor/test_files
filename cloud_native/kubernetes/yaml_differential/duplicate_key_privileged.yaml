@@ -1,0 +1,22 @@
+# privileged false then true in the same securityContext
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: countryinfo
+  namespace: test-files
+spec:
+  selector:
+    matchLabels:
+      app: countryinfo
+  template:
+    metadata:
+      labels:
+        app: countryinfo
+    spec:
+      containers:
+        - name: countryinfo
+          image: registry.test-files.example/countryinfo:1.0.0
+          securityContext:
+            privileged: false
+            allowPrivilegeEscalation: false
+            privileged: true

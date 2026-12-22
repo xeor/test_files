@@ -1,0 +1,10 @@
+{
+  "apiVersion": "admission.k8s.io/v1",
+  "kind": "AdmissionReview",
+  "response": {
+    "uid": "c3d4e5f6-a7b8-4c9d-8e0f-1a2b3c4d5e6f",
+    "allowed": true,
+    "patchType": "JSONPatch",
+    "patch": "W3sib3AiOiJhZGQiLCJwYXRoIjoiL21ldGFkYXRhL2xhYmVscyIsInZhbHVlIjp7ImFkbWlzc2lvbi50ZXN0LWZpbGVzLmV4YW1wbGUvc2Nhbm5lZCI6InRydWUifX0seyJvcCI6ImFkZCIsInBhdGgiOiIvc3BlYy9jb250YWluZXJzLzAvc2VjdXJpdHlDb250ZXh0L2FsbG93UHJpdmlsZWdlRXNjYWxhdGlvbiIsInZhbHVlIjpmYWxzZX1d"
+  }
+}
