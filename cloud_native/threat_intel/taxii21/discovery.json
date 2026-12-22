@@ -1,0 +1,9 @@
+{
+ "title": "test_files TAXII",
+ "description": "Fictional TAXII 2.1 server",
+ "contact": "security@test-files.example",
+ "default": "https://taxii.test-files.example/api1/",
+ "api_roots": [
+  "https://taxii.test-files.example/api1/"
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "stix2-validator (default)": {
+  "valid": true,
+  "errors": [],
+  "warnings": [
+   "{302} External reference 'mitre-attack' has a URL but no hash."
+  ]
+ },
+ "stix2-validator (strict)": {
+  "valid": false,
+  "errors": [
+   "{302} External reference 'mitre-attack' has a URL but no hash."
+  ],
+  "warnings": []
+ },
+ "stix2 parse": {
+  "objects": 63,
+  "types": [
+   "attack-pattern",
+   "campaign",
+   "course-of-action",
+   "domain-name",
+   "identity",
+   "indicator",
+   "infrastructure",
+   "intrusion-set",
+   "ipv4-addr",
+   "observed-data",
+   "relationship",
+   "report",
+   "sighting",
+   "tool"
+  ]
+ },
+ "pymisp load": {
+  "attributes": 10,
+  "objects": 1,
+  "tags": 18
+ },
+ "attack": {
+  "version": "20.1",
+  "techniques": [
+   "T1595.002",
+   "T1190",
+   "T1059.004",
+   "T1095",
+   "T1528",
+   "T1613",
+   "T1552.007",
+   "T1609",
+   "T1078.004",
+   "T1496",
+   "T1021.001",
+   "T1059.001",
+   "T1071.001",
+   "T1136.001",
+   "T1098",
+   "T1547.001",
+   "T1685.005"
+  ],
+  "note": "Clear Windows Event Logs is T1685.005 (Defense Impairment) in 20.x; T1070.001 is revoked"
+ }
+}

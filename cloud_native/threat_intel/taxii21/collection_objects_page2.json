@@ -1,0 +1,753 @@
+{
+ "more": false,
+ "objects": [
+  {
+   "type": "attack-pattern",
+   "spec_version": "2.1",
+   "id": "attack-pattern--7b50a1d3-4ca7-45d1-989d-a6503f04bfe1",
+   "created": "2017-05-31T21:30:00.000Z",
+   "modified": "2026-12-18T09:00:00.000Z",
+   "name": "Container Administration Command",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1609",
+     "url": "https://attack.mitre.org/techniques/T1609/"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "execution"
+    }
+   ]
+  },
+  {
+   "type": "attack-pattern",
+   "spec_version": "2.1",
+   "id": "attack-pattern--f232fa7a-025c-4d43-abc7-318e81a73d65",
+   "created": "2017-05-31T21:30:00.000Z",
+   "modified": "2026-12-18T09:00:00.000Z",
+   "name": "Cloud Accounts",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1078.004",
+     "url": "https://attack.mitre.org/techniques/T1078/004/"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "initial-access"
+    }
+   ]
+  },
+  {
+   "type": "attack-pattern",
+   "spec_version": "2.1",
+   "id": "attack-pattern--cd25c1b4-935c-4f0e-ba8d-552f28bc4783",
+   "created": "2017-05-31T21:30:00.000Z",
+   "modified": "2026-12-18T09:00:00.000Z",
+   "name": "Resource Hijacking",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1496",
+     "url": "https://attack.mitre.org/techniques/T1496/"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "impact"
+    }
+   ]
+  },
+  {
+   "type": "attack-pattern",
+   "spec_version": "2.1",
+   "id": "attack-pattern--eb062747-2193-45de-8fa2-e62549c37ddf",
+   "created": "2017-05-31T21:30:00.000Z",
+   "modified": "2026-12-18T09:00:00.000Z",
+   "name": "Remote Desktop Protocol",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1021.001",
+     "url": "https://attack.mitre.org/techniques/T1021/001/"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "lateral-movement"
+    }
+   ]
+  },
+  {
+   "type": "attack-pattern",
+   "spec_version": "2.1",
+   "id": "attack-pattern--970a3432-3237-47ad-bcca-7d8cbb217736",
+   "created": "2017-05-31T21:30:00.000Z",
+   "modified": "2026-12-18T09:00:00.000Z",
+   "name": "PowerShell",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1059.001",
+     "url": "https://attack.mitre.org/techniques/T1059/001/"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "execution"
+    }
+   ]
+  },
+  {
+   "type": "attack-pattern",
+   "spec_version": "2.1",
+   "id": "attack-pattern--df8b2a25-8bdf-4856-953c-a04372b1c161",
+   "created": "2017-05-31T21:30:00.000Z",
+   "modified": "2026-12-18T09:00:00.000Z",
+   "name": "Web Protocols",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1071.001",
+     "url": "https://attack.mitre.org/techniques/T1071/001/"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "command-and-control"
+    }
+   ]
+  },
+  {
+   "type": "attack-pattern",
+   "spec_version": "2.1",
+   "id": "attack-pattern--635cbe30-392d-4e27-978e-66774357c762",
+   "created": "2017-05-31T21:30:00.000Z",
+   "modified": "2026-12-18T09:00:00.000Z",
+   "name": "Local Account",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1136.001",
+     "url": "https://attack.mitre.org/techniques/T1136/001/"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "persistence"
+    }
+   ]
+  },
+  {
+   "type": "attack-pattern",
+   "spec_version": "2.1",
+   "id": "attack-pattern--a10641f4-87b4-45a3-a906-92a149cb2c27",
+   "created": "2017-05-31T21:30:00.000Z",
+   "modified": "2026-12-18T09:00:00.000Z",
+   "name": "Account Manipulation",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1098",
+     "url": "https://attack.mitre.org/techniques/T1098/"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "persistence"
+    }
+   ]
+  },
+  {
+   "type": "attack-pattern",
+   "spec_version": "2.1",
+   "id": "attack-pattern--9efb1ea7-c37b-4595-9640-b7680cd84279",
+   "created": "2017-05-31T21:30:00.000Z",
+   "modified": "2026-12-18T09:00:00.000Z",
+   "name": "Registry Run Keys / Startup Folder",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1547.001",
+     "url": "https://attack.mitre.org/techniques/T1547/001/"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "persistence"
+    }
+   ]
+  },
+  {
+   "type": "attack-pattern",
+   "spec_version": "2.1",
+   "id": "attack-pattern--75b9a4d2-d4e2-4ca1-9aab-1badd9e05fd0",
+   "created": "2017-05-31T21:30:00.000Z",
+   "modified": "2026-12-18T09:00:00.000Z",
+   "name": "Clear Windows Event Logs",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1685.005",
+     "url": "https://attack.mitre.org/techniques/T1685/005/"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "defense-impairment"
+    }
+   ]
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--7b70bf13-4232-43a4-b425-e33b0b905d0c",
+   "created": "2026-12-18T09:00:00.000Z",
+   "modified": "2026-12-18T09:00:00.000Z",
+   "created_by_ref": "identity--b9d3d60f-4316-423c-95f3-14e601e6c468",
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ],
+   "relationship_type": "attributed-to",
+   "source_ref": "campaign--e8ce84c0-7f7c-4df5-8f12-974503077ad9",
+   "target_ref": "intrusion-set--3f285a14-8533-4834-b57d-b48321888c4f"
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--16c75043-c4c0-491d-9748-fd45635b466b",
+   "created": "2026-12-18T09:00:00.000Z",
+   "modified": "2026-12-18T09:00:00.000Z",
+   "created_by_ref": "identity--b9d3d60f-4316-423c-95f3-14e601e6c468",
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ],
+   "relationship_type": "uses",
+   "source_ref": "intrusion-set--3f285a14-8533-4834-b57d-b48321888c4f",
+   "target_ref": "tool--6e81339f-4ae0-47bb-9c63-80ba294036aa"
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--b8f1a4af-246b-43b3-a64d-c26bae93c1cb",
+   "created": "2026-12-18T09:00:00.000Z",
+   "modified": "2026-12-18T09:00:00.000Z",
+   "created_by_ref": "identity--b9d3d60f-4316-423c-95f3-14e601e6c468",
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ],
+   "relationship_type": "uses",
+   "source_ref": "intrusion-set--3f285a14-8533-4834-b57d-b48321888c4f",
+   "target_ref": "infrastructure--ccfeff5c-c8b3-4187-b668-0ede06ad70ad"
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--afd82840-1cd8-4413-8131-2856f29147f0",
+   "created": "2026-12-18T09:00:00.000Z",
+   "modified": "2026-12-18T09:00:00.000Z",
+   "created_by_ref": "identity--b9d3d60f-4316-423c-95f3-14e601e6c468",
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ],
+   "relationship_type": "consists-of",
+   "source_ref": "infrastructure--ccfeff5c-c8b3-4187-b668-0ede06ad70ad",
+   "target_ref": "ipv4-addr--e17823ff-cd7d-55c9-8a58-6ff3c5c23bcb"
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--02b1b0e9-1cd9-4685-8b56-f2760adad5b0",
+   "created": "2026-12-18T09:00:00.000Z",
+   "modified": "2026-12-18T09:00:00.000Z",
+   "created_by_ref": "identity--b9d3d60f-4316-423c-95f3-14e601e6c468",
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ],
+   "relationship_type": "consists-of",
+   "source_ref": "infrastructure--ccfeff5c-c8b3-4187-b668-0ede06ad70ad",
+   "target_ref": "domain-name--2bbe0e5e-6189-572a-9c05-520256dd9960"
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--4b637303-fa74-4fb2-9cf0-d93249a76100",
+   "created": "2026-12-18T09:00:00.000Z",
+   "modified": "2026-12-18T09:00:00.000Z",
+   "created_by_ref": "identity--b9d3d60f-4316-423c-95f3-14e601e6c468",
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ],
+   "relationship_type": "indicates",
+   "source_ref": "indicator--4414eaf3-40f9-4dc3-97bf-23cf8fc239b9",
+   "target_ref": "campaign--e8ce84c0-7f7c-4df5-8f12-974503077ad9"
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--c7b8f594-6f38-410d-a155-530fbd880b5e",
+   "created": "2026-12-18T09:00:00.000Z",
+   "modified": "2026-12-18T09:00:00.000Z",
+   "created_by_ref": "identity--b9d3d60f-4316-423c-95f3-14e601e6c468",
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ],
+   "relationship_type": "indicates",
+   "source_ref": "indicator--2f062251-cc4d-44fa-bff7-d08f012f860d",
+   "target_ref": "campaign--e8ce84c0-7f7c-4df5-8f12-974503077ad9"
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--85a7c6ac-a3d1-4c20-84a6-6cb0ae18074c",
+   "created": "2026-12-18T09:00:00.000Z",
+   "modified": "2026-12-18T09:00:00.000Z",
+   "created_by_ref": "identity--b9d3d60f-4316-423c-95f3-14e601e6c468",
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ],
+   "relationship_type": "indicates",
+   "source_ref": "indicator--9efc6905-29a8-45c8-9ff4-c30d76c85f35",
+   "target_ref": "campaign--e8ce84c0-7f7c-4df5-8f12-974503077ad9"
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--71bf3ded-410a-4465-84be-bc476c4d02e0",
+   "created": "2026-12-18T09:00:00.000Z",
+   "modified": "2026-12-18T09:00:00.000Z",
+   "created_by_ref": "identity--b9d3d60f-4316-423c-95f3-14e601e6c468",
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ],
+   "relationship_type": "indicates",
+   "source_ref": "indicator--44684cfc-bff3-4eb2-b5f3-ce772b386124",
+   "target_ref": "campaign--e8ce84c0-7f7c-4df5-8f12-974503077ad9"
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--f38e217b-087c-4ea2-8d4f-d342002eda4c",
+   "created": "2026-12-18T09:00:00.000Z",
+   "modified": "2026-12-18T09:00:00.000Z",
+   "created_by_ref": "identity--b9d3d60f-4316-423c-95f3-14e601e6c468",
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ],
+   "relationship_type": "indicates",
+   "source_ref": "indicator--e49b3edc-d770-4d8b-80ed-e0c2bc455fae",
+   "target_ref": "campaign--e8ce84c0-7f7c-4df5-8f12-974503077ad9"
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--bcc2b39e-9ff6-4331-9141-b50b5be632b4",
+   "created": "2026-12-18T09:00:00.000Z",
+   "modified": "2026-12-18T09:00:00.000Z",
+   "created_by_ref": "identity--b9d3d60f-4316-423c-95f3-14e601e6c468",
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ],
+   "relationship_type": "indicates",
+   "source_ref": "indicator--fe8693b5-2cd8-451d-87cf-4b81c14a9ce0",
+   "target_ref": "campaign--e8ce84c0-7f7c-4df5-8f12-974503077ad9"
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--db89ddeb-3976-47dc-85ef-b8abfff1d413",
+   "created": "2026-12-18T09:00:00.000Z",
+   "modified": "2026-12-18T09:00:00.000Z",
+   "created_by_ref": "identity--b9d3d60f-4316-423c-95f3-14e601e6c468",
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ],
+   "relationship_type": "uses",
+   "source_ref": "campaign--e8ce84c0-7f7c-4df5-8f12-974503077ad9",
+   "target_ref": "attack-pattern--5502c4e9-24ef-4d5f-8ee9-9e906c2f82c4"
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--1e0bfcf6-00a6-46ad-959b-76ee37e55edb",
+   "created": "2026-12-18T09:00:00.000Z",
+   "modified": "2026-12-18T09:00:00.000Z",
+   "created_by_ref": "identity--b9d3d60f-4316-423c-95f3-14e601e6c468",
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ],
+   "relationship_type": "uses",
+   "source_ref": "campaign--e8ce84c0-7f7c-4df5-8f12-974503077ad9",
+   "target_ref": "attack-pattern--3f886f2a-874f-4333-b794-aa6075009b1c"
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--8f63772a-6a73-49f4-8ce6-6d4155351ce7",
+   "created": "2026-12-18T09:00:00.000Z",
+   "modified": "2026-12-18T09:00:00.000Z",
+   "created_by_ref": "identity--b9d3d60f-4316-423c-95f3-14e601e6c468",
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ],
+   "relationship_type": "uses",
+   "source_ref": "campaign--e8ce84c0-7f7c-4df5-8f12-974503077ad9",
+   "target_ref": "attack-pattern--a9d4b653-6915-42af-98b2-5758c4ceee56"
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--8a3f2411-1ca9-4e79-83a3-98487c73783c",
+   "created": "2026-12-18T09:00:00.000Z",
+   "modified": "2026-12-18T09:00:00.000Z",
+   "created_by_ref": "identity--b9d3d60f-4316-423c-95f3-14e601e6c468",
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ],
+   "relationship_type": "uses",
+   "source_ref": "campaign--e8ce84c0-7f7c-4df5-8f12-974503077ad9",
+   "target_ref": "attack-pattern--c21d5a77-d422-4a69-acd7-2c53c1faa34b"
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--8c8ed4f1-a6fd-4071-a605-21ef8a6de5a2",
+   "created": "2026-12-18T09:00:00.000Z",
+   "modified": "2026-12-18T09:00:00.000Z",
+   "created_by_ref": "identity--b9d3d60f-4316-423c-95f3-14e601e6c468",
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ],
+   "relationship_type": "uses",
+   "source_ref": "campaign--e8ce84c0-7f7c-4df5-8f12-974503077ad9",
+   "target_ref": "attack-pattern--890c9858-598c-401d-a4d5-c67ebcdd703a"
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--7e71fa9b-e066-44af-9e9c-09710856cf2b",
+   "created": "2026-12-18T09:00:00.000Z",
+   "modified": "2026-12-18T09:00:00.000Z",
+   "created_by_ref": "identity--b9d3d60f-4316-423c-95f3-14e601e6c468",
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ],
+   "relationship_type": "uses",
+   "source_ref": "campaign--e8ce84c0-7f7c-4df5-8f12-974503077ad9",
+   "target_ref": "attack-pattern--0470e792-32f8-46b0-a351-652bc35e9336"
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--435a370e-d354-4208-b7c7-d7b8d406a722",
+   "created": "2026-12-18T09:00:00.000Z",
+   "modified": "2026-12-18T09:00:00.000Z",
+   "created_by_ref": "identity--b9d3d60f-4316-423c-95f3-14e601e6c468",
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ],
+   "relationship_type": "uses",
+   "source_ref": "campaign--e8ce84c0-7f7c-4df5-8f12-974503077ad9",
+   "target_ref": "attack-pattern--f8ef3a62-3f44-40a4-abca-761ab235c436"
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--18f02258-1a67-4da6-b75f-8c61764b42c7",
+   "created": "2026-12-18T09:00:00.000Z",
+   "modified": "2026-12-18T09:00:00.000Z",
+   "created_by_ref": "identity--b9d3d60f-4316-423c-95f3-14e601e6c468",
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ],
+   "relationship_type": "uses",
+   "source_ref": "campaign--e8ce84c0-7f7c-4df5-8f12-974503077ad9",
+   "target_ref": "attack-pattern--7b50a1d3-4ca7-45d1-989d-a6503f04bfe1"
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--5603c275-8d5f-4b7e-bdf4-65492a66b57d",
+   "created": "2026-12-18T09:00:00.000Z",
+   "modified": "2026-12-18T09:00:00.000Z",
+   "created_by_ref": "identity--b9d3d60f-4316-423c-95f3-14e601e6c468",
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ],
+   "relationship_type": "uses",
+   "source_ref": "campaign--e8ce84c0-7f7c-4df5-8f12-974503077ad9",
+   "target_ref": "attack-pattern--f232fa7a-025c-4d43-abc7-318e81a73d65"
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--116667d3-6a7c-4786-9f4c-5f4d4a611a53",
+   "created": "2026-12-18T09:00:00.000Z",
+   "modified": "2026-12-18T09:00:00.000Z",
+   "created_by_ref": "identity--b9d3d60f-4316-423c-95f3-14e601e6c468",
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ],
+   "relationship_type": "uses",
+   "source_ref": "campaign--e8ce84c0-7f7c-4df5-8f12-974503077ad9",
+   "target_ref": "attack-pattern--cd25c1b4-935c-4f0e-ba8d-552f28bc4783"
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--f3541e80-70b7-4777-8133-9e16658d47b3",
+   "created": "2026-12-18T09:00:00.000Z",
+   "modified": "2026-12-18T09:00:00.000Z",
+   "created_by_ref": "identity--b9d3d60f-4316-423c-95f3-14e601e6c468",
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ],
+   "relationship_type": "uses",
+   "source_ref": "campaign--e8ce84c0-7f7c-4df5-8f12-974503077ad9",
+   "target_ref": "attack-pattern--eb062747-2193-45de-8fa2-e62549c37ddf"
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--3251fc97-1200-4bf2-9950-03d14e4f99d2",
+   "created": "2026-12-18T09:00:00.000Z",
+   "modified": "2026-12-18T09:00:00.000Z",
+   "created_by_ref": "identity--b9d3d60f-4316-423c-95f3-14e601e6c468",
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ],
+   "relationship_type": "uses",
+   "source_ref": "campaign--e8ce84c0-7f7c-4df5-8f12-974503077ad9",
+   "target_ref": "attack-pattern--970a3432-3237-47ad-bcca-7d8cbb217736"
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--84af3e18-2011-4de1-b094-348b16a9cec3",
+   "created": "2026-12-18T09:00:00.000Z",
+   "modified": "2026-12-18T09:00:00.000Z",
+   "created_by_ref": "identity--b9d3d60f-4316-423c-95f3-14e601e6c468",
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ],
+   "relationship_type": "uses",
+   "source_ref": "campaign--e8ce84c0-7f7c-4df5-8f12-974503077ad9",
+   "target_ref": "attack-pattern--df8b2a25-8bdf-4856-953c-a04372b1c161"
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--e9a7b14e-0e71-43cc-a4af-0cc058effdc7",
+   "created": "2026-12-18T09:00:00.000Z",
+   "modified": "2026-12-18T09:00:00.000Z",
+   "created_by_ref": "identity--b9d3d60f-4316-423c-95f3-14e601e6c468",
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ],
+   "relationship_type": "uses",
+   "source_ref": "campaign--e8ce84c0-7f7c-4df5-8f12-974503077ad9",
+   "target_ref": "attack-pattern--635cbe30-392d-4e27-978e-66774357c762"
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--e043190b-e0dd-4adf-b9cf-94181ce87678",
+   "created": "2026-12-18T09:00:00.000Z",
+   "modified": "2026-12-18T09:00:00.000Z",
+   "created_by_ref": "identity--b9d3d60f-4316-423c-95f3-14e601e6c468",
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ],
+   "relationship_type": "uses",
+   "source_ref": "campaign--e8ce84c0-7f7c-4df5-8f12-974503077ad9",
+   "target_ref": "attack-pattern--a10641f4-87b4-45a3-a906-92a149cb2c27"
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--d1b5facd-5758-4b9e-af46-19d1e0a6df70",
+   "created": "2026-12-18T09:00:00.000Z",
+   "modified": "2026-12-18T09:00:00.000Z",
+   "created_by_ref": "identity--b9d3d60f-4316-423c-95f3-14e601e6c468",
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ],
+   "relationship_type": "uses",
+   "source_ref": "campaign--e8ce84c0-7f7c-4df5-8f12-974503077ad9",
+   "target_ref": "attack-pattern--9efb1ea7-c37b-4595-9640-b7680cd84279"
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--1b9c7881-7c62-4549-9341-5cbfb134c8c3",
+   "created": "2026-12-18T09:00:00.000Z",
+   "modified": "2026-12-18T09:00:00.000Z",
+   "created_by_ref": "identity--b9d3d60f-4316-423c-95f3-14e601e6c468",
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ],
+   "relationship_type": "uses",
+   "source_ref": "campaign--e8ce84c0-7f7c-4df5-8f12-974503077ad9",
+   "target_ref": "attack-pattern--75b9a4d2-d4e2-4ca1-9aab-1badd9e05fd0"
+  },
+  {
+   "type": "observed-data",
+   "spec_version": "2.1",
+   "id": "observed-data--ae73a8b7-32cd-4cef-a1d8-9ba56d92244d",
+   "created": "2026-12-18T09:00:00.000Z",
+   "modified": "2026-12-18T09:00:00.000Z",
+   "created_by_ref": "identity--b9d3d60f-4316-423c-95f3-14e601e6c468",
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ],
+   "first_observed": "2026-12-17T08:12:06.000Z",
+   "last_observed": "2026-12-17T08:12:06.000Z",
+   "number_observed": 1,
+   "object_refs": [
+    "ipv4-addr--e17823ff-cd7d-55c9-8a58-6ff3c5c23bcb"
+   ]
+  },
+  {
+   "type": "sighting",
+   "spec_version": "2.1",
+   "id": "sighting--b3a65c93-0e11-4a28-be8d-605678e3cee8",
+   "created": "2026-12-18T09:00:00.000Z",
+   "modified": "2026-12-18T09:00:00.000Z",
+   "created_by_ref": "identity--b9d3d60f-4316-423c-95f3-14e601e6c468",
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ],
+   "sighting_of_ref": "indicator--4414eaf3-40f9-4dc3-97bf-23cf8fc239b9",
+   "first_seen": "2026-12-17T08:10:00.000Z",
+   "last_seen": "2026-12-17T08:35:20.000Z",
+   "count": 23,
+   "observed_data_refs": [
+    "observed-data--ae73a8b7-32cd-4cef-a1d8-9ba56d92244d"
+   ],
+   "where_sighted_refs": [
+    "identity--b9d3d60f-4316-423c-95f3-14e601e6c468"
+   ]
+  },
+  {
+   "type": "course-of-action",
+   "spec_version": "2.1",
+   "id": "course-of-action--a8bd9821-f844-4bef-9e67-89258c5407ed",
+   "created": "2026-12-18T09:00:00.000Z",
+   "modified": "2026-12-18T09:00:00.000Z",
+   "created_by_ref": "identity--b9d3d60f-4316-423c-95f3-14e601e6c468",
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ],
+   "name": "Rotate countryinfo-db and the AWS key, remove default SA token automount",
+   "description": "Revoke the leaked credentials and stop mounting service account tokens."
+  },
+  {
+   "type": "relationship",
+   "spec_version": "2.1",
+   "id": "relationship--8241ba78-2e35-412d-88f9-c5aff7e4b035",
+   "created": "2026-12-18T09:00:00.000Z",
+   "modified": "2026-12-18T09:00:00.000Z",
+   "created_by_ref": "identity--b9d3d60f-4316-423c-95f3-14e601e6c468",
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ],
+   "relationship_type": "mitigates",
+   "source_ref": "course-of-action--a8bd9821-f844-4bef-9e67-89258c5407ed",
+   "target_ref": "attack-pattern--890c9858-598c-401d-a4d5-c67ebcdd703a"
+  },
+  {
+   "type": "report",
+   "spec_version": "2.1",
+   "id": "report--e4803442-492a-4f1c-b2b1-60fd0cf7aba8",
+   "created": "2026-12-18T09:00:00.000Z",
+   "modified": "2026-12-18T09:00:00.000Z",
+   "created_by_ref": "identity--b9d3d60f-4316-423c-95f3-14e601e6c468",
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ],
+   "name": "test_files incident 2026-12-17",
+   "report_types": [
+    "campaign",
+    "attack-pattern"
+   ],
+   "published": "2026-12-18T09:00:00.000Z",
+   "description": "Command injection in countryinfo, token theft, cloud key misuse, RDP.",
+   "object_refs": [
+    "intrusion-set--3f285a14-8533-4834-b57d-b48321888c4f",
+    "campaign--e8ce84c0-7f7c-4df5-8f12-974503077ad9",
+    "infrastructure--ccfeff5c-c8b3-4187-b668-0ede06ad70ad",
+    "tool--6e81339f-4ae0-47bb-9c63-80ba294036aa",
+    "ipv4-addr--e17823ff-cd7d-55c9-8a58-6ff3c5c23bcb",
+    "domain-name--2bbe0e5e-6189-572a-9c05-520256dd9960",
+    "indicator--4414eaf3-40f9-4dc3-97bf-23cf8fc239b9",
+    "indicator--2f062251-cc4d-44fa-bff7-d08f012f860d",
+    "indicator--9efc6905-29a8-45c8-9ff4-c30d76c85f35",
+    "indicator--44684cfc-bff3-4eb2-b5f3-ce772b386124",
+    "indicator--e49b3edc-d770-4d8b-80ed-e0c2bc455fae",
+    "indicator--fe8693b5-2cd8-451d-87cf-4b81c14a9ce0",
+    "attack-pattern--5502c4e9-24ef-4d5f-8ee9-9e906c2f82c4",
+    "attack-pattern--3f886f2a-874f-4333-b794-aa6075009b1c",
+    "attack-pattern--a9d4b653-6915-42af-98b2-5758c4ceee56",
+    "attack-pattern--c21d5a77-d422-4a69-acd7-2c53c1faa34b",
+    "attack-pattern--890c9858-598c-401d-a4d5-c67ebcdd703a",
+    "attack-pattern--0470e792-32f8-46b0-a351-652bc35e9336",
+    "attack-pattern--f8ef3a62-3f44-40a4-abca-761ab235c436",
+    "attack-pattern--7b50a1d3-4ca7-45d1-989d-a6503f04bfe1",
+    "attack-pattern--f232fa7a-025c-4d43-abc7-318e81a73d65",
+    "attack-pattern--cd25c1b4-935c-4f0e-ba8d-552f28bc4783",
+    "attack-pattern--eb062747-2193-45de-8fa2-e62549c37ddf",
+    "attack-pattern--970a3432-3237-47ad-bcca-7d8cbb217736",
+    "attack-pattern--df8b2a25-8bdf-4856-953c-a04372b1c161",
+    "attack-pattern--635cbe30-392d-4e27-978e-66774357c762",
+    "attack-pattern--a10641f4-87b4-45a3-a906-92a149cb2c27",
+    "attack-pattern--9efb1ea7-c37b-4595-9640-b7680cd84279",
+    "attack-pattern--75b9a4d2-d4e2-4ca1-9aab-1badd9e05fd0",
+    "relationship--7b70bf13-4232-43a4-b425-e33b0b905d0c",
+    "relationship--16c75043-c4c0-491d-9748-fd45635b466b",
+    "relationship--b8f1a4af-246b-43b3-a64d-c26bae93c1cb",
+    "relationship--afd82840-1cd8-4413-8131-2856f29147f0",
+    "relationship--02b1b0e9-1cd9-4685-8b56-f2760adad5b0",
+    "relationship--4b637303-fa74-4fb2-9cf0-d93249a76100",
+    "relationship--c7b8f594-6f38-410d-a155-530fbd880b5e",
+    "relationship--85a7c6ac-a3d1-4c20-84a6-6cb0ae18074c",
+    "relationship--71bf3ded-410a-4465-84be-bc476c4d02e0",
+    "relationship--f38e217b-087c-4ea2-8d4f-d342002eda4c",
+    "relationship--bcc2b39e-9ff6-4331-9141-b50b5be632b4",
+    "relationship--db89ddeb-3976-47dc-85ef-b8abfff1d413",
+    "relationship--1e0bfcf6-00a6-46ad-959b-76ee37e55edb",
+    "relationship--8f63772a-6a73-49f4-8ce6-6d4155351ce7",
+    "relationship--8a3f2411-1ca9-4e79-83a3-98487c73783c",
+    "relationship--8c8ed4f1-a6fd-4071-a605-21ef8a6de5a2",
+    "relationship--7e71fa9b-e066-44af-9e9c-09710856cf2b",
+    "relationship--435a370e-d354-4208-b7c7-d7b8d406a722",
+    "relationship--18f02258-1a67-4da6-b75f-8c61764b42c7",
+    "relationship--5603c275-8d5f-4b7e-bdf4-65492a66b57d",
+    "relationship--116667d3-6a7c-4786-9f4c-5f4d4a611a53",
+    "relationship--f3541e80-70b7-4777-8133-9e16658d47b3",
+    "relationship--3251fc97-1200-4bf2-9950-03d14e4f99d2",
+    "relationship--84af3e18-2011-4de1-b094-348b16a9cec3",
+    "relationship--e9a7b14e-0e71-43cc-a4af-0cc058effdc7",
+    "relationship--e043190b-e0dd-4adf-b9cf-94181ce87678",
+    "relationship--d1b5facd-5758-4b9e-af46-19d1e0a6df70",
+    "relationship--1b9c7881-7c62-4549-9341-5cbfb134c8c3",
+    "observed-data--ae73a8b7-32cd-4cef-a1d8-9ba56d92244d",
+    "sighting--b3a65c93-0e11-4a28-be8d-605678e3cee8",
+    "course-of-action--a8bd9821-f844-4bef-9e67-89258c5407ed",
+    "relationship--8241ba78-2e35-412d-88f9-c5aff7e4b035"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "collections": [
+  {
+   "id": "68d6e363-df72-598d-9085-3211b2063ba1",
+   "title": "Incidents",
+   "can_read": true,
+   "can_write": false,
+   "media_types": [
+    "application/stix+json;version=2.1"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "id": "75c6b496-de8f-5ead-bd9e-0ababbc08efa",
+ "status": "complete",
+ "request_timestamp": "2026-12-18T09:00:00.000Z",
+ "total_count": 2,
+ "success_count": 1,
+ "failure_count": 1,
+ "pending_count": 0,
+ "successes": [
+  {
+   "id": "intrusion-set--3f285a14-8533-4834-b57d-b48321888c4f",
+   "version": "2026-12-18T09:00:00.000Z"
+  }
+ ],
+ "failures": [
+  {
+   "id": "indicator--00000000-0000-4000-8000-000000000000",
+   "version": "2026-12-18T09:00:00.000Z",
+   "message": "pattern does not parse"
+  }
+ ]
+}

@@ -1,0 +1,358 @@
+{
+ "more": true,
+ "next": "2",
+ "objects": [
+  {
+   "type": "identity",
+   "spec_version": "2.1",
+   "id": "identity--b9d3d60f-4316-423c-95f3-14e601e6c468",
+   "created": "2026-12-18T09:00:00.000Z",
+   "modified": "2026-12-18T09:00:00.000Z",
+   "name": "test_files",
+   "identity_class": "organization",
+   "contact_information": "security@test-files.example",
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ]
+  },
+  {
+   "type": "intrusion-set",
+   "spec_version": "2.1",
+   "id": "intrusion-set--3f285a14-8533-4834-b57d-b48321888c4f",
+   "created": "2026-12-18T09:00:00.000Z",
+   "modified": "2026-12-18T09:00:00.000Z",
+   "created_by_ref": "identity--b9d3d60f-4316-423c-95f3-14e601e6c468",
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ],
+   "name": "TF-1",
+   "description": "Fictional actor of the test_files incident.",
+   "first_seen": "2026-12-17T08:10:00.000Z",
+   "resource_level": "individual",
+   "primary_motivation": "personal-gain"
+  },
+  {
+   "type": "campaign",
+   "spec_version": "2.1",
+   "id": "campaign--e8ce84c0-7f7c-4df5-8f12-974503077ad9",
+   "created": "2026-12-18T09:00:00.000Z",
+   "modified": "2026-12-18T09:00:00.000Z",
+   "created_by_ref": "identity--b9d3d60f-4316-423c-95f3-14e601e6c468",
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ],
+   "name": "countryinfo compromise 2026-12-17",
+   "first_seen": "2026-12-17T08:10:00.000Z",
+   "last_seen": "2026-12-17T08:35:20.000Z",
+   "objective": "Steal cloud credentials and run GPU instances"
+  },
+  {
+   "type": "infrastructure",
+   "spec_version": "2.1",
+   "id": "infrastructure--ccfeff5c-c8b3-4187-b668-0ede06ad70ad",
+   "created": "2026-12-18T09:00:00.000Z",
+   "modified": "2026-12-18T09:00:00.000Z",
+   "created_by_ref": "identity--b9d3d60f-4316-423c-95f3-14e601e6c468",
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ],
+   "name": "TF-1 command and control",
+   "infrastructure_types": [
+    "command-and-control"
+   ],
+   "first_seen": "2026-12-17T08:12:06.000Z"
+  },
+  {
+   "type": "tool",
+   "spec_version": "2.1",
+   "id": "tool--6e81339f-4ae0-47bb-9c63-80ba294036aa",
+   "created": "2026-12-18T09:00:00.000Z",
+   "modified": "2026-12-18T09:00:00.000Z",
+   "created_by_ref": "identity--b9d3d60f-4316-423c-95f3-14e601e6c468",
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ],
+   "name": "sqlmap",
+   "tool_types": [
+    "vulnerability-scanning"
+   ],
+   "tool_version": "1.9"
+  },
+  {
+   "type": "ipv4-addr",
+   "spec_version": "2.1",
+   "id": "ipv4-addr--e17823ff-cd7d-55c9-8a58-6ff3c5c23bcb",
+   "value": "203.0.113.66"
+  },
+  {
+   "type": "domain-name",
+   "spec_version": "2.1",
+   "id": "domain-name--2bbe0e5e-6189-572a-9c05-520256dd9960",
+   "value": "c2.test-files.example",
+   "resolves_to_refs": [
+    "ipv4-addr--e17823ff-cd7d-55c9-8a58-6ff3c5c23bcb"
+   ]
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--4414eaf3-40f9-4dc3-97bf-23cf8fc239b9",
+   "created": "2026-12-18T09:00:00.000Z",
+   "modified": "2026-12-18T09:00:00.000Z",
+   "created_by_ref": "identity--b9d3d60f-4316-423c-95f3-14e601e6c468",
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ],
+   "name": "attacker address",
+   "description": "attacker address seen in the cloud_native/log incident",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[ipv4-addr:value = '203.0.113.66']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-17T08:10:00.000Z"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--2f062251-cc4d-44fa-bff7-d08f012f860d",
+   "created": "2026-12-18T09:00:00.000Z",
+   "modified": "2026-12-18T09:00:00.000Z",
+   "created_by_ref": "identity--b9d3d60f-4316-423c-95f3-14e601e6c468",
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ],
+   "name": "C2 domain",
+   "description": "C2 domain seen in the cloud_native/log incident",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[domain-name:value = 'c2.test-files.example']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-17T08:10:00.000Z"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--9efc6905-29a8-45c8-9ff4-c30d76c85f35",
+   "created": "2026-12-18T09:00:00.000Z",
+   "modified": "2026-12-18T09:00:00.000Z",
+   "created_by_ref": "identity--b9d3d60f-4316-423c-95f3-14e601e6c468",
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ],
+   "name": "reverse shell",
+   "description": "reverse shell seen in the cloud_native/log incident",
+   "indicator_types": [
+    "malicious-activity"
+   ],
+   "pattern": "[network-traffic:dst_ref.type = 'ipv4-addr' AND network-traffic:dst_ref.value = '203.0.113.66' AND network-traffic:dst_port = 4444]",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-17T08:10:00.000Z"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--44684cfc-bff3-4eb2-b5f3-ce772b386124",
+   "created": "2026-12-18T09:00:00.000Z",
+   "modified": "2026-12-18T09:00:00.000Z",
+   "created_by_ref": "identity--b9d3d60f-4316-423c-95f3-14e601e6c468",
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ],
+   "name": "command injection",
+   "description": "command injection seen in the cloud_native/log incident",
+   "indicator_types": [
+    "attribution"
+   ],
+   "pattern": "[url:value MATCHES '/ping\\\\?host=.*;sh']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-17T08:10:00.000Z"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--e49b3edc-d770-4d8b-80ed-e0c2bc455fae",
+   "created": "2026-12-18T09:00:00.000Z",
+   "modified": "2026-12-18T09:00:00.000Z",
+   "created_by_ref": "identity--b9d3d60f-4316-423c-95f3-14e601e6c468",
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ],
+   "name": "Log4Shell probe",
+   "description": "Log4Shell probe seen in the cloud_native/log incident",
+   "indicator_types": [
+    "anomalous-activity"
+   ],
+   "pattern": "[network-traffic:extensions.'http-request-ext'.request_header.'User-Agent' MATCHES '\\\\$\\\\{jndi:']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-17T08:10:00.000Z"
+  },
+  {
+   "type": "indicator",
+   "spec_version": "2.1",
+   "id": "indicator--fe8693b5-2cd8-451d-87cf-4b81c14a9ce0",
+   "created": "2026-12-18T09:00:00.000Z",
+   "modified": "2026-12-18T09:00:00.000Z",
+   "created_by_ref": "identity--b9d3d60f-4316-423c-95f3-14e601e6c468",
+   "object_marking_refs": [
+    "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+   ],
+   "name": "leaked AWS key",
+   "description": "leaked AWS key seen in the cloud_native/log incident",
+   "indicator_types": [
+    "compromised"
+   ],
+   "pattern": "[user-account:account_login = 'AKIAIOSFODNN7EXAMPLE']",
+   "pattern_type": "stix",
+   "valid_from": "2026-12-17T08:10:00.000Z"
+  },
+  {
+   "type": "attack-pattern",
+   "spec_version": "2.1",
+   "id": "attack-pattern--5502c4e9-24ef-4d5f-8ee9-9e906c2f82c4",
+   "created": "2017-05-31T21:30:00.000Z",
+   "modified": "2026-12-18T09:00:00.000Z",
+   "name": "Vulnerability Scanning",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1595.002",
+     "url": "https://attack.mitre.org/techniques/T1595/002/"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "reconnaissance"
+    }
+   ]
+  },
+  {
+   "type": "attack-pattern",
+   "spec_version": "2.1",
+   "id": "attack-pattern--3f886f2a-874f-4333-b794-aa6075009b1c",
+   "created": "2017-05-31T21:30:00.000Z",
+   "modified": "2026-12-18T09:00:00.000Z",
+   "name": "Exploit Public-Facing Application",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1190",
+     "url": "https://attack.mitre.org/techniques/T1190/"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "initial-access"
+    }
+   ]
+  },
+  {
+   "type": "attack-pattern",
+   "spec_version": "2.1",
+   "id": "attack-pattern--a9d4b653-6915-42af-98b2-5758c4ceee56",
+   "created": "2017-05-31T21:30:00.000Z",
+   "modified": "2026-12-18T09:00:00.000Z",
+   "name": "Unix Shell",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1059.004",
+     "url": "https://attack.mitre.org/techniques/T1059/004/"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "execution"
+    }
+   ]
+  },
+  {
+   "type": "attack-pattern",
+   "spec_version": "2.1",
+   "id": "attack-pattern--c21d5a77-d422-4a69-acd7-2c53c1faa34b",
+   "created": "2017-05-31T21:30:00.000Z",
+   "modified": "2026-12-18T09:00:00.000Z",
+   "name": "Non-Application Layer Protocol",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1095",
+     "url": "https://attack.mitre.org/techniques/T1095/"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "command-and-control"
+    }
+   ]
+  },
+  {
+   "type": "attack-pattern",
+   "spec_version": "2.1",
+   "id": "attack-pattern--890c9858-598c-401d-a4d5-c67ebcdd703a",
+   "created": "2017-05-31T21:30:00.000Z",
+   "modified": "2026-12-18T09:00:00.000Z",
+   "name": "Steal Application Access Token",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1528",
+     "url": "https://attack.mitre.org/techniques/T1528/"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "credential-access"
+    }
+   ]
+  },
+  {
+   "type": "attack-pattern",
+   "spec_version": "2.1",
+   "id": "attack-pattern--0470e792-32f8-46b0-a351-652bc35e9336",
+   "created": "2017-05-31T21:30:00.000Z",
+   "modified": "2026-12-18T09:00:00.000Z",
+   "name": "Container and Resource Discovery",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1613",
+     "url": "https://attack.mitre.org/techniques/T1613/"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "discovery"
+    }
+   ]
+  },
+  {
+   "type": "attack-pattern",
+   "spec_version": "2.1",
+   "id": "attack-pattern--f8ef3a62-3f44-40a4-abca-761ab235c436",
+   "created": "2017-05-31T21:30:00.000Z",
+   "modified": "2026-12-18T09:00:00.000Z",
+   "name": "Container API",
+   "external_references": [
+    {
+     "source_name": "mitre-attack",
+     "external_id": "T1552.007",
+     "url": "https://attack.mitre.org/techniques/T1552/007/"
+    }
+   ],
+   "kill_chain_phases": [
+    {
+     "kill_chain_name": "mitre-attack",
+     "phase_name": "credential-access"
+    }
+   ]
+  }
+ ]
+}

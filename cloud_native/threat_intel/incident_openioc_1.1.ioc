@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<OpenIOC xmlns="http://openioc.org/schemas/OpenIOC_1.1" id="67399af9-3ba8-566e-a1d4-49a846af4850" last-modified="2026-12-18T09:00:00" published-date="2026-12-18T09:00:00">
+  <metadata>
+    <short_description>test_files incident 2026-12-17</short_description>
+    <description>Indicators of the countryinfo compromise (fictional).</description>
+    <authored_by>test_files</authored_by>
+    <authored_date>2026-12-18T09:00:00</authored_date>
+    <links />
+  </metadata>
+  <criteria>
+    <Indicator id="ba92e61b-a8b4-5d96-9465-5b62f8024a6f" operator="OR">
+      <IndicatorItem id="252042b4-9f32-582f-ba4e-14d9badba3e1" condition="is">
+        <Context document="PortItem" search="PortItem/remoteIP" type="mir" />
+        <Content type="IP">203.0.113.66</Content>
+      </IndicatorItem>
+      <IndicatorItem id="785c5475-466b-54b2-8189-6ac6f2f84ff2" condition="is">
+        <Context document="DnsEntryItem" search="DnsEntryItem/RecordName" type="mir" />
+        <Content type="string">c2.test-files.example</Content>
+      </IndicatorItem>
+      <IndicatorItem id="395684d7-d26d-5167-9385-4e58992bcd13" condition="contains">
+        <Context document="UrlHistoryItem" search="UrlHistoryItem/URL" type="mir" />
+        <Content type="string">https://c2.test-files.example/hook</Content>
+      </IndicatorItem>
+      <IndicatorItem id="1adbaade-562d-5f88-9899-7f269164ec69" condition="contains">
+        <Context document="ProcessItem" search="ProcessItem/arguments" type="mir" />
+        <Content type="string">/dev/tcp/203.0.113.66/4444</Content>
+      </IndicatorItem>
+      <IndicatorItem id="6531f446-eda7-57a1-9b47-2652525755af" condition="contains">
+        <Context document="FileItem" search="FileItem/FullPath" type="mir" />
+        <Content type="string">/var/run/secrets/kubernetes.io/serviceaccount/token</Content>
+      </IndicatorItem>
+      <IndicatorItem id="168fc5ca-0a38-5cb4-bcb5-e2555113438e" condition="is">
+        <Context document="RegistryItem" search="RegistryItem/KeyPath" type="mir" />
+        <Content type="string">HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Run</Content>
+      </IndicatorItem>
+      <IndicatorItem id="54ea1928-8f21-5de1-8495-4c9ef74b6881" condition="is">
+        <Context document="EventLogItem" search="EventLogItem/EID" type="mir" />
+        <Content type="int">1102</Content>
+      </IndicatorItem>
+      <Indicator id="43fb2f09-49d9-5069-bd4d-d8c863dbf4a6" operator="AND">
+        <IndicatorItem id="05bbb884-25b0-55a8-82f7-bfd0c93d44db" condition="is">
+          <Context document="ProcessItem" search="ProcessItem/name" type="mir" />
+          <Content type="string">sh</Content>
+        </IndicatorItem>
+        <IndicatorItem id="5ab6b633-aa9e-5185-8669-40d473112e7a" condition="is">
+          <Context document="ProcessItem" search="ProcessItem/parentname" type="mir" />
+          <Content type="string">nginx</Content>
+        </IndicatorItem>
+      </Indicator>
+    </Indicator>
+  </criteria>
+</OpenIOC>

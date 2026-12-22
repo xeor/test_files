@@ -1,0 +1,297 @@
+{
+ "name": "test_files incident 2026-12-17",
+ "versions": {
+  "attack": "20.1",
+  "navigator": "5.3.2",
+  "layer": "4.5"
+ },
+ "domain": "enterprise-attack",
+ "description": "Techniques seen in the cloud_native/log incident; score = order of first use.",
+ "sorting": 0,
+ "layout": {
+  "layout": "side",
+  "showID": true,
+  "showName": true
+ },
+ "hideDisabled": false,
+ "techniques": [
+  {
+   "techniqueID": "T1595.002",
+   "tactic": "reconnaissance",
+   "score": 1,
+   "color": "",
+   "comment": "sqlmap probes against countryinfo",
+   "enabled": true,
+   "metadata": [
+    {
+     "name": "first seen",
+     "value": "2026-12-17T08:10:00.000Z"
+    }
+   ],
+   "showSubtechniques": true
+  },
+  {
+   "techniqueID": "T1190",
+   "tactic": "initial-access",
+   "score": 2,
+   "color": "",
+   "comment": "command injection in /ping",
+   "enabled": true,
+   "metadata": [
+    {
+     "name": "first seen",
+     "value": "2026-12-17T08:12:05.000Z"
+    }
+   ],
+   "showSubtechniques": false
+  },
+  {
+   "techniqueID": "T1059.004",
+   "tactic": "execution",
+   "score": 3,
+   "color": "",
+   "comment": "sh -i spawned by nginx",
+   "enabled": true,
+   "metadata": [
+    {
+     "name": "first seen",
+     "value": "2026-12-17T08:12:06.000Z"
+    }
+   ],
+   "showSubtechniques": true
+  },
+  {
+   "techniqueID": "T1095",
+   "tactic": "command-and-control",
+   "score": 4,
+   "color": "",
+   "comment": "reverse shell to 203.0.113.66:4444",
+   "enabled": true,
+   "metadata": [
+    {
+     "name": "first seen",
+     "value": "2026-12-17T08:12:06.000Z"
+    }
+   ],
+   "showSubtechniques": false
+  },
+  {
+   "techniqueID": "T1528",
+   "tactic": "credential-access",
+   "score": 5,
+   "color": "",
+   "comment": "service account token read",
+   "enabled": true,
+   "metadata": [
+    {
+     "name": "first seen",
+     "value": "2026-12-17T08:13:01.000Z"
+    }
+   ],
+   "showSubtechniques": false
+  },
+  {
+   "techniqueID": "T1613",
+   "tactic": "discovery",
+   "score": 6,
+   "color": "",
+   "comment": "list secrets (denied)",
+   "enabled": true,
+   "metadata": [
+    {
+     "name": "first seen",
+     "value": "2026-12-17T08:15:02.000Z"
+    }
+   ],
+   "showSubtechniques": false
+  },
+  {
+   "techniqueID": "T1552.007",
+   "tactic": "credential-access",
+   "score": 7,
+   "color": "",
+   "comment": "get secret countryinfo-db",
+   "enabled": true,
+   "metadata": [
+    {
+     "name": "first seen",
+     "value": "2026-12-17T08:15:09.000Z"
+    }
+   ],
+   "showSubtechniques": true
+  },
+  {
+   "techniqueID": "T1609",
+   "tactic": "execution",
+   "score": 8,
+   "color": "",
+   "comment": "pods/exec into countryinfo-7d9f8b6c5d-x2k4p",
+   "enabled": true,
+   "metadata": [
+    {
+     "name": "first seen",
+     "value": "2026-12-17T08:15:40.000Z"
+    }
+   ],
+   "showSubtechniques": false
+  },
+  {
+   "techniqueID": "T1078.004",
+   "tactic": "initial-access",
+   "score": 9,
+   "color": "",
+   "comment": "leaked key AKIAIOSFODNN7EXAMPLE used",
+   "enabled": true,
+   "metadata": [
+    {
+     "name": "first seen",
+     "value": "2026-12-17T08:21:00.000Z"
+    }
+   ],
+   "showSubtechniques": true
+  },
+  {
+   "techniqueID": "T1496",
+   "tactic": "impact",
+   "score": 10,
+   "color": "",
+   "comment": "p5.48xlarge RunInstances (denied)",
+   "enabled": true,
+   "metadata": [
+    {
+     "name": "first seen",
+     "value": "2026-12-17T08:22:30.000Z"
+    }
+   ],
+   "showSubtechniques": false
+  },
+  {
+   "techniqueID": "T1021.001",
+   "tactic": "lateral-movement",
+   "score": 11,
+   "color": "",
+   "comment": "RDP to WS-ADMIN",
+   "enabled": true,
+   "metadata": [
+    {
+     "name": "first seen",
+     "value": "2026-12-17T08:25:20.000Z"
+    }
+   ],
+   "showSubtechniques": true
+  },
+  {
+   "techniqueID": "T1059.001",
+   "tactic": "execution",
+   "score": 12,
+   "color": "",
+   "comment": "powershell -EncodedCommand",
+   "enabled": true,
+   "metadata": [
+    {
+     "name": "first seen",
+     "value": "2026-12-17T08:26:00.000Z"
+    }
+   ],
+   "showSubtechniques": true
+  },
+  {
+   "techniqueID": "T1071.001",
+   "tactic": "command-and-control",
+   "score": 13,
+   "color": "",
+   "comment": "HTTPS to c2.test-files.example",
+   "enabled": true,
+   "metadata": [
+    {
+     "name": "first seen",
+     "value": "2026-12-17T08:26:02.000Z"
+    }
+   ],
+   "showSubtechniques": true
+  },
+  {
+   "techniqueID": "T1136.001",
+   "tactic": "persistence",
+   "score": 14,
+   "color": "",
+   "comment": "backup-admin created",
+   "enabled": true,
+   "metadata": [
+    {
+     "name": "first seen",
+     "value": "2026-12-17T08:27:00.000Z"
+    }
+   ],
+   "showSubtechniques": true
+  },
+  {
+   "techniqueID": "T1098",
+   "tactic": "persistence",
+   "score": 15,
+   "color": "",
+   "comment": "backup-admin added to Administrators",
+   "enabled": true,
+   "metadata": [
+    {
+     "name": "first seen",
+     "value": "2026-12-17T08:27:05.000Z"
+    }
+   ],
+   "showSubtechniques": false
+  },
+  {
+   "techniqueID": "T1547.001",
+   "tactic": "persistence",
+   "score": 16,
+   "color": "",
+   "comment": "Run key set",
+   "enabled": true,
+   "metadata": [
+    {
+     "name": "first seen",
+     "value": "2026-12-17T08:26:40.000Z"
+    }
+   ],
+   "showSubtechniques": true
+  },
+  {
+   "techniqueID": "T1685.005",
+   "tactic": "defense-impairment",
+   "score": 17,
+   "color": "",
+   "comment": "Security log cleared (1102)",
+   "enabled": true,
+   "metadata": [
+    {
+     "name": "first seen",
+     "value": "2026-12-17T08:30:00.000Z"
+    }
+   ],
+   "showSubtechniques": true
+  }
+ ],
+ "gradient": {
+  "colors": [
+   "#ffe766ff",
+   "#ff6666ff"
+  ],
+  "minValue": 1,
+  "maxValue": 17
+ },
+ "legendItems": [
+  {
+   "label": "Kubernetes and cloud",
+   "color": "#ff6666"
+  }
+ ],
+ "metadata": [
+  {
+   "name": "source",
+   "value": "cloud_native/log"
+  }
+ ],
+ "showTacticRowBackground": false,
+ "selectTechniquesAcrossTactics": true,
+ "selectSubtechniquesWithParent": false
+}
