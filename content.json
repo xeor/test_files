@@ -4737,6 +4737,7 @@
     "binary/executable/_script/entitlements.sh",
     "binary/executable/_script/extra.sh",
     "binary/executable/_script/more.sh",
+    "binary/executable/_script/script_encoder.py",
     "binary/executable/_script/sign_macos.sh"
    ]
   },
@@ -4758,6 +4759,7 @@
     "binary/executable/_script/entitlements.sh",
     "binary/executable/_script/extra.sh",
     "binary/executable/_script/more.sh",
+    "binary/executable/_script/script_encoder.py",
     "binary/executable/_script/sign_macos.sh"
    ]
   },
@@ -5110,6 +5112,7 @@
     "binary/executable/_script/entitlements.sh",
     "binary/executable/_script/extra.sh",
     "binary/executable/_script/more.sh",
+    "binary/executable/_script/script_encoder.py",
     "binary/executable/_script/sign_macos.sh"
    ]
   },
@@ -5384,6 +5387,7 @@
     "binary/executable/_script/entitlements.sh",
     "binary/executable/_script/extra.sh",
     "binary/executable/_script/more.sh",
+    "binary/executable/_script/script_encoder.py",
     "binary/executable/_script/sign_macos.sh"
    ]
   },
@@ -5446,6 +5450,7 @@
     "binary/executable/_script/entitlements.sh",
     "binary/executable/_script/extra.sh",
     "binary/executable/_script/more.sh",
+    "binary/executable/_script/script_encoder.py",
     "binary/executable/_script/sign_macos.sh"
    ]
   },
@@ -5466,6 +5471,7 @@
     "binary/executable/_script/entitlements.sh",
     "binary/executable/_script/extra.sh",
     "binary/executable/_script/more.sh",
+    "binary/executable/_script/script_encoder.py",
     "binary/executable/_script/sign_macos.sh"
    ]
   },
@@ -5486,6 +5492,7 @@
     "binary/executable/_script/entitlements.sh",
     "binary/executable/_script/extra.sh",
     "binary/executable/_script/more.sh",
+    "binary/executable/_script/script_encoder.py",
     "binary/executable/_script/sign_macos.sh"
    ]
   },
@@ -5506,6 +5513,28 @@
     "binary/executable/_script/entitlements.sh",
     "binary/executable/_script/extra.sh",
     "binary/executable/_script/more.sh",
+    "binary/executable/_script/script_encoder.py",
+    "binary/executable/_script/sign_macos.sh"
+   ]
+  },
+  "binary/executable/script/hello.jse": {
+   "category": "binary/executable/script",
+   "description": "hello",
+   "expect": "valid",
+   "tags": [],
+   "size": 56,
+   "sha256": "df1cef08331c17b98f4e9e7540c3278d17f18f689ce5c3cc1a4cf2c395acfcb1",
+   "mime": "text/plain",
+   "format": "ASCII text, with no line terminators",
+   "extension": "jse",
+   "generator": [
+    "binary/executable/_script/authenticode.py",
+    "binary/executable/_script/build.sh",
+    "binary/executable/_script/edge_case.py",
+    "binary/executable/_script/entitlements.sh",
+    "binary/executable/_script/extra.sh",
+    "binary/executable/_script/more.sh",
+    "binary/executable/_script/script_encoder.py",
     "binary/executable/_script/sign_macos.sh"
    ]
   },
@@ -5526,6 +5555,7 @@
     "binary/executable/_script/entitlements.sh",
     "binary/executable/_script/extra.sh",
     "binary/executable/_script/more.sh",
+    "binary/executable/_script/script_encoder.py",
     "binary/executable/_script/sign_macos.sh"
    ]
   },
@@ -5546,6 +5576,28 @@
     "binary/executable/_script/entitlements.sh",
     "binary/executable/_script/extra.sh",
     "binary/executable/_script/more.sh",
+    "binary/executable/_script/script_encoder.py",
+    "binary/executable/_script/sign_macos.sh"
+   ]
+  },
+  "binary/executable/script/hello.vbe": {
+   "category": "binary/executable/script",
+   "description": "hello",
+   "expect": "valid",
+   "tags": [],
+   "size": 54,
+   "sha256": "8b247675a8d3baa6aebf98ce9d5b181ec13a7285dc76a2428b0d4a092f752eeb",
+   "mime": "text/plain",
+   "format": "ASCII text, with no line terminators",
+   "extension": "vbe",
+   "generator": [
+    "binary/executable/_script/authenticode.py",
+    "binary/executable/_script/build.sh",
+    "binary/executable/_script/edge_case.py",
+    "binary/executable/_script/entitlements.sh",
+    "binary/executable/_script/extra.sh",
+    "binary/executable/_script/more.sh",
+    "binary/executable/_script/script_encoder.py",
     "binary/executable/_script/sign_macos.sh"
    ]
   },
@@ -5566,6 +5618,7 @@
     "binary/executable/_script/entitlements.sh",
     "binary/executable/_script/extra.sh",
     "binary/executable/_script/more.sh",
+    "binary/executable/_script/script_encoder.py",
     "binary/executable/_script/sign_macos.sh"
    ]
   },
@@ -5586,6 +5639,7 @@
     "binary/executable/_script/entitlements.sh",
     "binary/executable/_script/extra.sh",
     "binary/executable/_script/more.sh",
+    "binary/executable/_script/script_encoder.py",
     "binary/executable/_script/sign_macos.sh"
    ]
   },
@@ -5607,6 +5661,7 @@
     "binary/executable/_script/entitlements.sh",
     "binary/executable/_script/extra.sh",
     "binary/executable/_script/more.sh",
+    "binary/executable/_script/script_encoder.py",
     "binary/executable/_script/sign_macos.sh"
    ]
   },
@@ -5628,6 +5683,7 @@
     "binary/executable/_script/entitlements.sh",
     "binary/executable/_script/extra.sh",
     "binary/executable/_script/more.sh",
+    "binary/executable/_script/script_encoder.py",
     "binary/executable/_script/sign_macos.sh"
    ]
   },
@@ -5665,6 +5721,7 @@
     "binary/executable/_script/entitlements.sh",
     "binary/executable/_script/extra.sh",
     "binary/executable/_script/more.sh",
+    "binary/executable/_script/script_encoder.py",
     "binary/executable/_script/sign_macos.sh"
    ]
   },
@@ -5689,6 +5746,7 @@
     "binary/executable/_script/entitlements.sh",
     "binary/executable/_script/extra.sh",
     "binary/executable/_script/more.sh",
+    "binary/executable/_script/script_encoder.py",
     "binary/executable/_script/sign_macos.sh"
    ]
   },
@@ -9021,7 +9079,12 @@
    "sha256": "a345c4803319cfeaf0d8e717e7a95620a34c5a9a2b8a1b1f81ae8a134a0ed362",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "ini"
+   "extension": "ini",
+   "generator": [
+    "cloud_native/iac/_script/Containerfile",
+    "cloud_native/iac/_script/fetch.sh",
+    "cloud_native/iac/_script/tools.py"
+   ]
   },
   "cloud_native/iac/ansible/playbook.yaml": {
    "category": "cloud_native",
@@ -9032,7 +9095,12 @@
    "sha256": "e46e3ffaf5ce677bb69c4e89d6572b94558afd996531a409ec6fc78bb499e14f",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "yaml"
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/iac/_script/Containerfile",
+    "cloud_native/iac/_script/fetch.sh",
+    "cloud_native/iac/_script/tools.py"
+   ]
   },
   "cloud_native/iac/bicep/main.bicep": {
    "category": "cloud_native",
@@ -9043,7 +9111,212 @@
    "sha256": "7cdd2e3794e0cdb37b02ed2c7afa8683d05f8088ed99255a33c76f3f7603fb5f",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "bicep"
+   "extension": "bicep",
+   "generator": [
+    "cloud_native/iac/_script/Containerfile",
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/cdk/app.js": {
+   "category": "cloud_native",
+   "description": "app (iac/cdk)",
+   "expect": "valid",
+   "tags": [],
+   "size": 1805,
+   "sha256": "ac01d20c1bab4aea47d4282367c7ed3b9a83c8ad7b52f56b3548fa1dedbfb66f",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "js",
+   "generator": [
+    "cloud_native/iac/_script/Containerfile",
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/cdk/cdk.json": {
+   "category": "cloud_native",
+   "description": "cdk (iac/cdk)",
+   "expect": "valid",
+   "tags": [],
+   "size": 96,
+   "sha256": "cf246f5067677a984a7d6d2ab8f3a5d58568d147cf6fdc728db4159353e8150f",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "cloud_native/iac/_script/Containerfile",
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/cdk/cdk.out/CountryinfoInsecure.assets.json": {
+   "category": "cloud_native",
+   "description": "CountryinfoInsecure.assets (iac/cdk/cdk.out)",
+   "expect": "valid",
+   "tags": [],
+   "size": 725,
+   "sha256": "98bea99a56e6ccc2b057f0624b2f2b2fb95b07ad0ed2fc9240208ee443a9a649",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "cloud_native/iac/_script/Containerfile",
+    "cloud_native/iac/_script/fetch.sh",
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/cdk/cdk.out/CountryinfoInsecure.metadata.json": {
+   "category": "cloud_native",
+   "description": "CountryinfoInsecure.metadata (iac/cdk/cdk.out)",
+   "expect": "valid",
+   "tags": [],
+   "size": 11329,
+   "sha256": "7a6c1ad03254b026915d830c302ce585a79ce431ae14084aa153d4230aa7a5e9",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "cloud_native/iac/_script/Containerfile",
+    "cloud_native/iac/_script/fetch.sh",
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/cdk/cdk.out/CountryinfoInsecure.template.json": {
+   "category": "cloud_native",
+   "description": "CountryinfoInsecure.template (iac/cdk/cdk.out)",
+   "expect": "valid",
+   "tags": [],
+   "size": 11732,
+   "sha256": "48255d63546b4aed026eaa0ab69dc4a373cf648e8306dc5c16e97a8b3f2ae419",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "json",
+   "generator": [
+    "cloud_native/iac/_script/Containerfile",
+    "cloud_native/iac/_script/fetch.sh",
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/cdk/cdk.out/CountryinfoSecure.assets.json": {
+   "category": "cloud_native",
+   "description": "CountryinfoSecure.assets (iac/cdk/cdk.out)",
+   "expect": "valid",
+   "tags": [],
+   "size": 721,
+   "sha256": "ab0c33677f36f80f6bce460a3e1387aa66e22415a9b63a48a0dc3cf14eaf74b9",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "cloud_native/iac/_script/Containerfile",
+    "cloud_native/iac/_script/fetch.sh",
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/cdk/cdk.out/CountryinfoSecure.metadata.json": {
+   "category": "cloud_native",
+   "description": "CountryinfoSecure.metadata (iac/cdk/cdk.out)",
+   "expect": "valid",
+   "tags": [],
+   "size": 2130,
+   "sha256": "89f78ecadbc53a902f1f7dbe44addc13df588f8917e8b95ed0ba4e3636f8d751",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "cloud_native/iac/_script/Containerfile",
+    "cloud_native/iac/_script/fetch.sh",
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/cdk/cdk.out/CountryinfoSecure.template.json": {
+   "category": "cloud_native",
+   "description": "CountryinfoSecure.template (iac/cdk/cdk.out)",
+   "expect": "valid",
+   "tags": [],
+   "size": 3230,
+   "sha256": "18562579499e16696bff8a370c76fe2d8663c5a611338d7ef19323df751d3d39",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "json",
+   "generator": [
+    "cloud_native/iac/_script/Containerfile",
+    "cloud_native/iac/_script/fetch.sh",
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/cdk/cdk.out/cdk.out": {
+   "category": "cloud_native",
+   "description": "cdk (iac/cdk/cdk.out)",
+   "expect": "valid",
+   "tags": [],
+   "size": 20,
+   "sha256": "3b2d27f00c6d3d531050c84e658962dbf4daacb555c46eb4940c71c669716dbe",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "out",
+   "generator": [
+    "cloud_native/iac/_script/Containerfile",
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/cdk/cdk.out/manifest.json": {
+   "category": "cloud_native",
+   "description": "manifest (iac/cdk/cdk.out)",
+   "expect": "valid",
+   "tags": [],
+   "size": 31141,
+   "sha256": "bffe6d95de606958a8863cb2adef7b4cb12c0ced41bbb3016ea5efe262ca5c45",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "cloud_native/iac/_script/Containerfile",
+    "cloud_native/iac/_script/fetch.sh",
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/cdk/cdk.out/tree.json": {
+   "category": "cloud_native",
+   "description": "tree (iac/cdk/cdk.out)",
+   "expect": "valid",
+   "tags": [],
+   "size": 18198,
+   "sha256": "072905022d4eaa19afbb640dc4d5e99b916f7b1e92c43a66e916835fa1ec4aa1",
+   "mime": "text/plain",
+   "format": "ASCII text, with very long lines (18198), with no line terminators",
+   "extension": "json",
+   "generator": [
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/cdk/cdk.out/validation-report.json": {
+   "category": "cloud_native",
+   "description": "validation-report (iac/cdk/cdk.out)",
+   "expect": "valid",
+   "tags": [],
+   "size": 11539,
+   "sha256": "a13efcfe6b33d3b21874b5887c45989f877ce297ae654535e0f8fd05be4a66b2",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "cloud_native/iac/_script/Containerfile",
+    "cloud_native/iac/_script/fetch.sh",
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/cdk/package.json": {
+   "category": "cloud_native",
+   "description": "package (iac/cdk)",
+   "expect": "valid",
+   "tags": [],
+   "size": 187,
+   "sha256": "2c569e0c243a53b2b49c275b68f99b20890fbad7584d718a0af617ef3329f035",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "cloud_native/iac/_script/tools.py"
+   ]
   },
   "cloud_native/iac/cloudformation/template.yaml": {
    "category": "cloud_native",
@@ -9054,7 +9327,10 @@
    "sha256": "532b337ad2cb03fd9cb26844e19645b90abf6b50953c10974464eab95c977c6e",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "yaml"
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/iac/_script/tools.py"
+   ]
   },
   "cloud_native/iac/crossplane/composition.yaml": {
    "category": "cloud_native",
@@ -9065,7 +9341,12 @@
    "sha256": "d96dac0d7e40d7139c95728fd5aff292c489c13a1449c424742dd8925f8e9606",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "yaml"
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/iac/_script/Containerfile",
+    "cloud_native/iac/_script/fetch.sh",
+    "cloud_native/iac/_script/tools.py"
+   ]
   },
   "cloud_native/iac/crossplane/xrd.yaml": {
    "category": "cloud_native",
@@ -9076,7 +9357,928 @@
    "sha256": "db670a7c01d76e2987a412209cca6cf75762229045f4633a50344f3eb0612c83",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "yaml"
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/iac/_script/Containerfile",
+    "cloud_native/iac/_script/fetch.sh",
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/expected.json": {
+   "category": "cloud_native",
+   "description": "expected (iac)",
+   "expect": "valid",
+   "tags": [],
+   "size": 22826,
+   "sha256": "df531a5512c3933a58cfda8cdd98e1ddf49eefc161550b7da30d200ad7663877",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/host/pam/sshd_insecure": {
+   "category": "cloud_native",
+   "description": "sshd insecure (iac/host/pam)",
+   "expect": "hostile",
+   "tags": [
+    "fake_secret",
+    "insecure_config"
+   ],
+   "size": 388,
+   "sha256": "7dd98ab7cf01505cdfd7221594c67f9ba534ef9ac84a573204cc6d58e3ef0ec0",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "",
+   "generator": [
+    "cloud_native/iac/_script/Containerfile",
+    "cloud_native/iac/_script/fetch.sh",
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/host/pam/sshd_secure": {
+   "category": "cloud_native",
+   "description": "sshd secure (iac/host/pam)",
+   "expect": "valid",
+   "tags": [],
+   "size": 920,
+   "sha256": "9106797091dcf0cb807fa7617d6ca46596a58a8faa3da64dba0b1c8794a2df6f",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "",
+   "generator": [
+    "cloud_native/iac/_script/Containerfile",
+    "cloud_native/iac/_script/fetch.sh",
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/host/pam/su_insecure": {
+   "category": "cloud_native",
+   "description": "su insecure (iac/host/pam)",
+   "expect": "hostile",
+   "tags": [
+    "fake_secret",
+    "insecure_config"
+   ],
+   "size": 339,
+   "sha256": "3904475390b7fbd7c80487c922bf71183d1c995f7e253e619d57ce778786087e",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "",
+   "generator": [
+    "cloud_native/iac/_script/Containerfile",
+    "cloud_native/iac/_script/fetch.sh",
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/host/pam/su_secure": {
+   "category": "cloud_native",
+   "description": "su secure (iac/host/pam)",
+   "expect": "valid",
+   "tags": [],
+   "size": 406,
+   "sha256": "f694cc3ff7f4e3c6119600350b2a571e416fe9b151383a621a5c90ed24bf5357",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "",
+   "generator": [
+    "cloud_native/iac/_script/Containerfile",
+    "cloud_native/iac/_script/fetch.sh",
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/host/scap/countryinfo_oval.xml": {
+   "category": "cloud_native",
+   "description": "countryinfo oval (iac/host/scap)",
+   "expect": "valid",
+   "tags": [],
+   "size": 7062,
+   "sha256": "09b4f1a581999b6d9752d73732ad28b4bede3a16a64e2aae7321e944d6ecdbe8",
+   "mime": "text/xml",
+   "format": "XML 1.0 document text, ASCII text",
+   "extension": "xml",
+   "generator": [
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/host/scap/insecure_oval_results.xml": {
+   "category": "cloud_native",
+   "description": "insecure oval results (iac/host/scap)",
+   "expect": "hostile",
+   "tags": [
+    "fake_secret",
+    "insecure_config"
+   ],
+   "size": 21290,
+   "sha256": "4733f014643bf73be8120682a2c0bdc903f038f2918ae981f630198ae85494b1",
+   "mime": "text/xml",
+   "format": "XML 1.0 document text, ASCII text, with very long lines (1253)",
+   "extension": "xml",
+   "generator": [
+    "cloud_native/iac/_script/Containerfile",
+    "cloud_native/iac/_script/fetch.sh",
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/host/scap/insecure_xccdf_testresult.xml": {
+   "category": "cloud_native",
+   "description": "insecure xccdf testresult (iac/host/scap)",
+   "expect": "hostile",
+   "tags": [
+    "fake_secret",
+    "insecure_config"
+   ],
+   "size": 32115,
+   "sha256": "3d93efc9b70702c20be5c15997af36881dad5db6f8396a9cefaae8b469f4c1af",
+   "mime": "text/xml",
+   "format": "XML 1.0 document text, ASCII text, with very long lines (420)",
+   "extension": "xml",
+   "generator": [
+    "cloud_native/iac/_script/Containerfile",
+    "cloud_native/iac/_script/fetch.sh",
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/host/scap/secure_oval_results.xml": {
+   "category": "cloud_native",
+   "description": "secure oval results (iac/host/scap)",
+   "expect": "valid",
+   "tags": [],
+   "size": 15726,
+   "sha256": "f1f5fe164105f8d03518e766699851c222ca0e8a3bafb1c697bb7102a9fa95aa",
+   "mime": "text/xml",
+   "format": "XML 1.0 document text, ASCII text, with very long lines (1253)",
+   "extension": "xml",
+   "generator": [
+    "cloud_native/iac/_script/Containerfile",
+    "cloud_native/iac/_script/fetch.sh",
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/host/scap/secure_xccdf_testresult.xml": {
+   "category": "cloud_native",
+   "description": "secure xccdf testresult (iac/host/scap)",
+   "expect": "valid",
+   "tags": [],
+   "size": 32116,
+   "sha256": "e63b5d027dbec1f32b5df59c324ba9783902035be323ddcab1d27a0c682bd65e",
+   "mime": "text/xml",
+   "format": "XML 1.0 document text, ASCII text, with very long lines (420)",
+   "extension": "xml",
+   "generator": [
+    "cloud_native/iac/_script/Containerfile",
+    "cloud_native/iac/_script/fetch.sh",
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/host/scap/tailoring.xml": {
+   "category": "cloud_native",
+   "description": "tailoring (iac/host/scap)",
+   "expect": "valid",
+   "tags": [],
+   "size": 2586,
+   "sha256": "47b2c85a4f18ffcc30497f07e973f1e362bd8b3b0abc79fbd96443197329c14d",
+   "mime": "text/xml",
+   "format": "XML 1.0 document text, ASCII text",
+   "extension": "xml",
+   "generator": [
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/host/selinux/countryinfo.cil": {
+   "category": "cloud_native",
+   "description": "countryinfo (iac/host/selinux)",
+   "expect": "valid",
+   "tags": [],
+   "size": 270,
+   "sha256": "9e4555d645bfd7dd30a1fafa1d5ac7c565b13bd5c08dc195f03d0c23cdb8a7c7",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "cil",
+   "generator": [
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/host/selinux/countryinfo.fc": {
+   "category": "cloud_native",
+   "description": "countryinfo (iac/host/selinux)",
+   "expect": "valid",
+   "tags": [],
+   "size": 165,
+   "sha256": "8791451c3d3e2b5a48849f685864a52e320776fe6781a0546f4d0c02dc229360",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "fc",
+   "generator": [
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/host/selinux/countryinfo.if": {
+   "category": "cloud_native",
+   "description": "countryinfo (iac/host/selinux)",
+   "expect": "valid",
+   "tags": [],
+   "size": 417,
+   "sha256": "26ebdc9dc6a6519610c214dc91ad77458484308cc98fcf99ba0b6c1072e64bb8",
+   "mime": "text/plain",
+   "format": "SE Linux policy interface source",
+   "extension": "if",
+   "generator": [
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/host/selinux/countryinfo.pp": {
+   "category": "cloud_native",
+   "description": "countryinfo (iac/host/selinux)",
+   "expect": "valid",
+   "tags": [],
+   "size": 89095,
+   "sha256": "426e4f20df1563a793dd78deaf6f746e23f21fb630e386b210c40d184a40a4fe",
+   "mime": "application/octet-stream",
+   "format": "SE Linux modular policy version 1, 2 sections, mod version 24, MLS, module name countryinfo\u0005",
+   "extension": "pp",
+   "generator": [
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/host/selinux/countryinfo.te": {
+   "category": "cloud_native",
+   "description": "countryinfo (iac/host/selinux)",
+   "expect": "valid",
+   "tags": [],
+   "size": 750,
+   "sha256": "fe38aad611d063512f4bd79073a34f4e38cf96c6d493b7fabc7f270eafa374a3",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "te",
+   "generator": [
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/host/selinux/countryinfo_insecure.fc": {
+   "category": "cloud_native",
+   "description": "countryinfo insecure (iac/host/selinux)",
+   "expect": "hostile",
+   "tags": [
+    "fake_secret",
+    "insecure_config"
+   ],
+   "size": 86,
+   "sha256": "19dc017af39d54baecdbd0136c0f51f4b94d42985a397d089c9bcb2aea4fa2d1",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "fc",
+   "generator": [
+    "cloud_native/iac/_script/Containerfile",
+    "cloud_native/iac/_script/fetch.sh",
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/host/selinux/countryinfo_insecure.pp": {
+   "category": "cloud_native",
+   "description": "countryinfo insecure (iac/host/selinux)",
+   "expect": "hostile",
+   "tags": [
+    "fake_secret",
+    "insecure_config"
+   ],
+   "size": 122765,
+   "sha256": "ff9d1c3840020b1a27d3d854c5f2c4865563973abc6daec74b3c0cd9109aa936",
+   "mime": "application/octet-stream",
+   "format": "SE Linux modular policy version 1, 2 sections, mod version 24, MLS, module name countryinfo_insecure\u0005",
+   "extension": "pp",
+   "generator": [
+    "cloud_native/iac/_script/Containerfile",
+    "cloud_native/iac/_script/fetch.sh",
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/host/selinux/countryinfo_insecure.te": {
+   "category": "cloud_native",
+   "description": "countryinfo insecure (iac/host/selinux)",
+   "expect": "hostile",
+   "tags": [
+    "fake_secret",
+    "insecure_config"
+   ],
+   "size": 1061,
+   "sha256": "dd5f4b1149a14c07473d9defedddec26450b6b7a002dde95610ac0d08015d7d5",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "te",
+   "generator": [
+    "cloud_native/iac/_script/Containerfile",
+    "cloud_native/iac/_script/fetch.sh",
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/host/ssh/ssh_audit_insecure.json": {
+   "category": "cloud_native",
+   "description": "ssh audit insecure (iac/host/ssh)",
+   "expect": "hostile",
+   "tags": [
+    "fake_secret",
+    "insecure_config"
+   ],
+   "size": 11853,
+   "sha256": "96840e13931441bfc2c24d0d4fb3dc46944b6fa967f41477e4295c0575a3d2b1",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "cloud_native/iac/_script/Containerfile",
+    "cloud_native/iac/_script/fetch.sh",
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/host/ssh/ssh_audit_secure.json": {
+   "category": "cloud_native",
+   "description": "ssh audit secure (iac/host/ssh)",
+   "expect": "valid",
+   "tags": [],
+   "size": 4014,
+   "sha256": "815b28952168ba3a25988822138c6af65281e05365e4a6005c41024e98055471",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "cloud_native/iac/_script/Containerfile",
+    "cloud_native/iac/_script/fetch.sh",
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/host/ssh/sshd_config_insecure": {
+   "category": "cloud_native",
+   "description": "sshd config insecure (iac/host/ssh)",
+   "expect": "hostile",
+   "tags": [
+    "fake_secret",
+    "insecure_config"
+   ],
+   "size": 738,
+   "sha256": "928c1ce24de5f363f7b6b56ac24dcad4447ac7ac743fc4aab4c11075a23068d4",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "",
+   "generator": [
+    "cloud_native/iac/_script/Containerfile",
+    "cloud_native/iac/_script/fetch.sh",
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/host/ssh/sshd_config_secure": {
+   "category": "cloud_native",
+   "description": "sshd config secure (iac/host/ssh)",
+   "expect": "valid",
+   "tags": [],
+   "size": 1120,
+   "sha256": "f50c512a67dba216f934e9012bc83a37c4664fd44bf708b6f3c10cc9d7a31b01",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "",
+   "generator": [
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/host/sudoers/sudoers_insecure": {
+   "category": "cloud_native",
+   "description": "sudoers insecure (iac/host/sudoers)",
+   "expect": "hostile",
+   "tags": [
+    "fake_secret",
+    "insecure_config"
+   ],
+   "size": 729,
+   "sha256": "33dd8dfaaed9631a46adea85d6e3f426666d37dba41f26d69c96a48d84af9c15",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "",
+   "generator": [
+    "cloud_native/iac/_script/Containerfile",
+    "cloud_native/iac/_script/fetch.sh",
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/host/sudoers/sudoers_secure": {
+   "category": "cloud_native",
+   "description": "sudoers secure (iac/host/sudoers)",
+   "expect": "valid",
+   "tags": [],
+   "size": 666,
+   "sha256": "9db620d30894aadbd3823ac670da5962823e94403b081fd60049783db7c4d83f",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "",
+   "generator": [
+    "cloud_native/iac/_script/Containerfile",
+    "cloud_native/iac/_script/fetch.sh",
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/host/systemd/countryinfo_hardened.service": {
+   "category": "cloud_native",
+   "description": "countryinfo hardened.service (iac/host/systemd)",
+   "expect": "valid",
+   "tags": [],
+   "size": 1022,
+   "sha256": "fdbd9786a3ac819083961d91e08b1cfaa63ba661605c1653d1eb461844d6158b",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "service",
+   "generator": [
+    "cloud_native/iac/_script/Containerfile",
+    "cloud_native/iac/_script/fetch.sh",
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/host/systemd/countryinfo_hardened.socket": {
+   "category": "cloud_native",
+   "description": "countryinfo hardened.socket (iac/host/systemd)",
+   "expect": "valid",
+   "tags": [],
+   "size": 123,
+   "sha256": "46f351fe5bc12a0df5466c4936b01072b95a22427b2ab98791d8a3c5f5da5b35",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "socket",
+   "generator": [
+    "cloud_native/iac/_script/Containerfile",
+    "cloud_native/iac/_script/fetch.sh",
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/host/systemd/countryinfo_hardened.timer": {
+   "category": "cloud_native",
+   "description": "countryinfo hardened (iac/host/systemd)",
+   "expect": "valid",
+   "tags": [],
+   "size": 154,
+   "sha256": "d727e07fb4fd5b977c4fb78a55e5d8395c2d53c0ecba515c14830c49f860c2b5",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "timer",
+   "generator": [
+    "cloud_native/iac/_script/Containerfile",
+    "cloud_native/iac/_script/fetch.sh",
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/host/systemd/countryinfo_insecure.service": {
+   "category": "cloud_native",
+   "description": "countryinfo insecure.service (iac/host/systemd)",
+   "expect": "hostile",
+   "tags": [
+    "fake_secret",
+    "insecure_config"
+   ],
+   "size": 502,
+   "sha256": "144803db3cd0bdceb8fa5324674c2f14864532d1affcfac168dbcd1eedbcb00c",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "service",
+   "generator": [
+    "cloud_native/iac/_script/Containerfile",
+    "cloud_native/iac/_script/fetch.sh",
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/packer/aws_insecure/countryinfo.pkr.hcl": {
+   "category": "cloud_native",
+   "description": "countryinfo (iac/packer/aws_insecure)",
+   "expect": "hostile",
+   "tags": [
+    "fake_secret",
+    "insecure_config"
+   ],
+   "size": 821,
+   "sha256": "7f8d7afec9c81a2cd7e4a4b4c2ca4d99d951ed08881672c921076d58cedb79de",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "hcl",
+   "generator": [
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/packer/aws_secure/countryinfo.pkr.hcl": {
+   "category": "cloud_native",
+   "description": "countryinfo (iac/packer/aws_secure)",
+   "expect": "valid",
+   "tags": [],
+   "size": 1099,
+   "sha256": "9a21e4642a940361e0c8930b1688c090bc2e314d3995565db8d8af4093a117fe",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "hcl",
+   "generator": [
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/provision/autoinstall/insecure.yaml": {
+   "category": "cloud_native",
+   "description": "insecure (iac/provision/autoinstall)",
+   "expect": "hostile",
+   "tags": [
+    "fake_secret",
+    "insecure_config"
+   ],
+   "size": 803,
+   "sha256": "909f89039d22a4835f71db27b57e78dd60301cd00ff36945c5600ad01a004473",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/provision/autoinstall/secure.yaml": {
+   "category": "cloud_native",
+   "description": "secure (iac/provision/autoinstall)",
+   "expect": "valid",
+   "tags": [],
+   "size": 654,
+   "sha256": "027c1436fbb4529e9a6627f919bebc84fa4fbc27182ba8a4d1c32874d70f1649",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/provision/butane/insecure.bu": {
+   "category": "cloud_native",
+   "description": "insecure (iac/provision/butane)",
+   "expect": "hostile",
+   "tags": [
+    "fake_secret",
+    "insecure_config"
+   ],
+   "size": 1024,
+   "sha256": "d03dca685c6ab0c6740cd0983883c3a38cca9cda523dbc9a4f211a0d69afcc30",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "bu",
+   "generator": [
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/provision/butane/insecure.ign": {
+   "category": "cloud_native",
+   "description": "insecure (iac/provision/butane)",
+   "expect": "hostile",
+   "tags": [
+    "fake_secret",
+    "insecure_config"
+   ],
+   "size": 1302,
+   "sha256": "f0c4bd3ef70a2a3dd5b9daf20b644b5420bdfa1d389c0cbaae545fcd412ea734",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "ign",
+   "generator": [
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/provision/butane/secure.bu": {
+   "category": "cloud_native",
+   "description": "secure (iac/provision/butane)",
+   "expect": "valid",
+   "tags": [],
+   "size": 1093,
+   "sha256": "a3bcb0e2858e2d513ac1dbdb9f9970526a9ef09d7149bda1a2930ea0b5108d70",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "bu",
+   "generator": [
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/provision/butane/secure.ign": {
+   "category": "cloud_native",
+   "description": "secure (iac/provision/butane)",
+   "expect": "valid",
+   "tags": [],
+   "size": 2866,
+   "sha256": "3a513d43045277092ba3f219d733aaac177b7d1c812a4386586c0306830c79a5",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "ign",
+   "generator": [
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/provision/cloud_init/user-data_insecure.yaml": {
+   "category": "cloud_native",
+   "description": "user-data insecure (iac/provision/cloud_init)",
+   "expect": "hostile",
+   "tags": [
+    "fake_secret",
+    "insecure_config"
+   ],
+   "size": 712,
+   "sha256": "c40a93acd426fbbab06516214a8fcfda3823a18b530538d28e9d398d5d23c7cc",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/iac/_script/Containerfile",
+    "cloud_native/iac/_script/fetch.sh",
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/provision/cloud_init/user-data_secure.yaml": {
+   "category": "cloud_native",
+   "description": "user-data secure (iac/provision/cloud_init)",
+   "expect": "valid",
+   "tags": [],
+   "size": 935,
+   "sha256": "b5283ce391628a66212d48a8b503e456d1d544af8eacd98648630c82042e6939",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/iac/_script/Containerfile",
+    "cloud_native/iac/_script/fetch.sh",
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/provision/kickstart/insecure.ks": {
+   "category": "cloud_native",
+   "description": "insecure (iac/provision/kickstart)",
+   "expect": "hostile",
+   "tags": [
+    "fake_secret",
+    "insecure_config"
+   ],
+   "size": 821,
+   "sha256": "52b6108fbdd8911186a6219feaa55e28c531f0801602438416b909ff145d2371",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "ks",
+   "generator": [
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/provision/kickstart/secure.ks": {
+   "category": "cloud_native",
+   "description": "secure (iac/provision/kickstart)",
+   "expect": "valid",
+   "tags": [],
+   "size": 1503,
+   "sha256": "3b664eac9e376be5602218f4c9ef2b9bf41da4db1927373eae60390aeeb7dec9",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "ks",
+   "generator": [
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/provision/nixos/flake.nix": {
+   "category": "cloud_native",
+   "description": "flake (iac/provision/nixos)",
+   "expect": "valid",
+   "tags": [],
+   "size": 481,
+   "sha256": "0686fa937196dc40fa7df4c349fac73ac5fc4d10f6256f763a95e4d7b2fc7fe8",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "nix",
+   "generator": [
+    "cloud_native/iac/_script/Containerfile",
+    "cloud_native/iac/_script/fetch.sh",
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/provision/nixos/hardware.nix": {
+   "category": "cloud_native",
+   "description": "hardware (iac/provision/nixos)",
+   "expect": "valid",
+   "tags": [],
+   "size": 158,
+   "sha256": "aa34362b3e491792819ea55afe507eeb6f8e2ebaf7700cefdcf7a432b9b14a02",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "nix",
+   "generator": [
+    "cloud_native/iac/_script/Containerfile",
+    "cloud_native/iac/_script/fetch.sh",
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/provision/nixos/insecure.nix": {
+   "category": "cloud_native",
+   "description": "insecure (iac/provision/nixos)",
+   "expect": "hostile",
+   "tags": [
+    "fake_secret",
+    "insecure_config"
+   ],
+   "size": 963,
+   "sha256": "93a7fb36a85daa860749b8503aca0714d6968b33160761929aa4574891905a9b",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "nix",
+   "generator": [
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/provision/nixos/secure.nix": {
+   "category": "cloud_native",
+   "description": "secure (iac/provision/nixos)",
+   "expect": "valid",
+   "tags": [],
+   "size": 1374,
+   "sha256": "6c9ac678c40975e603f728b31bec6161f58a5f433459d2d2d595449f4d519dd9",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "nix",
+   "generator": [
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/provision/vagrant/insecure/Vagrantfile": {
+   "category": "cloud_native",
+   "description": "Vagrantfile (iac/provision/vagrant/insecure)",
+   "expect": "hostile",
+   "tags": [
+    "fake_secret",
+    "insecure_config"
+   ],
+   "size": 1013,
+   "sha256": "a42535da8978c919322cb7f5ecbb0f84a7f93c56c93cda642e95874f6e981dfd",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "",
+   "generator": [
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/provision/vagrant/secure/Vagrantfile": {
+   "category": "cloud_native",
+   "description": "Vagrantfile (iac/provision/vagrant/secure)",
+   "expect": "valid",
+   "tags": [],
+   "size": 695,
+   "sha256": "20ce37cddc39daa4330cdf8a1c96d8347cb33ecf2012c56a4c50dbeef574c325",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "",
+   "generator": [
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/pulumi/aws_insecure/Pulumi.dev.yaml": {
+   "category": "cloud_native",
+   "description": "Pulumi (iac/pulumi/aws_insecure)",
+   "expect": "hostile",
+   "tags": [
+    "fake_secret",
+    "insecure_config"
+   ],
+   "size": 192,
+   "sha256": "530cbb30aecdf37886a53bb2c63640fccd9004ad5a36b70d89534a06fec9d50d",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/iac/_script/Containerfile",
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/pulumi/aws_insecure/Pulumi.yaml": {
+   "category": "cloud_native",
+   "description": "Pulumi (iac/pulumi/aws_insecure)",
+   "expect": "hostile",
+   "tags": [
+    "fake_secret",
+    "insecure_config"
+   ],
+   "size": 878,
+   "sha256": "1e97a51c5762413c8127edb37bcccf1206a5a6cb4d5689e1ab479909cad103b1",
+   "mime": "text/x-c++",
+   "format": "C++ source text, ASCII text",
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/iac/_script/Containerfile",
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/pulumi/aws_secure/Pulumi.dev.yaml": {
+   "category": "cloud_native",
+   "description": "Pulumi (iac/pulumi/aws_secure)",
+   "expect": "valid",
+   "tags": [],
+   "size": 87,
+   "sha256": "1c2bed31e245fc139f505e568778f0782fab0a3d640b047a163b982d0e1bd353",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/iac/_script/Containerfile",
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/pulumi/aws_secure/Pulumi.yaml": {
+   "category": "cloud_native",
+   "description": "Pulumi (iac/pulumi/aws_secure)",
+   "expect": "valid",
+   "tags": [],
+   "size": 1043,
+   "sha256": "fef0e31253d24053aa489c4c4fb6e5f0df8097e0fe585a339a50289330dd3f62",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/iac/_script/Containerfile",
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/pulumi/random/Pulumi.dev.yaml": {
+   "category": "cloud_native",
+   "description": "Pulumi (iac/pulumi/random)",
+   "expect": "valid",
+   "tags": [],
+   "size": 97,
+   "sha256": "2b0d3c88019a1f22ef76d242d2b880b20df6e624a2216cba54ee3297baf2f8d1",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/iac/_script/Containerfile",
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/pulumi/random/Pulumi.yaml": {
+   "category": "cloud_native",
+   "description": "Pulumi (iac/pulumi/random)",
+   "expect": "valid",
+   "tags": [],
+   "size": 363,
+   "sha256": "f11406bccea8e9fd7169381c5148f3460e3bffc30c682dd7f4da7145894e1749",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/iac/_script/Containerfile",
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/pulumi/random/preview.json": {
+   "category": "cloud_native",
+   "description": "preview (iac/pulumi/random)",
+   "expect": "valid",
+   "tags": [],
+   "size": 10317,
+   "sha256": "92f25c59e1e613757ec953edb593e79b7bfc748e5169032790e71aa7bdada817",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/pulumi/random/stack_export.json": {
+   "category": "cloud_native",
+   "description": "stack export (iac/pulumi/random)",
+   "expect": "valid",
+   "tags": [],
+   "size": 12591,
+   "sha256": "2185b1ece9044e148c126c26ab4dfc8a43eb3c4c455820b6502401e6bee55343",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/scanner_report/checkov.json": {
+   "category": "cloud_native",
+   "description": "checkov (iac/scanner_report)",
+   "expect": "valid",
+   "tags": [],
+   "size": 105572,
+   "sha256": "f2fb9eba8077966e1b567e40ddf829f86d84045c1190976715e097a5836e822e",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "json",
+   "generator": [
+    "cloud_native/iac/_script/Containerfile",
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/scanner_report/checkov_plan.json": {
+   "category": "cloud_native",
+   "description": "checkov plan (iac/scanner_report)",
+   "expect": "valid",
+   "tags": [],
+   "size": 76090,
+   "sha256": "c194c9e6199fe9a8957bbf0d174f575ec8c7a90a91216bc5bf11c6d7d34f35c0",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "json",
+   "generator": [
+    "cloud_native/iac/_script/tools.py"
+   ]
   },
   "cloud_native/iac/terraform/aws_insecure/main.tf": {
    "category": "cloud_native",
@@ -9090,7 +10292,28 @@
    "sha256": "1ca5b0ad81f84528544be25e46cb263e8b54d241a9eef9a25795003bafac137a",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "tf"
+   "extension": "tf",
+   "generator": [
+    "cloud_native/iac/_script/Containerfile",
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/terraform/aws_insecure/plan.json": {
+   "category": "cloud_native",
+   "description": "plan (iac/terraform/aws_insecure)",
+   "expect": "hostile",
+   "tags": [
+    "fake_secret",
+    "insecure_config"
+   ],
+   "size": 25585,
+   "sha256": "f8789d38d469b27f9d6c41afa063e921e2564d970000d6134cad552587ddb0fe",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "cloud_native/iac/_script/tools.py"
+   ]
   },
   "cloud_native/iac/terraform/aws_insecure/terraform.tfstate": {
    "category": "cloud_native",
@@ -9104,7 +10327,11 @@
    "sha256": "b6507d565c7a4a757ccfeed96f7e008ee4fdd2cbc73fb5eb2f447af0c88addfc",
    "mime": "application/json",
    "format": "JSON data",
-   "extension": "tfstate"
+   "extension": "tfstate",
+   "generator": [
+    "cloud_native/iac/_script/Containerfile",
+    "cloud_native/iac/_script/tools.py"
+   ]
   },
   "cloud_native/iac/terraform/aws_insecure/terraform.tfvars": {
    "category": "cloud_native",
@@ -9118,7 +10345,11 @@
    "sha256": "4c987dc32e88aa2b64b78247b14a7536eb642fbff7745d24037a0039b6f9f521",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "tfvars"
+   "extension": "tfvars",
+   "generator": [
+    "cloud_native/iac/_script/Containerfile",
+    "cloud_native/iac/_script/tools.py"
+   ]
   },
   "cloud_native/iac/terraform/aws_secure/main.tf": {
    "category": "cloud_native",
@@ -9129,7 +10360,25 @@
    "sha256": "0d1326419d574599d997f347c0fdff17ffbfbd30aa3c9edd247118eb1de0c783",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "tf"
+   "extension": "tf",
+   "generator": [
+    "cloud_native/iac/_script/Containerfile",
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/terraform/aws_secure/plan.json": {
+   "category": "cloud_native",
+   "description": "plan (iac/terraform/aws_secure)",
+   "expect": "valid",
+   "tags": [],
+   "size": 17111,
+   "sha256": "62f8479e850b8cffcfc33056e3c8c43f8680ab7f264d867b8e6f44d196bc29fb",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "json",
+   "generator": [
+    "cloud_native/iac/_script/tools.py"
+   ]
   },
   "cloud_native/iac/terraform/local/main.tf": {
    "category": "cloud_native",
@@ -9140,7 +10389,123 @@
    "sha256": "ab7298a9cee3e25208e45647a62d29531bf215bf192f2d23800a226dfc9e1e26",
    "mime": "text/plain",
    "format": "ASCII text",
-   "extension": "tf"
+   "extension": "tf",
+   "generator": [
+    "cloud_native/iac/_script/Containerfile",
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/iac/terraform/local/plan.json": {
+   "category": "cloud_native",
+   "description": "plan (iac/terraform/local)",
+   "expect": "valid",
+   "tags": [],
+   "size": 5365,
+   "sha256": "9c7d0aec906c7deda1fc21545f1c23ad2b119cbc3585ef806d8941b9b7b57467",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "cloud_native/iac/_script/tools.py"
+   ]
+  },
+  "cloud_native/kubernetes/admission/admissionreview_request_configmap_update.json": {
+   "category": "cloud_native",
+   "description": "admissionreview request configmap update (kubernetes/admission)",
+   "expect": "valid",
+   "tags": [],
+   "size": 1808,
+   "sha256": "ab43d8e3bba0820cbc4bd93e2f4fc3150c8d9123520fae4948adcc77bb514d57",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "cloud_native/kubernetes/_script/objects.py"
+   ]
+  },
+  "cloud_native/kubernetes/admission/admissionreview_request_pod_exec_connect.json": {
+   "category": "cloud_native",
+   "description": "admissionreview request pod exec connect (kubernetes/admission)",
+   "expect": "valid",
+   "tags": [],
+   "size": 1542,
+   "sha256": "28249aba5f28e504a21342593045d3bb883b9e48ce224780bff49b01ccbbf237",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "cloud_native/kubernetes/_script/objects.py"
+   ]
+  },
+  "cloud_native/kubernetes/admission/admissionreview_request_privileged_pod_create.json": {
+   "category": "cloud_native",
+   "description": "admissionreview request privileged pod create (kubernetes/admission)",
+   "expect": "valid",
+   "tags": [],
+   "size": 2061,
+   "sha256": "c21f5b149eeeff0e924983db9e5ac9ce3f8039df2a9a18067a26dac63e1149ef",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "cloud_native/kubernetes/_script/objects.py"
+   ]
+  },
+  "cloud_native/kubernetes/admission/admissionreview_response_allowed_jsonpatch.json": {
+   "category": "cloud_native",
+   "description": "admissionreview response allowed jsonpatch (kubernetes/admission)",
+   "expect": "valid",
+   "tags": [],
+   "size": 466,
+   "sha256": "3e00a63122411aba567edd7304df9bbb46ecf6c2991036cc43be74747d84456b",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "cloud_native/kubernetes/_script/objects.py"
+   ]
+  },
+  "cloud_native/kubernetes/admission/admissionreview_response_denied.json": {
+   "category": "cloud_native",
+   "description": "admissionreview response denied (kubernetes/admission)",
+   "expect": "valid",
+   "tags": [],
+   "size": 430,
+   "sha256": "2b4b5d4cd63cea7107178a49e7b85c771bb3c73381de30fe2cb97443f134c96d",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "cloud_native/kubernetes/_script/objects.py"
+   ]
+  },
+  "cloud_native/kubernetes/admission/admissionreview_response_uid_mismatch.json": {
+   "category": "cloud_native",
+   "description": "admissionreview response uid mismatch (kubernetes/admission)",
+   "expect": "valid",
+   "tags": [],
+   "size": 163,
+   "sha256": "2d27d29f367ddcb708ef88069957cba98a5d0bd3fb4fa3d7df0384a5fe32408e",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "cloud_native/kubernetes/_script/objects.py"
+   ]
+  },
+  "cloud_native/kubernetes/admission/admissionreview_v1beta1_request_privileged_pod.json": {
+   "category": "cloud_native",
+   "description": "admissionreview v1beta1 request privileged pod (kubernetes/admission)",
+   "expect": "valid",
+   "tags": [],
+   "size": 1995,
+   "sha256": "f016dc49c7ff670c58412033e3a9e21c9987d4ec24e53d00f918fee3f65f612b",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "cloud_native/kubernetes/_script/objects.py"
+   ]
   },
   "cloud_native/kubernetes/all_in_one.yaml": {
    "category": "cloud_native",
@@ -9153,7 +10518,11 @@
    "format": "ASCII text",
    "extension": "yaml",
    "generator": [
-    "cloud_native/kubernetes/_script/helm_package.sh"
+    "cloud_native/kubernetes/_script/Containerfile",
+    "cloud_native/kubernetes/_script/fetch.sh",
+    "cloud_native/kubernetes/_script/helm_package.sh",
+    "cloud_native/kubernetes/_script/objects.py",
+    "cloud_native/kubernetes/_script/tools.py"
    ]
   },
   "cloud_native/kubernetes/config/configmap.yaml": {
@@ -9167,7 +10536,7 @@
    "format": "ASCII text, with very long lines (507)",
    "extension": "yaml",
    "generator": [
-    "cloud_native/kubernetes/_script/helm_package.sh"
+    "cloud_native/kubernetes/_script/objects.py"
    ]
   },
   "cloud_native/kubernetes/config/rbac.yaml": {
@@ -9181,7 +10550,8 @@
    "format": "ASCII text",
    "extension": "yaml",
    "generator": [
-    "cloud_native/kubernetes/_script/helm_package.sh"
+    "cloud_native/kubernetes/_script/objects.py",
+    "cloud_native/kubernetes/_script/tools.py"
    ]
   },
   "cloud_native/kubernetes/config/resourcequota_limitrange.yaml": {
@@ -9195,7 +10565,11 @@
    "format": "ASCII text",
    "extension": "yaml",
    "generator": [
-    "cloud_native/kubernetes/_script/helm_package.sh"
+    "cloud_native/kubernetes/_script/Containerfile",
+    "cloud_native/kubernetes/_script/fetch.sh",
+    "cloud_native/kubernetes/_script/helm_package.sh",
+    "cloud_native/kubernetes/_script/objects.py",
+    "cloud_native/kubernetes/_script/tools.py"
    ]
   },
   "cloud_native/kubernetes/config/secret.yaml": {
@@ -9211,7 +10585,25 @@
    "format": "ASCII text",
    "extension": "yaml",
    "generator": [
-    "cloud_native/kubernetes/_script/helm_package.sh"
+    "cloud_native/kubernetes/_script/Containerfile",
+    "cloud_native/kubernetes/_script/objects.py",
+    "cloud_native/kubernetes/_script/tools.py"
+   ]
+  },
+  "cloud_native/kubernetes/config/secret_types.yaml": {
+   "category": "cloud_native",
+   "description": "secret types (kubernetes/config)",
+   "expect": "valid",
+   "tags": [
+    "fake_secret"
+   ],
+   "size": 6652,
+   "sha256": "c1a05db7a91aa68377720f450af7ff4db2c8f80170375c70a4291a558e5552b4",
+   "mime": "text/plain",
+   "format": "ASCII text, with very long lines (902)",
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/objects.py"
    ]
   },
   "cloud_native/kubernetes/crd/country_india.yaml": {
@@ -9225,7 +10617,11 @@
    "format": "ASCII text",
    "extension": "yaml",
    "generator": [
-    "cloud_native/kubernetes/_script/helm_package.sh"
+    "cloud_native/kubernetes/_script/Containerfile",
+    "cloud_native/kubernetes/_script/fetch.sh",
+    "cloud_native/kubernetes/_script/helm_package.sh",
+    "cloud_native/kubernetes/_script/objects.py",
+    "cloud_native/kubernetes/_script/tools.py"
    ]
   },
   "cloud_native/kubernetes/crd/crd.yaml": {
@@ -9239,7 +10635,155 @@
    "format": "ASCII text",
    "extension": "yaml",
    "generator": [
-    "cloud_native/kubernetes/_script/helm_package.sh"
+    "cloud_native/kubernetes/_script/Containerfile",
+    "cloud_native/kubernetes/_script/tools.py"
+   ]
+  },
+  "cloud_native/kubernetes/debug/ephemeralcontainers_patch.json": {
+   "category": "cloud_native",
+   "description": "ephemeralcontainers patch (kubernetes/debug)",
+   "expect": "valid",
+   "tags": [],
+   "size": 339,
+   "sha256": "780d98dcabe0ea73cee09c21ff678eaf1a36de947780800acde78d43ca8dd522",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "cloud_native/kubernetes/_script/objects.py",
+    "cloud_native/kubernetes/_script/tools.py"
+   ]
+  },
+  "cloud_native/kubernetes/debug/node_debugger_pod.yaml": {
+   "category": "cloud_native",
+   "description": "node debugger pod (kubernetes/debug)",
+   "expect": "valid",
+   "tags": [],
+   "size": 633,
+   "sha256": "4536830172f416209e3806796eaf8e7567f2d24f2c29464c789a258ec2a51848",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/objects.py"
+   ]
+  },
+  "cloud_native/kubernetes/debug/pod_copy_with_debug_container.yaml": {
+   "category": "cloud_native",
+   "description": "pod copy with debug container (kubernetes/debug)",
+   "expect": "valid",
+   "tags": [],
+   "size": 432,
+   "sha256": "318f380d21bb0b75b2ba2bd0e80fd09fab6a14a5ebcd0df1db16fb64e036bcb2",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/objects.py"
+   ]
+  },
+  "cloud_native/kubernetes/debug/pod_with_privileged_ephemeral_container.json": {
+   "category": "cloud_native",
+   "description": "pod with privileged ephemeral container (kubernetes/debug)",
+   "expect": "valid",
+   "tags": [],
+   "size": 1759,
+   "sha256": "f984bc8b36c4b509d5dbdf7507f474151090c6e7275f60510bcabf72ae4e383b",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "cloud_native/kubernetes/_script/objects.py",
+    "cloud_native/kubernetes/_script/tools.py"
+   ]
+  },
+  "cloud_native/kubernetes/etcd/expected.json": {
+   "category": "cloud_native",
+   "description": "expected (kubernetes/etcd)",
+   "expect": "valid",
+   "tags": [
+    "fake_secret"
+   ],
+   "size": 514,
+   "sha256": "4f676be20bd9498b0408a0089bcbf85639322e43005a2979669a6d61e889aceb",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "cloud_native/kubernetes/_script/tools.py"
+   ]
+  },
+  "cloud_native/kubernetes/etcd/snapshot.db": {
+   "category": "cloud_native",
+   "description": "snapshot (kubernetes/etcd)",
+   "expect": "valid",
+   "tags": [
+    "fake_secret"
+   ],
+   "size": 24608,
+   "sha256": "d6a028085a3d98aeadd60c9f43dd7fc03c9773d2b98d0795bdb80dd475232c0d",
+   "mime": "application/octet-stream",
+   "format": "data",
+   "extension": "db",
+   "generator": [
+    "cloud_native/kubernetes/_script/tools.py"
+   ]
+  },
+  "cloud_native/kubernetes/events/core_v1_eventlist.json": {
+   "category": "cloud_native",
+   "description": "core v1 eventlist (kubernetes/events)",
+   "expect": "valid",
+   "tags": [],
+   "size": 8719,
+   "sha256": "b2dc66f7267434df182f5bdb52018df7371ec3b44f8d41794faf8895f00d2157",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "cloud_native/kubernetes/_script/objects.py",
+    "cloud_native/kubernetes/_script/tools.py"
+   ]
+  },
+  "cloud_native/kubernetes/events/events_k8s_io_v1_eventlist.json": {
+   "category": "cloud_native",
+   "description": "events k8s io v1 eventlist (kubernetes/events)",
+   "expect": "valid",
+   "tags": [],
+   "size": 6428,
+   "sha256": "be8f15a377dddc12c50dc8f16002f3a08c3502104c1428b585d96fdb34b2bd82",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "cloud_native/kubernetes/_script/objects.py"
+   ]
+  },
+  "cloud_native/kubernetes/events/kubectl_get_events.txt": {
+   "category": "cloud_native",
+   "description": "kubectl get events (kubernetes/events)",
+   "expect": "valid",
+   "tags": [],
+   "size": 1283,
+   "sha256": "007680b30b77e81b3c731649469fe83755a68f62e9958cfdcfab772f06ea04b1",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "txt",
+   "generator": [
+    "cloud_native/kubernetes/_script/objects.py"
+   ]
+  },
+  "cloud_native/kubernetes/expected.json": {
+   "category": "cloud_native",
+   "description": "expected (kubernetes)",
+   "expect": "valid",
+   "tags": [],
+   "size": 13493,
+   "sha256": "ac9c5f6147c4ea17f11423b13a62753e7e84aff13d21c1bcbcf167b6f737db53",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "cloud_native/kubernetes/_script/tools.py"
    ]
   },
   "cloud_native/kubernetes/helm/countryinfo-1.0.0.tgz": {
@@ -9253,7 +10797,11 @@
    "format": "gzip compressed data, extra field, has comment, original size modulo 2^32 10240",
    "extension": "tgz",
    "generator": [
-    "cloud_native/kubernetes/_script/helm_package.sh"
+    "cloud_native/kubernetes/_script/Containerfile",
+    "cloud_native/kubernetes/_script/fetch.sh",
+    "cloud_native/kubernetes/_script/helm_package.sh",
+    "cloud_native/kubernetes/_script/objects.py",
+    "cloud_native/kubernetes/_script/tools.py"
    ]
   },
   "cloud_native/kubernetes/helm/countryinfo/.helmignore": {
@@ -9267,7 +10815,11 @@
    "format": "ASCII text",
    "extension": "",
    "generator": [
-    "cloud_native/kubernetes/_script/helm_package.sh"
+    "cloud_native/kubernetes/_script/Containerfile",
+    "cloud_native/kubernetes/_script/fetch.sh",
+    "cloud_native/kubernetes/_script/helm_package.sh",
+    "cloud_native/kubernetes/_script/objects.py",
+    "cloud_native/kubernetes/_script/tools.py"
    ]
   },
   "cloud_native/kubernetes/helm/countryinfo/Chart.yaml": {
@@ -9281,7 +10833,7 @@
    "format": "ASCII text",
    "extension": "yaml",
    "generator": [
-    "cloud_native/kubernetes/_script/helm_package.sh"
+    "cloud_native/kubernetes/_script/tools.py"
    ]
   },
   "cloud_native/kubernetes/helm/countryinfo/templates/NOTES.txt": {
@@ -9295,7 +10847,11 @@
    "format": "ASCII text",
    "extension": "txt",
    "generator": [
-    "cloud_native/kubernetes/_script/helm_package.sh"
+    "cloud_native/kubernetes/_script/Containerfile",
+    "cloud_native/kubernetes/_script/fetch.sh",
+    "cloud_native/kubernetes/_script/helm_package.sh",
+    "cloud_native/kubernetes/_script/objects.py",
+    "cloud_native/kubernetes/_script/tools.py"
    ]
   },
   "cloud_native/kubernetes/helm/countryinfo/templates/_helpers.tpl": {
@@ -9309,7 +10865,11 @@
    "format": "ASCII text",
    "extension": "tpl",
    "generator": [
-    "cloud_native/kubernetes/_script/helm_package.sh"
+    "cloud_native/kubernetes/_script/Containerfile",
+    "cloud_native/kubernetes/_script/fetch.sh",
+    "cloud_native/kubernetes/_script/helm_package.sh",
+    "cloud_native/kubernetes/_script/objects.py",
+    "cloud_native/kubernetes/_script/tools.py"
    ]
   },
   "cloud_native/kubernetes/helm/countryinfo/templates/deployment.yaml": {
@@ -9323,7 +10883,7 @@
    "format": "ASCII text",
    "extension": "yaml",
    "generator": [
-    "cloud_native/kubernetes/_script/helm_package.sh"
+    "cloud_native/kubernetes/_script/objects.py"
    ]
   },
   "cloud_native/kubernetes/helm/countryinfo/templates/ingress.yaml": {
@@ -9337,7 +10897,7 @@
    "format": "ASCII text",
    "extension": "yaml",
    "generator": [
-    "cloud_native/kubernetes/_script/helm_package.sh"
+    "cloud_native/kubernetes/_script/objects.py"
    ]
   },
   "cloud_native/kubernetes/helm/countryinfo/templates/service.yaml": {
@@ -9351,7 +10911,7 @@
    "format": "ASCII text",
    "extension": "yaml",
    "generator": [
-    "cloud_native/kubernetes/_script/helm_package.sh"
+    "cloud_native/kubernetes/_script/objects.py"
    ]
   },
   "cloud_native/kubernetes/helm/countryinfo/values.yaml": {
@@ -9365,7 +10925,8 @@
    "format": "ASCII text",
    "extension": "yaml",
    "generator": [
-    "cloud_native/kubernetes/_script/helm_package.sh"
+    "cloud_native/kubernetes/_script/objects.py",
+    "cloud_native/kubernetes/_script/tools.py"
    ]
   },
   "cloud_native/kubernetes/insecure/pod_privileged.yaml": {
@@ -9381,7 +10942,11 @@
    "format": "ASCII text",
    "extension": "yaml",
    "generator": [
-    "cloud_native/kubernetes/_script/helm_package.sh"
+    "cloud_native/kubernetes/_script/Containerfile",
+    "cloud_native/kubernetes/_script/fetch.sh",
+    "cloud_native/kubernetes/_script/helm_package.sh",
+    "cloud_native/kubernetes/_script/objects.py",
+    "cloud_native/kubernetes/_script/tools.py"
    ]
   },
   "cloud_native/kubernetes/insecure/rbac_cluster_admin.yaml": {
@@ -9397,7 +10962,23 @@
    "format": "ASCII text",
    "extension": "yaml",
    "generator": [
-    "cloud_native/kubernetes/_script/helm_package.sh"
+    "cloud_native/kubernetes/_script/tools.py"
+   ]
+  },
+  "cloud_native/kubernetes/insecure/rbac_escalation.yaml": {
+   "category": "cloud_native",
+   "description": "rbac escalation (kubernetes/insecure)",
+   "expect": "hostile",
+   "tags": [
+    "insecure_config"
+   ],
+   "size": 7411,
+   "sha256": "256ce2ecb9dd40d954554e7012cc14da1424f191a03bfb204d39aca5eccbe140",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/objects.py"
    ]
   },
   "cloud_native/kubernetes/insecure/service_exposed.yaml": {
@@ -9413,7 +10994,11 @@
    "format": "ASCII text",
    "extension": "yaml",
    "generator": [
-    "cloud_native/kubernetes/_script/helm_package.sh"
+    "cloud_native/kubernetes/_script/Containerfile",
+    "cloud_native/kubernetes/_script/fetch.sh",
+    "cloud_native/kubernetes/_script/helm_package.sh",
+    "cloud_native/kubernetes/_script/objects.py",
+    "cloud_native/kubernetes/_script/tools.py"
    ]
   },
   "cloud_native/kubernetes/kubeconfig.yaml": {
@@ -9429,7 +11014,7 @@
    "format": "ASCII text",
    "extension": "yaml",
    "generator": [
-    "cloud_native/kubernetes/_script/helm_package.sh"
+    "cloud_native/kubernetes/_script/tools.py"
    ]
   },
   "cloud_native/kubernetes/kustomize/base/deployment.yaml": {
@@ -9443,7 +11028,7 @@
    "format": "ASCII text",
    "extension": "yaml",
    "generator": [
-    "cloud_native/kubernetes/_script/helm_package.sh"
+    "cloud_native/kubernetes/_script/objects.py"
    ]
   },
   "cloud_native/kubernetes/kustomize/base/kustomization.yaml": {
@@ -9457,7 +11042,7 @@
    "format": "ASCII text",
    "extension": "yaml",
    "generator": [
-    "cloud_native/kubernetes/_script/helm_package.sh"
+    "cloud_native/kubernetes/_script/tools.py"
    ]
   },
   "cloud_native/kubernetes/kustomize/base/service.yaml": {
@@ -9471,7 +11056,7 @@
    "format": "ASCII text",
    "extension": "yaml",
    "generator": [
-    "cloud_native/kubernetes/_script/helm_package.sh"
+    "cloud_native/kubernetes/_script/objects.py"
    ]
   },
   "cloud_native/kubernetes/kustomize/overlays/production/kustomization.yaml": {
@@ -9485,7 +11070,7 @@
    "format": "ASCII text",
    "extension": "yaml",
    "generator": [
-    "cloud_native/kubernetes/_script/helm_package.sh"
+    "cloud_native/kubernetes/_script/tools.py"
    ]
   },
   "cloud_native/kubernetes/namespace.yaml": {
@@ -9499,7 +11084,8 @@
    "format": "ASCII text",
    "extension": "yaml",
    "generator": [
-    "cloud_native/kubernetes/_script/helm_package.sh"
+    "cloud_native/kubernetes/_script/objects.py",
+    "cloud_native/kubernetes/_script/tools.py"
    ]
   },
   "cloud_native/kubernetes/networking/gateway_httproute.yaml": {
@@ -9513,7 +11099,11 @@
    "format": "ASCII text",
    "extension": "yaml",
    "generator": [
-    "cloud_native/kubernetes/_script/helm_package.sh"
+    "cloud_native/kubernetes/_script/Containerfile",
+    "cloud_native/kubernetes/_script/fetch.sh",
+    "cloud_native/kubernetes/_script/helm_package.sh",
+    "cloud_native/kubernetes/_script/objects.py",
+    "cloud_native/kubernetes/_script/tools.py"
    ]
   },
   "cloud_native/kubernetes/networking/ingress.yaml": {
@@ -9527,7 +11117,462 @@
    "format": "ASCII text",
    "extension": "yaml",
    "generator": [
-    "cloud_native/kubernetes/_script/helm_package.sh"
+    "cloud_native/kubernetes/_script/objects.py"
+   ]
+  },
+  "cloud_native/kubernetes/removed_api/admissionregistration_v1beta1_validatingwebhook.yaml": {
+   "category": "cloud_native",
+   "description": "admissionregistration v1beta1 validatingwebhook (kubernetes/removed_api)",
+   "expect": "valid",
+   "tags": [],
+   "size": 441,
+   "sha256": "cd719213f8a1002d16f8881fcf8f64ca070a6f9f290aea89a073e605e554e705",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/objects.py"
+   ]
+  },
+  "cloud_native/kubernetes/removed_api/apps_v1beta2_daemonset.yaml": {
+   "category": "cloud_native",
+   "description": "apps v1beta2 daemonset (kubernetes/removed_api)",
+   "expect": "valid",
+   "tags": [],
+   "size": 314,
+   "sha256": "a4a73573887bfe7878187fdb948f807412ebb709e7b9fd8ef540cc16e6738f69",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/objects.py"
+   ]
+  },
+  "cloud_native/kubernetes/removed_api/autoscaling_v2beta2_hpa.yaml": {
+   "category": "cloud_native",
+   "description": "autoscaling v2beta2 hpa (kubernetes/removed_api)",
+   "expect": "valid",
+   "tags": [],
+   "size": 291,
+   "sha256": "1e0acc9c9c315896f650600b9c3b0d295c24e3f8e7d9735e9bf217b2b7a73c7a",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/objects.py"
+   ]
+  },
+  "cloud_native/kubernetes/removed_api/batch_v1beta1_cronjob.yaml": {
+   "category": "cloud_native",
+   "description": "batch v1beta1 cronjob (kubernetes/removed_api)",
+   "expect": "valid",
+   "tags": [],
+   "size": 359,
+   "sha256": "c637319bfc021a1336e8f8f0c8ce2b94fe133afa4dfce88603ab8ba064d36d6b",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/objects.py"
+   ]
+  },
+  "cloud_native/kubernetes/removed_api/expected.json": {
+   "category": "cloud_native",
+   "description": "expected (kubernetes/removed_api)",
+   "expect": "valid",
+   "tags": [],
+   "size": 7237,
+   "sha256": "a72c05aa9d6646454e49d50f7359df1d5f91748024ad4852f92fe5842611beb3",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "cloud_native/kubernetes/_script/tools.py"
+   ]
+  },
+  "cloud_native/kubernetes/removed_api/extensions_v1beta1_deployment.yaml": {
+   "category": "cloud_native",
+   "description": "extensions v1beta1 deployment (kubernetes/removed_api)",
+   "expect": "valid",
+   "tags": [],
+   "size": 336,
+   "sha256": "313ba5bc0d4506644d044932e4cf1560b214bfb21e960b63d5d423a72d7eef84",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/objects.py"
+   ]
+  },
+  "cloud_native/kubernetes/removed_api/extensions_v1beta1_ingress.yaml": {
+   "category": "cloud_native",
+   "description": "extensions v1beta1 ingress (kubernetes/removed_api)",
+   "expect": "valid",
+   "tags": [],
+   "size": 334,
+   "sha256": "ca4844ebb28a9166deb6af0996fcceb38024e7e29455ea4132dd0ffe83bab41b",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/objects.py"
+   ]
+  },
+  "cloud_native/kubernetes/removed_api/flowcontrol_v1beta2_flowschema.yaml": {
+   "category": "cloud_native",
+   "description": "flowcontrol v1beta2 flowschema (kubernetes/removed_api)",
+   "expect": "valid",
+   "tags": [],
+   "size": 508,
+   "sha256": "c4ff74cb2785389c9ea74124e7345371649a9cb509b754cf6a844e0e23292563",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/objects.py"
+   ]
+  },
+  "cloud_native/kubernetes/removed_api/flowcontrol_v1beta3_prioritylevelconfiguration.yaml": {
+   "category": "cloud_native",
+   "description": "flowcontrol v1beta3 prioritylevelconfiguration (kubernetes/removed_api)",
+   "expect": "valid",
+   "tags": [],
+   "size": 286,
+   "sha256": "2d1a8397374d3fc0e8c8ebdd706d038b8375ccc81919cabe8b43653056aa1fb1",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/objects.py"
+   ]
+  },
+  "cloud_native/kubernetes/removed_api/mixed_current_and_removed.yaml": {
+   "category": "cloud_native",
+   "description": "mixed current and removed (kubernetes/removed_api)",
+   "expect": "valid",
+   "tags": [],
+   "size": 748,
+   "sha256": "6e93e42fa6c1cb1a497b64938e7f0ab51d3f143106c9c76d4d1d3184f7c043f1",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/objects.py"
+   ]
+  },
+  "cloud_native/kubernetes/removed_api/policy_v1beta1_poddisruptionbudget.yaml": {
+   "category": "cloud_native",
+   "description": "policy v1beta1 poddisruptionbudget (kubernetes/removed_api)",
+   "expect": "valid",
+   "tags": [],
+   "size": 224,
+   "sha256": "9ec30e008a6106e929a65c925595a9d790ed46dae262e68c8bde7608f85363ba",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/objects.py"
+   ]
+  },
+  "cloud_native/kubernetes/removed_api/policy_v1beta1_podsecuritypolicy.yaml": {
+   "category": "cloud_native",
+   "description": "policy v1beta1 podsecuritypolicy (kubernetes/removed_api)",
+   "expect": "valid",
+   "tags": [],
+   "size": 316,
+   "sha256": "f938957053aedab04d6009bfb967b1b0cf374d9b26e56c7897ef19f843b6cbf6",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/objects.py"
+   ]
+  },
+  "cloud_native/kubernetes/removed_api/rbac_v1beta1_clusterrole.yaml": {
+   "category": "cloud_native",
+   "description": "rbac v1beta1 clusterrole (kubernetes/removed_api)",
+   "expect": "valid",
+   "tags": [],
+   "size": 222,
+   "sha256": "4d287ba6231f712fd590aa70d987dcd6a5da85d9f1f27b91aa54b0deab0a1c1f",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/objects.py"
+   ]
+  },
+  "cloud_native/kubernetes/removed_api/resource_v1beta1_deviceclass.yaml": {
+   "category": "cloud_native",
+   "description": "resource v1beta1 deviceclass (kubernetes/removed_api)",
+   "expect": "valid",
+   "tags": [],
+   "size": 218,
+   "sha256": "0a9b9ae72a5d094e35b3a970be657a08c65d45e33e3ce533482a175f101c5af3",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/objects.py"
+   ]
+  },
+  "cloud_native/kubernetes/removed_api/storage_v1beta1_csistoragecapacity.yaml": {
+   "category": "cloud_native",
+   "description": "storage v1beta1 csistoragecapacity (kubernetes/removed_api)",
+   "expect": "valid",
+   "tags": [],
+   "size": 204,
+   "sha256": "baecef4ad2748227c43ee00e91318a0b630ea646b5216f76b126bf1310d32628",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/objects.py"
+   ]
+  },
+  "cloud_native/kubernetes/scanner_report/expected.json": {
+   "category": "cloud_native",
+   "description": "expected (kubernetes/scanner_report)",
+   "expect": "valid",
+   "tags": [],
+   "size": 1181,
+   "sha256": "d6660befb8c6088f38acf73a8cd2b7558a5f67be54824fa2728a8640bbcd96fb",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "cloud_native/kubernetes/_script/tools.py"
+   ]
+  },
+  "cloud_native/kubernetes/scanner_report/kube_bench_node_cis-2.0.json": {
+   "category": "cloud_native",
+   "description": "kube bench node cis-2 (kubernetes/scanner_report)",
+   "expect": "valid",
+   "tags": [],
+   "size": 65361,
+   "sha256": "8a67b35bfa96d1564426e4466aca79f012bedba0c62e4b513c916a4ca08ec1f8",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "cloud_native/kubernetes/_script/tools.py"
+   ]
+  },
+  "cloud_native/kubernetes/scanner_report/kubescape_nsa_mitre.json": {
+   "category": "cloud_native",
+   "description": "kubescape nsa mitre (kubernetes/scanner_report)",
+   "expect": "valid",
+   "tags": [],
+   "size": 79146,
+   "sha256": "6bdb4b3ff85d5439adbaf26e277dc571b5b77f1161f91a2075cd1e180e0757cc",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "cloud_native/kubernetes/_script/tools.py"
+   ]
+  },
+  "cloud_native/kubernetes/scanner_report/polaris_audit.json": {
+   "category": "cloud_native",
+   "description": "polaris audit (kubernetes/scanner_report)",
+   "expect": "valid",
+   "tags": [],
+   "size": 30995,
+   "sha256": "de9e1b3ed70dc5b693110c79edba895f743446aad7b67f714c3f04ef3b840d19",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "cloud_native/kubernetes/_script/tools.py"
+   ]
+  },
+  "cloud_native/kubernetes/scanner_report/trivy_config.json": {
+   "category": "cloud_native",
+   "description": "trivy config (kubernetes/scanner_report)",
+   "expect": "valid",
+   "tags": [],
+   "size": 171491,
+   "sha256": "4cf1ffb53e0f0866c5e69d9da02baca5e1384b569062b6af6efe3308f5cdbc66",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "cloud_native/kubernetes/_script/tools.py"
+   ]
+  },
+  "cloud_native/kubernetes/scanner_report/trivy_config.sarif": {
+   "category": "cloud_native",
+   "description": "trivy config (kubernetes/scanner_report)",
+   "expect": "valid",
+   "tags": [],
+   "size": 107581,
+   "sha256": "c6eb1490cc489f4c5396769482f7e5219ddd2cfee099997ea90d197746693a07",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "sarif",
+   "generator": [
+    "cloud_native/kubernetes/_script/tools.py"
+   ]
+  },
+  "cloud_native/kubernetes/secret_management/expected.json": {
+   "category": "cloud_native",
+   "description": "expected (kubernetes/secret_management)",
+   "expect": "valid",
+   "tags": [
+    "fake_secret"
+   ],
+   "size": 863,
+   "sha256": "2fc0698d93de42d193c270b3b324c6b7d1495077bd1bd24588fe8787a705cf16",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "cloud_native/kubernetes/_script/tools.py"
+   ]
+  },
+  "cloud_native/kubernetes/secret_management/external_secrets.yaml": {
+   "category": "cloud_native",
+   "description": "external secrets (kubernetes/secret_management)",
+   "expect": "valid",
+   "tags": [
+    "fake_secret"
+   ],
+   "size": 2092,
+   "sha256": "03e4da702501f3ccf9b28230c2532fe7d4a2ac6ce49b80a64ad29fbaaaf15c2a",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/objects.py"
+   ]
+  },
+  "cloud_native/kubernetes/secret_management/sealed_secrets_controller_cert.pem": {
+   "category": "cloud_native",
+   "description": "sealed secrets controller cert (kubernetes/secret_management)",
+   "expect": "valid",
+   "tags": [
+    "fake_secret"
+   ],
+   "size": 1887,
+   "sha256": "efe11e7cb16655720602b8b4e556681fd3a2f3e07b07511560300a6c30736cdc",
+   "mime": "text/plain",
+   "format": "PEM certificate",
+   "extension": "pem",
+   "generator": [
+    "cloud_native/kubernetes/_script/tools.py"
+   ]
+  },
+  "cloud_native/kubernetes/secret_management/sealed_secrets_controller_key.pem": {
+   "category": "cloud_native",
+   "description": "sealed secrets controller key (kubernetes/secret_management)",
+   "expect": "valid",
+   "tags": [
+    "fake_secret"
+   ],
+   "size": 3272,
+   "sha256": "76ca31fbc7c1fcdeab2a56293cf7e876114a6e509cd27dc2f9a5fd89cf6ab84e",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "pem",
+   "generator": [
+    "cloud_native/kubernetes/_script/tools.py"
+   ]
+  },
+  "cloud_native/kubernetes/secret_management/sealedsecret_cluster_wide.yaml": {
+   "category": "cloud_native",
+   "description": "sealedsecret cluster wide (kubernetes/secret_management)",
+   "expect": "valid",
+   "tags": [
+    "fake_secret"
+   ],
+   "size": 1934,
+   "sha256": "a8fe9575c7a7eac223b99df6298a20800280c416beab55f37c30467592493bc1",
+   "mime": "text/plain",
+   "format": "ASCII text, with very long lines (742)",
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/tools.py"
+   ]
+  },
+  "cloud_native/kubernetes/secret_management/sealedsecret_namespace_wide.yaml": {
+   "category": "cloud_native",
+   "description": "sealedsecret namespace wide (kubernetes/secret_management)",
+   "expect": "valid",
+   "tags": [
+    "fake_secret"
+   ],
+   "size": 1940,
+   "sha256": "06db2a4baada30e02e681bdf889d770b77f030380a954419bbbea5beaa576df4",
+   "mime": "text/plain",
+   "format": "ASCII text, with very long lines (742)",
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/tools.py"
+   ]
+  },
+  "cloud_native/kubernetes/secret_management/sealedsecret_strict.yaml": {
+   "category": "cloud_native",
+   "description": "sealedsecret strict (kubernetes/secret_management)",
+   "expect": "valid",
+   "tags": [
+    "fake_secret"
+   ],
+   "size": 1788,
+   "sha256": "a8be2fd00971743685442997fa6b14c26f2b96b89fca42a8b41454408779f504",
+   "mime": "text/plain",
+   "format": "ASCII text, with very long lines (742)",
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/tools.py"
+   ]
+  },
+  "cloud_native/kubernetes/secret_management/sealedsecret_strict_moved_namespace.yaml": {
+   "category": "cloud_native",
+   "description": "sealedsecret strict moved namespace (kubernetes/secret_management)",
+   "expect": "valid",
+   "tags": [
+    "fake_secret"
+   ],
+   "size": 1779,
+   "sha256": "50f85291e596d9752a44780d8f552a8ced546662ddd8b83dba77067aa7a5389e",
+   "mime": "text/plain",
+   "format": "ASCII text, with very long lines (742)",
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/tools.py"
+   ]
+  },
+  "cloud_native/kubernetes/secret_management/sealedsecret_tampered.yaml": {
+   "category": "cloud_native",
+   "description": "sealedsecret tampered (kubernetes/secret_management)",
+   "expect": "valid",
+   "tags": [
+    "fake_secret"
+   ],
+   "size": 1775,
+   "sha256": "59297f97e53920831b5dbc31a91056525ad5dc3bf1e78d4a7a1a527477b4a3a8",
+   "mime": "text/plain",
+   "format": "ASCII text, with very long lines (742)",
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/tools.py"
+   ]
+  },
+  "cloud_native/kubernetes/secret_management/secret_to_seal.yaml": {
+   "category": "cloud_native",
+   "description": "secret to seal (kubernetes/secret_management)",
+   "expect": "valid",
+   "tags": [
+    "fake_secret"
+   ],
+   "size": 236,
+   "sha256": "3ee755cca294fe2b261eaf4611d5b65b957e517d790ac194791a72f7a80141e0",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/objects.py",
+    "cloud_native/kubernetes/_script/tools.py"
    ]
   },
   "cloud_native/kubernetes/secure/deployment.yaml": {
@@ -9541,7 +11586,7 @@
    "format": "ASCII text",
    "extension": "yaml",
    "generator": [
-    "cloud_native/kubernetes/_script/helm_package.sh"
+    "cloud_native/kubernetes/_script/objects.py"
    ]
   },
   "cloud_native/kubernetes/secure/hpa.yaml": {
@@ -9555,7 +11600,7 @@
    "format": "ASCII text",
    "extension": "yaml",
    "generator": [
-    "cloud_native/kubernetes/_script/helm_package.sh"
+    "cloud_native/kubernetes/_script/objects.py"
    ]
   },
   "cloud_native/kubernetes/secure/networkpolicy.yaml": {
@@ -9569,7 +11614,11 @@
    "format": "ASCII text",
    "extension": "yaml",
    "generator": [
-    "cloud_native/kubernetes/_script/helm_package.sh"
+    "cloud_native/kubernetes/_script/Containerfile",
+    "cloud_native/kubernetes/_script/fetch.sh",
+    "cloud_native/kubernetes/_script/helm_package.sh",
+    "cloud_native/kubernetes/_script/objects.py",
+    "cloud_native/kubernetes/_script/tools.py"
    ]
   },
   "cloud_native/kubernetes/secure/pdb.yaml": {
@@ -9583,7 +11632,11 @@
    "format": "ASCII text",
    "extension": "yaml",
    "generator": [
-    "cloud_native/kubernetes/_script/helm_package.sh"
+    "cloud_native/kubernetes/_script/Containerfile",
+    "cloud_native/kubernetes/_script/fetch.sh",
+    "cloud_native/kubernetes/_script/helm_package.sh",
+    "cloud_native/kubernetes/_script/objects.py",
+    "cloud_native/kubernetes/_script/tools.py"
    ]
   },
   "cloud_native/kubernetes/secure/service.yaml": {
@@ -9597,7 +11650,7 @@
    "format": "ASCII text",
    "extension": "yaml",
    "generator": [
-    "cloud_native/kubernetes/_script/helm_package.sh"
+    "cloud_native/kubernetes/_script/objects.py"
    ]
   },
   "cloud_native/kubernetes/secure/serviceaccount.yaml": {
@@ -9611,7 +11664,7 @@
    "format": "ASCII text",
    "extension": "yaml",
    "generator": [
-    "cloud_native/kubernetes/_script/helm_package.sh"
+    "cloud_native/kubernetes/_script/objects.py"
    ]
   },
   "cloud_native/kubernetes/workload/cronjob.yaml": {
@@ -9625,7 +11678,7 @@
    "format": "ASCII text",
    "extension": "yaml",
    "generator": [
-    "cloud_native/kubernetes/_script/helm_package.sh"
+    "cloud_native/kubernetes/_script/objects.py"
    ]
   },
   "cloud_native/kubernetes/workload/daemonset.yaml": {
@@ -9639,7 +11692,7 @@
    "format": "ASCII text",
    "extension": "yaml",
    "generator": [
-    "cloud_native/kubernetes/_script/helm_package.sh"
+    "cloud_native/kubernetes/_script/objects.py"
    ]
   },
   "cloud_native/kubernetes/workload/deployment_sidecar_init.yaml": {
@@ -9653,7 +11706,11 @@
    "format": "ASCII text",
    "extension": "yaml",
    "generator": [
-    "cloud_native/kubernetes/_script/helm_package.sh"
+    "cloud_native/kubernetes/_script/Containerfile",
+    "cloud_native/kubernetes/_script/fetch.sh",
+    "cloud_native/kubernetes/_script/helm_package.sh",
+    "cloud_native/kubernetes/_script/objects.py",
+    "cloud_native/kubernetes/_script/tools.py"
    ]
   },
   "cloud_native/kubernetes/workload/job.yaml": {
@@ -9667,7 +11724,7 @@
    "format": "ASCII text",
    "extension": "yaml",
    "generator": [
-    "cloud_native/kubernetes/_script/helm_package.sh"
+    "cloud_native/kubernetes/_script/objects.py"
    ]
   },
   "cloud_native/kubernetes/workload/pod_minimal.yaml": {
@@ -9681,7 +11738,11 @@
    "format": "ASCII text",
    "extension": "yaml",
    "generator": [
-    "cloud_native/kubernetes/_script/helm_package.sh"
+    "cloud_native/kubernetes/_script/Containerfile",
+    "cloud_native/kubernetes/_script/fetch.sh",
+    "cloud_native/kubernetes/_script/helm_package.sh",
+    "cloud_native/kubernetes/_script/objects.py",
+    "cloud_native/kubernetes/_script/tools.py"
    ]
   },
   "cloud_native/kubernetes/workload/statefulset.yaml": {
@@ -9695,7 +11756,204 @@
    "format": "ASCII text",
    "extension": "yaml",
    "generator": [
-    "cloud_native/kubernetes/_script/helm_package.sh"
+    "cloud_native/kubernetes/_script/Containerfile",
+    "cloud_native/kubernetes/_script/fetch.sh",
+    "cloud_native/kubernetes/_script/helm_package.sh",
+    "cloud_native/kubernetes/_script/objects.py",
+    "cloud_native/kubernetes/_script/tools.py"
+   ]
+  },
+  "cloud_native/kubernetes/yaml_differential/alias_bomb.yaml": {
+   "category": "cloud_native",
+   "description": "alias bomb (kubernetes/yaml_differential)",
+   "expect": "hostile",
+   "tags": [
+    "bomb",
+    "resource_exhaustion"
+   ],
+   "size": 606,
+   "sha256": "8fb1003e73c10cfe8328568e80427e32b7e042b62d26914e9b612f7f3c3e910a",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/objects.py"
+   ]
+  },
+  "cloud_native/kubernetes/yaml_differential/anchors_merge_keys.yaml": {
+   "category": "cloud_native",
+   "description": "anchors merge keys (kubernetes/yaml_differential)",
+   "expect": "valid",
+   "tags": [],
+   "size": 758,
+   "sha256": "16d1e1bb49d04f9b0925f7f7c9683696799b71315a7ace305c087c71f2d03bdc",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/objects.py",
+    "cloud_native/kubernetes/_script/tools.py"
+   ]
+  },
+  "cloud_native/kubernetes/yaml_differential/binary_and_custom_tags.yaml": {
+   "category": "cloud_native",
+   "description": "binary and custom tags (kubernetes/yaml_differential)",
+   "expect": "valid",
+   "tags": [],
+   "size": 181,
+   "sha256": "919d2854fb1e93f7dc59dedc1c1723ea6492cc5f058df0cacf8e087c2c9f73d6",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/objects.py"
+   ]
+  },
+  "cloud_native/kubernetes/yaml_differential/cases.json": {
+   "category": "cloud_native",
+   "description": "cases (kubernetes/yaml_differential)",
+   "expect": "valid",
+   "tags": [],
+   "size": 1160,
+   "sha256": "e9e91c7842d91f336f18731985f66839802b34f216544b1680facbb1370a3962",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "cloud_native/kubernetes/_script/objects.py",
+    "cloud_native/kubernetes/_script/tools.py"
+   ]
+  },
+  "cloud_native/kubernetes/yaml_differential/document_markers.yaml": {
+   "category": "cloud_native",
+   "description": "document markers (kubernetes/yaml_differential)",
+   "expect": "valid",
+   "tags": [],
+   "size": 418,
+   "sha256": "bd0051c30d0520a766217984758bc0c0220ace3b81ae26637832b804f9e0edf3",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/objects.py"
+   ]
+  },
+  "cloud_native/kubernetes/yaml_differential/duplicate_key.json": {
+   "category": "cloud_native",
+   "description": "duplicate key (kubernetes/yaml_differential)",
+   "expect": "valid",
+   "tags": [],
+   "size": 324,
+   "sha256": "18d9ca2ed7c4694774025209b555d84394cd303333595b5e3c82a81c42f4ecfc",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "cloud_native/kubernetes/_script/objects.py",
+    "cloud_native/kubernetes/_script/tools.py"
+   ]
+  },
+  "cloud_native/kubernetes/yaml_differential/duplicate_key_image.yaml": {
+   "category": "cloud_native",
+   "description": "duplicate key image (kubernetes/yaml_differential)",
+   "expect": "valid",
+   "tags": [],
+   "size": 473,
+   "sha256": "33cdcc5fe3fda38c2f317d0ada9737a1cb7127e504b0bc279647028148bb1804",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/objects.py",
+    "cloud_native/kubernetes/_script/tools.py"
+   ]
+  },
+  "cloud_native/kubernetes/yaml_differential/duplicate_key_metadata_namespace.yaml": {
+   "category": "cloud_native",
+   "description": "duplicate key metadata namespace (kubernetes/yaml_differential)",
+   "expect": "valid",
+   "tags": [],
+   "size": 188,
+   "sha256": "436781619f3b51001160bb706d25c7234e59edcdbf785cc1260d488c45d63ec0",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/objects.py",
+    "cloud_native/kubernetes/_script/tools.py"
+   ]
+  },
+  "cloud_native/kubernetes/yaml_differential/duplicate_key_privileged.yaml": {
+   "category": "cloud_native",
+   "description": "duplicate key privileged (kubernetes/yaml_differential)",
+   "expect": "valid",
+   "tags": [],
+   "size": 520,
+   "sha256": "ae5c52cbe81ce947d1305c75a3e30b4306ed7fed30fb26cd0c24c75afbd0c3ea",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/objects.py",
+    "cloud_native/kubernetes/_script/tools.py"
+   ]
+  },
+  "cloud_native/kubernetes/yaml_differential/expected.json": {
+   "category": "cloud_native",
+   "description": "expected (kubernetes/yaml_differential)",
+   "expect": "valid",
+   "tags": [],
+   "size": 10747,
+   "sha256": "48fc4503e7fe12b6bdc4d0f91035890a7856ed37a83fa19d617e18019ce123ca",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "cloud_native/kubernetes/_script/tools.py"
+   ]
+  },
+  "cloud_native/kubernetes/yaml_differential/tab_indentation.yaml": {
+   "category": "cloud_native",
+   "description": "tab indentation (kubernetes/yaml_differential)",
+   "expect": "valid",
+   "tags": [],
+   "size": 117,
+   "sha256": "861a7812bd45e0dc1532855bf2af2da1316418e9f791b7951b332fe6b55bf533",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/objects.py"
+   ]
+  },
+  "cloud_native/kubernetes/yaml_differential/utf8_bom.yaml": {
+   "category": "cloud_native",
+   "description": "utf8 bom (kubernetes/yaml_differential)",
+   "expect": "valid",
+   "tags": [],
+   "size": 80,
+   "sha256": "20c2651553937089944db910339f7b9b75f523fbdfb181fa54bb39396ec7f760",
+   "mime": "text/plain",
+   "format": "Unicode text, UTF-8 (with BOM) text",
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/objects.py",
+    "cloud_native/kubernetes/_script/tools.py"
+   ]
+  },
+  "cloud_native/kubernetes/yaml_differential/yaml11_norway_problem.yaml": {
+   "category": "cloud_native",
+   "description": "yaml11 norway problem (kubernetes/yaml_differential)",
+   "expect": "valid",
+   "tags": [],
+   "size": 294,
+   "sha256": "9889e0a92563f84638edc4a8a686552a5ed3f07b86745583898c19b44f9ea8a8",
+   "mime": "text/plain",
+   "format": "ASCII text",
+   "extension": "yaml",
+   "generator": [
+    "cloud_native/kubernetes/_script/objects.py",
+    "cloud_native/kubernetes/_script/tools.py"
    ]
   },
   "cloud_native/log/app.jsonl": {
@@ -12715,6 +14973,188 @@
     "cloud_native/supply_chain/_script/sbom3.py",
     "cloud_native/supply_chain/_script/sign.sh",
     "cloud_native/supply_chain/_script/tuf_repo.py"
+   ]
+  },
+  "cloud_native/threat_intel/expected.json": {
+   "category": "cloud_native",
+   "description": "expected (threat_intel)",
+   "expect": "valid",
+   "tags": [],
+   "size": 1091,
+   "sha256": "8a58aeaee13c281e030510b7e8eba223bc4888b95a42c296a491afa67699144f",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "cloud_native/threat_intel/_script/threat_intel.py"
+   ]
+  },
+  "cloud_native/threat_intel/incident_attack_navigator_layer.json": {
+   "category": "cloud_native",
+   "description": "incident attack navigator layer (threat_intel)",
+   "expect": "valid",
+   "tags": [],
+   "size": 5834,
+   "sha256": "1246b4035adc511feff8d2b0c5d67b5787932f90643fa41ee5c9440faa659ded",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "cloud_native/threat_intel/_script/threat_intel.py"
+   ]
+  },
+  "cloud_native/threat_intel/incident_misp_event.json": {
+   "category": "cloud_native",
+   "description": "incident misp event (threat_intel)",
+   "expect": "valid",
+   "tags": [],
+   "size": 5962,
+   "sha256": "72d97108bc9b4ed53a6ecdbbe787862a09bab58e2a483bf2dd6cf1a883f7e44f",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "cloud_native/threat_intel/_script/threat_intel.py"
+   ]
+  },
+  "cloud_native/threat_intel/incident_openioc_1.1.ioc": {
+   "category": "cloud_native",
+   "description": "incident openioc 1 (threat_intel)",
+   "expect": "valid",
+   "tags": [],
+   "size": 3003,
+   "sha256": "3add6bbe96c750b538059e6abca91645d3a9ff3a79355f1d5bfd8562ce62c571",
+   "mime": "text/xml",
+   "format": "XML 1.0 document text, ASCII text",
+   "extension": "ioc",
+   "generator": [
+    "cloud_native/threat_intel/_script/threat_intel.py"
+   ]
+  },
+  "cloud_native/threat_intel/incident_stix21_bundle.json": {
+   "category": "cloud_native",
+   "description": "incident stix21 bundle (threat_intel)",
+   "expect": "valid",
+   "tags": [],
+   "size": 38365,
+   "sha256": "887c77cca79aa9c77fe68d75508c6513d0a935cd15362fb4c464c7d077b75ff7",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "cloud_native/threat_intel/_script/threat_intel.py"
+   ]
+  },
+  "cloud_native/threat_intel/taxii21/api_root.json": {
+   "category": "cloud_native",
+   "description": "api root (threat_intel/taxii21)",
+   "expect": "valid",
+   "tags": [],
+   "size": 128,
+   "sha256": "694f6cd90880ebf5aa09539946e929482f93af7a24bd37d802822277f7dfacdd",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "cloud_native/threat_intel/_script/threat_intel.py"
+   ]
+  },
+  "cloud_native/threat_intel/taxii21/collection_objects_page1.json": {
+   "category": "cloud_native",
+   "description": "collection objects page1 (threat_intel/taxii21)",
+   "expect": "valid",
+   "tags": [],
+   "size": 10913,
+   "sha256": "3c8fc900309d9e966c5fe59b3c2500b7130b22f120625b3181e014aba86eeda6",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "cloud_native/threat_intel/_script/threat_intel.py"
+   ]
+  },
+  "cloud_native/threat_intel/taxii21/collection_objects_page2.json": {
+   "category": "cloud_native",
+   "description": "collection objects page2 (threat_intel/taxii21)",
+   "expect": "valid",
+   "tags": [],
+   "size": 27443,
+   "sha256": "250e0c66801989a331a8b94581c166c792760cc50634877f1436a42aa209d0ac",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "cloud_native/threat_intel/_script/threat_intel.py"
+   ]
+  },
+  "cloud_native/threat_intel/taxii21/collections.json": {
+   "category": "cloud_native",
+   "description": "collections (threat_intel/taxii21)",
+   "expect": "valid",
+   "tags": [],
+   "size": 216,
+   "sha256": "c0d990d128a71cdbfbf171fd7bab4315f7c2bf05ab5579b4eed4a261fc093c09",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "cloud_native/threat_intel/_script/threat_intel.py"
+   ]
+  },
+  "cloud_native/threat_intel/taxii21/discovery.json": {
+   "category": "cloud_native",
+   "description": "discovery (threat_intel/taxii21)",
+   "expect": "valid",
+   "tags": [],
+   "size": 239,
+   "sha256": "5afb0503a4acc1013d8921f46c1f198156d8ac67501cad46ec025d13133fe6de",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "cloud_native/threat_intel/_script/threat_intel.py"
+   ]
+  },
+  "cloud_native/threat_intel/taxii21/error.json": {
+   "category": "cloud_native",
+   "description": "error (threat_intel/taxii21)",
+   "expect": "valid",
+   "tags": [],
+   "size": 114,
+   "sha256": "868e689d9b857636b3bc5f1d85f4deb156f86cb61792be980b31777e8c90ae82",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "cloud_native/threat_intel/_script/threat_intel.py"
+   ]
+  },
+  "cloud_native/threat_intel/taxii21/manifest.json": {
+   "category": "cloud_native",
+   "description": "manifest (threat_intel/taxii21)",
+   "expect": "valid",
+   "tags": [],
+   "size": 13386,
+   "sha256": "b5a25d8f870c63a079510f3c1f2abd20afb147483e9e0b7254ac1034bd8d034f",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "cloud_native/threat_intel/_script/threat_intel.py"
+   ]
+  },
+  "cloud_native/threat_intel/taxii21/status.json": {
+   "category": "cloud_native",
+   "description": "status (threat_intel/taxii21)",
+   "expect": "valid",
+   "tags": [],
+   "size": 506,
+   "sha256": "a5c82e36e88bfade34694228c05f30825b23a9b30afdf30777a3c03a7f3582a2",
+   "mime": "application/json",
+   "format": "JSON data",
+   "extension": "json",
+   "generator": [
+    "cloud_native/threat_intel/_script/threat_intel.py"
    ]
   },
   "code/build/.bazelversion": {
