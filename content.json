@@ -34159,8 +34159,8 @@
     "forensic",
     "incident"
    ],
-   "size": 6148,
-   "sha256": "168249954ca4048d6c8970609563ddb655cc62c7c3ff2189ddc8fb4bce55ed84",
+   "size": 16388,
+   "sha256": "0709ef4aac1bbfc2f84d434e7a0cb0ac2432d49d4f5556ddd1b80963bb2ba4c8",
    "mime": "application/octet-stream",
    "format": "Apple Desktop Services Store",
    "extension": "",
@@ -41455,8 +41455,8 @@
    "description": "expected (color_vision)",
    "expect": "valid",
    "tags": [],
-   "size": 5617,
-   "sha256": "a6207abb0438a4e5a447398367aef7b346d852434d12c38d9a26557638d5fedb",
+   "size": 11740,
+   "sha256": "a04eac08bd86b75af393561d4b4ef4fa82c378598d99aca416c046ead8a29f6f",
    "mime": "application/json",
    "format": "JSON data",
    "extension": "json",
@@ -41506,351 +41506,421 @@
     "image/color_vision/_script/color_vision.py"
    ]
   },
-  "image/color_vision/plate_control_8.png": {
+  "image/color_vision/plate_29_missed_by_protan_low_contrast.png": {
    "category": "image",
-   "description": "plate control 8 (color_vision)",
+   "description": "plate 29 missed by protan low contrast (color_vision)",
    "expect": "valid",
    "tags": [],
-   "size": 39755,
-   "sha256": "ff83cb471ac8359785fc9357b0fe0759a463648784feff30ac1eb3da7ddf2850",
+   "size": 85495,
+   "sha256": "2cd5a635cc3199db539f5fbac5c319aac23673265b4ab580a8a2705493d5b083",
    "mime": "image/png",
-   "format": "PNG image data, 600 x 600, 8-bit/color RGB, non-interlaced",
+   "format": "PNG image data, 800 x 800, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
     "image/color_vision/_script/color_vision.py"
    ]
   },
-  "image/color_vision/plate_control_8__achromatopsia.png": {
+  "image/color_vision/plate_29_missed_by_protan_low_contrast__luminance_only.png": {
    "category": "image",
-   "description": "plate control 8  achromatopsia (color_vision)",
+   "description": "plate 29 missed by protan low contrast  luminance only (color_vision)",
    "expect": "valid",
    "tags": [],
-   "size": 36558,
-   "sha256": "c532a64b725b5dc9f2af838abd621d7327be84b66343a620d7f331bf73b2bd36",
+   "size": 79158,
+   "sha256": "f948f2ec16c68753297ffdd7a292914d87841d87f7a81dc71c7ce005bcbfae59",
    "mime": "image/png",
-   "format": "PNG image data, 600 x 600, 8-bit/color RGB, non-interlaced",
+   "format": "PNG image data, 800 x 800, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
     "image/color_vision/_script/color_vision.py"
    ]
   },
-  "image/color_vision/plate_control_8__deuteranopia.png": {
+  "image/color_vision/plate_29_missed_by_protan_low_contrast__simulated_deuteranopia.png": {
    "category": "image",
-   "description": "plate control 8  deuteranopia (color_vision)",
+   "description": "plate 29 missed by protan low contrast  simulated deuteranopia (color_vision)",
    "expect": "valid",
    "tags": [],
-   "size": 39419,
-   "sha256": "2e57b869f11c0a8bac8f6505fe021bf81035aa9b2193ffe2b8afad6cec9c28da",
+   "size": 84282,
+   "sha256": "f7e4cb494dc756d1eed52f0fd2ec0f1b19be772e92d61ade69827f25513712a0",
    "mime": "image/png",
-   "format": "PNG image data, 600 x 600, 8-bit/color RGB, non-interlaced",
+   "format": "PNG image data, 800 x 800, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
     "image/color_vision/_script/color_vision.py"
    ]
   },
-  "image/color_vision/plate_control_8__protanopia.png": {
+  "image/color_vision/plate_29_missed_by_protan_low_contrast__simulated_protanopia.png": {
    "category": "image",
-   "description": "plate control 8  protanopia (color_vision)",
+   "description": "plate 29 missed by protan low contrast  simulated protanopia (color_vision)",
    "expect": "valid",
    "tags": [],
-   "size": 38903,
-   "sha256": "1994ed389281f1075dd23972582a4b4b4e915b2498250120e81dc7d0c8115631",
+   "size": 84178,
+   "sha256": "858fe552bc7aea46ab0d6b59f368a9bc2278150fa0e423074e269645eb1cec63",
    "mime": "image/png",
-   "format": "PNG image data, 600 x 600, 8-bit/color RGB, non-interlaced",
+   "format": "PNG image data, 800 x 800, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
     "image/color_vision/_script/color_vision.py"
    ]
   },
-  "image/color_vision/plate_control_8__tritanomaly.png": {
+  "image/color_vision/plate_29_missed_by_protan_low_contrast__simulated_tritanopia.png": {
    "category": "image",
-   "description": "plate control 8  tritanomaly (color_vision)",
+   "description": "plate 29 missed by protan low contrast  simulated tritanopia (color_vision)",
    "expect": "valid",
    "tags": [],
-   "size": 39740,
-   "sha256": "72377207d230a4fb8e1e7d29473e7e631866df6e54a242363ef7d63398727bbe",
+   "size": 84805,
+   "sha256": "63296e32e3aff1d588e6c75af66643f9a73ddc449875af4a699eb33d9a3aa9cb",
    "mime": "image/png",
-   "format": "PNG image data, 600 x 600, 8-bit/color RGB, non-interlaced",
+   "format": "PNG image data, 800 x 800, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
     "image/color_vision/_script/color_vision.py"
    ]
   },
-  "image/color_vision/plate_deutan_hidden_6.png": {
+  "image/color_vision/plate_37_missed_by_deutan_low_contrast.png": {
    "category": "image",
-   "description": "plate deutan hidden 6 (color_vision)",
+   "description": "plate 37 missed by deutan low contrast (color_vision)",
    "expect": "valid",
    "tags": [],
-   "size": 39785,
-   "sha256": "ae719099e987ad7c4c651644a52f605e8820df8c6490a5ae5eda00ff37955b24",
+   "size": 84423,
+   "sha256": "b2765c5a9678fd00e39353f34d5543721c075a682a2f01dcfb7110065c060b23",
    "mime": "image/png",
-   "format": "PNG image data, 600 x 600, 8-bit/color RGB, non-interlaced",
+   "format": "PNG image data, 800 x 800, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
     "image/color_vision/_script/color_vision.py"
    ]
   },
-  "image/color_vision/plate_deutan_hidden_6__achromatopsia.png": {
+  "image/color_vision/plate_37_missed_by_deutan_low_contrast__luminance_only.png": {
    "category": "image",
-   "description": "plate deutan hidden 6  achromatopsia (color_vision)",
+   "description": "plate 37 missed by deutan low contrast  luminance only (color_vision)",
    "expect": "valid",
    "tags": [],
-   "size": 35069,
-   "sha256": "dc1007b83ff9f4450b696d30d0b5a8f3ef3adff158e22baf8dd6a3bac167e33c",
+   "size": 78868,
+   "sha256": "a1cb11bb866397eef90f64df89a2fd16e676dffdde0e9fa107ccf4dffdb40558",
    "mime": "image/png",
-   "format": "PNG image data, 600 x 600, 8-bit/color RGB, non-interlaced",
+   "format": "PNG image data, 800 x 800, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
     "image/color_vision/_script/color_vision.py"
    ]
   },
-  "image/color_vision/plate_deutan_hidden_6__deuteranopia.png": {
+  "image/color_vision/plate_37_missed_by_deutan_low_contrast__simulated_deuteranopia.png": {
    "category": "image",
-   "description": "plate deutan hidden 6  deuteranopia (color_vision)",
+   "description": "plate 37 missed by deutan low contrast  simulated deuteranopia (color_vision)",
    "expect": "valid",
    "tags": [],
-   "size": 38589,
-   "sha256": "c95903da581d27365d312e4ea8c07d084e39616bf232dcf46f79a08e8a77d932",
+   "size": 83175,
+   "sha256": "979feaca50c5c2cd1875f98a775f2e70b585fa786eec5254822c2739e5bf8eff",
    "mime": "image/png",
-   "format": "PNG image data, 600 x 600, 8-bit/color RGB, non-interlaced",
+   "format": "PNG image data, 800 x 800, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
     "image/color_vision/_script/color_vision.py"
    ]
   },
-  "image/color_vision/plate_deutan_hidden_6__protanopia.png": {
+  "image/color_vision/plate_37_missed_by_deutan_low_contrast__simulated_protanopia.png": {
    "category": "image",
-   "description": "plate deutan hidden 6  protanopia (color_vision)",
+   "description": "plate 37 missed by deutan low contrast  simulated protanopia (color_vision)",
    "expect": "valid",
    "tags": [],
-   "size": 38702,
-   "sha256": "80a0193ca30e6e604e27da223159ca02a3b65869fdc6a3b51d1795cc2123a9c4",
+   "size": 83519,
+   "sha256": "dbcb9c22c70972e0e05ffa0f99b8d35f3257c0b7e01e70fb56abf07feb79b982",
    "mime": "image/png",
-   "format": "PNG image data, 600 x 600, 8-bit/color RGB, non-interlaced",
+   "format": "PNG image data, 800 x 800, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
     "image/color_vision/_script/color_vision.py"
    ]
   },
-  "image/color_vision/plate_deutan_hidden_6__tritanomaly.png": {
+  "image/color_vision/plate_37_missed_by_deutan_low_contrast__simulated_tritanopia.png": {
    "category": "image",
-   "description": "plate deutan hidden 6  tritanomaly (color_vision)",
+   "description": "plate 37 missed by deutan low contrast  simulated tritanopia (color_vision)",
    "expect": "valid",
    "tags": [],
-   "size": 39884,
-   "sha256": "d083a5cb736b7edfbfa0e29449915e70592dde05f1264f71541c254b189aad3e",
+   "size": 83482,
+   "sha256": "57785c5d36b2f00f8a962f64ed32594284f1144d399b41fc9fa54506b70e0871",
    "mime": "image/png",
-   "format": "PNG image data, 600 x 600, 8-bit/color RGB, non-interlaced",
+   "format": "PNG image data, 800 x 800, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
     "image/color_vision/_script/color_vision.py"
    ]
   },
-  "image/color_vision/plate_protan_hidden_29.png": {
+  "image/color_vision/plate_5_missed_by_protan.png": {
    "category": "image",
-   "description": "plate protan hidden 29 (color_vision)",
+   "description": "plate 5 missed by protan (color_vision)",
    "expect": "valid",
    "tags": [],
-   "size": 40000,
-   "sha256": "8ce5af05750d4d561224f20b4fbe185f4d462bf45723ce4f7a5c4a9f91355f1c",
+   "size": 84091,
+   "sha256": "cb7b87bbb7ae683b6cb9fc83e0569a38356da65bce927a5832b8c434daddeb92",
    "mime": "image/png",
-   "format": "PNG image data, 600 x 600, 8-bit/color RGB, non-interlaced",
+   "format": "PNG image data, 800 x 800, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
     "image/color_vision/_script/color_vision.py"
    ]
   },
-  "image/color_vision/plate_protan_hidden_29__achromatopsia.png": {
+  "image/color_vision/plate_5_missed_by_protan__luminance_only.png": {
    "category": "image",
-   "description": "plate protan hidden 29  achromatopsia (color_vision)",
+   "description": "plate 5 missed by protan  luminance only (color_vision)",
    "expect": "valid",
    "tags": [],
-   "size": 35103,
-   "sha256": "3dc86911b5d969018dc1c76accb378cceee2ae05c38e761a027b3a6bd5c1cc5e",
+   "size": 78803,
+   "sha256": "4eeb011d4387d9961c9c7214a3b9fa5cd9ab0a1dc2b04f6134ac8023f6730c26",
    "mime": "image/png",
-   "format": "PNG image data, 600 x 600, 8-bit/color RGB, non-interlaced",
+   "format": "PNG image data, 800 x 800, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
     "image/color_vision/_script/color_vision.py"
    ]
   },
-  "image/color_vision/plate_protan_hidden_29__deuteranopia.png": {
+  "image/color_vision/plate_5_missed_by_protan__simulated_deuteranopia.png": {
    "category": "image",
-   "description": "plate protan hidden 29  deuteranopia (color_vision)",
+   "description": "plate 5 missed by protan  simulated deuteranopia (color_vision)",
    "expect": "valid",
    "tags": [],
-   "size": 39260,
-   "sha256": "b54e157c0d91afd3503fa77edbd4bf1c88dd41c52ad4cf6fd58f25c11275d47a",
+   "size": 83497,
+   "sha256": "dfacebf9ea2cd9bcba8ad386cc59325ae01f76902ff2f50e1c9c7ef8dbed859c",
    "mime": "image/png",
-   "format": "PNG image data, 600 x 600, 8-bit/color RGB, non-interlaced",
+   "format": "PNG image data, 800 x 800, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
     "image/color_vision/_script/color_vision.py"
    ]
   },
-  "image/color_vision/plate_protan_hidden_29__protanopia.png": {
+  "image/color_vision/plate_5_missed_by_protan__simulated_protanopia.png": {
    "category": "image",
-   "description": "plate protan hidden 29  protanopia (color_vision)",
+   "description": "plate 5 missed by protan  simulated protanopia (color_vision)",
    "expect": "valid",
    "tags": [],
-   "size": 38275,
-   "sha256": "b3e2e20394172cb88e9272109769a6d9438a50379164ac1cdca66c73e3aa7cc4",
+   "size": 83355,
+   "sha256": "bf55c26fa3803ba61a3a3de7dccfa230c3608d990b9abda8e82d44a6fafd7cf4",
    "mime": "image/png",
-   "format": "PNG image data, 600 x 600, 8-bit/color RGB, non-interlaced",
+   "format": "PNG image data, 800 x 800, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
     "image/color_vision/_script/color_vision.py"
    ]
   },
-  "image/color_vision/plate_protan_hidden_29__tritanomaly.png": {
+  "image/color_vision/plate_5_missed_by_protan__simulated_tritanopia.png": {
    "category": "image",
-   "description": "plate protan hidden 29  tritanomaly (color_vision)",
+   "description": "plate 5 missed by protan  simulated tritanopia (color_vision)",
    "expect": "valid",
    "tags": [],
-   "size": 40029,
-   "sha256": "05e6f746487085fb0e65caebd6c69561923bf2b4bd9ee127fc6d89b6cb49bad9",
+   "size": 83669,
+   "sha256": "75d5881b62470cef0a9d122c1169268cdb6d1d19ea41ea68ca5a560801949c2b",
    "mime": "image/png",
-   "format": "PNG image data, 600 x 600, 8-bit/color RGB, non-interlaced",
+   "format": "PNG image data, 800 x 800, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
     "image/color_vision/_script/color_vision.py"
    ]
   },
-  "image/color_vision/plate_protan_hidden_5.png": {
+  "image/color_vision/plate_6_missed_by_deutan.png": {
    "category": "image",
-   "description": "plate protan hidden 5 (color_vision)",
+   "description": "plate 6 missed by deutan (color_vision)",
    "expect": "valid",
    "tags": [],
-   "size": 39714,
-   "sha256": "3e3bc9d85dc94827d7f70f3d61ca85749270f6eb40bdaf39baf5f7a6834a4a44",
+   "size": 84887,
+   "sha256": "3701dd0220dc05ac31bec22945f1d78a7382503f1e42b726374604672bdaa3e8",
    "mime": "image/png",
-   "format": "PNG image data, 600 x 600, 8-bit/color RGB, non-interlaced",
+   "format": "PNG image data, 800 x 800, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
     "image/color_vision/_script/color_vision.py"
    ]
   },
-  "image/color_vision/plate_protan_hidden_5__achromatopsia.png": {
+  "image/color_vision/plate_6_missed_by_deutan__luminance_only.png": {
    "category": "image",
-   "description": "plate protan hidden 5  achromatopsia (color_vision)",
+   "description": "plate 6 missed by deutan  luminance only (color_vision)",
    "expect": "valid",
    "tags": [],
-   "size": 35196,
-   "sha256": "f0b9859d9b7b33c6c0ad37e5d6c982e22806024ff7978a73ac68f27c41335329",
+   "size": 79650,
+   "sha256": "2b5fed0ad6a74da3024ea0e1ed31b893ab00bb60c3112965073c60112df8e3a0",
    "mime": "image/png",
-   "format": "PNG image data, 600 x 600, 8-bit/color RGB, non-interlaced",
+   "format": "PNG image data, 800 x 800, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
     "image/color_vision/_script/color_vision.py"
    ]
   },
-  "image/color_vision/plate_protan_hidden_5__deuteranopia.png": {
+  "image/color_vision/plate_6_missed_by_deutan__simulated_deuteranopia.png": {
    "category": "image",
-   "description": "plate protan hidden 5  deuteranopia (color_vision)",
+   "description": "plate 6 missed by deutan  simulated deuteranopia (color_vision)",
    "expect": "valid",
    "tags": [],
-   "size": 39068,
-   "sha256": "0f4a22f6cbce5fd4f7d5e57fd305901083477623eee605d0beb63c6935388326",
+   "size": 83806,
+   "sha256": "14a2187695e420be6bb164f0678836d769dc2be62f5775ed0b769b415e8111dc",
    "mime": "image/png",
-   "format": "PNG image data, 600 x 600, 8-bit/color RGB, non-interlaced",
+   "format": "PNG image data, 800 x 800, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
     "image/color_vision/_script/color_vision.py"
    ]
   },
-  "image/color_vision/plate_protan_hidden_5__protanopia.png": {
+  "image/color_vision/plate_6_missed_by_deutan__simulated_protanopia.png": {
    "category": "image",
-   "description": "plate protan hidden 5  protanopia (color_vision)",
+   "description": "plate 6 missed by deutan  simulated protanopia (color_vision)",
    "expect": "valid",
    "tags": [],
-   "size": 38424,
-   "sha256": "b4d9a96bddb4180ce7c215082eca1d0370e9732433a4d8b3268682c14f7abbe8",
+   "size": 84435,
+   "sha256": "3abba2bb05fe9b14f19341f318f50d9b9960d288c6a4d1d3d8af8965b73d3072",
    "mime": "image/png",
-   "format": "PNG image data, 600 x 600, 8-bit/color RGB, non-interlaced",
+   "format": "PNG image data, 800 x 800, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
     "image/color_vision/_script/color_vision.py"
    ]
   },
-  "image/color_vision/plate_protan_hidden_5__tritanomaly.png": {
+  "image/color_vision/plate_6_missed_by_deutan__simulated_tritanopia.png": {
    "category": "image",
-   "description": "plate protan hidden 5  tritanomaly (color_vision)",
+   "description": "plate 6 missed by deutan  simulated tritanopia (color_vision)",
    "expect": "valid",
    "tags": [],
-   "size": 39836,
-   "sha256": "0b1fc2ff5ff3275f4b85c3acc96310cb6c0e12d9e0cf9444b06751d9da8ad183",
+   "size": 84315,
+   "sha256": "5086594672014d638b930f27848e26d7cb7eb5f2674aabec8a4f955e67b7e695",
    "mime": "image/png",
-   "format": "PNG image data, 600 x 600, 8-bit/color RGB, non-interlaced",
+   "format": "PNG image data, 800 x 800, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
     "image/color_vision/_script/color_vision.py"
    ]
   },
-  "image/color_vision/plate_tritan_hidden_path.png": {
+  "image/color_vision/plate_8_seen_by_everyone.png": {
    "category": "image",
-   "description": "plate tritan hidden path (color_vision)",
+   "description": "plate 8 seen by everyone (color_vision)",
    "expect": "valid",
    "tags": [],
-   "size": 38588,
-   "sha256": "eda1f3287ce18f23cae408bb4ea23ce1fa9f1b82eb00ed424229c78ed4546d33",
+   "size": 80120,
+   "sha256": "d93de0d985af0ad4b10d1ae62b93fea3a39831b889fc3b5b872ebf41502fc6e8",
    "mime": "image/png",
-   "format": "PNG image data, 600 x 600, 8-bit/color RGB, non-interlaced",
+   "format": "PNG image data, 800 x 800, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
     "image/color_vision/_script/color_vision.py"
    ]
   },
-  "image/color_vision/plate_tritan_hidden_path__achromatopsia.png": {
+  "image/color_vision/plate_8_seen_by_everyone__luminance_only.png": {
    "category": "image",
-   "description": "plate tritan hidden path  achromatopsia (color_vision)",
+   "description": "plate 8 seen by everyone  luminance only (color_vision)",
    "expect": "valid",
    "tags": [],
-   "size": 36191,
-   "sha256": "9efa22a80a2a63783511fb34eb94fd238ad9cd4a42de3496c6fdcd82bf3f3a65",
+   "size": 80120,
+   "sha256": "d93de0d985af0ad4b10d1ae62b93fea3a39831b889fc3b5b872ebf41502fc6e8",
    "mime": "image/png",
-   "format": "PNG image data, 600 x 600, 8-bit/color RGB, non-interlaced",
+   "format": "PNG image data, 800 x 800, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
     "image/color_vision/_script/color_vision.py"
    ]
   },
-  "image/color_vision/plate_tritan_hidden_path__deuteranopia.png": {
+  "image/color_vision/plate_8_seen_by_everyone__simulated_deuteranopia.png": {
    "category": "image",
-   "description": "plate tritan hidden path  deuteranopia (color_vision)",
+   "description": "plate 8 seen by everyone  simulated deuteranopia (color_vision)",
    "expect": "valid",
    "tags": [],
-   "size": 38509,
-   "sha256": "2589d4fa7ef7abaf9dc69b62617066f26cd26cebfb8a5af0325c70552539c724",
+   "size": 80120,
+   "sha256": "d93de0d985af0ad4b10d1ae62b93fea3a39831b889fc3b5b872ebf41502fc6e8",
    "mime": "image/png",
-   "format": "PNG image data, 600 x 600, 8-bit/color RGB, non-interlaced",
+   "format": "PNG image data, 800 x 800, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
     "image/color_vision/_script/color_vision.py"
    ]
   },
-  "image/color_vision/plate_tritan_hidden_path__protanopia.png": {
+  "image/color_vision/plate_8_seen_by_everyone__simulated_protanopia.png": {
    "category": "image",
-   "description": "plate tritan hidden path  protanopia (color_vision)",
+   "description": "plate 8 seen by everyone  simulated protanopia (color_vision)",
    "expect": "valid",
    "tags": [],
-   "size": 38562,
-   "sha256": "016437a8e0989bc70235d08f6e82484b15a0edb286a99ae7b7b4ec71d2404cec",
+   "size": 80120,
+   "sha256": "d93de0d985af0ad4b10d1ae62b93fea3a39831b889fc3b5b872ebf41502fc6e8",
    "mime": "image/png",
-   "format": "PNG image data, 600 x 600, 8-bit/color RGB, non-interlaced",
+   "format": "PNG image data, 800 x 800, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
     "image/color_vision/_script/color_vision.py"
    ]
   },
-  "image/color_vision/plate_tritan_hidden_path__tritanomaly.png": {
+  "image/color_vision/plate_8_seen_by_everyone__simulated_tritanopia.png": {
    "category": "image",
-   "description": "plate tritan hidden path  tritanomaly (color_vision)",
+   "description": "plate 8 seen by everyone  simulated tritanopia (color_vision)",
    "expect": "valid",
    "tags": [],
-   "size": 38684,
-   "sha256": "d6b5b5f96318a5d33167b42bd7c2014bae1fd265ccd00ca1e64dc00c353a986d",
+   "size": 80120,
+   "sha256": "d93de0d985af0ad4b10d1ae62b93fea3a39831b889fc3b5b872ebf41502fc6e8",
    "mime": "image/png",
-   "format": "PNG image data, 600 x 600, 8-bit/color RGB, non-interlaced",
+   "format": "PNG image data, 800 x 800, 8-bit/color RGB, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/color_vision/_script/color_vision.py"
+   ]
+  },
+  "image/color_vision/plate_path_missed_by_tritan.png": {
+   "category": "image",
+   "description": "plate path missed by tritan (color_vision)",
+   "expect": "valid",
+   "tags": [],
+   "size": 86300,
+   "sha256": "44d0f895d0bdaed4f97b46f18670b8dbc4eb3e0b2154259ed4dd6ad795c3cddd",
+   "mime": "image/png",
+   "format": "PNG image data, 800 x 800, 8-bit/color RGB, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/color_vision/_script/color_vision.py"
+   ]
+  },
+  "image/color_vision/plate_path_missed_by_tritan__luminance_only.png": {
+   "category": "image",
+   "description": "plate path missed by tritan  luminance only (color_vision)",
+   "expect": "valid",
+   "tags": [],
+   "size": 80347,
+   "sha256": "faf338ff8edeab55bdbd44c781ec5f5bf755958a17b5207cf1afd50248aa8379",
+   "mime": "image/png",
+   "format": "PNG image data, 800 x 800, 8-bit/color RGB, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/color_vision/_script/color_vision.py"
+   ]
+  },
+  "image/color_vision/plate_path_missed_by_tritan__simulated_deuteranopia.png": {
+   "category": "image",
+   "description": "plate path missed by tritan  simulated deuteranopia (color_vision)",
+   "expect": "valid",
+   "tags": [],
+   "size": 85228,
+   "sha256": "a7f04df03c094e9ee4af1dac781a31d144266bba7107826e241ac7b6156f2c7e",
+   "mime": "image/png",
+   "format": "PNG image data, 800 x 800, 8-bit/color RGB, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/color_vision/_script/color_vision.py"
+   ]
+  },
+  "image/color_vision/plate_path_missed_by_tritan__simulated_protanopia.png": {
+   "category": "image",
+   "description": "plate path missed by tritan  simulated protanopia (color_vision)",
+   "expect": "valid",
+   "tags": [],
+   "size": 85710,
+   "sha256": "a102241895ad42e1371f7a109c1ef70f3b60f64e5e0acb318acb02f11b203600",
+   "mime": "image/png",
+   "format": "PNG image data, 800 x 800, 8-bit/color RGB, non-interlaced",
+   "extension": "png",
+   "generator": [
+    "image/color_vision/_script/color_vision.py"
+   ]
+  },
+  "image/color_vision/plate_path_missed_by_tritan__simulated_tritanopia.png": {
+   "category": "image",
+   "description": "plate path missed by tritan  simulated tritanopia (color_vision)",
+   "expect": "valid",
+   "tags": [],
+   "size": 84766,
+   "sha256": "ac86034cc5aa49b79fd669bf78a3410e1ff91cc998e2bd7945ac619f591e78c8",
+   "mime": "image/png",
+   "format": "PNG image data, 800 x 800, 8-bit/color RGB, non-interlaced",
    "extension": "png",
    "generator": [
     "image/color_vision/_script/color_vision.py"
